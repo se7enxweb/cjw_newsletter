@@ -40,6 +40,18 @@ copies into the returned message.
 | **delay** (a delivery status notification that only says the mail is delayed, action `delayed`, e.g. `4.2.2`; the server keeps trying) | Nothing. The send item and the user stay as they are and no retry is scheduled: the mail may still arrive, and the server reports the final result later. |
 | **autoreply** (an out-of-office reply or other automatic message that is not a delivery status notification: `Auto-Submitted` other than `no`, or `Precedence` bulk, junk or list) | Nothing, even if the text quotes a reply code such as `450`. A real bounce that carries such a header is still a bounce: the kernel's classification wins, and a delivery report (`multipart/report`) or a message from `MAILER-DAEMON@` or `postmaster@` is never taken for a reply. |
 
+**One classification per message.** A newsletter mail account makes one classification of each stored message
+(`CjwNewsletterBounce::classify()`), and that one classification gives the code recorded with the item, the kind in
+the parse log and the action taken. The code (`bounce_code`) is the enhanced status code of the recipient that decided
+the kind (for example `5.1.1`), the feedback type of a report (for example `abuse`), the kind itself when the
+classifier gives no code, or `0` when the message is no bounce, a delay notice or an automatic reply. There is no
+second, code-based parser any more.
+
+**Without the kernel.** When the kernel's classifier is not available, the newsletter judges a delivery status
+notification by the status or diagnostic code of any of its recipients (a permanent one first, not only the first
+recipient), wherever the status part stands in the message, and without one by the first text part. A text that only
+looks like a status (`5x1y1`) is not read as one.
+
 The parse log of a mail account item (`parse_result`) carries the kind (`bounce_kind`) and, when the kernel gives one,
 the reason (`bounce_reason`, for example `mailbox-full` or `unknown-address`; empty when the newsletter judged the
 message by its SMTP code). The reason is only recorded: it changes none of the actions above.
