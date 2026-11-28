@@ -52,6 +52,20 @@ tried again at the next run. For IMAP the deleted messages are expunged at the e
 the connection closes. A mail account that fails to connect or to fetch is logged with its id and does not stop the
 other accounts.
 
+**Folder, processed folder and timeout.** A mail account of the type IMAP has two more fields. The **IMAP folder** is
+the folder the account reads; empty means `INBOX`. The **processed folder** is where the messages go once they are
+stored (or already known); empty means they are not moved and the delete flag rules as above. The two folders must
+differ. With a processed folder the messages are moved instead of deleted: with the mail package's `MOVE` command
+(`moveMessages()`) when the package has it, otherwise copied, deleted and expunged. A processed folder that does not
+exist is created once and the move tried again; if the move still fails the error is logged (`move-failed`, with the
+mailbox id, the folder and the reason) and nothing is deleted, so the messages are found again at the next run. A
+message that cannot be stored is never moved. POP3 has no folders and ignores both fields. The time to wait for the
+mail server when connecting (IMAP and POP3) is `cjw_newsletter.ini [BounceSettings] MailboxConnectTimeout`, in
+seconds, at least 1, default 3.
+
+An existing installation adds the two columns with `update/database/<engine>/4.3/dbupdate-4.3.3-to-4.3.4.sql`
+(run once).
+
 The suppression list is the kernel's: Setup > E-mail preferences > Suppression list shows and lifts entries. A lifted
 address also comes off the newsletter blacklist.
 
