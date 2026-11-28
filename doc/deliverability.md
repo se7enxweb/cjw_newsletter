@@ -55,6 +55,30 @@ other accounts.
 The suppression list is the kernel's: Setup > E-mail preferences > Suppression list shows and lifts entries. A lifted
 address also comes off the newsletter blacklist.
 
+### OAuth 2.0 for newsletter mail accounts
+
+Some mail providers accept no password for IMAP or POP3 and want an OAuth 2.0 access token (the SASL mechanism
+XOAUTH2). A newsletter mail account can log in that way. The settings are per account, keyed by the account's user
+name, and belong in the unversioned settings override, not in the versioned INI:
+
+```ini
+[MailboxAuthSettings]
+AuthMethod[reader@example.org]=xoauth2
+TokenSource[reader@example.org]=file:/srv/tokens/reader.token
+```
+
+- `AuthMethod` is empty by default: the stored password is used for a plain login, as before. `xoauth2` works for
+  IMAP; for POP3 it needs a mail package that supports it, otherwise the account reports an error instead of logging in.
+- `TokenSource` names where the current token is read at each connect: `file:<path>`, `env:<name>` or `class:<name>`.
+  Left empty, the password field of the account holds the token. A token that is missing or empty gives the error
+  "no token for mailbox <user name>"; no login is attempted.
+- The token is never stored in the account, never put into the logged settings and never written to the newsletter
+  log. Getting and refreshing the token is the job of a process outside the CMS that writes the token file.
+
+The bounce reader of the e-mail preferences (`mailpreferences.ini [BounceSettings]`) has the same two settings (plus `apop` for POP3),
+`AuthMethod` and `TokenSource`. The token source forms, the file permissions, the package version and the cache rule
+after changing settings are described in `doc/eng-us/features/6.0/mail-oauth2.md` of Exponential.
+
 ## 2. Soft bounces: sending again
 
 ```ini
