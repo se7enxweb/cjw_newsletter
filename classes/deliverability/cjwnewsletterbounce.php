@@ -105,8 +105,11 @@ class CjwNewsletterBounce
         $source = 'code';
         if ( trim( (string)$code ) === '' || trim( (string)$code ) === '0' )
         {
-            $code = static::codeInMessage( $raw );
+            $code = static::codeInMessage( $raw, $delayed );
             $source = 'text';
+            // a delivery report that only announces a delay is no bounce, as in the kernel's classifier
+            if ( $code === '' && $delayed !== '' )
+                return array( 'kind' => self::DELAY, 'detail' => $delayed, 'addresses' => array(), 'reason' => 'delayed', 'source' => $source );
         }
         $kind = static::kindOfCode( $code );
         return array( 'kind' => $kind, 'detail' => $kind === self::NONE ? '' : trim( (string)$code ), 'addresses' => array(), 'reason' => '', 'source' => $source );
@@ -123,15 +126,17 @@ class CjwNewsletterBounce
     /**
      * The code of a message the kernel could not classify: the status of any recipient of a delivery status
      * notification (a permanent one first), else a diagnostic code, else a code in the first text part. The
-     * position of the parts does not matter.
+     * position of the parts does not matter. A recipient whose action is delayed gives no code.
      *
      * @param string $raw the whole message
-     * @return string an enhanced status code or a basic reply code, '' for none
+     * @param string $delayed set to the status of the first delayed recipient, '' for none
+     * @return string an enhanced status code or a basic reply code, '' for none (also when only delays are reported)
      */
-    static function codeInMessage( $raw )
+    static function codeInMessage( $raw, &$delayed = '' )
     {
         $parts = self::mimeParts( (string)$raw );
         $first = '';
+        $delayed = '';
         foreach ( $parts as $part )
         {
             if ( $part['type'] !== 'message/delivery-status' )
@@ -147,6 +152,12 @@ class CjwNewsletterBounce
                 $code = isset( $fields['status'] ) ? self::statusOf( $fields['status'] ) : '';
                 if ( $code === '' && isset( $fields['diagnostic-code'] ) )
                     $code = self::statusOf( $fields['diagnostic-code'] );
+                if ( $action === 'delayed' )
+                {
+                    if ( $delayed === '' )
+                        $delayed = $code !== '' ? $code : $action;
+                    continue;
+                }
                 if ( $code === '' )
                     continue;
                 if ( static::kindOfCode( $code ) === self::HARD )
@@ -157,6 +168,8 @@ class CjwNewsletterBounce
         }
         if ( $first !== '' )
             return $first;
+        if ( $delayed !== '' )
+            return '';
         foreach ( $parts as $part )
             if ( $part['type'] === 'text/plain' )
                 return self::statusOf( substr( $part['body'], 0, 20000 ) );
