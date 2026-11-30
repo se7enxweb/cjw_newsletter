@@ -991,11 +991,12 @@ class CjwNewsletterSubscription extends eZPersistentObject
             }
         }
 
+        // no ORDER BY (false, not null, which takes the definition's sort): PostgreSQL refuses it on a COUNT
         $rows = eZPersistentObject::fetchObjectList(
                      self::definition(),
                      array(),
                      $condArr,
-                     null,
+                     false,
                      null,
                      false,
                      false,
