@@ -1082,6 +1082,8 @@ CREATE TABLE cjwnl_subscription (
   removed INTEGER DEFAULT 0 NOT NULL,
   remote_id VARCHAR2(255),
   import_id INTEGER DEFAULT 0 NOT NULL,
+  consent_version VARCHAR2(64),
+  consent_channel VARCHAR2(16),
   PRIMARY KEY ( id )
 );
 

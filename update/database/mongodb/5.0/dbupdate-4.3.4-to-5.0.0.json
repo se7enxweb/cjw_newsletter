@@ -1,0 +1,9 @@
+{
+    "from": "4.3.4",
+    "to": "5.0.0",
+    "comment": "Sign-up consent: cjwnl_subscription.consent_version and cjwnl_subscription.consent_channel, empty on every existing subscription.",
+    "fields": [
+        { "collection": "cjwnl_subscription", "field": "consent_version", "default": "" },
+        { "collection": "cjwnl_subscription", "field": "consent_channel", "default": "" }
+    ]
+}

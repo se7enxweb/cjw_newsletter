@@ -528,7 +528,9 @@ CREATE TABLE cjwnl_subscription (
   approved INT CONSTRAINT [DF_cjwnl_subscription_approved] DEFAULT 0 NOT NULL,
   removed INT CONSTRAINT [DF_cjwnl_subscription_removed] DEFAULT 0 NOT NULL,
   remote_id NVARCHAR(255) CONSTRAINT [DF_cjwnl_subscription_remote_id] DEFAULT N'' NOT NULL,
-  import_id INT CONSTRAINT [DF_cjwnl_subscription_import_id] DEFAULT 0 NOT NULL
+  import_id INT CONSTRAINT [DF_cjwnl_subscription_import_id] DEFAULT 0 NOT NULL,
+  consent_version NVARCHAR(64) CONSTRAINT [DF_cjwnl_subscription_consent_version] DEFAULT N'' NOT NULL,
+  consent_channel NVARCHAR(16) CONSTRAINT [DF_cjwnl_subscription_consent_channel] DEFAULT N'' NOT NULL
 );
 ALTER TABLE cjwnl_subscription ADD CONSTRAINT [PK_cjwnl_subscription] PRIMARY KEY (id);
 CREATE INDEX [import_id] ON cjwnl_subscription (import_id);
