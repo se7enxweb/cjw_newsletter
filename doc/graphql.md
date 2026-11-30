@@ -9,8 +9,10 @@ same consent.
 
 - **Exponential 6.0.15 or later (7.0.0 included)** with the GraphQL API switched on (`./console exp:graphql:enable`)
   and its library `webonyx/graphql-php`. The extension adds its part of the schema through a schema extension with
-  mutations (`expGraphQLMutationExtension`, new in 6.0.15). A kernel with the GraphQL API but older than 6.0.15
-  cannot load the class; the version is not checked in code.
+  mutations (`expGraphQLMutationExtension`, new in 6.0.15); the version is not checked in code.
+- The newsletter's own event kinds (section 11) need a kernel with event kinds of packages
+  (`expGraphQLEventExtension`). On a kernel without them, including earlier development builds of 6.0.15, the
+  package loads and works as well, and its events are the kernel's `mutation` event instead.
 - At least one newsletter list named public (section 2) and a consent text (section 3). Without both, the schema has
   nothing of the newsletter.
 
@@ -207,13 +209,51 @@ with its reason. Never the address, the names or the hash.
 
 ## 11. Events: webhooks and subscriptions
 
-A subscription that becomes confirmed or approved, and one that is removed by the person or an administrator, through
-any channel (the site's pages, the API, the administration, mail-in), is written to the kernel's GraphQL event journal
-as an event of the kind `mutation`, with the mutation name `newsletterSubscriptionConfirmed` or
-`newsletterUnsubscribed` and the content object id of the list. The kernel adds the list's class and locations. The
-event names the list, never the person. An import writes no events.
+A subscription that becomes active (confirmed by the person or approved), and one that is removed by the person or an
+administrator, through any channel (the site's pages, the API, the administration, mail-in), is written to the
+kernel's GraphQL event journal with the content object id of the list. The kernel adds the list's class and
+locations. The event names the list, never the person. An import writes no events.
 
-A webhook for them:
+### The newsletter's own event kinds
+
+A schema extension of its own, `CjwNewsletterGraphQLEventKinds` (listed in the extension's `settings/graphql.ini.append.php`),
+declares two event kinds of the package (`expGraphQLEventExtension::eventKinds()`) on a kernel that has event kinds of
+packages; on an older kernel it loads as well and declares nothing:
+
+| Kind | Enum value (subscriptions) | When | Fields (`data`) |
+|---|---|---|---|
+| `newsletter.subscription.confirmed` | `newsletter_subscription_confirmed` | a subscription became confirmed or approved | `listId` (int), `status` (`confirmed`, `approved`) |
+| `newsletter.unsubscribed` | `newsletter_unsubscribed` | a confirmed or approved subscription was removed | `listId` (int), `status` (`removed_self`, `removed_admin`) |
+
+Both are bound to the list's content object: a subscriber hears them only while they may read the list. The kinds are
+known in a siteaccess while the extension is available there, that is while `PublicListList[]` names a list.
+
+A webhook gets them only when its `Events[]` names them, one by one or as `newsletter.*` (an end point without
+`Events[]` gets the core kinds only). The kind is in the header `X-Exponential-Event` and the fields in `data`:
+
+```ini
+[GraphQLWebhook_crm]
+URL=https://crm.example.org/hooks/newsletter
+Events[]=newsletter.*
+ClassList[]=cjw_newsletter_list
+```
+
+A subscription (`/api/graphql/subscribe`) names them in its enum form:
+
+```graphql
+subscription {
+  contentEvents(events: [newsletter_subscription_confirmed, newsletter_unsubscribed]) {
+    event objectId time data { name value }
+  }
+}
+```
+
+### Without the kinds: the `mutation` event
+
+Where the kinds are not registered (a kernel without event kinds of packages, or no list is public in the siteaccess)
+the same changes are written as the kernel's
+event `mutation`, with the mutation name `newsletterSubscriptionConfirmed` or `newsletterUnsubscribed` and the list's
+object id, and no `data`:
 
 ```ini
 [GraphQLWebhook_crm]
@@ -222,12 +262,8 @@ Events[]=mutation
 ClassList[]=cjw_newsletter_list
 ```
 
-A subscription (`/api/graphql/subscribe`, delivered only to users who may read the list):
-
 ```graphql
 subscription { contentEvents(events: [mutation]) { event mutation objectId time } }
 ```
 
-The kind is `mutation` because the kernel's event kinds are a closed list today, even when the change did not come
-from a GraphQL mutation (a click on the site's configure page). When the kernel lets packages register kinds of their
-own, the newsletter will report them as kinds of its own; the mutation names stay.
+Each change is written once, in one of the two forms, never both.

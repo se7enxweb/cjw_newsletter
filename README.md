@@ -40,7 +40,8 @@ What you get:
   kernel's `Exponential\Runnable` classes, and the deliverability, consent and approval features use the kernel's
   e-mail preferences and collaboration inbox (see [doc/upgrade-4.2.md](doc/upgrade-4.2.md#1-requirements)).
 - The newsletter on the GraphQL API ([doc/graphql.md](doc/graphql.md)) needs Exponential 6.0.15 or later, 7.0.0
-  included, with the GraphQL API switched on.
+  included, with the GraphQL API switched on. Its own event kinds need a kernel with event kinds of packages; on a
+  kernel without them the events are the kernel's `mutation` event.
 - PHP 8.0 or later (tested up to 8.5).
 - One of the seven site databases: SQLite, PostgreSQL, MongoDB, MariaDB, MySQL, Oracle (extension ezoracle) or
   Microsoft SQL Server / Azure SQL. The schema of each, its update files and the CI that proves them are described in
@@ -305,7 +306,8 @@ none (as before 5.0) and the API offers no list.
 On Exponential 6.0.15 or later (7.0.0 included) with the GraphQL API switched on, a front end can list the public
 lists (`newsletterLists`), sign up (`newsletterSubscribe`, double opt-in), confirm (`newsletterConfirm`) and
 unsubscribe (`newsletterUnsubscribe`), and other systems hear about confirmed and ended subscriptions through webhooks
-and GraphQL subscriptions. Nothing of it is in the schema until `cjw_newsletter.ini [GraphQLSettings]
+and GraphQL subscriptions, as the newsletter's own event kinds `newsletter.subscription.confirmed` and
+`newsletter.unsubscribed` (name them, or `newsletter.*`, in a webhook's `Events[]`). Nothing of it is in the schema until `cjw_newsletter.ini [GraphQLSettings]
 PublicListList[]` names a list. Settings, answers, limits, examples and what anonymous callers need:
 [doc/graphql.md](doc/graphql.md).
 
