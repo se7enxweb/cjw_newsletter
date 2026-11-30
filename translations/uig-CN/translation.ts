@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>سۈنئىي ئەقىل تەكلىپى</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>بۆلەكچىلەر بىلەن تۈزۈش</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ئورۇنلاشتۇرۇشنى تەھرىرلەش</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ئورۇنلاشتۇرۇشنى ئايرىش</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>خەت تەكشۈرۈش</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>«%name» خېتىنى تەكشۈرۈش</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ئورۇنلاشتۇرۇش</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ئورۇنلاشتۇرۇشلۇق سان</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>بۆلەكچىلەردىن تۈزۈلگەن</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>تېرە ئارقىلىق كۆرسىتىلىدۇ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ئېلان قىلىنغان</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ھەرگىز ئېلان قىلىنمىغان</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ئېلان قىلىنمىغان ئۆزگەرتىشلەر</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>سان</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>بولىدۇ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ئاگاھلاندۇرۇش</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ئاگاھلاندۇرۇش</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ئاگاھلاندۇرۇشلار</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>قەيەردە</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>پۈتۈن خەت</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>بۆلەكچە %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>داۋامىنى ئوقۇش</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML قىسمىنىڭ چوڭلۇقى</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit بايت</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML قىسمىنىڭ چوڭلۇقى: %size / %limit بايت.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>خەت تەكشۈرۈش ھېچنېمە تاپالمىدى.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>خەت تەكشۈرۈشتە ئاگاھلاندۇرۇشلار بار. ئۇلار يوللاشنى توختاتمايدۇ.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>تەكشۈرۈش خەتنى قانداق ھاسىل قىلىنسا شۇنداق ئوقۇيدۇ (تىزىملىكنىڭ تېرىسى ۋە ئاساسلىق تىلىدا)؛ ئۇنى ئېلخەت پروگراممىلىرىدا ئاچمايدۇ. ئاگاھلاندۇرۇشلار يوللاشنى توختاتمايدۇ.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ئورۇنلاشتۇرۇش ھەرگىز ئېلان قىلىنمىغان: ئېلان قىلىنغۇچە يوللاش رەت قىلىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ئورۇنلاشتۇرۇشتا ئېلان قىلىنمىغان ئۆزگەرتىشلەر بار: ئېلان قىلىنغان ھالەت تەكشۈرۈلۈپ يوللىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ئورۇنلاشتۇرۇشتا ئېلان قىلىنمىغان ئۆزگەرتىشلەر بار: ئېلان قىلىنغان ھالەت يوللىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>بۇ ساننىڭ ئورۇنلاشتۇرۇشى ھەرگىز ئېلان قىلىنمىغان. ئالدى بىلەن ئۇنى ئورۇنلاشتۇرۇش تەھرىرلىگۈچىدە ئېلان قىلىڭ.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin تېرىسى ئورۇنلاشتۇرۇشلۇق ساننى رامكىغا ئالالمايدۇ. باشقا تېرە تاللاڭ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ساننىڭ ئورۇنلاشتۇرۇشىنى قۇرغىلى بولمىدى.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>بۇ ساننىڭ ئورۇنلاشتۇرۇشى يوق. ئالدى بىلەن «بۆلەكچىلەر بىلەن تۈزۈش» نى تاللاڭ.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>سان يەنە ئۆز تېرىسى ئارقىلىق كۆرسىتىلىدۇ. ئۇنىڭ ئورۇنلاشتۇرۇشى ئىشلىتىلمىگەن خەت ئورۇنلاشتۇرۇشى سۈپىتىدە ساقلىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>بۇ سان ئۆز ئورۇنلاشتۇرۇشى بىلەن يوللانغان: يوللانغان سان ئۆز ئورۇنلاشتۇرۇشىنى ساقلايدۇ.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML قىسمى %size بايت، %limit دىن كۆپ: بەزى ئېلخەت پروگراممىلىرى خەتنى كېسىپ، قالغىنىنى پەقەت ئۇلانما ئارقىسىدىلا كۆرسىتىدۇ.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>بۇ بۆلەكچىنىڭ خەت كۆرۈنۈشى يوق، خەتتە كۆرسىتىلمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>بۇ بۆلەكچىدىكى رەسىمنىڭ ئورۇنباسار تېكىستى يوق: رەسىملەرنى توسىدىغانلار ۋە ئېكران ئوقۇغۇچىلار ئۇنىڭ ئورنىغا ھېچنېمە ئالمايدۇ.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>رەسىم ئادرېسى ئارقىلىق بېرىلگەن، چوڭلۇقى نامەلۇم: خەت ئۇنى ئورنىنىڭ كەڭلىكىدە كۆرسىتىدۇ، ئېلخەت پروگراممىسى ئۇنى چوڭايتىپ-كىچىكلىتىدۇ.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ئېلخەت پروگراممىلىرى ئۇنى ئىجرا قىلمايدىغان ۋە كۆرسەتمەيدىغان بولغاچقا، بۇ بۆلەكچىنىڭ HTML ىدىن چىقىرىۋېتىلدى: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>بۇ بۆلەكچىنىڭ HTML ىدا style ئېلېمېنتلىرى ياكى تۈرلەر بار: نۇرغۇن ئېلخەت پروگراممىلىرى ئۇلارغا پىسەنت قىلمايدۇ. قۇر ئىچىدىكى ئۇسلۇبلار ئىشلەيدۇ.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>بۇ بۆلەكچىنىڭ تېكىستى تىزىملىكنىڭ ھەممە تىلىدا ئوخشاش: بۆلەكچە تېكىستىنىڭ تەرجىمىسى يوق.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ساننىڭ ماقالىلىرى، ئۇنىڭ تەرتىپى بويىچە (كۆلچەكلەردىكى ماقالىلەرمۇ بار).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ھەر بىر مەشتەرىنىڭ قىزىقىشىغا ماس ماقالىلەر، يوللىغاندا تولدۇرۇلىدۇ.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>پەقەت ماس كېلىدىغان مەشتەرىلەرگىلا كۆرسىتىلىدۇ: %condition</translation>
+    </message>
+</context>
 </TS>

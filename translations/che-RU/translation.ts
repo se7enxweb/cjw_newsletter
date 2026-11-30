@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ИИ-н хьехам</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Блокех хӀотто</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Макет нисъян</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Макет дӀакъасто</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Кехат таллар</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" кехат таллар</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Макет</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Макет йолу арахецар</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Блокех хӀоттийна</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Скино гойту</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>арахецна</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>цкъа а арахецна дац</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>арахеца йоцу хийцамаш</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Арахецар</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Дика ду</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>дӀахьедар</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ДӀахьедар</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ДӀахьедарш</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Мичахь</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>дерриге а кехат</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Блок %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Кхин еша</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML-декъан барам</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size %limit байтах</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML-декъан барам: %size %limit байтах.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Кехат талламо цхьа а хӀума ца карийна.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Кехат талламехь дӀахьедарш ду. Уьш дахьийтар ца сецадо.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Таллам кехат иза муха кечдо, иштта доьшу (могӀаман скинехь а, коьртачу маттахь а); цо иза почтан программашкахь ца долладо. ДӀахьедарш дахьийтар ца сецадо.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Макет цкъа а арахецна дац: арахецча бен дахьийтар тӀе ца оьцу.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Макетехь арахеца йоцу хийцамаш бу: арахецна хьал толлу а, дохьуьйту а.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Макетехь арахеца йоцу хийцамаш бу: арахецна хьал дохьуьйту.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ХӀокху арахецаран макет цкъа а арахецна дац. Хьалха иза макетан редакторехь арахеца.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin скинна макет йолу арахецар гурахь хӀотто ца ло. Кхин скин харжа.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Арахецаран макет кхолла ца делира.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ХӀокху арахецарехь макет яц. Хьалха "Блокех хӀотто" харжа.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Арахецар юха а шен скино гойту. Цуьнан макет лелош йоцу кехатан макет санна йуьсу.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ХӀара арахецар шен макетаца дахьийтина: дахьийтина арахецаро шен макет латтайо.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-дакъа %size байт ду, %limit сов: цхьайолу почтан программаша кехат доцлу, дисинарг хьажоргана тӀехьа бен ца гойту.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ХӀокху блокан кехатехь гойтуш агӀо яц, иза кехатехь ца гойту.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ХӀокху блокан суьртан альтернативни текст яц: суьрташ дӀакъовлучаьрга а, экран ешархошка а цуьнан метта хӀумма а ца кхочу.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Сурт шен адресаца делла ду, цуьнан барам ца хаьа: кехато иза шен меттиган шоралла гойту, почтан программо цуьнан барам хуьйцу.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ХӀокху блокан HTML-ера дӀадаьккхина, почтан программаша иза кхочуш ца дийриг а, ца гойтуриг а хиларна: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ХӀокху блокан HTML-хь style элементаш я классаш ю: дукха почтан программаш царна тидам ца бо. ЧухӀоттийна стилаш болх беш ю.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ХӀокху блокан текст могӀаман массо а маттахь цхьаъ бу: блокан текстан гоч яц.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Арахецаран статьяш, цуьнан рогӀалла (пулашкара статьяш а юкъахь).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ХӀора тӀеяздинчун интересашна статьяш, дахьийточ юзайо.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ДогӀучу тӀеяздинчаьрга бен ца гойту: %condition</translation>
+    </message>
+</context>
 </TS>

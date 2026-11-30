@@ -8019,4 +8019,191 @@ Jei šio prašymo nesiuntėte, nekreipkite dėmesio į šį laišką: niekas nep
         <translation>DI pasiūlymas</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Sudaryti iš blokų</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Redaguoti išdėstymą</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Atsieti išdėstymą</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Laiško patikra</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Laiško „%name“ patikra</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Išdėstymas</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Leidimas su išdėstymu</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Sudarytas iš blokų</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Atvaizduotas apvalkalu</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>paskelbta</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>niekada nepaskelbta</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>nepaskelbti pakeitimai</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Leidimas</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Gerai</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>įspėjimas</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Įspėjimas</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Įspėjimai</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kur</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>visas laiškas</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blokas %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Skaityti daugiau</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML dalies dydis</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size iš %limit baitų</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML dalies dydis: %size iš %limit baitų.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Laiško patikra nieko nerado.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Laiško patikra turi įspėjimų. Jie nesustabdo siuntimo.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Patikra skaito laišką taip, kaip jis atvaizduojamas (sąrašo apvalkalu ir pagrindine kalba); ji neatidaro jo pašto programose. Įspėjimai nesustabdo siuntimo.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Išdėstymas niekada nebuvo paskelbtas: siuntimas atmetamas, kol jis nebus paskelbtas.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Išdėstymas turi nepaskelbtų pakeitimų: tikrinama ir siunčiama paskelbta būsena.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Išdėstymas turi nepaskelbtų pakeitimų: siunčiama paskelbta būsena.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Šio leidimo išdėstymas niekada nebuvo paskelbtas. Pirmiausia paskelbkite jį išdėstymo redaktoriuje.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Apvalkalas %skin negali įrėminti leidimo su išdėstymu. Pasirinkite kitą apvalkalą.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Nepavyko sukurti leidimo išdėstymo.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Šis leidimas neturi išdėstymo. Pirmiausia pasirinkite „Sudaryti iš blokų“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Leidimą vėl atvaizduoja jo apvalkalas. Jo išdėstymas išsaugomas kaip nenaudojamas laiško išdėstymas.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Šis leidimas buvo išsiųstas su savo išdėstymu: išsiųstas leidimas išlaiko savo išdėstymą.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML dalis yra %size baitų, daugiau nei %limit: kai kurios pašto programos sutrumpina laišką ir likusią dalį rodo tik po nuoroda.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Šis blokas neturi laiško atvaizdo ir laiške nerodomas.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Šio bloko paveikslėlis neturi alternatyviojo teksto: blokuojantys paveikslėlius ir ekrano skaitytuvų naudotojai jo vietoje negauna nieko.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Paveikslėlis nurodytas adresu ir jo dydis nežinomas: laiškas jį rodo jo vietos pločiu, o pašto programa jį pritaiko.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Pašalinta iš šio bloko HTML, nes pašto programos to nevykdo ir nerodo: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Šio bloko HTML turi style elementų arba klasių: daugelis pašto programų jų nepaiso. Įterptiniai stiliai veikia.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Šio bloko tekstas visomis sąrašo kalbomis yra tas pats: bloko tekstas neturi vertimo.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Leidimo straipsniai jo tvarka (įskaitant straipsnius iš telkinių).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Straipsniai pagal kiekvieno prenumeratoriaus pomėgius, įterpiami siunčiant.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Rodoma tik tinkantiems prenumeratoriams: %condition</translation>
+    </message>
+</context>
 </TS>

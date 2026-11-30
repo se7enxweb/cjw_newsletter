@@ -8019,4 +8019,191 @@ anyị natara arịrịọ site na email ka e wepụ adreesị a na akwụkwọ 
         <translation>Atụmatụ AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Jiri mgbochi chịkọta</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Dezie nhazi ibe</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Kewapụ nhazi ibe</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Nlele ozi</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Nlele ozi "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Nhazi ibe</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Mbipụta nwere nhazi</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>E jiri mgbochi chịkọta ya</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Akpụkpọ na-egosi ya</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ebipụtala</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ebipụtabeghị mgbe ọ bụla</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>mgbanwe ndị ebipụtabeghị</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Mbipụta ahụ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ọ dị mma</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ịdọ aka ná ntị</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Ịdọ aka ná ntị</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Ịdọ aka ná ntị</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ebee</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ozi niile</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Mgbochi %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Gụkwuo</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Nha akụkụ HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size n'ime baịtị %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Nha akụkụ HTML: %size n'ime baịtị %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Nlele ozi ahụghị ihe ọ bụla.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Nlele ozi nwere ịdọ aka ná ntị. Ha anaghị akwụsị izipu.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Nlele na-agụ ozi ahụ ka e si egosi ya (n'akpụkpọ na asụsụ isi nke ndepụta); ọ naghị emeghe ya na mmemme ozi. Ịdọ aka ná ntị anaghị akwụsị izipu.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Ebipụtabeghị nhazi ibe ahụ mgbe ọ bụla: a na-ajụ izipu ruo mgbe e bipụtara ya.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Nhazi ibe nwere mgbanwe ndị ebipụtabeghị: a na-enyocha ma zipụ ọnọdụ ebipụtara.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Nhazi ibe nwere mgbanwe ndị ebipụtabeghị: a na-ezipụ ọnọdụ ebipụtara.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Ebipụtabeghị nhazi nke mbipụta a mgbe ọ bụla. Buru ụzọ bipụta ya na onye nhazi nhazi ibe.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Akpụkpọ %skin enweghị ike itinye mbipụta nwere nhazi n'okpokoro. Họrọ akpụkpọ ọzọ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Enweghị ike ịmepụta nhazi nke mbipụta ahụ.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Mbipụta a enweghị nhazi. Buru ụzọ họrọ "Jiri mgbochi chịkọta".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Akpụkpọ ya na-egosi mbipụta ahụ ọzọ. A na-edebe nhazi ya dị ka nhazi ozi a na-ejighị.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>E zipụrụ mbipụta a na nhazi ya: mbipụta e zipụrụ na-edobe nhazi ya.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Akụkụ HTML bụ baịtị %size, karịa %limit: ụfọdụ mmemme ozi na-ebipụ ozi ahụ ma gosi ndị fọdụrụ naanị n'azụ njikọ.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Mgbochi a enweghị ụdị ozi, a naghịkwa egosi ya n'ozi.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Otu onyonyo nke mgbochi a enweghị ederede nnọchi: ndị na-egbochi onyonyo na ndị na-agụ ihuenyo anaghị enweta ihe ọ bụla n'ọnọdụ ya.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>E nyere onyonyo ahụ site na adreesị ya, amaghịkwa nha ya: ozi na-egosi ya n'obosara ebe ya, mmemme ozi na-agbanwe nha ya.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Ewepụrụ ya na HTML nke mgbochi a, n'ihi na mmemme ozi anaghị agba ya ọsọ ma ọ bụ gosi ya: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML nke mgbochi a nwere ihe style ma ọ bụ klas: ọtụtụ mmemme ozi na-eleghara ha anya. Ụdị n'ime ahịrị na-arụ ọrụ.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Ederede nke mgbochi a bụ otu n'asụsụ ọ bụla nke ndepụta: ederede mgbochi enweghị ntụgharị.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Akụkọ nke mbipụta ahụ, n'usoro ya (gụnyere akụkọ si n'ọdọ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Akụkọ maka mmasị onye ọ bụla debanyere aha, a na-etinye ha mgbe a na-ezipụ ozi.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>A na-egosi ya naanị ndị debanyere aha dabara: %condition</translation>
+    </message>
+</context>
 </TS>

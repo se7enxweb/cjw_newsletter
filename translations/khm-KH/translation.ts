@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>សំណើរបស់ AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>តែងដោយប្លុក</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>កែប្លង់</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ផ្ដាច់ប្លង់</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ការពិនិត្យសំបុត្រ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>ការពិនិត្យសំបុត្រ "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ប្លង់</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ការចេញផ្សាយមានប្លង់</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>តែងពីប្លុក</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>បង្ហាញដោយសំបក</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>បានបោះពុម្ព</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>មិនដែលបោះពុម្ព</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ការផ្លាស់ប្ដូរមិនទាន់បោះពុម្ព</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ការចេញផ្សាយ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>យល់ព្រម</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ការព្រមាន</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ការព្រមាន</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ការព្រមាន</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>កន្លែង</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>សំបុត្រទាំងមូល</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ប្លុក %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>អានបន្ថែម</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>ទំហំផ្នែក HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size នៃ %limit បៃ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>ទំហំផ្នែក HTML៖ %size នៃ %limit បៃ។</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ការពិនិត្យសំបុត្រមិនបានរកឃើញអ្វីទេ។</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>ការពិនិត្យសំបុត្រមានការព្រមាន។ វាមិនបញ្ឈប់ការផ្ញើទេ។</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>ការពិនិត្យអានសំបុត្រតាមរបៀបដែលវាត្រូវបានបង្ហាញ (ក្នុងសំបក និងភាសាចម្បងរបស់បញ្ជី)។ វាមិនបើកសំបុត្រក្នុងកម្មវិធីសំបុត្រទេ។ ការព្រមានមិនបញ្ឈប់ការផ្ញើទេ។</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ប្លង់មិនដែលត្រូវបានបោះពុម្ព៖ ការផ្ញើត្រូវបានបដិសេធរហូតដល់វាត្រូវបានបោះពុម្ព។</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ប្លង់មានការផ្លាស់ប្ដូរមិនទាន់បោះពុម្ព៖ ស្ថានភាពដែលបានបោះពុម្ពត្រូវបានពិនិត្យ និងផ្ញើ។</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ប្លង់មានការផ្លាស់ប្ដូរមិនទាន់បោះពុម្ព៖ ស្ថានភាពដែលបានបោះពុម្ពត្រូវបានផ្ញើ។</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ប្លង់នៃការចេញផ្សាយនេះមិនដែលត្រូវបានបោះពុម្ព។ សូមបោះពុម្ពវាក្នុងកម្មវិធីកែប្លង់ជាមុនសិន។</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>សំបក %skin មិនអាចដាក់ស៊ុមការចេញផ្សាយមានប្លង់បានទេ។ សូមជ្រើសសំបកផ្សេង។</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>មិនអាចបង្កើតប្លង់នៃការចេញផ្សាយបានទេ។</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ការចេញផ្សាយនេះគ្មានប្លង់។ សូមជ្រើស "តែងដោយប្លុក" ជាមុនសិន។</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ការចេញផ្សាយត្រូវបានបង្ហាញដោយសំបករបស់វាម្ដងទៀត។ ប្លង់របស់វាត្រូវបានរក្សាទុកជាប្លង់សំបុត្រដែលមិនប្រើ។</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ការចេញផ្សាយនេះត្រូវបានផ្ញើជាមួយប្លង់របស់វា៖ ការចេញផ្សាយដែលបានផ្ញើរក្សាប្លង់របស់វា។</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>ផ្នែក HTML មាន %size បៃ ច្រើនជាង %limit៖ កម្មវិធីសំបុត្រខ្លះកាត់សំបុត្រ ហើយបង្ហាញផ្នែកដែលនៅសល់តែនៅពីក្រោយតំណប៉ុណ្ណោះ។</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ប្លុកនេះគ្មានការបង្ហាញសម្រាប់សំបុត្រ ហើយមិនបង្ហាញក្នុងសំបុត្រទេ។</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>រូបភាពមួយនៃប្លុកនេះគ្មានអត្ថបទជំនួស៖ អ្នកដែលរារាំងរូបភាព និងកម្មវិធីអានអេក្រង់មិនទទួលបានអ្វីជំនួសវាទេ។</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>រូបភាពត្រូវបានផ្ដល់ដោយអាសយដ្ឋានរបស់វា ហើយមិនដឹងទំហំ៖ សំបុត្របង្ហាញវាតាមទទឹងនៃកន្លែងរបស់វា ហើយកម្មវិធីសំបុត្រប្ដូរទំហំវា។</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>បានដកចេញពី HTML នៃប្លុកនេះ ព្រោះកម្មវិធីសំបុត្រមិនដំណើរការ ឬបង្ហាញវា៖ %list។</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML នៃប្លុកនេះមានធាតុ style ឬថ្នាក់៖ កម្មវិធីសំបុត្រជាច្រើនមិនអើពើពួកវា។ រចនាប័ទ្មក្នុងជួរដំណើរការ។</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>អត្ថបទនៃប្លុកនេះដូចគ្នាក្នុងគ្រប់ភាសានៃបញ្ជី៖ អត្ថបទប្លុកគ្មានការបកប្រែ។</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>អត្ថបទនៃការចេញផ្សាយ តាមលំដាប់របស់វា (រួមទាំងអត្ថបទពីបណ្ដុំ)។</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>អត្ថបទតាមចំណាប់អារម្មណ៍របស់អ្នកជាវម្នាក់ៗ បំពេញនៅពេលផ្ញើ។</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>បង្ហាញតែចំពោះអ្នកជាវដែលត្រូវលក្ខខណ្ឌ៖ %condition</translation>
+    </message>
+</context>
 </TS>

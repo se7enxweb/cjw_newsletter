@@ -9010,4 +9010,191 @@ Om du inte skickade denna begäran kan du bortse från detta meddelande: ingenti
         <translation>AI-förslag</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Sätt samman med block</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Redigera layout</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Koppla loss layout</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>E-postkontroll</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>E-postkontroll av ”%name”</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Layout-utgåva</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Sammansatt av block</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Återgiven av temat</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publicerad</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>aldrig publicerad</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>opublicerade ändringar</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Utgåvan</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>varning</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Varning</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Varningar</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Var</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>hela e-postmeddelandet</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Block %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Läs mer</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Storlek på HTML-delen</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size av %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Storlek på HTML-delen: %size av %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>E-postkontrollen hittade ingenting.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>E-postkontrollen har varningar. De stoppar inte utskicket.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrollen läser e-postmeddelandet så som det återges (i listans tema och huvudspråk); den öppnar det inte i e-postprogram. Varningar stoppar inte ett utskick.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Layouten har aldrig publicerats: ett utskick nekas tills den har det.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Layouten har ändringar som inte är publicerade: det publicerade läget kontrolleras och skickas.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Layouten har ändringar som inte är publicerade: det publicerade läget skickas.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Layouten för denna utgåva har aldrig publicerats. Publicera den först i layoutredigeraren.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Temat %skin kan inte rama in en layout-utgåva. Välj ett annat tema.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Utgåvans layout kunde inte skapas.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Denna utgåva har ingen layout. Välj först ”Sätt samman med block”.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Utgåvan återges åter av sitt tema. Dess layout behålls som en oanvänd e-postlayout.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Denna utgåva skickades med sin layout: en skickad utgåva behåller sin layout.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-delen är %size byte, mer än %limit: vissa e-postprogram kortar meddelandet och visar resten bara bakom en länk.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Detta block har ingen e-poståtergivning och visas inte i meddelandet.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>En bild i detta block har ingen alternativ text: läsare som blockerar bilder och skärmläsare får ingenting i dess ställe.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Bilden anges med sin adress och dess storlek är okänd: meddelandet visar den i bredden av sin plats och e-postprogrammet skalar den.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Borttaget från HTML:en i detta block, eftersom e-postprogram varken kör eller visar det: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML:en i detta block har style-element eller klasser: flera e-postprogram ignorerar dem. Inline-stilar fungerar.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Texten i detta block är densamma på alla listans språk: blocktext har ingen översättning.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Utgåvans artiklar i dess ordning (artiklar från pooler inräknade).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Artiklarna för varje prenumerants intressen, ifyllda när meddelandet skickas.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Visas bara för prenumeranter som passar: %condition</translation>
+    </message>
+</context>
 </TS>

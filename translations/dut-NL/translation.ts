@@ -9010,4 +9010,191 @@ Als je dit verzoek niet hebt verstuurd, negeer deze mail dan: er verandert niets
         <translation>AI-voorstel</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Samenstellen met blokken</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Layout bewerken</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Layout loskoppelen</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mailcontrole</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Mailcontrole van "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Layout-editie</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Samengesteld uit blokken</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Weergegeven door het thema</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>gepubliceerd</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nooit gepubliceerd</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>niet-gepubliceerde wijzigingen</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>De editie</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>waarschuwing</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Waarschuwing</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Waarschuwingen</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Waar</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>de hele mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Lees meer</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Grootte van het HTML-deel</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size van %limit bytes</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Grootte van het HTML-deel: %size van %limit bytes.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>De mailcontrole heeft niets gevonden.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>De mailcontrole heeft waarschuwingen. Ze houden de verzending niet tegen.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>De controle leest de mail zoals die wordt opgebouwd (in het thema en de hoofdtaal van de lijst); ze opent hem niet in mailprogramma's. Waarschuwingen houden een verzending niet tegen.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>De layout is nooit gepubliceerd: een verzending wordt geweigerd totdat dat wel zo is.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>De layout heeft niet-gepubliceerde wijzigingen: de gepubliceerde staat wordt gecontroleerd en verzonden.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>De layout heeft niet-gepubliceerde wijzigingen: de gepubliceerde staat wordt verzonden.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>De layout van deze editie is nooit gepubliceerd. Publiceer hem eerst in de layout-editor.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Het thema %skin kan geen layout-editie omlijsten. Kies een ander thema.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>De layout van de editie kon niet worden aangemaakt.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Deze editie heeft geen layout. Kies eerst "Samenstellen met blokken".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>De editie wordt weer door haar thema weergegeven. Haar layout blijft bewaard als ongebruikte maillayout.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Deze editie is met haar layout verzonden: een verzonden editie houdt haar layout.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Het HTML-deel is %size bytes, meer dan %limit: sommige mailprogramma's korten de mail in en tonen de rest alleen achter een link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Dit blok heeft geen mailweergave en wordt niet in de mail getoond.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Een afbeelding van dit blok heeft geen alternatieve tekst: wie afbeeldingen blokkeert en wie een schermlezer gebruikt, krijgt er niets voor in de plaats.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>De afbeelding is via haar adres opgegeven en haar grootte is onbekend: de mail toont haar op de breedte van haar plek en het mailprogramma schaalt haar.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Verwijderd uit de HTML van dit blok, omdat mailprogramma's het niet uitvoeren of tonen: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>De HTML van dit blok heeft style-elementen of klassen: diverse mailprogramma's negeren die. Inline-stijlen werken.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>De tekst van dit blok is in elke taal van de lijst hetzelfde: bloktekst heeft geen vertaling.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>De artikelen van de editie, in haar volgorde (artikelen uit pools inbegrepen).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>De artikelen bij de interesses van elke abonnee, ingevuld bij het verzenden.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Alleen getoond aan abonnees die voldoen: %condition</translation>
+    </message>
+</context>
 </TS>

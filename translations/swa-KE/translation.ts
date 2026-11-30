@@ -8019,4 +8019,191 @@ Ikiwa hukutuma ombi hili, puuza barua hii: hakuna kinachobadilika.</translation>
         <translation>Pendekezo la AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Tunga kwa bloku</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Hariri mpangilio</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Tenganisha mpangilio</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Ukaguzi wa barua</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Ukaguzi wa barua ya "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Mpangilio wa ukurasa</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Toleo lenye mpangilio</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Limetungwa kwa bloku</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Linaonyeshwa na mandhari</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>imechapishwa</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>haijawahi kuchapishwa</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>mabadiliko ambayo hayajachapishwa</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Toleo</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Sawa</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>onyo</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Onyo</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Maonyo</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wapi</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>barua nzima</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloku %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Soma zaidi</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ukubwa wa sehemu ya HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size kati ya baiti %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ukubwa wa sehemu ya HTML: %size kati ya baiti %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Ukaguzi wa barua haukupata chochote.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Ukaguzi wa barua una maonyo. Hayazuii utumaji.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Ukaguzi husoma barua jinsi inavyoonyeshwa (katika mandhari na lugha kuu ya orodha); hauifungui katika programu za barua. Maonyo hayazuii utumaji.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Mpangilio haujawahi kuchapishwa: utumaji unakataliwa hadi uchapishwe.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Mpangilio una mabadiliko ambayo hayajachapishwa: hali iliyochapishwa ndiyo inayokaguliwa na kutumwa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Mpangilio una mabadiliko ambayo hayajachapishwa: hali iliyochapishwa ndiyo inayotumwa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Mpangilio wa toleo hili haujawahi kuchapishwa. Uchapishe kwanza katika kihariri cha mpangilio.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Mandhari %skin hayawezi kuweka fremu kwa toleo lenye mpangilio. Chagua mandhari mengine.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Mpangilio wa toleo haukuweza kuundwa.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Toleo hili halina mpangilio. Chagua kwanza "Tunga kwa bloku".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Toleo linaonyeshwa tena na mandhari yake. Mpangilio wake unahifadhiwa kama mpangilio wa barua usiotumika.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Toleo hili lilitumwa na mpangilio wake: toleo lililotumwa hubaki na mpangilio wake.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Sehemu ya HTML ina baiti %size, zaidi ya %limit: baadhi ya programu za barua hukata barua na kuonyesha sehemu iliyobaki nyuma ya kiungo tu.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bloku hii haina mwonekano wa barua na haionyeshwi katika barua.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Picha moja ya bloku hii haina maandishi mbadala: wanaozuia picha na visomaji skrini hawapati chochote mahali pake.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Picha imetolewa kwa anwani yake na ukubwa wake haujulikani: barua huionyesha kwa upana wa nafasi yake na programu ya barua huibadilisha ukubwa.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Imeondolewa kwenye HTML ya bloku hii, kwa kuwa programu za barua haziiendeshi wala haziionyeshi: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ya bloku hii ina vipengele vya style au madarasa: programu nyingi za barua huvipuuza. Mitindo ya ndani ya mstari hufanya kazi.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Maandishi ya bloku hii ni yale yale katika kila lugha ya orodha: maandishi ya bloku hayana tafsiri.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Makala za toleo, kwa mpangilio wake (pamoja na makala kutoka kwenye hifadhi).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Makala kwa mapendezi ya kila mjisajili, hujazwa barua inapotumwa.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Huonyeshwa tu kwa wajisajili wanaolingana: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI ಪ್ರಸ್ತಾವನೆ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ಬ್ಲಾಕ್‌ಗಳಿಂದ ರಚಿಸು</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ಲೇಔಟ್ ಸಂಪಾದಿಸು</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ಲೇಔಟ್ ಬೇರ್ಪಡಿಸು</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ಮೇಲ್ ಪರಿಶೀಲನೆ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" ಮೇಲ್ ಪರಿಶೀಲನೆ</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ಲೇಔಟ್</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ಲೇಔಟ್ ಇರುವ ಸಂಚಿಕೆ</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ಬ್ಲಾಕ್‌ಗಳಿಂದ ರಚಿತ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>ಸ್ಕಿನ್‌ನಿಂದ ರೆಂಡರ್ ಮಾಡಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ಪ್ರಕಟಿತ</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ಎಂದಿಗೂ ಪ್ರಕಟಿಸಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ಪ್ರಕಟಿಸದ ಬದಲಾವಣೆಗಳು</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ಸಂಚಿಕೆ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ಸರಿ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ಎಚ್ಚರಿಕೆ</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ಎಚ್ಚರಿಕೆ</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ಎಚ್ಚರಿಕೆಗಳು</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ಎಲ್ಲಿ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ಸಂಪೂರ್ಣ ಮೇಲ್</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ಬ್ಲಾಕ್ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>ಇನ್ನಷ್ಟು ಓದಿ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML ಭಾಗದ ಗಾತ್ರ</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit ಬೈಟ್‌ಗಳಲ್ಲಿ %size</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML ಭಾಗದ ಗಾತ್ರ: %limit ಬೈಟ್‌ಗಳಲ್ಲಿ %size.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ಮೇಲ್ ಪರಿಶೀಲನೆಗೆ ಏನೂ ಸಿಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>ಮೇಲ್ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಎಚ್ಚರಿಕೆಗಳಿವೆ. ಅವು ಕಳುಹಿಸುವಿಕೆಯನ್ನು ನಿಲ್ಲಿಸುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>ಪರಿಶೀಲನೆ ಮೇಲ್ ಅನ್ನು ಅದು ರೆಂಡರ್ ಆಗುವಂತೆಯೇ ಓದುತ್ತದೆ (ಪಟ್ಟಿಯ ಸ್ಕಿನ್ ಮತ್ತು ಮುಖ್ಯ ಭಾಷೆಯಲ್ಲಿ); ಅದನ್ನು ಮೇಲ್ ಪ್ರೋಗ್ರಾಂಗಳಲ್ಲಿ ತೆರೆಯುವುದಿಲ್ಲ. ಎಚ್ಚರಿಕೆಗಳು ಕಳುಹಿಸುವಿಕೆಯನ್ನು ನಿಲ್ಲಿಸುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ಲೇಔಟ್ ಎಂದಿಗೂ ಪ್ರಕಟವಾಗಿಲ್ಲ: ಪ್ರಕಟವಾಗುವವರೆಗೆ ಕಳುಹಿಸುವಿಕೆ ನಿರಾಕರಿಸಲಾಗುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ಲೇಔಟ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸದ ಬದಲಾವಣೆಗಳಿವೆ: ಪ್ರಕಟಿತ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ಲೇಔಟ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸದ ಬದಲಾವಣೆಗಳಿವೆ: ಪ್ರಕಟಿತ ಸ್ಥಿತಿಯನ್ನು ಕಳುಹಿಸಲಾಗುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ಈ ಸಂಚಿಕೆಯ ಲೇಔಟ್ ಎಂದಿಗೂ ಪ್ರಕಟವಾಗಿಲ್ಲ. ಮೊದಲು ಅದನ್ನು ಲೇಔಟ್ ಸಂಪಾದಕದಲ್ಲಿ ಪ್ರಕಟಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ಸ್ಕಿನ್ %skin ಲೇಔಟ್ ಇರುವ ಸಂಚಿಕೆಗೆ ಚೌಕಟ್ಟು ಹಾಕಲು ಸಾಧ್ಯವಿಲ್ಲ. ಬೇರೆ ಸ್ಕಿನ್ ಆಯ್ಕೆಮಾಡಿ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ಸಂಚಿಕೆಯ ಲೇಔಟ್ ರಚಿಸಲಾಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ಈ ಸಂಚಿಕೆಗೆ ಲೇಔಟ್ ಇಲ್ಲ. ಮೊದಲು "ಬ್ಲಾಕ್‌ಗಳಿಂದ ರಚಿಸು" ಆಯ್ಕೆಮಾಡಿ.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ಸಂಚಿಕೆ ಮತ್ತೆ ಅದರ ಸ್ಕಿನ್‌ನಿಂದ ರೆಂಡರ್ ಆಗುತ್ತದೆ. ಅದರ ಲೇಔಟ್ ಬಳಸದ ಮೇಲ್ ಲೇಔಟ್ ಆಗಿ ಉಳಿಯುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ಈ ಸಂಚಿಕೆ ಅದರ ಲೇಔಟ್‌ನೊಂದಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ: ಕಳುಹಿಸಿದ ಸಂಚಿಕೆ ಅದರ ಲೇಔಟ್ ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML ಭಾಗ %size ಬೈಟ್‌ಗಳು, %limit ಗಿಂತ ಹೆಚ್ಚು: ಕೆಲವು ಮೇಲ್ ಪ್ರೋಗ್ರಾಂಗಳು ಮೇಲ್ ಅನ್ನು ಕತ್ತರಿಸಿ ಉಳಿದದ್ದನ್ನು ಲಿಂಕ್‌ನ ಹಿಂದೆ ಮಾತ್ರ ತೋರಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ಈ ಬ್ಲಾಕ್‌ಗೆ ಮೇಲ್ ರೂಪ ಇಲ್ಲ ಮತ್ತು ಮೇಲ್‌ನಲ್ಲಿ ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ಈ ಬ್ಲಾಕ್‌ನ ಚಿತ್ರವೊಂದಕ್ಕೆ ಪರ್ಯಾಯ ಪಠ್ಯವಿಲ್ಲ: ಚಿತ್ರಗಳನ್ನು ತಡೆಯುವವರಿಗೂ ಸ್ಕ್ರೀನ್ ರೀಡರ್‌ಗಳಿಗೂ ಅದರ ಬದಲಿಗೆ ಏನೂ ಸಿಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>ಚಿತ್ರವನ್ನು ಅದರ ವಿಳಾಸದಿಂದ ನೀಡಲಾಗಿದೆ ಮತ್ತು ಅದರ ಗಾತ್ರ ತಿಳಿದಿಲ್ಲ: ಮೇಲ್ ಅದನ್ನು ಅದರ ಸ್ಥಳದ ಅಗಲದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ ಮತ್ತು ಮೇಲ್ ಪ್ರೋಗ್ರಾಂ ಅದನ್ನು ಸ್ಕೇಲ್ ಮಾಡುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ಮೇಲ್ ಪ್ರೋಗ್ರಾಂಗಳು ಇದನ್ನು ಚಲಾಯಿಸುವುದಿಲ್ಲ ಅಥವಾ ತೋರಿಸುವುದಿಲ್ಲವಾದ್ದರಿಂದ ಈ ಬ್ಲಾಕ್‌ನ HTML ನಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ಈ ಬ್ಲಾಕ್‌ನ HTML ನಲ್ಲಿ style ಅಂಶಗಳು ಅಥವಾ ಕ್ಲಾಸ್‌ಗಳಿವೆ: ಹಲವು ಮೇಲ್ ಪ್ರೋಗ್ರಾಂಗಳು ಅವನ್ನು ನಿರ್ಲಕ್ಷಿಸುತ್ತವೆ. ಇನ್‌ಲೈನ್ ಶೈಲಿಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ಈ ಬ್ಲಾಕ್‌ನ ಪಠ್ಯ ಪಟ್ಟಿಯ ಪ್ರತಿ ಭಾಷೆಯಲ್ಲೂ ಒಂದೇ: ಬ್ಲಾಕ್ ಪಠ್ಯಕ್ಕೆ ಅನುವಾದವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ಸಂಚಿಕೆಯ ಲೇಖನಗಳು, ಅದರ ಕ್ರಮದಲ್ಲಿ (ಪೂಲ್‌ಗಳ ಲೇಖನಗಳು ಸೇರಿ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ಪ್ರತಿ ಚಂದಾದಾರರ ಆಸಕ್ತಿಗಳ ಲೇಖನಗಳು, ಮೇಲ್ ಕಳುಹಿಸುವಾಗ ತುಂಬಲಾಗುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ಹೊಂದುವ ಚಂದಾದಾರರಿಗೆ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ: %condition</translation>
+    </message>
+</context>
 </TS>

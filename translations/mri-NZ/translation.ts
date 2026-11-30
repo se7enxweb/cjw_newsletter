@@ -8019,4 +8019,191 @@ Mēnā kāore koe i tuku i tēnei tono, whakarērea tēnei īmēra: kāore he me
         <translation>Marohi AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Waihangatia ki ngā paraka</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Whakatikaina te tahora</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Wetekina te tahora</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Arotake īmēra</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Arotake īmēra o "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Tahora</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Tukunga tahora</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>He mea hanga ki ngā paraka</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ka whakaaturia e te kiri</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>kua whakaputaina</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>kāore anō kia whakaputaina</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ngā panoni kāore anō kia whakaputaina</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Te tukunga</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Āe</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>whakatūpato</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Whakatūpato</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Ngā whakatūpato</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kei hea</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>te īmēra katoa</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Paraka %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Pānuitia atu</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Te rahi o te wāhanga HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size o te %limit paita</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Te rahi o te wāhanga HTML: %size o te %limit paita.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kāore te arotake īmēra i kite i tētahi mea.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>He whakatūpato kei te arotake īmēra. Kāore ēnei e aukati i te tukunga.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Ka pānui te arotake i te īmēra pērā i tōna whakaaturanga (i te kiri me te reo matua o te rārangi); kāore e whakatuwheratia i ngā hōtaka īmēra. Kāore ngā whakatūpato e aukati i tētahi tukunga.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Kāore anō te tahora kia whakaputaina: ka whakakāhoretia te tukunga kia whakaputaina rā anō.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>He panoni kāore anō kia whakaputaina kei te tahora: ko te āhua kua whakaputaina ka arotakehia, ka tukuna.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>He panoni kāore anō kia whakaputaina kei te tahora: ko te āhua kua whakaputaina ka tukuna.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Kāore anō te tahora o tēnei tukunga kia whakaputaina. Whakaputaina i te ētita tahora i te tuatahi.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Kāore e taea e te kiri %skin te tāpae anga ki tētahi tukunga tahora. Kōwhiria he kiri kē.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Kāore i taea te hanga i te tahora o te tukunga.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Kāore he tahora o tēnei tukunga. Kōwhiria te "Waihangatia ki ngā paraka" i te tuatahi.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Ka whakaaturia anōtia te tukunga e tōna kiri. Ka puritia tōna tahora hei tahora īmēra kāore e whakamahia ana.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>I tukuna tēnei tukunga me tōna tahora: ka pupuri tētahi tukunga kua tukuna i tōna tahora.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>He %size paita te wāhanga HTML, nui ake i te %limit: ka poroa e ētahi hōtaka īmēra te īmēra, ā, ka whakaatu i te toenga i muri anake i tētahi hononga.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Kāore he whakaaturanga īmēra o tēnei paraka, ā, kāore e whakaaturia ki te īmēra.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Kāore he kuputuhi kē o tētahi atahanga o tēnei paraka: kāore he mea e whiwhi ana ki te hunga e aukati ana i ngā atahanga me ngā kaipānui mata.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Kua hoatu te atahanga mā tōna wāhitau, ā, kāore e mōhiotia tōna rahi: ka whakaaturia e te īmēra ki te whānui o tōna wāhi, ā, ka panonihia tōna rahi e te hōtaka īmēra.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Kua tangohia i te HTML o tēnei paraka, i te mea kāore ngā hōtaka īmēra e whakahaere, e whakaatu rānei: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>He huānga style, he karaehe rānei kei te HTML o tēnei paraka: he maha ngā hōtaka īmēra e whakahapa ana. Ka whai hua ngā kāhua i roto i te rārangi.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>He ōrite te kuputuhi o tēnei paraka i ngā reo katoa o te rārangi: kāore he whakamāoritanga o te kuputuhi paraka.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Ngā tuhinga o te tukunga, i tōna raupapa (tae atu ki ngā tuhinga mai i ngā puna).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Ngā tuhinga mō ngā hiahia o ia kaipīkau, ka whakakīia ina tukuna te īmēra.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ka whakaaturia ki ngā kaipīkau e hāngai ana anake: %condition</translation>
+    </message>
+</context>
 </TS>

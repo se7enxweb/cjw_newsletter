@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ܡܬܝܘܬܐ ܕܗܘܢܐ ܥܒܝܕܐ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ܪܟܒ ܒܒܠܘܟܐ</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ܬܩܢ ܠܣܕܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ܫܪܐ ܠܣܕܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ܒܘܚܪܢܐ ܕܐܓܪܬܐ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>ܒܘܚܪܢܐ ܕܐܓܪܬܐ "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ܣܕܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ܡܦܩܬܐ ܕܣܕܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ܡܪܟܒܐ ܡܢ ܒܠܘܟܐ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>ܡܬܚܙܝܐ ܒܥܛܦܐ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ܡܦܪܣܡܐ</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ܠܥܠܡ ܠܐ ܐܬܦܪܣܡܬ</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ܫܚܠܘܦܐ ܕܠܐ ܐܬܦܪܣܡܘ</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ܡܦܩܬܐ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ܫܦܝܪ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ܙܗܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ܙܗܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ܙܗܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ܐܝܟܐ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ܟܠܗ ܐܓܪܬܐ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ܒܠܘܟ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>ܩܪܝ ܝܬܝܪ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>ܪܒܘܬܐ ܕܡܢܬܐ ܕHTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ܡܢ %limit ܒܝܝܛ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>ܪܒܘܬܐ ܕܡܢܬܐ ܕHTML: %size ܡܢ %limit ܒܝܝܛ.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ܒܘܚܪܢܐ ܕܐܓܪܬܐ ܡܕܡ ܠܐ ܐܫܟܚ.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>ܠܒܘܚܪܢܐ ܕܐܓܪܬܐ ܐܝܬ ܙܗܝܪܘܬܐ. ܠܐ ܟܠܝܝܢ ܠܫܘܕܪܐ.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>ܒܘܚܪܢܐ ܩܪܐ ܠܐܓܪܬܐ ܐܝܟ ܕܡܬܚܙܝܐ (ܒܥܛܦܐ ܘܒܠܫܢܐ ܪܝܫܝܐ ܕܪܫܝܡܬܐ); ܠܐ ܦܬܚ ܠܗ ܒܬܪܥܝܬܐ ܕܒܪܝܕܐ. ܙܗܝܪܘܬܐ ܠܐ ܟܠܝܝܢ ܠܫܘܕܪܐ.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ܣܕܝܪܘܬܐ ܠܥܠܡ ܠܐ ܐܬܦܪܣܡܬ: ܫܘܕܪܐ ܡܬܣܪܒ ܥܕܡܐ ܕܬܬܦܪܣܡ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ܠܣܕܝܪܘܬܐ ܐܝܬ ܫܚܠܘܦܐ ܕܠܐ ܐܬܦܪܣܡܘ: ܡܩܡܐ ܡܦܪܣܡܐ ܡܬܒܚܪ ܘܡܫܬܕܪ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ܠܣܕܝܪܘܬܐ ܐܝܬ ܫܚܠܘܦܐ ܕܠܐ ܐܬܦܪܣܡܘ: ܡܩܡܐ ܡܦܪܣܡܐ ܡܫܬܕܪ.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ܣܕܝܪܘܬܐ ܕܗܕܐ ܡܦܩܬܐ ܠܥܠܡ ܠܐ ܐܬܦܪܣܡܬ. ܦܪܣܡܘ ܠܗ ܠܘܩܕܡ ܒܬܩܢܐ ܕܣܕܝܪܘܬܐ.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ܥܛܦܐ %skin ܠܐ ܡܫܟܚ ܠܡܚܕܪܘ ܡܦܩܬܐ ܕܣܕܝܪܘܬܐ. ܓܒܘ ܥܛܦܐ ܐܚܪܢܐ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ܣܕܝܪܘܬܐ ܕܡܦܩܬܐ ܠܐ ܐܫܬܟܚܬ ܠܡܬܥܒܕܘ.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ܠܗܕܐ ܡܦܩܬܐ ܠܝܬ ܣܕܝܪܘܬܐ. ܓܒܘ ܠܘܩܕܡ "ܪܟܒ ܒܒܠܘܟܐ".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ܡܦܩܬܐ ܬܘܒ ܡܬܚܙܝܐ ܒܥܛܦܗ. ܣܕܝܪܘܬܗ ܡܬܢܛܪܐ ܐܝܟ ܣܕܝܪܘܬܐ ܕܐܓܪܬܐ ܕܠܐ ܡܬܚܫܚܐ.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ܗܕܐ ܡܦܩܬܐ ܐܫܬܕܪܬ ܥܡ ܣܕܝܪܘܬܗ: ܡܦܩܬܐ ܕܐܫܬܕܪܬ ܢܛܪܐ ܠܣܕܝܪܘܬܗ.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>ܠܡܢܬܐ ܕHTML ܐܝܬ %size ܒܝܝܛ، ܝܬܝܪ ܡܢ %limit: ܬܪܥܝܬܐ ܕܒܪܝܕܐ ܡܢܗܘܢ ܦܣܩܢ ܠܐܓܪܬܐ ܘܡܚܘܝܢ ܠܫܪܟܐ ܒܠܚܘܕ ܒܬܪ ܩܛܪܐ.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ܠܗܢܐ ܒܠܘܟ ܠܝܬ ܚܙܘܐ ܕܐܓܪܬܐ ܘܠܐ ܡܬܚܙܐ ܒܐܓܪܬܐ.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ܠܨܘܪܬܐ ܕܗܢܐ ܒܠܘܟ ܠܝܬ ܟܬܒܐ ܚܠܘܦܐ: ܕܟܠܝܝܢ ܨܘܪܬܐ ܘܕܩܪܝܢ ܡܣܟܐ ܡܕܡ ܠܐ ܡܩܒܠܝܢ ܒܕܘܟܬܗ.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>ܨܘܪܬܐ ܝܗܝܒܐ ܒܡܘܢܥܗ ܘܪܒܘܬܗ ܠܐ ܝܕܝܥܐ: ܐܓܪܬܐ ܡܚܘܝܐ ܠܗ ܒܦܘܬܝܐ ܕܕܘܟܬܗ ܘܬܪܥܝܬܐ ܕܒܪܝܕܐ ܡܫܚܠܦܐ ܪܒܘܬܗ.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ܐܫܬܩܠ ܡܢ HTML ܕܗܢܐ ܒܠܘܟ، ܡܛܠ ܕܬܪܥܝܬܐ ܕܒܪܝܕܐ ܠܐ ܡܦܠܚܝܢ ܘܠܐ ܡܚܘܝܢ ܠܗ: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ܠHTML ܕܗܢܐ ܒܠܘܟ ܐܝܬ ܗܕܡܐ style ܐܘ ܓܢܣܐ: ܬܪܥܝܬܐ ܕܒܪܝܕܐ ܣܓܝܐܬܐ ܠܐ ܡܫܓܚܝܢ ܒܗܘܢ. ܐܣܟܡܐ ܕܒܓܘ ܫܘܪܬܐ ܦܠܚܝܢ.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ܟܬܒܐ ܕܗܢܐ ܒܠܘܟ ܗܘ ܗܘ ܒܟܠ ܠܫܢܐ ܕܪܫܝܡܬܐ: ܠܟܬܒܐ ܕܒܠܘܟܐ ܠܝܬ ܬܪܓܡܐ.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ܡܐܡܪܐ ܕܡܦܩܬܐ، ܒܛܟܣܗ (ܥܡ ܡܐܡܪܐ ܡܢ ܓܒܐ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ܡܐܡܪܐ ܠܢܨܝܚܘܬܐ ܕܟܠ ܡܫܬܡܥܢܐ، ܡܬܡܠܝܢ ܟܕ ܡܫܬܕܪܐ ܐܓܪܬܐ.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ܡܬܚܙܐ ܒܠܚܘܕ ܠܡܫܬܡܥܢܝܐ ܕܫܘܝܢ: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -9010,4 +9010,191 @@ Jeśli ta prośba nie została wysłana z tego adresu, wiadomość można zignor
         <translation>Propozycja SI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Skomponuj z bloków</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Edytuj układ</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Odłącz układ</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kontrola wiadomości</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kontrola wiadomości „%name”</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Układ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Wydanie z układem</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Złożone z bloków</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Renderowane przez skórkę</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>opublikowany</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nigdy nieopublikowany</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>nieopublikowane zmiany</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Wydanie</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ostrzeżenie</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Ostrzeżenie</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Ostrzeżenia</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Gdzie</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>cała wiadomość</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Czytaj dalej</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Rozmiar części HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size z %limit bajtów</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Rozmiar części HTML: %size z %limit bajtów.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kontrola wiadomości niczego nie znalazła.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kontrola wiadomości ma ostrzeżenia. Nie zatrzymują one wysyłki.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrola czyta wiadomość tak, jak jest renderowana (w skórce i głównym języku listy); nie otwiera jej w programach pocztowych. Ostrzeżenia nie zatrzymują wysyłki.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Układ nigdy nie został opublikowany: wysyłka jest odrzucana, dopóki nie zostanie opublikowany.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Układ ma nieopublikowane zmiany: sprawdzany i wysyłany jest stan opublikowany.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Układ ma nieopublikowane zmiany: wysyłany jest stan opublikowany.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Układ tego wydania nigdy nie został opublikowany. Najpierw opublikuj go w edytorze układów.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Skórka %skin nie może obramować wydania z układem. Wybierz inną skórkę.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Nie można utworzyć układu wydania.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>To wydanie nie ma układu. Najpierw wybierz „Skomponuj z bloków”.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Wydanie jest znowu renderowane przez swoją skórkę. Jego układ zostaje zachowany jako nieużywany układ wiadomości.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>To wydanie zostało wysłane ze swoim układem: wysłane wydanie zachowuje swój układ.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Część HTML ma %size bajtów, więcej niż %limit: niektóre programy pocztowe przycinają wiadomość i pokazują resztę tylko za linkiem.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ten blok nie ma wersji do wiadomości i nie jest pokazywany w wiadomości.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Obraz w tym bloku nie ma tekstu alternatywnego: osoby blokujące obrazy i korzystające z czytnika ekranu nie dostaną nic w jego miejsce.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Obraz jest podany przez adres, a jego rozmiar jest nieznany: wiadomość pokazuje go na szerokość jego miejsca, a program pocztowy go skaluje.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Usunięto z HTML tego bloku, ponieważ programy pocztowe tego nie wykonują ani nie pokazują: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML tego bloku ma elementy style lub klasy: wiele programów pocztowych je ignoruje. Style inline działają.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Tekst tego bloku jest taki sam w każdym języku listy: tekst bloków nie ma tłumaczenia.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Artykuły wydania w jego kolejności (łącznie z artykułami z pul).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Artykuły według zainteresowań każdego subskrybenta, wstawiane przy wysyłce.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Pokazywane tylko pasującym subskrybentom: %condition</translation>
+    </message>
+</context>
 </TS>

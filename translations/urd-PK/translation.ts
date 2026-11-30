@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>اے آئی تجویز</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>بلاکس سے بنائیں</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>لے آؤٹ میں ترمیم کریں</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>لے آؤٹ الگ کریں</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>میل کی جانچ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" کی میل جانچ</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>لے آؤٹ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>لے آؤٹ والا ایڈیشن</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>بلاکس سے بنا</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>اسکن کے ذریعے رینڈر شدہ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>شائع شدہ</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>کبھی شائع نہیں ہوا</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>غیر شائع شدہ تبدیلیاں</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ایڈیشن</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ٹھیک ہے</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>انتباہ</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>انتباہ</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>انتباہات</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>کہاں</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>پوری میل</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>بلاک %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>مزید پڑھیں</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML حصے کا سائز</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit میں سے %size بائٹس</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML حصے کا سائز: %limit میں سے %size بائٹس۔</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>میل کی جانچ کو کچھ نہیں ملا۔</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>میل کی جانچ میں انتباہات ہیں۔ وہ بھیجنا نہیں روکتے۔</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>جانچ میل کو ویسے پڑھتی ہے جیسے وہ رینڈر ہوتی ہے (فہرست کی اسکن اور بنیادی زبان میں)؛ وہ اسے میل پروگراموں میں نہیں کھولتی۔ انتباہات بھیجنا نہیں روکتے۔</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>لے آؤٹ کبھی شائع نہیں ہوا: شائع ہونے تک بھیجنا مسترد کیا جاتا ہے۔</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>لے آؤٹ میں غیر شائع شدہ تبدیلیاں ہیں: شائع شدہ حالت جانچی اور بھیجی جاتی ہے۔</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>لے آؤٹ میں غیر شائع شدہ تبدیلیاں ہیں: شائع شدہ حالت بھیجی جاتی ہے۔</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>اس ایڈیشن کا لے آؤٹ کبھی شائع نہیں ہوا۔ پہلے اسے لے آؤٹ ایڈیٹر میں شائع کریں۔</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>اسکن %skin لے آؤٹ والے ایڈیشن کو فریم نہیں کر سکتی۔ کوئی اور اسکن منتخب کریں۔</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ایڈیشن کا لے آؤٹ نہیں بنایا جا سکا۔</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>اس ایڈیشن کا کوئی لے آؤٹ نہیں۔ پہلے "بلاکس سے بنائیں" منتخب کریں۔</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ایڈیشن دوبارہ اپنی اسکن کے ذریعے رینڈر ہوتا ہے۔ اس کا لے آؤٹ غیر استعمال شدہ میل لے آؤٹ کے طور پر رکھا جاتا ہے۔</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>یہ ایڈیشن اپنے لے آؤٹ کے ساتھ بھیجا گیا: بھیجا گیا ایڈیشن اپنا لے آؤٹ رکھتا ہے۔</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML حصہ %size بائٹس کا ہے، %limit سے زیادہ: کچھ میل پروگرام میل کاٹ دیتے ہیں اور باقی صرف ایک لنک کے پیچھے دکھاتے ہیں۔</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>اس بلاک کی کوئی میل شکل نہیں اور یہ میل میں نہیں دکھایا جاتا۔</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>اس بلاک کی ایک تصویر کا کوئی متبادل متن نہیں: تصاویر روکنے والے قارئین اور اسکرین ریڈر کو اس کی جگہ کچھ نہیں ملتا۔</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>تصویر اپنے پتے سے دی گئی ہے اور اس کا سائز معلوم نہیں: میل اسے اپنی جگہ کی چوڑائی میں دکھاتی ہے اور میل پروگرام اسے اسکیل کرتا ہے۔</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>اس بلاک کے HTML سے ہٹا دیا گیا، کیونکہ میل پروگرام اسے نہ چلاتے ہیں نہ دکھاتے ہیں: %list۔</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>اس بلاک کے HTML میں style عناصر یا کلاسیں ہیں: کئی میل پروگرام انہیں نظر انداز کرتے ہیں۔ ان لائن اسٹائل کام کرتے ہیں۔</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>اس بلاک کا متن فہرست کی ہر زبان میں ایک جیسا ہے: بلاک متن کا کوئی ترجمہ نہیں۔</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ایڈیشن کے مضامین، اس کی ترتیب میں (پولز کے مضامین سمیت)۔</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ہر رکن کی دلچسپیوں کے لیے مضامین، میل بھیجتے وقت بھرے جاتے ہیں۔</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>صرف مطابقت رکھنے والے اراکین کو دکھایا جاتا ہے: %condition</translation>
+    </message>
+</context>
 </TS>

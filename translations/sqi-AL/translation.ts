@@ -8019,4 +8019,191 @@ Nëse nuk e keni dërguar ju këtë kërkesë, shpërfilleni këtë email: nuk n
         <translation>Propozim i IA-së</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Kompozo me blloqe</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Redakto faqosjen</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Shkëput faqosjen</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kontrolli i mesazhit</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kontrolli i mesazhit „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Faqosja</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Botim me faqosje</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>I kompozuar nga blloqe</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>I paraqitur nga tema</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publikuar</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nuk është publikuar kurrë</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ndryshime të papublikuara</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Botimi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>paralajmërim</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Paralajmërim</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Paralajmërime</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ku</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>i gjithë mesazhi</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blloku %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Lexo më shumë</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Madhësia e pjesës HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size nga %limit bajte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Madhësia e pjesës HTML: %size nga %limit bajte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kontrolli i mesazhit nuk gjeti asgjë.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kontrolli i mesazhit ka paralajmërime. Ato nuk e ndalin dërgimin.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrolli e lexon mesazhin ashtu siç paraqitet (në temën dhe gjuhën kryesore të listës); nuk e hap në programe poste. Paralajmërimet nuk e ndalin një dërgim.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Faqosja nuk është publikuar kurrë: dërgimi refuzohet derisa të publikohet.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Faqosja ka ndryshime të papublikuara: kontrollohet dhe dërgohet gjendja e publikuar.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Faqosja ka ndryshime të papublikuara: dërgohet gjendja e publikuar.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Faqosja e këtij botimi nuk është publikuar kurrë. Publikojeni fillimisht te redaktori i faqosjes.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Tema %skin nuk mund të kornizojë një botim me faqosje. Zgjidhni një temë tjetër.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Faqosja e botimit nuk u krijua dot.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ky botim nuk ka faqosje. Zgjidhni fillimisht „Kompozo me blloqe“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Botimi paraqitet sërish nga tema e tij. Faqosja e tij ruhet si faqosje mesazhi e papërdorur.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ky botim u dërgua me faqosjen e tij: një botim i dërguar e ruan faqosjen e tij.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Pjesa HTML ka %size bajte, më shumë se %limit: disa programe poste e shkurtojnë mesazhin dhe pjesën tjetër e tregojnë vetëm pas një lidhjeje.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ky bllok nuk ka paraqitje për mesazh dhe nuk shfaqet në mesazh.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Një figurë e këtij blloku nuk ka tekst alternativ: ata që bllokojnë figurat dhe lexuesit e ekranit nuk marrin asgjë në vend të saj.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Figura jepet me adresën e saj dhe madhësia nuk dihet: mesazhi e shfaq me gjerësinë e vendit të saj dhe programi i postës e shkallëzon.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>U hoq nga HTML-ja e këtij blloku, sepse programet e postës nuk e ekzekutojnë as nuk e shfaqin: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML-ja e këtij blloku ka elemente style ose klasa: shumë programe poste i shpërfillin. Stilet në rresht funksionojnë.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Teksti i këtij blloku është i njëjtë në çdo gjuhë të listës: teksti i blloqeve nuk ka përkthim.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Artikujt e botimit, sipas renditjes së tij (përfshirë artikujt nga grupet).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Artikujt sipas interesave të çdo abonenti, të futur në dërgim.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Shfaqet vetëm për abonentët që përputhen: %condition</translation>
+    </message>
+</context>
 </TS>

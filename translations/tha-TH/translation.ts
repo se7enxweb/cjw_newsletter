@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ข้อเสนอจาก AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>สร้างด้วยบล็อก</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>แก้ไขเลย์เอาต์</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>แยกเลย์เอาต์</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ตรวจอีเมล</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>ตรวจอีเมล "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>เลย์เอาต์</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ฉบับแบบเลย์เอาต์</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>สร้างจากบล็อก</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>แสดงผลโดยสกิน</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>เผยแพร่แล้ว</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ไม่เคยเผยแพร่</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>การเปลี่ยนแปลงที่ยังไม่เผยแพร่</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ฉบับ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ตกลง</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>คำเตือน</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>คำเตือน</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>คำเตือน</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ที่ใด</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>อีเมลทั้งฉบับ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>บล็อก %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>อ่านต่อ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>ขนาดของส่วน HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size จาก %limit ไบต์</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>ขนาดของส่วน HTML: %size จาก %limit ไบต์</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>การตรวจอีเมลไม่พบสิ่งใด</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>การตรวจอีเมลมีคำเตือน คำเตือนไม่หยุดการส่ง</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>การตรวจจะอ่านอีเมลตามที่แสดงผล (ในสกินและภาษาหลักของรายการ) และไม่เปิดในโปรแกรมอีเมล คำเตือนไม่หยุดการส่ง</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>เลย์เอาต์ไม่เคยเผยแพร่: การส่งจะถูกปฏิเสธจนกว่าจะเผยแพร่</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>เลย์เอาต์มีการเปลี่ยนแปลงที่ยังไม่เผยแพร่: สถานะที่เผยแพร่แล้วจะถูกตรวจและส่ง</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>เลย์เอาต์มีการเปลี่ยนแปลงที่ยังไม่เผยแพร่: สถานะที่เผยแพร่แล้วจะถูกส่ง</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>เลย์เอาต์ของฉบับนี้ไม่เคยเผยแพร่ โปรดเผยแพร่ในตัวแก้ไขเลย์เอาต์ก่อน</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>สกิน %skin ไม่สามารถใส่กรอบฉบับแบบเลย์เอาต์ได้ โปรดเลือกสกินอื่น</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ไม่สามารถสร้างเลย์เอาต์ของฉบับได้</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ฉบับนี้ไม่มีเลย์เอาต์ โปรดเลือก "สร้างด้วยบล็อก" ก่อน</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ฉบับนี้กลับมาแสดงผลโดยสกินของตน เลย์เอาต์ของฉบับจะถูกเก็บไว้เป็นเลย์เอาต์อีเมลที่ไม่ได้ใช้</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ฉบับนี้ส่งพร้อมเลย์เอาต์ของตน: ฉบับที่ส่งแล้วจะคงเลย์เอาต์ไว้</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>ส่วน HTML มีขนาด %size ไบต์ มากกว่า %limit: โปรแกรมอีเมลบางตัวจะตัดอีเมลและแสดงส่วนที่เหลือหลังลิงก์เท่านั้น</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>บล็อกนี้ไม่มีรูปแบบสำหรับอีเมลและไม่แสดงในอีเมล</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>รูปภาพในบล็อกนี้ไม่มีข้อความแทน: ผู้ที่บล็อกรูปภาพและโปรแกรมอ่านหน้าจอจะไม่ได้รับสิ่งใดแทน</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>รูปภาพระบุด้วยที่อยู่และไม่ทราบขนาด: อีเมลจะแสดงตามความกว้างของตำแหน่ง และโปรแกรมอีเมลจะปรับขนาด</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ลบออกจาก HTML ของบล็อกนี้ เนื่องจากโปรแกรมอีเมลไม่รันหรือแสดง: %list</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ของบล็อกนี้มีองค์ประกอบ style หรือคลาส: โปรแกรมอีเมลหลายตัวไม่สนใจ สไตล์แบบอินไลน์ใช้งานได้</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ข้อความของบล็อกนี้เหมือนกันในทุกภาษาของรายการ: ข้อความบล็อกไม่มีการแปล</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>บทความของฉบับ ตามลำดับของฉบับ (รวมบทความจากพูล)</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>บทความตามความสนใจของผู้สมัครรับแต่ละคน เติมเมื่อส่ง</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>แสดงเฉพาะผู้สมัครรับที่ตรงเงื่อนไข: %condition</translation>
+    </message>
+</context>
 </TS>

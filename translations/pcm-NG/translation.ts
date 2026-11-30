@@ -8019,4 +8019,191 @@ If na no you send dis request, ignore dis mail: nothing go change.</translation>
         <translation>Wetin AI propose</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Arrange am with blocks</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Change di layout</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Comot di layout</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mail check</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Mail check for "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Layout edition</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Dem arrange am with blocks</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Na di skin dey show am</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>e don publish</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>dem never publish am</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>changes wey dem never publish</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Di edition</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>warning</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Warning</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Warnings</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Where e dey</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>di whole mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Block %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Read more</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>How big di HTML part be</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size out of %limit bytes</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>How big di HTML part be: %size out of %limit bytes.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Di mail check no find anything.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Di mail check get warnings. Dem no dey stop di sending.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Di check dey read di mail as e dey show (for di list skin and main language); e no dey open am for mail programs. Warnings no dey stop sending.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Dem never publish di layout: dem go refuse to send until dem publish am.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Di layout get changes wey dem never publish: na di published one dem go check and send.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Di layout get changes wey dem never publish: na di published one dem go send.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Dem never publish di layout for dis edition. Abeg publish am first for di layout editor.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Di skin %skin no fit put frame for layout edition. Choose another skin.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>We no fit make di layout for di edition.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Dis edition no get layout. First choose "Arrange am with blocks".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Na di edition skin dey show am again. Dem keep di layout as mail layout wey nobody dey use.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Dem send dis edition with im layout: edition wey dem don send dey keep im layout.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Di HTML part na %size bytes, e pass %limit: some mail programs dey cut di mail and show di rest only behind one link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Dis block no get mail form and e no dey show for di mail.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>One image for dis block no get alternative text: people wey block images and screen readers no go get anything for im place.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Na im address dem take give di image and we no sabi im size: di mail dey show am for di width of im place and di mail program dey resize am.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>We comot am from di HTML for dis block, because mail programs no dey run am or show am: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Di HTML for dis block get style elements or classes: plenty mail programs dey ignore dem. Inline styles dey work.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Di text for dis block na di same for every language for di list: block text no get translation.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Di articles for di edition, for im order (plus articles from pools).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Di articles for wetin each subscriber like, dem go fill am when dem send di mail.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Na only subscribers wey match go see am: %condition</translation>
+    </message>
+</context>
 </TS>

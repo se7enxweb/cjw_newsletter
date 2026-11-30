@@ -8019,4 +8019,191 @@ Kana musina kutumira chikumbiro ichi, regai imeri iyi: hapana chinoshanduka.</tr
         <translation>Chirevo che AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Gadzira nemabhuroka</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Gadzirisa marongerwo</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Parura marongerwo</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kuongorora tsamba</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kuongorora tsamba ye "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Marongerwo</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Chinyorwa chine marongerwo</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Chakagadzirwa nemabhuroka</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Chinoratidzwa nechitarisiko</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>chakaburitswa</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>hachina kumboburitswa</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>shanduko dzisina kuburitswa</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Chinyorwa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Zvakanaka</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>yambiro</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Yambiro</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Yambiro</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kupi</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>tsamba yese</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bhuroka %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Verenga zvimwe</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Saizi yechikamu che HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size pa %limit mabhaiti</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Saizi yechikamu che HTML: %size pa %limit mabhaiti.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kuongorora tsamba hakuna kuwana chinhu.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kuongorora tsamba kune yambiro. Hadzimisi kutumira.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kuongorora kunoverenga tsamba sezvainoratidzwa (muchitarisiko nemutauro mukuru werondedzero); hakuivhure mumapurogiramu e e-mail. Yambiro hadzimisi kutumira.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Marongerwo haana kumboburitswa: kutumira kunorambwa kusvikira aburitswa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Marongerwo ane shanduko dzisina kuburitswa: mamiriro akaburitswa ndiwo anoongororwa nekutumirwa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Marongerwo ane shanduko dzisina kuburitswa: mamiriro akaburitswa ndiwo anotumirwa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Marongerwo echinyorwa ichi haana kumboburitswa. Abudisei kutanga mumupepeti wemarongerwo.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Chitarisiko %skin hachigone kuisa furemu pachinyorwa chine marongerwo. Sarudzai chimwe chitarisiko.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Marongerwo echinyorwa haana kukwanisa kugadzirwa.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Chinyorwa ichi hachina marongerwo. Sarudzai kutanga "Gadzira nemabhuroka".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Chinyorwa chinoratidzwa zvakare nechitarisiko chacho. Marongerwo acho anochengetwa semarongerwo etsamba asingashandiswe.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Chinyorwa ichi chakatumirwa nemarongerwo acho: chinyorwa chakatumirwa chinochengeta marongerwo acho.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Chikamu che HTML i %size mabhaiti, kupfuura %limit: mamwe mapurogiramu e e-mail anocheka tsamba oratidza zvasara chete kuseri kwe link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bhuroka iri harina chimiro chetsamba uye haritaridzwe mutsamba.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Mufananidzo mumwe webhuroka iri hauna zvinyorwa zvinotsiva: vanovharira mifananidzo nevaverengi vechidzitiro havawane chinhu panzvimbo yawo.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Mufananidzo wakapihwa nekero yawo uye saizi yawo haizivikanwe: tsamba inouratidza paupamhi hwenzvimbo yawo uye purogiramu ye e-mail inochinja saizi yawo.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Zvabviswa mu HTML yebhuroka iri, nekuti mapurogiramu e e-mail haazvimhanyise kana kuzviratidza: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML yebhuroka iri ine zvinhu zve style kana makirasi: mapurogiramu mazhinji e e-mail anozvifuratira. Masitaera ari mukati memutsetse anoshanda.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Zvinyorwa zvebhuroka iri zvakafanana mumutauro wese werondedzero: zvinyorwa zvebhuroka hazvina shanduro.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Zvinyorwa zvechinyorwa, mukurongeka kwacho (pamwe nezvinyorwa zvinobva mumadziva).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Zvinyorwa zvezvinofarirwa nemunyoresi mumwe nemumwe, zvinozadzwa pakutumira tsamba.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Zvinoratidzwa chete kuvanyoresi vanoenderana: %condition</translation>
+    </message>
+</context>
 </TS>

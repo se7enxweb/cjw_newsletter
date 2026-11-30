@@ -8019,4 +8019,191 @@ Angĩkorwo ti wee watũmire ihoya rĩĩrĩ, tiga imeili ĩno: gũtirĩ ũndũ ũ
         <translation>Ritaaro rĩa AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Bangĩra na mbloko</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Garũra mũbangĩre</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Ehereria mũbangĩre</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Gũthuthuria marũa</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Gũthuthuria marũa ma "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Mũbangĩre</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Kĩrutwo kĩrĩ na mũbangĩre</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Kĩbangĩtwo na mbloko</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Kĩonanagio nĩ mũonekere</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>nĩ kĩrutĩtwo</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>gĩtirĩ kĩrutĩtwo</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>mogarũrũko matanarutwo</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Kĩrutwo</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Nĩ wega</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>thabu</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Thabu</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Mathabu</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kũ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>marũa mothe</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Mbloko %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Thoma makĩria</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ũnene wa gĩcunjĩ kĩa HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size harĩ baiti %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ũnene wa gĩcunjĩ kĩa HTML: %size harĩ baiti %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Gũthuthuria marũa gũtiona kĩndũ.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Gũthuthuria marũa kũrĩ na mathabu. Matirũgamagia gũtũma.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Gũthuthuria nĩ gũthomaga marũa ta ũrĩa monanagio (mũonekere-inĩ na rũthiomi rũnene rwa mũhari); gũtimahingũraga thĩinĩ wa mabururugramu ma email. Mathabu matirũgamagia gũtũma.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Mũbangĩre ndũrĩ warutwo: gũtũma nĩ kũregagwo nginya ũrutwo.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Mũbangĩre ũrĩ na mogarũrũko matanarutwo: ũrĩa ũrutĩtwo nĩguo ũthuthuragio na ũgatũmwo.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Mũbangĩre ũrĩ na mogarũrũko matanarutwo: ũrĩa ũrutĩtwo nĩguo ũtũmagwo.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Mũbangĩre wa kĩrutwo gĩkĩ ndũrĩ warutwo. Ũrute mbere thĩinĩ wa mũgarũri wa mũbangĩre.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Mũonekere %skin ndũngĩhota kũigĩrĩra kĩrutwo kĩrĩ na mũbangĩre fureemu. Thuura mũonekere ũngĩ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Mũbangĩre wa kĩrutwo ndũngĩathondekirwo.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Kĩrutwo gĩkĩ gĩtirĩ na mũbangĩre. Thuura mbere "Bangĩra na mbloko".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Kĩrutwo nĩ kĩonanagio rĩngĩ nĩ mũonekere wakĩo. Mũbangĩre wakĩo nĩ ũigagwo ta mũbangĩre wa marũa ũtahũthĩrwo.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Kĩrutwo gĩkĩ gĩatũmirwo hamwe na mũbangĩre wakĩo: kĩrutwo kĩrĩa gĩtũmĩtwo nĩ kĩigaga mũbangĩre wakĩo.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Gĩcunjĩ kĩa HTML nĩ baiti %size, makĩria ma %limit: mabururugramu mamwe ma email nĩ matinagia marũa na makonania marĩa matigaru thutha wa kahinda tu.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Mbloko ĩno ndĩrĩ na mũonekere wa marũa na ndĩonanagio marũa-inĩ.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Mbica ĩmwe ya mbloko ĩno ndĩrĩ na mwandĩko wa kũmĩĩrũgamĩrĩra: arĩa magiragia mbica na athomi a skrini matiamũkagĩra kĩndũ handũ hayo.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Mbica ĩheanĩtwo na adress yayo na ũnene wayo ndũũĩkaine: marũa nĩ mamĩonanagia na wariĩ wa handũ hayo na bururugramu ya email nĩ ĩmĩgarũragia ũnene.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Nĩ kĩehereirio HTML-inĩ ya mbloko ĩno, tondũ mabururugramu ma email matigĩtũmagĩra wĩra kana makĩonanagia: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ya mbloko ĩno ĩrĩ na indo cia style kana kĩrathi: mabururugramu maingĩ ma email nĩ matiĩrĩgagĩrĩra. Mĩhianĩre ya thĩinĩ wa mũhari nĩ ĩrutaga wĩra.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Mwandĩko wa mbloko ĩno nĩ ũmwe thiomi-inĩ ciothe cia mũhari: mwandĩko wa mbloko ndũrĩ na ũtaũri.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Mĩandĩko ya kĩrutwo, na mũtaratara wakĩo (o na mĩandĩko kuuma mĩhumo-inĩ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Mĩandĩko ya maũndũ marĩa o mũndũ wĩyandĩkithĩtie endaga, ĩiyũragĩrio marũa magĩtũmwo.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ĩonanagio o arĩa meyandĩkithĩtie marĩa maiganĩte: %condition</translation>
+    </message>
+</context>
 </TS>

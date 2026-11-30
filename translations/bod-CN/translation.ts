@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI གྲོས་འཆར།</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ཚན་ཁག་གིས་སྒྲིག</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>བཀོད་སྒྲིག་རྩོམ་སྒྲིག</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>བཀོད་སྒྲིག་ཁ་ཕྲལ།</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>སྦྲག་ཡིག་ཞིབ་དཔྱད།</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" ཡི་སྦྲག་ཡིག་ཞིབ་དཔྱད།</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>བཀོད་སྒྲིག</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>བཀོད་སྒྲིག་ཡོད་པའི་དེབ་གྲངས།</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ཚན་ཁག་གིས་སྒྲིག་པ།</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>ཕྱི་ཚུལ་གྱིས་མངོན་པ།</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>སྤེལ་ཟིན།</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ནམ་ཡང་སྤེལ་མེད།</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>མ་སྤེལ་བའི་བཟོ་བཅོས།</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>དེབ་གྲངས།</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>འགྲིག</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ཉེན་བརྡ།</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ཉེན་བརྡ།</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ཉེན་བརྡ་ཚོ།</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>གང་དུ།</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>སྦྲག་ཡིག་ཧྲིལ་པོ།</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ཚན་ཁག %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>མུ་མཐུད་ཀློག</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML ཆ་ཤས་ཀྱི་ཆེ་ཆུང་།</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit ནང་ནས་ %size byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML ཆ་ཤས་ཀྱི་ཆེ་ཆུང་། %limit ནང་ནས་ %size byte</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>སྦྲག་ཡིག་ཞིབ་དཔྱད་ཀྱིས་ཅི་ཡང་མ་རྙེད།</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>སྦྲག་ཡིག་ཞིབ་དཔྱད་ལ་ཉེན་བརྡ་ཡོད། དེ་དག་གིས་བསྐུར་བ་མཚམས་འཇོག་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>ཞིབ་དཔྱད་ཀྱིས་སྦྲག་ཡིག་དེ་མངོན་སྟངས་ལྟར་ཀློག (ཐོ་གཞུང་གི་ཕྱི་ཚུལ་དང་སྐད་ཡིག་གཙོ་བོར།) སྦྲག་ཡིག་མཉེན་ཆས་ནང་ཁ་ཕྱེ་མི་བྱེད། ཉེན་བརྡས་བསྐུར་བ་མཚམས་འཇོག་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>བཀོད་སྒྲིག་ནམ་ཡང་སྤེལ་མེད། སྤེལ་བར་དུ་བསྐུར་བ་ཁས་མི་ལེན།</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>བཀོད་སྒྲིག་ལ་མ་སྤེལ་བའི་བཟོ་བཅོས་ཡོད། སྤེལ་ཟིན་པའི་གནས་སྟངས་ཞིབ་དཔྱད་བྱས་ནས་བསྐུར།</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>བཀོད་སྒྲིག་ལ་མ་སྤེལ་བའི་བཟོ་བཅོས་ཡོད། སྤེལ་ཟིན་པའི་གནས་སྟངས་བསྐུར།</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>དེབ་གྲངས་འདིའི་བཀོད་སྒྲིག་ནམ་ཡང་སྤེལ་མེད། སྔོན་ལ་བཀོད་སྒྲིག་རྩོམ་སྒྲིག་ཆས་ནང་སྤེལ་རོགས།</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ཕྱི་ཚུལ་ %skin གིས་བཀོད་སྒྲིག་ཡོད་པའི་དེབ་གྲངས་ལ་སྒྲོམ་གཞི་སྒྲིག་མི་ཐུབ། ཕྱི་ཚུལ་གཞན་ཞིག་འདེམས་རོགས།</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>དེབ་གྲངས་ཀྱི་བཀོད་སྒྲིག་བཟོ་མ་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>དེབ་གྲངས་འདི་ལ་བཀོད་སྒྲིག་མེད། སྔོན་ལ་ "ཚན་ཁག་གིས་སྒྲིག" འདེམས་རོགས།</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>དེབ་གྲངས་འདི་ཡང་བསྐྱར་རང་གི་ཕྱི་ཚུལ་གྱིས་མངོན། དེའི་བཀོད་སྒྲིག་བེད་སྤྱོད་མ་བྱས་པའི་སྦྲག་ཡིག་བཀོད་སྒྲིག་ཏུ་ཉར།</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>དེབ་གྲངས་འདི་རང་གི་བཀོད་སྒྲིག་དང་བཅས་བསྐུར་ཟིན། བསྐུར་ཟིན་པའི་དེབ་གྲངས་ཀྱིས་རང་གི་བཀོད་སྒྲིག་ཉར།</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML ཆ་ཤས་ནི་ %size byte ཡིན་ཞིང་ %limit ལས་མང་། སྦྲག་ཡིག་མཉེན་ཆས་ཁ་ཤས་ཀྱིས་སྦྲག་ཡིག་བཅད་ནས་ལྷག་མ་སྦྲེལ་ཐག་གི་རྒྱབ་ཏུ་མ་གཏོགས་མི་སྟོན།</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ཚན་ཁག་འདི་ལ་སྦྲག་ཡིག་གི་མངོན་ཚུལ་མེད་པས་སྦྲག་ཡིག་ནང་མི་མངོན།</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ཚན་ཁག་འདིའི་པར་རིས་ཤིག་ལ་ཚབ་བྱེད་ཡི་གེ་མེད། པར་རིས་འགོག་མཁན་དང་བརྙན་ཡོལ་ཀློག་ཆས་ལ་དེའི་ཚབ་ཏུ་ཅི་ཡང་མི་ཐོབ།</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>པར་རིས་དེ་ཁ་བྱང་གིས་བསྟན་ཡོད་ཅིང་ཆེ་ཆུང་མི་ཤེས། སྦྲག་ཡིག་གིས་དེ་རང་གི་ས་ཆའི་ཞེང་ཚད་ལྟར་སྟོན་ལ་སྦྲག་ཡིག་མཉེན་ཆས་ཀྱིས་ཚད་སྒྲིག་བྱེད།</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>སྦྲག་ཡིག་མཉེན་ཆས་ཀྱིས་དེ་མི་འཁོར་མི་སྟོན་པས་ཚན་ཁག་འདིའི་ HTML ནས་བསུབས། %list</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ཚན་ཁག་འདིའི་ HTML ལ་ style ཆ་ཤས་སམ་རིགས་ཡོད། སྦྲག་ཡིག་མཉེན་ཆས་མང་པོས་དེ་དག་ཐེ་བ་མི་བྱེད། ཕྲེང་ནང་གི་བཟོ་ལྟ་ནུས་པ་ཡོད།</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ཚན་ཁག་འདིའི་ཡི་གེ་ཐོ་གཞུང་གི་སྐད་ཡིག་ཚང་མར་གཅིག་མཚུངས། ཚན་ཁག་ཡི་གེ་ལ་ཡིག་སྒྱུར་མེད།</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>དེབ་གྲངས་ཀྱི་རྩོམ་ཡིག་རྣམས། དེའི་གོ་རིམ་ལྟར། (མཛོད་ཀྱི་རྩོམ་ཡིག་ཚུད།)</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>མངགས་འདེབས་པ་རེ་རེའི་དོ་སྣང་ལྟར་གྱི་རྩོམ་ཡིག སྦྲག་ཡིག་བསྐུར་དུས་ཁ་སྐོང་།</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>མཐུན་པའི་མངགས་འདེབས་པ་ཁོ་ནར་སྟོན། %condition</translation>
+    </message>
+</context>
 </TS>

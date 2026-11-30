@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI の提案</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ブロックで構成</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>レイアウトを編集</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>レイアウトを切り離す</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>メールチェック</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>「%name」のメールチェック</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>レイアウト</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>レイアウト号</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ブロックで構成</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>スキンで表示</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>公開済み</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>未公開</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>未公開の変更</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ニュースレター号</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>場所</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>メール全体</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ブロック %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>続きを読む</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML 部分のサイズ</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit バイト</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML 部分のサイズ：%size / %limit バイト。</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>メールチェックでは何も見つかりませんでした。</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>メールチェックに警告があります。警告で送信は止まりません。</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>チェックは、メールを表示されるとおりに読みます（リストのスキンと主言語で）。メールプログラムでは開きません。警告で送信は止まりません。</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>レイアウトは一度も公開されていません。公開されるまで送信は拒否されます。</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>レイアウトに未公開の変更があります。公開済みの状態がチェックされ、送信されます。</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>レイアウトに未公開の変更があります。公開済みの状態が送信されます。</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>このニュースレター号のレイアウトは一度も公開されていません。まずレイアウトエディターで公開してください。</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>スキン %skin はレイアウト号を枠に収められません。別のスキンを選択してください。</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ニュースレター号のレイアウトを作成できませんでした。</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>このニュースレター号にはレイアウトがありません。まず「ブロックで構成」を選択してください。</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ニュースレター号は再びスキンで表示されます。レイアウトは未使用のメールレイアウトとして保持されます。</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>このニュースレター号はレイアウトとともに送信されました。送信済みの号はレイアウトを保持します。</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML 部分は %size バイトで、%limit を超えています。一部のメールプログラムはメールを切り詰め、残りをリンクの先でのみ表示します。</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>このブロックにはメール用の表示がなく、メールには表示されません。</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>このブロックの画像に代替テキストがありません。画像をブロックする読者やスクリーンリーダーには、その代わりに何も届きません。</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>画像はアドレスで指定され、サイズが不明です。メールはその場所の幅で表示し、メールプログラムが拡大縮小します。</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>メールプログラムが実行も表示もしないため、このブロックの HTML から削除しました：%list。</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>このブロックの HTML に style 要素やクラスがあります。多くのメールプログラムはこれらを無視します。インラインスタイルは機能します。</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>このブロックのテキストはリストのすべての言語で同じです。ブロックテキストには翻訳がありません。</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ニュースレター号の記事、その順序で（プールの記事を含む）。</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>各購読者の関心分野に合う記事。送信時に差し込まれます。</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>条件に合う購読者にのみ表示：%condition</translation>
+    </message>
+</context>
 </TS>

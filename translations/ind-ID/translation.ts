@@ -8019,4 +8019,191 @@ Jika Anda tidak mengirim permintaan ini, abaikan email ini: tidak ada yang berub
         <translation>Usulan AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Susun dengan blok</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Edit tata letak</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Lepaskan tata letak</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Pemeriksaan email</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Pemeriksaan email "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Tata letak</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Edisi dengan tata letak</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Disusun dari blok</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Dirender oleh skin</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>diterbitkan</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>belum pernah diterbitkan</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>perubahan yang belum diterbitkan</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Edisi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>peringatan</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Peringatan</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Peringatan</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Di mana</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>seluruh email</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Baca selengkapnya</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ukuran bagian HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size dari %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ukuran bagian HTML: %size dari %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Pemeriksaan email tidak menemukan apa pun.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Pemeriksaan email memiliki peringatan. Peringatan tidak menghentikan pengiriman.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Pemeriksaan membaca email seperti saat dirender (dalam skin dan bahasa utama daftar); email tidak dibuka di program email. Peringatan tidak menghentikan pengiriman.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Tata letak belum pernah diterbitkan: pengiriman ditolak sampai tata letak diterbitkan.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Tata letak memiliki perubahan yang belum diterbitkan: status yang diterbitkan yang diperiksa dan dikirim.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Tata letak memiliki perubahan yang belum diterbitkan: status yang diterbitkan yang dikirim.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Tata letak edisi ini belum pernah diterbitkan. Terbitkan dulu di editor tata letak.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Skin %skin tidak dapat membingkai edisi dengan tata letak. Pilih skin lain.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Tata letak edisi tidak dapat dibuat.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Edisi ini tidak memiliki tata letak. Pilih dulu "Susun dengan blok".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Edisi kembali dirender oleh skin-nya. Tata letaknya disimpan sebagai tata letak email yang tidak dipakai.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Edisi ini dikirim dengan tata letaknya: edisi yang terkirim tetap memakai tata letaknya.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Bagian HTML berukuran %size byte, lebih dari %limit: beberapa program email memotong email dan menampilkan sisanya hanya di balik tautan.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Blok ini tidak memiliki tampilan email dan tidak ditampilkan dalam email.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Sebuah gambar di blok ini tidak memiliki teks alternatif: pembaca yang memblokir gambar dan pembaca layar tidak mendapat apa pun sebagai gantinya.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Gambar diberikan lewat alamatnya dan ukurannya tidak diketahui: email menampilkannya selebar tempatnya dan program email menskalakannya.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Dihapus dari HTML blok ini, karena program email tidak menjalankan atau menampilkannya: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML blok ini memiliki elemen style atau kelas: banyak program email mengabaikannya. Gaya inline berfungsi.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Teks blok ini sama di setiap bahasa daftar: teks blok tidak memiliki terjemahan.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Artikel edisi, menurut urutannya (termasuk artikel dari pool).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Artikel sesuai minat setiap pelanggan, diisi saat email dikirim.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Hanya ditampilkan kepada pelanggan yang cocok: %condition</translation>
+    </message>
+</context>
 </TS>

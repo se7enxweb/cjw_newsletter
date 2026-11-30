@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ሓሳብ AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ብብሎካት ኣዳሉ</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ኣቀማምጣ ኣርትዕ</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ኣቀማምጣ ፈሊ</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ምርመራ መልእኽቲ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>ምርመራ መልእኽቲ "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ኣቀማምጣ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ዕትም ምስ ኣቀማምጣ</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ብብሎካት ዝተዳለወ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>ብገጽታ ዝርአ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ተሓቲሙ</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ፈጺሙ ኣይተሓተመን</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ዘይተሓተሙ ለውጥታት</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>እቲ ዕትም</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ሕራይ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>መጠንቀቕታ</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>መጠንቀቕታ</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>መጠንቀቕታታት</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ኣበይ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ምሉእ መልእኽቲ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ብሎክ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>ተወሳኺ ኣንብብ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>ዓቐን ክፍሊ HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ካብ %limit ባይት</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>ዓቐን ክፍሊ HTML፦ %size ካብ %limit ባይት።</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ምርመራ መልእኽቲ ዋላ ሓንቲ ኣይረኸበን።</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>ምርመራ መልእኽቲ መጠንቀቕታታት ኣለዎ። ምልኣኽ ደው ኣየብሉን።</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>ምርመራ ነቲ መልእኽቲ ከም ዝርአ ይንበቦ (ብገጽታን ቀንዲ ቋንቋን ናይቲ ዝርዝር)፤ ኣብ ፕሮግራማት መልእኽቲ ኣይኸፍቶን። መጠንቀቕታታት ምልኣኽ ደው ኣየብሉን።</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>እቲ ኣቀማምጣ ፈጺሙ ኣይተሓተመን፦ ክሳብ ዝሕተም ምልኣኽ ይንጸግ።</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>እቲ ኣቀማምጣ ዘይተሓተሙ ለውጥታት ኣለዎ፦ እቲ ዝተሓተመ ኩነታት ይምርመርን ይለኣኽን።</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>እቲ ኣቀማምጣ ዘይተሓተሙ ለውጥታት ኣለዎ፦ እቲ ዝተሓተመ ኩነታት ይለኣኽ።</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ኣቀማምጣ ናይዚ ዕትም ፈጺሙ ኣይተሓተመን። ቅድም ኣብ ኣርታዒ ኣቀማምጣ ሕተምዎ።</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ገጽታ %skin ንዕትም ምስ ኣቀማምጣ ክቐርጾ ኣይክእልን። ካልእ ገጽታ ምረጹ።</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ኣቀማምጣ ናይቲ ዕትም ክፍጠር ኣይከኣለን።</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>እዚ ዕትም ኣቀማምጣ የብሉን። ቅድም "ብብሎካት ኣዳሉ" ምረጹ።</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>እቲ ዕትም እንደገና ብገጽታኡ ይርአ። ኣቀማምጣኡ ከም ዘይተጠቐመሉ ኣቀማምጣ መልእኽቲ ይዕቀብ።</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>እዚ ዕትም ምስ ኣቀማምጥኡ ተላኢኹ፦ ዝተላእከ ዕትም ኣቀማምጥኡ ይሕዝ።</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>ክፍሊ HTML %size ባይት እዩ፣ ካብ %limit ንላዕሊ፦ ገለ ፕሮግራማት መልእኽቲ ነቲ መልእኽቲ ይቖርጽዎ እሞ ዝተረፈ ኣብ ድሕሪ መላግቦ ጥራይ የርእዩ።</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>እዚ ብሎክ ናይ መልእኽቲ ቅርጺ የብሉን ኣብ መልእኽቲ ድማ ኣይርአን።</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ሓደ ስእሊ ናይዚ ብሎክ ኣማራጺ ጽሑፍ የብሉን፦ ስእልታት ዝዓግቱን ኣንበብቲ ስክሪንን ኣብ ክንዲኡ ዋላ ሓንቲ ኣይረኽቡን።</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>እቲ ስእሊ ብኣድራሻኡ ተዋሂቡ ዓቐኑ ድማ ኣይፍለጥን፦ መልእኽቲ ብስፍሓት ቦታኡ የርእዮ ፕሮግራም መልእኽቲ ድማ ዓቐኑ የስተኻኽሎ።</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ፕሮግራማት መልእኽቲ ስለ ዘየካይድዎ ወይ ስለ ዘየርእይዎ ካብ HTML ናይዚ ብሎክ ተኣልዩ፦ %list።</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ናይዚ ብሎክ ኣካላት style ወይ ክፍልታት ኣለዎ፦ ብዙሓት ፕሮግራማት መልእኽቲ ሸለል ይብልዎም። ኣብ መስመር ዘለዉ ቅዲታት ይሰርሑ።</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ጽሑፍ ናይዚ ብሎክ ኣብ ኩሉ ቋንቋታት ናይቲ ዝርዝር ሓደ እዩ፦ ጽሑፍ ብሎክ ትርጉም የብሉን።</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ጽሑፋት ናይቲ ዕትም፣ ብስርዓቱ (ካብ ዕቑራት ዝመጹ ጽሑፋት ሓዊሱ)።</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ጽሑፋት ንዝግደስ ነፍሲ ወከፍ ተመዝጋቢ፣ መልእኽቲ ክለኣኽ ከሎ ይመልኡ።</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ንዝሰማምዑ ተመዝገብቲ ጥራይ ይርአ፦ %condition</translation>
+    </message>
+</context>
 </TS>

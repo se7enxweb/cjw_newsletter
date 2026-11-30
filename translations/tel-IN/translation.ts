@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI ప్రతిపాదన</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>బ్లాక్‌లతో రూపొందించండి</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>లేఅవుట్‌ను సవరించండి</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>లేఅవుట్‌ను వేరు చేయండి</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>మెయిల్ తనిఖీ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" మెయిల్ తనిఖీ</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>లేఅవుట్</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>లేఅవుట్ ఉన్న సంచిక</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>బ్లాక్‌లతో రూపొందించబడింది</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>స్కిన్ ద్వారా రెండర్ చేయబడింది</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ప్రచురించబడింది</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ఎప్పుడూ ప్రచురించబడలేదు</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ప్రచురించని మార్పులు</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>సంచిక</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>సరే</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>హెచ్చరిక</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>హెచ్చరిక</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>హెచ్చరికలు</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ఎక్కడ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>మొత్తం మెయిల్</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>బ్లాక్ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>మరింత చదవండి</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML భాగం పరిమాణం</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit బైట్లలో %size</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML భాగం పరిమాణం: %limit బైట్లలో %size.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>మెయిల్ తనిఖీకి ఏమీ కనిపించలేదు.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>మెయిల్ తనిఖీలో హెచ్చరికలు ఉన్నాయి. అవి పంపడాన్ని ఆపవు.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>తనిఖీ మెయిల్‌ను అది రెండర్ అయ్యే విధంగానే చదువుతుంది (జాబితా స్కిన్ మరియు ప్రధాన భాషలో); దాన్ని మెయిల్ ప్రోగ్రామ్‌లలో తెరవదు. హెచ్చరికలు పంపడాన్ని ఆపవు.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>లేఅవుట్ ఎప్పుడూ ప్రచురించబడలేదు: ప్రచురించబడే వరకు పంపడం తిరస్కరించబడుతుంది.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>లేఅవుట్‌లో ప్రచురించని మార్పులు ఉన్నాయి: ప్రచురించిన స్థితి తనిఖీ చేసి పంపబడుతుంది.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>లేఅవుట్‌లో ప్రచురించని మార్పులు ఉన్నాయి: ప్రచురించిన స్థితి పంపబడుతుంది.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ఈ సంచిక లేఅవుట్ ఎప్పుడూ ప్రచురించబడలేదు. ముందుగా దాన్ని లేఅవుట్ ఎడిటర్‌లో ప్రచురించండి.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>స్కిన్ %skin లేఅవుట్ ఉన్న సంచికను ఫ్రేమ్ చేయలేదు. మరో స్కిన్‌ను ఎంచుకోండి.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>సంచిక లేఅవుట్‌ను సృష్టించలేకపోయింది.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ఈ సంచికకు లేఅవుట్ లేదు. ముందుగా "బ్లాక్‌లతో రూపొందించండి" ఎంచుకోండి.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>సంచిక మళ్లీ దాని స్కిన్ ద్వారా రెండర్ అవుతుంది. దాని లేఅవుట్ ఉపయోగించని మెయిల్ లేఅవుట్‌గా ఉంచబడుతుంది.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ఈ సంచిక దాని లేఅవుట్‌తో పంపబడింది: పంపిన సంచిక దాని లేఅవుట్‌ను ఉంచుకుంటుంది.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML భాగం %size బైట్లు, %limit కంటే ఎక్కువ: కొన్ని మెయిల్ ప్రోగ్రామ్‌లు మెయిల్‌ను కత్తిరించి మిగిలినది ఒక లింక్ వెనుక మాత్రమే చూపిస్తాయి.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ఈ బ్లాక్‌కు మెయిల్ రూపం లేదు, ఇది మెయిల్‌లో చూపబడదు.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ఈ బ్లాక్‌లోని ఒక చిత్రానికి ప్రత్యామ్నాయ పాఠ్యం లేదు: చిత్రాలను నిరోధించేవారికి మరియు స్క్రీన్ రీడర్‌లకు దాని స్థానంలో ఏమీ దొరకదు.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>చిత్రం దాని చిరునామాతో ఇవ్వబడింది మరియు దాని పరిమాణం తెలియదు: మెయిల్ దాన్ని దాని స్థానపు వెడల్పులో చూపిస్తుంది, మెయిల్ ప్రోగ్రామ్ దాన్ని స్కేల్ చేస్తుంది.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>మెయిల్ ప్రోగ్రామ్‌లు దీన్ని అమలు చేయవు లేదా చూపవు కాబట్టి, ఈ బ్లాక్ HTML నుండి తొలగించబడింది: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ఈ బ్లాక్ HTML‌లో style మూలకాలు లేదా క్లాసులు ఉన్నాయి: చాలా మెయిల్ ప్రోగ్రామ్‌లు వాటిని పట్టించుకోవు. ఇన్‌లైన్ శైలులు పనిచేస్తాయి.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ఈ బ్లాక్ పాఠ్యం జాబితాలోని ప్రతి భాషలో ఒకటే: బ్లాక్ పాఠ్యానికి అనువాదం లేదు.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>సంచిక వ్యాసాలు, దాని క్రమంలో (పూల్‌ల వ్యాసాలతో సహా).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ప్రతి సబ్‌స్క్రైబర్ ఆసక్తులకు వ్యాసాలు, మెయిల్ పంపినప్పుడు నింపబడతాయి.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>సరిపోయే సబ్‌స్క్రైబర్‌లకు మాత్రమే చూపబడుతుంది: %condition</translation>
+    </message>
+</context>
 </TS>

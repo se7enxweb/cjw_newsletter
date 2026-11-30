@@ -8022,4 +8022,191 @@ Si hanc petitionem non misisti, hanc epistulam neglege: nihil mutatur.</translat
         <translation>Propositum IA</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Segmentis compone</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Dispositionem muta</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Dispositionem solve</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Probatio epistulae</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Probatio epistulae "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Dispositio</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Editio dispositionis</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Ex segmentis composita</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ab specie reddita</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>edita</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>numquam edita</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>mutationes non editae</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Editio</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Bene</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>monitum</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Monitum</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Monita</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ubi</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>tota epistula</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Segmentum %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Plura lege</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Magnitudo partis HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ex %limit octetis</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Magnitudo partis HTML: %size ex %limit octetis.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Probatio epistulae nihil invenit.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Probatio epistulae monita habet. Missionem non impediunt.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Probatio epistulam legit ut redditur (in specie et lingua principali indicis); eam in programmatis epistularum non aperit. Monita missionem non impediunt.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Dispositio numquam edita est: missio recusatur donec edatur.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Dispositio mutationes non editas habet: status editus probatur et mittitur.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Dispositio mutationes non editas habet: status editus mittitur.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Dispositio huius editionis numquam edita est. Primum eam in editore dispositionum ede.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Species %skin editionem dispositionis includere non potest. Aliam speciem elige.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Dispositio editionis fieri non potuit.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Haec editio dispositionem non habet. Primum "Segmentis compone" elige.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Editio iterum a specie sua redditur. Dispositio eius servatur ut dispositio epistulae non adhibita.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Haec editio cum dispositione sua missa est: editio missa dispositionem suam retinet.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Pars HTML %size octetos habet, plus quam %limit: quaedam programmata epistularum epistulam secant et reliquum tantum post nexum ostendunt.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Hoc segmentum formam epistulae non habet nec in epistula ostenditur.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Imago huius segmenti textum alternum non habet: qui imagines impediunt et qui lectoribus tegumenti utuntur nihil eius loco accipiunt.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Imago per inscriptionem suam datur et magnitudo eius ignota est: epistula eam latitudine loci sui ostendit et programma epistularum eam accommodat.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Ex HTML huius segmenti remotum, quia programmata epistularum id nec agunt nec ostendunt: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML huius segmenti elementa style aut classes habet: complura programmata epistularum ea neglegunt. Styli inline valent.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Textus huius segmenti idem est in omni lingua indicis: textus segmentorum translationem non habet.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Articuli editionis, ordine suo (articulis ex copiis inclusis).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Articuli secundum studia cuiusque subscriptoris, in missione inserti.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Solum subscriptoribus convenientibus ostenditur: %condition</translation>
+    </message>
+</context>
 </TS>

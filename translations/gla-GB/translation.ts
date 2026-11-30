@@ -8019,4 +8019,191 @@ mur do chuir sibh an iarrtas seo, na gabhaibh dragh mun phost seo: chan atharrai
         <translation>Moladh AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Cuir ri chèile le blocaichean</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Deasaich a' cho-dhealbhachd</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Dealaich a' cho-dhealbhachd</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Sgrùdadh a' phuist</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Sgrùdadh a' phuist aig "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Co-dhealbhachd</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Deasachadh co-dhealbhachd</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Air a chur ri chèile le blocaichean</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Air a reandaradh leis a' chraiceann</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>foillsichte</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>cha deach fhoillseachadh a-riamh</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>atharraichean gun fhoillseachadh</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>An deasachadh</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ceart ma-thà</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rabhadh</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Rabhadh</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Rabhaidhean</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Càite</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>am post gu lèir</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloca %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Leugh an còrr</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Meud na pàirt HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size à %limit baidht</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Meud na pàirt HTML: %size à %limit baidht.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Cha do lorg sgrùdadh a' phuist càil.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Tha rabhaidhean aig sgrùdadh a' phuist. Cha chuir iad stad air a' chur.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Leughaidh an sgrùdadh am post mar a thèid a reandaradh (ann an craiceann is prìomh chànan na liosta); chan fhosgail e e ann am prògraman puist. Cha chuir rabhaidhean stad air cur.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Cha deach a' cho-dhealbhachd fhoillseachadh a-riamh: thèid cur a dhiùltadh gus am bi i foillsichte.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Tha atharraichean gun fhoillseachadh aig a' cho-dhealbhachd: thèid an staid fhoillsichte a sgrùdadh is a chur.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Tha atharraichean gun fhoillseachadh aig a' cho-dhealbhachd: thèid an staid fhoillsichte a chur.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Cha deach co-dhealbhachd an deasachaidh seo fhoillseachadh a-riamh. Foillsichibh i san deasaiche co-dhealbhachd an toiseach.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Chan urrainn dhan chraiceann %skin frèam a chur air deasachadh co-dhealbhachd. Taghaibh craiceann eile.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Cha b' urrainn dhuinn co-dhealbhachd an deasachaidh a chruthachadh.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Chan eil co-dhealbhachd aig an deasachadh seo. Taghaibh "Cuir ri chèile le blocaichean" an toiseach.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Thèid an deasachadh a reandaradh leis a' chraiceann aige a-rithist. Thèid a cho-dhealbhachd a ghleidheadh mar cho-dhealbhachd puist gun chleachdadh.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Chaidh an deasachadh seo a chur leis a' cho-dhealbhachd aige: gleidhidh deasachadh a chaidh a chur a cho-dhealbhachd.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Tha %size baidht sa phàirt HTML, barrachd air %limit: giorraichidh cuid a phrògraman puist am post agus cha seall iad an còrr ach air cùlaibh ceangail.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Chan eil reandaradh puist aig a' bhloca seo agus cha tèid a shealltainn sa phost.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Chan eil teacsa eile aig dealbh sa bhloca seo: chan fhaigh leughadairean a bhacas dealbhan no leughadairean-sgrìn càil na àite.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Tha an dealbh air a thoirt seachad leis an t-seòladh aige agus chan eil fios air a mheud: seallaidh am post e aig leud an àite aige agus sgèilichidh am prògram puist e.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Air a thoirt air falbh à HTML a' bhloca seo, a chionn 's nach ruith is nach seall prògraman puist e: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Tha eileamaidean style no clasaichean ann an HTML a' bhloca seo: cha toir iomadh prògram puist an aire dhaibh. Obraichidh stoidhlean inline.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Tha teacsa a' bhloca seo co-ionann anns gach cànan na liosta: chan eil eadar-theangachadh aig teacsa bhlocaichean.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Artaigilean an deasachaidh, san òrdugh aige (a' gabhail a-steach artaigilean o stòran).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Na h-artaigilean airson ùidhean gach fo-sgrìobhaiche, air an lìonadh nuair a thèid am post a chur.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Cha tèid a shealltainn ach do dh'fho-sgrìobhaichean a fhreagras: %condition</translation>
+    </message>
+</context>
 </TS>
