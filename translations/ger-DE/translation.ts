@@ -1014,6 +1014,14 @@
         <source>Abort</source>
         <translation>Abgebrochen</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Wird versendet</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ergebnis unbekannt</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/import_list</name>
@@ -8897,6 +8905,125 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
     <message>
         <source>Add subscribers to a newsletter list from a CSV file with a column mapping, see past imports, and download a list&apos;s subscribers.</source>
         <translation>Abonnenten aus einer CSV-Datei mit einer Spaltenzuordnung in eine Newsletter-Liste aufnehmen, frühere Importe ansehen und die Abonnenten einer Liste herunterladen.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Versand</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Versand durch den Cronjob</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Job-Warteschlange: noch kein Job</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Job-Warteschlange: der Versand-Job ist fehlgeschlagen</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Job-Warteschlange: wird versendet</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Job-Warteschlange: neuer Versuch</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Job-Warteschlange: erledigt</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Job-Warteschlange: wartet</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Zustand des Jobs</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Nächster Lauf</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Versuche</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Letzter Fehler</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Der Versand-Job dieses Versands ist bei jedem Versuch fehlgeschlagen. Es wird nichts versendet, bis er in der Job-Warteschlange erneut gestartet wird.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>wartend</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>wird versendet</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>versendet</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>wartet auf neuen Versuch</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>geschlossen</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>Ergebnis unbekannt</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Die Mails an %count Empfänger sind vielleicht versendet worden, vielleicht nicht: Der Prozess, der sie versendet hat, endete, bevor er das Ergebnis festhielt. Sie werden nur erneut versendet, wenn Sie das wählen.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Erneut versenden</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Schließen</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Warteschlangen-Versand</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Versand über die Job-Warteschlange</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Eingeschaltet, aber nicht verfügbar</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Die Erweiterung expqueue ist in diesem Siteaccess nicht aktiv: Die Cronjob-Teile versenden die Newsletter.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Die Tabellen der Job-Warteschlange fehlen: Die Cronjob-Teile versenden die Newsletter.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count Einträge mit unbekanntem Ergebnis werden erneut versendet.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count Einträge mit unbekanntem Ergebnis sind geschlossen.</translation>
     </message>
 </context>
 </TS>
