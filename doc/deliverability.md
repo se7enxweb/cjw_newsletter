@@ -95,6 +95,11 @@ MaxPerHour[smtp]=5000
 For other code: `CjwNewsletterThrottle::acquire( $transport, $wanted )` returns how many may be sent now (0 = wait), and
 `CjwNewsletterThrottle::record( $transport, $sent )` counts what was sent.
 
+With [queue delivery](queue-delivery.md) (`[QueueDeliverySettings] QueueDelivery=enabled` and expqueue) the same
+limits apply to the delivery jobs: each run of a send's job is one batch (also with `Throttle=disabled`, of at most
+`BatchSize` items), and the job comes again when the limit, the pause or `PauseBetweenBatches` lets the next batch
+go. The transports run one batch at a time (`[QueueResource_cjw_newsletter.<transport>] MaxConcurrent=1`).
+
 ## 4. Test groups
 
 Newsletter > Test groups: a named set of addresses, for one list or for every list, at most `MaxTestGroupSize`. The test
