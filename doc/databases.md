@@ -154,8 +154,18 @@ their indexes.
 
 `--upgrade-check` needs two empty databases on the site's server and engine (SQLite: two file names in
 `var/storage/sqlite3`; Oracle: two users, with the password in `CJWNL_SCRATCH_DB_PASSWORD`). It drops their newsletter
-tables first, creates the old schema in one with the handler and runs the update files, creates the current schema in
-the other, and compares the two.
+tables first, creates the old schema in one and runs the update files, creates the current schema in the other with
+the handler, and compares the two exactly (the current one is also compared with `share/db_schema.dba`; its
+definition differences there are notes, `--check` judges them).
+
+The old schema comes from the release's `share/db_schema.dba` (`--from-schema`), or, with
+`--from-sql=<that release's sql/<engine>/schema.sql>`, from the file its sites were really made with. The
+hand-written MySQL, PostgreSQL and SQLite files name some indexes and write some defaults otherwise than the
+installer (PostgreSQL: index names, `(1)::smallint` defaults, and `cjwnl_subscription.newsletter_user_id` and
+`cjwnl_user.external_user_id` NOT NULL DEFAULT 0 where `share/db_schema.dba` has them nullable). An upgrade check
+from such a file therefore runs with `--level=columns`: the tables and columns must match, the rest is listed as
+notes. PostgreSQL needs the file: from 4.1.20 the 4.2.0 update renames the sequences `<table>_s` that only the 4.1
+file created.
 
 ## 6. The CI: .github/workflows/engines.yml
 
@@ -177,7 +187,9 @@ creates its tables with `exp:upgrade:database`, creates a newsletter list (`test
 
 1. the generated schema files check (`--check-files`),
 2. the schema check (`--check`),
-3. the upgrade check from the engine's baseline and from the newest release tag,
+3. the upgrade check from the engine's baseline and from the newest release tag (from the release's own
+   `sql/<engine>/schema.sql` where it shipped one, at the level `columns`; otherwise from its `share/db_schema.dba`,
+   exactly),
 4. the package tests (`vendor/bin/phpunit extension/cjw_newsletter/tests`),
 5. the kernel's live suite (`vendor/bin/phpunit --testsuite cjw_newsletter`, with `EXP_TEST_SITEACCESS=admin` and
    `CJWNL_TEST_LIST_OBJECT_ID`).

@@ -35,7 +35,7 @@ class Dbschema extends \Exponential\Runnable\Command
                                                "                     of the environment (as on every engine when it is set)\n" .
                                                "Guide: extension/cjw_newsletter/doc/databases.md",
                               'use-session' => false, 'use-modules' => false, 'use-extensions' => true ) );
-        $options = $this->startup( '[write-files][check-files][print:][table:][column:][check][level:][update][from:][to:][apply][upgrade-check][from-schema:][upgrade-db:][fresh-db:][baseline][install]', '', array(
+        $options = $this->startup( '[write-files][check-files][print:][table:][column:][check][level:][update][from:][to:][apply][upgrade-check][from-schema:][upgrade-db:][fresh-db:][baseline][install][from-sql:]', '', array(
             'write-files' => 'Write the generated schema files of Oracle, SQL Server and MongoDB',
             'check-files' => 'Fail when a generated schema file is not current',
             'print' => 'Print the SQL of --table (and --column) for an engine: mysql, postgresql, sqlite, oracle, sqlserver, mongodb',
@@ -49,6 +49,7 @@ class Dbschema extends \Exponential\Runnable\Command
             'apply' => 'Run the update files (--update)',
             'upgrade-check' => 'Upgrade check in two databases of the site\'s server',
             'from-schema' => 'share/db_schema.dba of the release --from (e.g. git show <from>:share/db_schema.dba)',
+            'from-sql' => 'The schema file of the release --from for this engine (sql/<engine>/schema.sql of that release): how its sites were installed; without it the old schema comes from --from-schema',
             'upgrade-db' => 'The database (Oracle: user) that gets the old schema and the update files',
             'fresh-db' => 'The database (Oracle: user) that gets the current schema',
             'install' => 'Create the newsletter tables the database lacks, from share/db_schema.dba (none dropped or changed)',
@@ -79,7 +80,7 @@ class Dbschema extends \Exponential\Runnable\Command
                 return $this->done( 0, $engine . ' ' . \CjwNewsletterDbSchema::baseline( $engine ) );
             }
             if ( $options['upgrade-check'] )
-                return $this->upgradeCheck( (string)$options['from'], (string)$options['from-schema'], (string)$options['upgrade-db'], (string)$options['fresh-db'], $level );
+                return $this->upgradeCheck( (string)$options['from'], (string)$options['from-schema'], (string)$options['upgrade-db'], (string)$options['fresh-db'], $level, (string)$options['from-sql'] );
         }
         catch ( \Exception $e )
         {
@@ -159,7 +160,7 @@ class Dbschema extends \Exponential\Runnable\Command
         $engine = \CjwNewsletterDbSchema::engine( $db );
         $schema = \CjwNewsletterDbSchema::schema();
         $this->output( "database engine: $engine; tables in share/db_schema.dba: " . count( $schema ) );
-        $differences = \CjwNewsletterDbSchema::compare( $db, \CjwNewsletterDbSchema::live( $db, array_keys( $schema ) ), \CjwNewsletterDbSchema::expected( $db, $schema ) );
+        $differences = \CjwNewsletterDbSchema::compare( $db, \CjwNewsletterDbSchema::live( $db, array_keys( $schema ) ), \CjwNewsletterDbSchema::expected( $db, $schema ), true );
         return $this->report( $differences, $level, "the newsletter tables of the database equal share/db_schema.dba ($engine)" );
     }
 
@@ -189,7 +190,7 @@ class Dbschema extends \Exponential\Runnable\Command
         return $this->done( 0, $apply ? 'PASS updated' : ( $files ? '(dry run: --apply runs them)' : 'PASS nothing to update' ) );
     }
 
-    protected function upgradeCheck( $from, $fromSchema, $upgradeDb, $freshDb, $level )
+    protected function upgradeCheck( $from, $fromSchema, $upgradeDb, $freshDb, $level, $fromSql = '' )
     {
         if ( $from === '' || $fromSchema === '' || $upgradeDb === '' || $freshDb === '' || $upgradeDb === $freshDb )
             return $this->done( 2, 'FAIL --upgrade-check needs --from, --from-schema, --upgrade-db and --fresh-db (two different databases)' );
@@ -207,8 +208,18 @@ class Dbschema extends \Exponential\Runnable\Command
 
         $upgrade = \CjwNewsletterDbSchema::connect( $upgradeDb, $password );
         \CjwNewsletterDbSchema::drop( $upgrade, $all );
-        \CjwNewsletterDbSchema::install( $upgrade, $old );
-        $this->output( "$upgradeDb: the schema of $from (" . count( $old ) . " tables)" );
+        if ( $fromSql !== '' )
+        {
+            if ( !is_readable( $fromSql ) )
+                return $this->done( 1, "FAIL $fromSql cannot be read" );
+            $n = \CjwNewsletterDbSchema::run( $upgrade, \CjwNewsletterDbSchema::splitStatements( file_get_contents( $fromSql ), $engine ) );
+            $this->output( "$upgradeDb: the schema file of $from ($n statements)" );
+        }
+        else
+        {
+            \CjwNewsletterDbSchema::install( $upgrade, $old );
+            $this->output( "$upgradeDb: the schema of $from from its share/db_schema.dba (" . count( $old ) . " tables)" );
+        }
         $files = \CjwNewsletterDbSchema::updateFiles( $engine, $from );
         foreach ( $files as $file )
             $this->output( "$upgradeDb: " . basename( dirname( $file['path'] ) ) . '/' . basename( $file['path'] ) . ': ' . \CjwNewsletterDbSchema::applyUpdateFile( $upgrade, $file['path'] ) );
@@ -221,9 +232,10 @@ class Dbschema extends \Exponential\Runnable\Command
         $this->output( "$freshDb: the current schema (" . count( $schema ) . " tables)" );
 
         $differences = \CjwNewsletterDbSchema::compare( $upgrade, \CjwNewsletterDbSchema::live( $upgrade, $all ), \CjwNewsletterDbSchema::live( $fresh, $all ) );
-        // and the fresh one is what share/db_schema.dba says, so the comparison is not between two wrong databases
-        foreach ( \CjwNewsletterDbSchema::compare( $fresh, \CjwNewsletterDbSchema::live( $fresh, $all ), \CjwNewsletterDbSchema::expected( $fresh, $schema ) ) as $difference )
-            $differences[] = array( $difference[0], "$freshDb against share/db_schema.dba: " . $difference[1] );
+        // and the fresh one has the tables and columns of share/db_schema.dba, so the comparison is not between two
+        // wrong databases (the definitions against the .dba are --check's part: here they are notes)
+        foreach ( \CjwNewsletterDbSchema::compare( $fresh, \CjwNewsletterDbSchema::live( $fresh, $all ), \CjwNewsletterDbSchema::expected( $fresh, $schema ), true ) as $difference )
+            $differences[] = array( $difference[0] === 'definitions' ? 'note' : $difference[0], "$freshDb against share/db_schema.dba: " . $difference[1] );
         return $this->report( $differences, $level, "$from + " . count( $files ) . " update file(s) equals a new installation of this checkout ($engine)" );
     }
 }

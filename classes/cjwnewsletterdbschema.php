@@ -597,6 +597,10 @@ class CjwNewsletterDbSchema
             if ( $engine === 'oracle' )
                 self::run( $db, array( 'DROP SEQUENCE se_' . $table ), true );
         }
+        // sequences of PostgreSQL tables made by hand-written schema files (<table>_s before 4.2) outlive the table
+        if ( $engine === 'postgresql' )
+            foreach ( $tables as $table )
+                self::run( $db, array( "DROP SEQUENCE IF EXISTS {$table}_id_seq", "DROP SEQUENCE IF EXISTS {$table}_s" ), true );
         expKernelTableSchema::reset();
     }
 
@@ -676,6 +680,55 @@ class CjwNewsletterDbSchema
     }
 
     /**
+     * A schema in the form two readings of the same tables compare equal in, whatever wrote them: no default and a
+     * NULL default are the same, and on PostgreSQL every integer type is one type (tinyint is created as smallint),
+     * every text type is text, and an index is named without the "<table>__" prefix the handler gives it.
+     *
+     * @param string $engine
+     * @param array $schema
+     * @return array
+     */
+    public static function canonical( $engine, array $schema )
+    {
+        foreach ( $schema as $table => &$def )
+        {
+            if ( !is_array( $def ) || !isset( $def['fields'] ) )
+                continue;
+            foreach ( $def['fields'] as &$field )
+            {
+                if ( !array_key_exists( 'default', $field ) || $field['default'] === false )
+                    $field['default'] = null;
+                if ( empty( $field['not_null'] ) )
+                    unset( $field['not_null'] );
+                if ( $engine === 'postgresql' )
+                {
+                    if ( in_array( $field['type'], array( 'tinyint', 'smallint', 'int', 'integer', 'bigint' ), true ) )
+                    {
+                        $field['type'] = 'int';
+                        unset( $field['length'] );
+                    }
+                    else if ( in_array( $field['type'], array( 'text', 'mediumtext', 'longtext' ), true ) )
+                        $field['type'] = 'text';
+                }
+            }
+            unset( $field );
+            if ( $engine === 'postgresql' && isset( $def['indexes'] ) )
+            {
+                $indexes = array();
+                foreach ( $def['indexes'] as $name => $index )
+                {
+                    if ( strpos( $name, $table . '__' ) === 0 )
+                        $name = substr( $name, strlen( $table ) + 2 );
+                    $indexes[$name] = $index;
+                }
+                $def['indexes'] = $indexes;
+            }
+        }
+        unset( $def );
+        return $schema;
+    }
+
+    /**
      * The differences between a database's tables and the expected ones, each array( level, text ): level
      * 'tables' (a table missing or extra), 'columns' (a column missing or extra) or 'definitions' (a column's type,
      * default or NOT NULL, or an index).
@@ -683,9 +736,11 @@ class CjwNewsletterDbSchema
      * @param eZDBInterface $db
      * @param array $actual as live() returns it
      * @param array $expected the same format
+     * @param bool $canonical compare in canonical() form (a database against share/db_schema.dba); without it two
+     *                        databases of the same engine are compared exactly
      * @return array
      */
-    public static function compare( $db, array $actual, array $expected )
+    public static function compare( $db, array $actual, array $expected, $canonical = false )
     {
         $out = array();
         if ( self::engine( $db ) === 'mongodb' )
@@ -717,6 +772,12 @@ class CjwNewsletterDbSchema
             $actual = $handler->normalizeForComparison( $actual );
             $expected = $handler->normalizeForComparison( $expected );
         }
+        if ( $canonical )
+        {
+            $engine = self::engine( $db );
+            $actual = self::canonical( $engine, $actual );
+            $expected = self::canonical( $engine, $expected );
+        }
         $diff = eZDbSchemaChecker::diff( $actual, $expected );
         if ( !is_array( $diff ) )
             return array( array( 'tables', 'the database schema could not be read' ) );
@@ -747,7 +808,7 @@ class CjwNewsletterDbSchema
      */
     public static function fails( array $difference, $level )
     {
-        $rank = array( 'tables' => 1, 'columns' => 2, 'definitions' => 3 );
+        $rank = array( 'tables' => 1, 'columns' => 2, 'definitions' => 3, 'note' => 4 );
         return $rank[$difference[0]] <= ( isset( $rank[$level] ) ? $rank[$level] : 3 );
     }
 }

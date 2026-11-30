@@ -263,12 +263,22 @@ jobs:
             *)      up=cjwnl_upgrade;    fresh=cjwnl_fresh ;;
           esac
           [ "$ENGINE" = oracle ] && export CJWNL_SCRATCH_DB_PASSWORD="$DB_PASSWORD"
+          # every starting point runs, also after one failed
+          set +e +o pipefail
           failed=0
           for from in $(printf '%s\n' "$baseline" "$newest" | sort -uV); do
             git -C extension/cjw_newsletter show "$from:share/db_schema.dba" > "$RUNNER_TEMP/cjwnl-$from.dba"
-            echo "::group::upgrade check from $from"
+            # a release that shipped its own schema file for this engine: its sites were made from that file, which
+            # can name indexes and defaults otherwise than the installer; tables and columns must match, the rest is
+            # reported as notes
+            dir=$engine; extra=()
+            if git -C extension/cjw_newsletter show "$from:sql/$dir/schema.sql" > "$RUNNER_TEMP/cjwnl-$from-$dir.sql" 2>/dev/null \
+               && ! grep -q 'Generated from share/db_schema.dba' "$RUNNER_TEMP/cjwnl-$from-$dir.sql"; then
+              extra=(--from-sql="$RUNNER_TEMP/cjwnl-$from-$dir.sql" --level=columns)
+            fi
+            echo "::group::upgrade check from $from ${extra[*]}"
             php extension/cjw_newsletter/bin/php/dbschema.php $sa --upgrade-check --from="$from" --from-schema="$RUNNER_TEMP/cjwnl-$from.dba" \
-              --upgrade-db="$up" --fresh-db="$fresh" 2>&1 | tee -a "$REPORT/upgrade.log" || true
+              --upgrade-db="$up" --fresh-db="$fresh" "${extra[@]}" 2>&1 | tee -a "$REPORT/upgrade.log"
             [ "${PIPESTATUS[0]}" = 0 ] || failed=1
             echo "::endgroup::"
           done
