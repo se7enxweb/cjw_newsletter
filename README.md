@@ -291,7 +291,8 @@ none (as before 5.0) and the API offers no list.
 On Exponential 6.0.15 or later (7.0.0 included) with the GraphQL API switched on, a front end can list the public
 lists (`newsletterLists`), sign up (`newsletterSubscribe`, double opt-in), confirm (`newsletterConfirm`) and
 unsubscribe (`newsletterUnsubscribe`), and other systems hear about confirmed and ended subscriptions through webhooks
-and GraphQL subscriptions. Nothing of it is in the schema until `cjw_newsletter.ini [GraphQLSettings]
+and GraphQL subscriptions, as the newsletter's own event kinds `newsletter.subscription.confirmed` and
+`newsletter.unsubscribed` (name them, or `newsletter.*`, in a webhook's `Events[]`). Nothing of it is in the schema until `cjw_newsletter.ini [GraphQLSettings]
 PublicListList[]` names a list. Settings, answers, limits, examples and what anonymous callers need:
 [doc/graphql.md](doc/graphql.md).
 
