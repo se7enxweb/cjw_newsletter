@@ -2,6 +2,10 @@
 /**
  * The code of extension/cjw_newsletter/modules/newsletter/subscribe.php, moved into a class (#207 stage 1). The file extension/cjw_newsletter/modules/newsletter/subscribe.php is one call to it.
  * Guide: doc/bc/6.0/cli_cronjob_view_abstractions.md
+ *
+ * The sign-up itself is CjwNewsletterSignup (channel form): the fields are checked before the address is looked up,
+ * so a known and a new address get the same warnings and the same page; the consent text shown and its version are
+ * recorded.
  */
 /*
  * The original header of extension/cjw_newsletter/modules/newsletter/subscribe.php:
@@ -38,14 +42,9 @@ class Subscribe extends \Exponential\Runnable\ModuleView
         $http = \eZHTTPTool::instance();
         $tpl = \eZTemplate::factory();
 
-        // ezuser, anonym or per hash
-
         $templateFile = "design:newsletter/subscribe.tpl";
         $warningArr = array();
 
-        $firstname = '';
-        $name = '';
-        $email = '';
         $subscriptionDataArr = array( 'salutation' => -1,
                                       'first_name' => '' ,
                                       'last_name' => '',
@@ -53,8 +52,8 @@ class Subscribe extends \Exponential\Runnable\ModuleView
                                       'id_array' => array(),
                                       'list_array' => array(),
                                       'list_output_format_array' => array(),
-                                         // 'output_format_html_array' => array()
                                           );
+        $consentTicked = array();
 
         $user = false;
         $currentUser = \eZUser::currentUser();
@@ -63,11 +62,8 @@ class Subscribe extends \Exponential\Runnable\ModuleView
             $user = $currentUser;
         }
 
-        $subscriptionListArray = array();
-
         if ( $module->isCurrentAction( 'Subscribe' ) )
         {
-
             $backUrl = '/';
             if ( $module->hasActionParameter( 'BackUrl' ) )
             {
@@ -75,207 +71,81 @@ class Subscribe extends \Exponential\Runnable\ModuleView
                 $backUrl = \CjwNewsletterUtils::localRedirectPath( $module->actionParameter( 'BackUrl' ), '/' );
             }
 
-            $postedEmail = $http->hasPostVariable( 'Subscription_Email' ) ? trim( (string)$http->postVariable( 'Subscription_Email' ) ) : '';
-            $postedEmailIsFromLoggedInUser = false;
-            // ez user
-            if ( $user )
-            {
-                // - check if posted email address == email of current logged in user
-                // yes => we do not need to send out an informationmail, because we know that the
-                //        email is valid
-                //        + store user_id
-                // no  => create new nl_user with posted email, send subscription_confirmation email
-
-                $currentUserEmail = $user->attribute('email');
-                $currentEzUserId = $user->attribute('contentobject_id');
-
-                if( strtolower( $currentUserEmail ) == strtolower( $postedEmail ) )
-                {
-                    $postedEmailIsFromLoggedInUser = true;
-                    $subscriptionDataArr['ez_user_id'] = $currentEzUserId;
-                }
-            }
-            // anonymous
-            else
-            {
-
-            }
-            $subscriptionDataArr['email'] = $postedEmail;
-
+            $subscriptionDataArr['email'] = $http->hasPostVariable( 'Subscription_Email' ) ? trim( (string)$http->postVariable( 'Subscription_Email' ) ) : '';
             if ( $http->hasPostVariable( 'Subscription_FirstName' ) )
-                $subscriptionDataArr['first_name'] = trim( $http->postVariable( 'Subscription_FirstName' ) );
+                $subscriptionDataArr['first_name'] = trim( (string)$http->postVariable( 'Subscription_FirstName' ) );
             if ( $http->hasPostVariable( 'Subscription_LastName' ) )
-                $subscriptionDataArr['last_name'] = trim( $http->postVariable( 'Subscription_LastName' ) );
+                $subscriptionDataArr['last_name'] = trim( (string)$http->postVariable( 'Subscription_LastName' ) );
             if ( $http->hasPostVariable( 'Subscription_Salutation' ) )
-                $subscriptionDataArr['salutation'] = trim( $http->postVariable( 'Subscription_Salutation' ) );
+                $subscriptionDataArr['salutation'] = trim( (string)$http->postVariable( 'Subscription_Salutation' ) );
             if ( $http->hasPostVariable( 'Subscription_IdArray' ) )
                 $subscriptionDataArr['id_array'] = array_map( 'intval', (array)$http->postVariable( 'Subscription_IdArray' ) );
             if ( $http->hasPostVariable( 'Subscription_ListArray' ) )
                 $subscriptionDataArr['list_array'] = array_map( 'intval', (array)$http->postVariable( 'Subscription_ListArray' ) );
 
-         //   $subscriptionDataArr['list_output_format_array'] = array();
-
             foreach ( array_unique( array_merge( $subscriptionDataArr['id_array'], $subscriptionDataArr['list_array'] ) ) as $listId )
             {
                 if ( $http->hasPostVariable( "Subscription_OutputFormatArray_$listId" ) )
                     $subscriptionDataArr['list_output_format_array'][ $listId ] = array_map( 'intval', (array)$http->postVariable( "Subscription_OutputFormatArray_$listId" ) );
-                else
-                {
-                    $defaultOutputFormatId = 0;
-                    $subscriptionDataArr['list_output_format_array'][ $listId ] = array( $defaultOutputFormatId );
-                 }
             }
+            $lists = array();
+            foreach ( $subscriptionDataArr['list_array'] as $listId )
+                $lists[ $listId ] = isset( $subscriptionDataArr['list_output_format_array'][ $listId ] ) ? $subscriptionDataArr['list_output_format_array'][ $listId ] : array();
 
-            $messageArray['list_array'] = array( 'field_key'   => \ezpI18n::tr( 'cjw_newsletter/subscription', 'Newsletter'),
-                                                 'message'     => \ezpI18n::tr( 'cjw_newsletter/subscription', 'You must choose a list for subscription.' ) );
-            $messageArray['first_name'] = array( 'field_key'   => \ezpI18n::tr( 'cjw_newsletter/subscription', 'First name'),
-                                                 'message'     => \ezpI18n::tr( 'cjw_newsletter/subscription', 'You must enter a first name.' ) );
-            $messageArray['last_name']  = array( 'field_key'   => \ezpI18n::tr( 'cjw_newsletter/subscription', 'Last name'),
-                                                 'message'     => \ezpI18n::tr( 'cjw_newsletter/subscription', 'You must enter a last name.' ) );
-            $messageArray['email']      = array( 'field_key'   => \ezpI18n::tr( 'cjw_newsletter/subscription', 'Email'),
-                                                 'message'     => \ezpI18n::tr( 'cjw_newsletter/subscription', 'You must provide a valid email address.' ) );
-
-            $requiredSubscriptionFields = array( 'list_array', 'email' );
-            foreach ( $requiredSubscriptionFields as $fieldName )
-            {
-                switch ( $fieldName )
-                {
-                    case 'list_array':
-                    {
-                        if ( count( $subscriptionDataArr['list_array'] ) == 0 )
-                        {
-                            $warningArr['list_array'] = $messageArray['list_array'];
-                        }
-                    } break;
-                    case 'first_name':
-                    {
-                        if ( !$subscriptionDataArr['first_name'] )
-                        {
-                            $warningArr['first_name'] = $messageArray['first_name'];
-                        }
-                    } break;
-                    case 'last_name':
-                    {
-                        if ( !$subscriptionDataArr['last_name'] )
-                        {
-                            $warningArr['last_name'] = $messageArray['last_name'];
-                        }
-                    } break;
-                    case 'email':
-                    {
-                        if ( !\eZMail::validate( $subscriptionDataArr['email'] ) )
-                        {
-                            $warningArr['email'] = $messageArray['email'];
-                        }
-                    } break;
-                    default:
-                }
-            }
+            $consentVersions = $http->hasPostVariable( 'Subscription_ConsentVersion' ) ? array_map( 'strval', (array)$http->postVariable( 'Subscription_ConsentVersion' ) ) : array();
+            $consentTicked = $http->hasPostVariable( 'Subscription_ConsentTicked' ) ? array_map( 'strval', (array)$http->postVariable( 'Subscription_ConsentTicked' ) ) : array();
 
             // the feature areas check the fields of their form parts ([ExtensionPointSettings] SubscribeFormParts[])
+            $extraErrors = array();
             foreach ( \CjwNewsletterExtensionPoints::errors( 'subscribeValidate', array( $http ) ) as $pointIndex => $pointError )
-                $warningArr['extension_point_' . $pointIndex] = array( 'field_key' => '', 'message' => $pointError );
+                $extraErrors['extension_point_' . $pointIndex] = array( 'field_key' => '', 'message' => $pointError );
 
-            // check if email already exists
-            $existingNewsletterUserObject = \CjwNewsletterUser::fetchByEmail( $subscriptionDataArr['email'] );
+            $signup = new \CjwNewsletterSignup( \CjwNewsletterSignup::CHANNEL_FORM );
+            $answer = $signup->subscribe( array( 'email' => $subscriptionDataArr['email'],
+                                                 'lists' => $lists,
+                                                 'consent_versions' => $consentVersions,
+                                                 'consent_ticked' => $consentTicked,
+                                                 'salutation' => $subscriptionDataArr['salutation'],
+                                                 'first_name' => $subscriptionDataArr['first_name'],
+                                                 'last_name' => $subscriptionDataArr['last_name'],
+                                                 'extra_errors' => $extraErrors,
+                                                 // the feature areas store their fields on the new subscriber, before the confirmation mail
+                                                 'on_create' => function ( $newsletterUser ) use ( $http ) {
+                                                     \CjwNewsletterExtensionPoints::call( 'subscribeInput', array( $newsletterUser, $http ) );
+                                                 } ),
+                                          $user ? $user : null );
 
-            $context = 'subscribe';
-
-            // if current user is ez user and posted email equals ez_user_email don't send an email
-            // only subscribe him
-            if( $postedEmailIsFromLoggedInUser === true )
+            if ( $answer['errors'] )
             {
-                // all is ok
-                if ( count( $warningArr ) == 0 )
-                {
-                    // if ezuser is logged in (and activated) set nluser status directly to CONFIRMED
-                    // subscribe to all selected lists
-                    $subscriptionResultArray = \CjwNewsletterSubscription::createSubscriptionByArray( $subscriptionDataArr,
-                                                                                                     \CjwNewsletterUser::STATUS_CONFIRMED,
-                                                                                                     true,
-                                                                                                     $context );
-                    $newNewsletterUser = \CjwNewsletterUser::fetchByEmail( $subscriptionDataArr['email'] );
-                    if ( is_object( $newNewsletterUser ) )
-                        \CjwNewsletterExtensionPoints::call( 'subscribeInput', array( $newNewsletterUser, $http ) );
-
-                    $tpl->setVariable( 'user_email_already_exists', false );
-                    $tpl->setVariable( 'mail_send_result', false );
-                    $tpl->setVariable( 'newsletter_user', $newNewsletterUser );
-
-                    $tpl->setVariable( 'subscription_result_array', $subscriptionResultArray );
-                    $tpl->setVariable( 'back_url_input', $backUrl );
-
-                    $templateFile = 'design:newsletter/subscribe_success_ez_user.tpl';
-                }
+                $warningArr = $answer['errors'];
             }
             else
             {
-                // subscription for anonymous users
-
-                // email exists but subscription for email is done again
-                // => email send with configure link
-                if ( is_object( $existingNewsletterUserObject) )
-                {
-                    $tpl->setVariable( 'user_email_already_exists', $subscriptionDataArr['email'] );
-
-                    // $existingNewsletterUserObject->sendSubriptionInfoMail();
-                    $mailSendResult = $existingNewsletterUserObject->sendSubcriptionInformationMail();
-
-                    $tpl->setVariable( 'newsletter_user', $existingNewsletterUserObject );
-                    $tpl->setVariable( 'mail_send_result', $mailSendResult );
-                    $tpl->setVariable( 'subscription_result_array', false );
-                    $tpl->setVariable( 'back_url_input', $backUrl );
-
-                    if ( $mailSendResult['send_result'] === true )
-                    {
-                        $templateFile = "design:newsletter/subscribe_success.tpl";
-                    }
-                    // errors
-                    else
-                    {
-                        $templateFile = "design:newsletter/subscribe_success_not.tpl";
-                    }
-                }
-                // all is ok -> send confirmation email
-                else if ( count( $warningArr ) == 0 )
-                {
-                    // subscribe to all selected lists
-                    $subscriptionResultArray = \CjwNewsletterSubscription::createSubscriptionByArray( $subscriptionDataArr,
-                                                                                                     \CjwNewsletterUser::STATUS_PENDING,
-                                                                                                     true,
-                                                                                                     $context );
-
-                    $newNewsletterUser = \CjwNewsletterUser::fetchByEmail( $subscriptionDataArr['email'] );
-                    // the feature areas store their fields on the new subscriber, before the confirmation mail
-                    if ( is_object( $newNewsletterUser ) )
-                        \CjwNewsletterExtensionPoints::call( 'subscribeInput', array( $newNewsletterUser, $http ) );
-                    $mailSendResult = $newNewsletterUser->sendSubcriptionConfirmationMail();
-
-                    $tpl->setVariable( 'user_email_already_exists', false );
-                    $tpl->setVariable( 'mail_send_result', $mailSendResult );
-                    $tpl->setVariable( 'newsletter_user', $newNewsletterUser );
-
-                    $tpl->setVariable( 'subscription_result_array', $subscriptionResultArray );
-                    $tpl->setVariable( 'back_url_input', $backUrl );
-
+                // the same page for a new, a known, a blacklisted address and one over its limit
+                $tpl->setVariable( 'user_email_already_exists', false );
+                $tpl->setVariable( 'newsletter_user', is_object( $answer['newsletter_user'] ) ? $answer['newsletter_user'] : array( 'email' => $subscriptionDataArr['email'] ) );
+                $tpl->setVariable( 'mail_send_result', $answer['mail_send_result'] === null ? false : $answer['mail_send_result'] );
+                $tpl->setVariable( 'subscription_result_array', $answer['subscription_result'] === null ? false : $answer['subscription_result'] );
+                $tpl->setVariable( 'back_url_input', $backUrl );
+                if ( $answer['status'] === \CjwNewsletterSignup::SUBSCRIBED )
+                    $templateFile = 'design:newsletter/subscribe_success_ez_user.tpl';
+                else if ( is_array( $answer['mail_send_result'] ) && isset( $answer['mail_send_result']['send_result'] ) && $answer['mail_send_result']['send_result'] !== true )
+                    // the mail server failed: a state of the server, not of the address
+                    $templateFile = 'design:newsletter/subscribe_success_not.tpl';
+                else
                     $templateFile = 'design:newsletter/subscribe_success.tpl';
-                }
             }
         }
-
 
         if ( $user )
         {
             $tpl->setVariable( 'user', $user );
         }
 
-        if( isSet( $existingNewsletterUserObject ))
-        {
-            $tpl->setVariable( 'newsletter_user', $existingNewsletterUserObject );
-        }
-
         $tpl->setVariable( 'subscription_data_array', $subscriptionDataArr );
         $tpl->setVariable( 'subscribe_form_parts', \CjwNewsletterExtensionPoints::templates( 'SubscribeFormParts' ) );
+        $tpl->setVariable( 'consent_array', self::consentArray() );
+        $tpl->setVariable( 'consent_ticked_array', $consentTicked );
 
         $tpl->setVariable( 'warning_array', $warningArr );
 
@@ -285,10 +155,7 @@ class Subscribe extends \Exponential\Runnable\ModuleView
         // for backwardcompatibility
         $tpl->setVariable( 'available_saluation_array', $salutationArray );
 
-
         $Result = array();
-        //$Result['content'] = $tpl->fetch( "design:newsletter/subscribe.tpl" );
-
         $Result['content'] = $tpl->fetch( $templateFile );
 
         $Result['path'] =  array( array( 'url'  => false,
@@ -297,6 +164,30 @@ class Subscribe extends \Exponential\Runnable\ModuleView
                                          'text' => \ezpI18n::tr( 'cjw_newsletter/subscribe', 'Subscription form' ) ) );
 
         return $this->viewResult( isset( $Result ) ? $Result : null, null );
+    }
+
+    /**
+     * The consent texts the form shows: version, text, and the names of the lists a text of its own belongs to.
+     *
+     * @return array[]
+     */
+    protected static function consentArray()
+    {
+        $out = array();
+        foreach ( \CjwNewsletterConsent::configured() as $consent )
+        {
+            $names = array();
+            foreach ( $consent['list_ids'] as $listId )
+            {
+                $object = \CjwNewsletterSubscription::isNewsletterListObject( $listId ) ? \eZContentObject::fetch( $listId ) : null;
+                if ( $object instanceof \eZContentObject )
+                    $names[] = (string)$object->attribute( 'name' );
+            }
+            if ( $consent['list_ids'] && !$names )
+                continue;
+            $out[] = array( 'version' => $consent['version'], 'text' => $consent['text'], 'list_names' => $names );
+        }
+        return $out;
     }
 }
 

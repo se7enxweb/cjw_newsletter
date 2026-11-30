@@ -180,6 +180,20 @@
             {* the fields the feature areas add ([ExtensionPointSettings] SubscribeFormParts[]): <div class="block">..</div> *}
             {if is_set( $subscribe_form_parts )}{foreach $subscribe_form_parts as $subscribe_form_part}{include uri=$subscribe_form_part subscription_data_array=$subscription_data_array}{/foreach}{/if}
 
+            {* the consent texts (cjw_newsletter.ini [ConsentSettings]): the version shown is sent along and recorded *}
+            {if and( is_set( $consent_array ), $consent_array|count|gt( 0 ) )}
+            <div class="block newsletter-consent">
+                {foreach $consent_array as $consent_index => $consent}
+                <input type="hidden" name="Subscription_ConsentVersion[]" value="{$consent.version|wash}" />
+                <p class="newsletter-consent-text">{if $consent.list_names|count|gt( 0 )}<strong>{$consent.list_names|implode( ', ' )|wash}:</strong> {/if}{$consent.text|wash}</p>
+                <p>
+                    <input type="checkbox" id="Subscription_ConsentTicked_{$consent_index}" name="Subscription_ConsentTicked[]" value="{$consent.version|wash}"{if and( is_set( $consent_ticked_array ), $consent_ticked_array|contains( $consent.version ) )} checked="checked"{/if} />
+                    <label for="Subscription_ConsentTicked_{$consent_index}">{'I agree.'|i18n( 'cjw_newsletter/subscribe' )}*</label>
+                </p>
+                {/foreach}
+            </div>
+            {/if}
+
             <div class="block">
                 <input type="hidden" name="BackUrlInput" value="{cond( ezhttp_hasvariable('BackUrlInput'), ezhttp('BackUrlInput'), 'newsletter/subscribe'|ezurl('no'))|wash}" />
                 <input class="button" type="submit" name="SubscribeButton" value="{'Subscribe'|i18n( 'cjw_newsletter/subscribe' )}" title="{'Add to subscription.'|i18n( 'cjw_newsletter/subscribe' )}" />
