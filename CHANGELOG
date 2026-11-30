@@ -1,5 +1,26 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
+Unreleased
+==========
+
+AI assist (planned for 5.1.0; database update `update/database/<engine>/5.1/dbupdate-5.0.0-to-5.1.0.sql`,
+doc/upgrade-5.1.md, doc/ai-assist.md):
+
+- Added: A copy check on the send form: unsubscribe link, required texts, subject length and capitals, exclamation
+  marks, preheader, images without alternative text, empty links, links the link check found broken or has not
+  checked, image-only mails and fields with unchecked AI text. Warnings only; [CopyCheckSettings] BlockingChecks[]
+  names checks that stop a send. A test send is never stopped.
+- Added: Subject proposals for the A/B test from the AI service (extension expai), marked "AI — check"; "Use" fills
+  the first empty subject variant and never replaces a typed subject.
+- Added: cjwnl_ab_variant.origin; a variant that is an AI proposal used unchanged is shown as "AI proposal" in the
+  A/B report.
+- Added: An AI review of the edition's text on request (spelling, grammar, tone, spam-prone and unclear wording);
+  nothing is stored.
+- Added: The expai preset "Newsletter tone" on the text fields of editions and articles; its instruction is the
+  site's tone guide for the proposals and the review as well.
+- Added: [AiAssistSettings] (Enabled=enabled: offered only where expai is active and its own switch is on). Only the
+  edition's own content with unresolved placeholders is sent to the AI service, never subscriber data.
+
 4.3.3
 =====
 
