@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>이 링크는 유효하지 않습니다(더 이상).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI 서비스를 사용할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI 서비스를 사용할 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI 서비스의 모델을 사용할 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI 서비스가 올바르게 구성되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>이 호에는 AI 서비스를 사용할 수 없습니다: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI 서비스가 응답하지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI 서비스가 사용할 수 있는 제안을 하지 않았습니다. 다시 시도하십시오.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI 서비스의 응답을 읽을 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI 서비스에 대한 요청이 실패했습니다.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI 검토에서 아무것도 발견되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>호가 검토 한도보다 깁니다. 처음 %count자만 검토했습니다.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>호를 찾을 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>호를 렌더링할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>뉴스레터 호가 아닙니다.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST 요청만 허용됩니다.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>알 수 없는 명령입니다.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>뉴스레터를 보낼 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>텍스트 검사: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>알 수 없음</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>제목이 %length자입니다. %limit자를 넘으면 휴대폰에서 자주 잘립니다.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>프리헤더(클래스 %class)가 %length자입니다. 최대 %limit자를 권장합니다.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>스킨에 프리헤더(클래스 %class인 요소)가 없습니다.</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>구독 취소 링크가 없습니다.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>필수 텍스트 "%text"이(가) 없습니다(%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>대체 텍스트가 없는 이미지가 있습니다.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>대상이 없는 링크가 있습니다.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>링크 검사에서 이 주소가 유효하지 않은 것으로 확인되었습니다(마지막 검사: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>링크 검사에서 이 주소를 아직 확인하지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>제목이 대부분 대문자로 되어 있어 스팸 필터에서 자주 불이익을 받습니다.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>제목에 느낌표가 %count개 있습니다. %limit개를 넘으면 스팸 필터에 자주 걸립니다.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML 버전에 이미지는 있지만 텍스트는 %count자뿐입니다(최소 %limit자 권장).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object"의 "%field" 필드에 아무도 확인하지 않은 AI 텍스트가 아직 있습니다.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>텍스트 검사</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>확인</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>텍스트 검사에서 아무것도 발견되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>발견 사항은 경고이며, 관리자가 검사를 차단으로 설정하지 않는 한 발송을 막지 않습니다. 테스트 발송은 막히지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>발견 사항</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>출력 형식</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>위치</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>발송 차단</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>참고</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>경고</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>호</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — 검사</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>사용</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI 서비스에 요청하는 중…</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>맞춤법</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>문법</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>어조</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>스팸 필터</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>불명확</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>제목 제안</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI 서비스가 호의 내용으로 A/B 테스트용 제목을 제안합니다. 사용을 누르면 제안이 첫 번째 빈 제목 변형에 들어가며, 입력한 내용은 바뀌지 않습니다. 보내기 전에 모든 제안을 확인하십시오.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>제목 제안</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>모든 제목 변형에 텍스트가 있습니다. 제안을 사용하려면 하나를 비우십시오.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI 검토</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI 서비스가 맞춤법, 문법, 어조 및 스팸 필터가 싫어하는 표현을 기준으로 텍스트를 검토합니다. 발견 사항은 참고용이며 호는 변경되지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>언어</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>텍스트 검토</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI 서비스에는 호 자체의 내용만 자리 표시자를 해석하지 않은 상태로 전송되며, 구독자 데이터는 전송되지 않습니다.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI 제안</translation>
+    </message>
+</context>
 </TS>

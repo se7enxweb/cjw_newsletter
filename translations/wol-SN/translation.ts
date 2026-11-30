@@ -7772,4 +7772,251 @@ Su ngeen yónneewul ñaan bii, bàyyil imeel bii: dara du soppiku.</translation>
         <translation>Lëkkalekaay bii baaxul (ba tey).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Liggéeyu AI bi amul.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Joxuñu la sañ-sañ jëfandikoo liggéeyu AI bi.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Joxuñu la sañ-sañ jëfandikoo modelu liggéeyu AI bi.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Liggéeyu AI bi defaruñu ko bu baax.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Mënuñoo jëfandikoo liggéeyu AI bi ci ëdisioŋ bii: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Liggéeyu AI bi tontuwul.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Liggéeyu AI bi joxul ay xalaat yu ñu mën a jëfandikoo. Jéemaatal.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Mënuñoo jàng tontu liggéeyu AI bi.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Laaj bi ñu yónne liggéeyu AI bi antuwul.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Seetlu AI bi gisul dara.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ëdisioŋ bi gudd na ëpp dayob seetlu bi: %count araf yu jëkk rekk lañu seetlu.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Gisuñu ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Mënuñoo wone ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Lii du ëdisioŋu lëttu xibaar.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Laaj yu POST rekk lañuy nangu.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ndigal bu ñu xamul.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Joxuñu la sañ-sañ yónnee lëttu xibaar.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Seetlu mbind: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>xamuñu ko</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mbir mi am na %length araf; lu ëpp %limit dañu koy faral di dagg ci telefon yi.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Bopp bu jëkk bi (klaas %class) am na %length araf; dañuy digle mu bañ a ëpp %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Melokaan bi amul bopp bu jëkk (benn elemaa bu am klaas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Amul lëkkalekaay bu fey abonmaa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Mbind mu war a nekk "%text" nekkul (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Benn nataal amul mbind mu koy wuutu.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Benn lëkkalekaay amul fu muy jëm.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Seetlu lëkkalekaay yi gis na ne adrees bii baaxul (seetlu bu mujj: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Seetlu lëkkalekaay yi seetluwagul adrees bii.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mbir mi ci araf yu mag la ëpp, te ndax lu ko melni sees spam yi dañuy faral di mbugal.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mbir mi am na %count màndarga waaru; lu ëpp %limit dafay faral di yee sees spam yi.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Wersioŋu HTML bi am na ay nataal waaye %count araf mbind rekk (dañuy digle lu tollu ci %limit lu néew).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Wàll "%field" bu "%object" am na ba tey mbindu AI bu kenn seetluwul.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Seetlu mbind</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Baax na</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Seetlu mbind gisul dara.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Li ñu gis ay artu lañu te taxawalul yónnent bi, su dul ne njiit li def na benn seetlu bu tëj. Yónnent bu jéem duñu ko mukk taxawal.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Li ñu gis</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Foormay génn</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Fan</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>dafay tëj yónnent bi</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>njàngale</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>artu</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ëdisioŋ bi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — seetlu</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Jëfandikoo</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ñu ngi laaj liggéeyu AI bi …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>bind araf</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>yoonu kàllaama</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>baat</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>seesu spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>leerul</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Xalaati mbir</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Liggéeyu AI bi dafay jox ay mbir ngir jéemu A/B bi jóge ci li nekk ci ëdisioŋ bi. Jëfandikoo dafay def xalaat bi ci melokaanu mbir mu jëkk mi neen; dara ci li nga bind du ko wuutu. Seetlul xalaat bu nekk bala ngay yónnee.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Joxe ay mbir</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Melokaanu mbir bu nekk am na mbind: neenal benn ngir jëfandikoo xalaat.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Seetlu AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Liggéeyu AI bi dafay seetlu mbind mi ci bind araf, yoonu kàllaama, baat ak baat yu sees spam yi bëggul. Li ñu gis ay xelal rekk lañu; dara soppikuwul ci ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Làkk</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Seetlu mbind mi</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Li nekk ci ëdisioŋ bi rekk lañuy yónne liggéeyu AI bi, ak barab yi ñu bàyyi te defaruñu leen; amul benn xibaar ci ñi abone.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Xalaatu AI</translation>
+    </message>
+</context>
 </TS>

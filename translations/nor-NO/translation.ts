@@ -8763,4 +8763,251 @@ Hvis du ikke sendte denne forespørselen, kan du se bort fra denne e-posten: ing
         <translation>Denne lenken er ikke (lenger) gyldig.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>KI-tjenesten er ikke tilgjengelig.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Du har ikke lov til å bruke KI-tjenesten.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Du har ikke lov til å bruke modellen til KI-tjenesten.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>KI-tjenesten er ikke riktig konfigurert.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>KI-tjenesten kan ikke brukes for denne utgaven: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>KI-tjenesten ga ikke noe svar.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>KI-tjenesten ga ingen brukbare forslag. Prøv igjen.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Svaret fra KI-tjenesten kunne ikke leses.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Forespørselen til KI-tjenesten mislyktes.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>KI-gjennomgangen fant ingenting.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Utgaven er lengre enn grensen for gjennomgang: bare de første %count tegnene ble gjennomgått.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Fant ikke utgaven.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Utgaven kunne ikke gjengis.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Dette er ikke en nyhetsbrevutgave.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Bare POST-forespørsler godtas.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ukjent kommando.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Du har ikke lov til å sende nyhetsbrev.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Tekstkontroll: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ukjent</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Emnet har %length tegn; mer enn %limit blir ofte kuttet på telefoner.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Forhåndsteksten (klasse %class) har %length tegn; høyst %limit anbefales.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Temaet har ingen forhåndstekst (et element med klassen %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ingen avmeldingslenke.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Den påkrevde teksten "%text" mangler (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Et bilde har ingen alternativ tekst.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>En lenke har ikke noe mål.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Lenkekontrollen fant denne adressen ugyldig (sist kontrollert: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Lenkekontrollen har ikke kontrollert denne adressen ennå.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Emnet er stort sett skrevet med store bokstaver, noe spamfiltre ofte straffer.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Emnet har %count utropstegn; mer enn %limit utløser ofte spamfiltre.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-versjonen har bilder, men bare %count tegn tekst (minst %limit anbefales).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Feltet "%field" i "%object" inneholder fortsatt KI-tekst som ingen har kontrollert.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Tekstkontroll</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Tekstkontrollen fant ingenting.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Funn er advarsler og stopper ikke utsendelsen, med mindre administratoren har gjort en kontroll blokkerende. En testutsendelse stoppes aldri.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Funn</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Utdataformat</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hvor</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokkerer utsendelsen</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>merknad</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>advarsel</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>utgaven</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>KI — kontroller</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Bruk</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Spør KI-tjenesten …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>rettskriving</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatikk</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tone</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamfilter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>uklart</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Emneforslag</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>KI-tjenesten foreslår emner for A/B-testen ut fra innholdet i utgaven. Bruk setter et forslag inn i den første tomme emnevarianten; ingenting du har skrevet, erstattes. Kontroller hvert forslag før du sender.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Foreslå emner</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Alle emnevarianter inneholder tekst: tøm én for å bruke et forslag.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>KI-gjennomgang</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>KI-tjenesten gjennomgår teksten for rettskriving, grammatikk, tone og formuleringer som spamfiltre ikke liker. Funnene er hint; ingenting i utgaven endres.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Språk</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Gjennomgå teksten</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Bare utgavens eget innhold sendes til KI-tjenesten, med plassholderne uløste; ingen abonnentdata.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>KI-forslag</translation>
+    </message>
+</context>
 </TS>

@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Гэтая спасылка несапраўдная (ужо несапраўдная).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Сэрвіс ШІ недаступны.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Вам нельга выкарыстоўваць сэрвіс ШІ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Вам нельга выкарыстоўваць мадэль сэрвісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Сэрвіс ШІ наладжаны няправільна.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Сэрвіс ШІ нельга выкарыстоўваць для гэтага выпуску: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Сэрвіс ШІ не даў адказу.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Сэрвіс ШІ не даў прыдатных прапаноў. Паспрабуйце яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Не ўдалося прачытаць адказ сэрвісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Запыт да сэрвісу ШІ не выкананы.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Праверка ШІ нічога не знайшла.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Выпуск даўжэйшы за ліміт праверкі: правераны толькі першыя %count сімвалаў.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Выпуск не знойдзены.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Не ўдалося сфармаваць выпуск.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Гэта не выпуск рассылкі.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Прымаюцца толькі запыты POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Невядомая каманда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Вам нельга адпраўляць рассылкі.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Праверка тэксту: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>невядома</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>У тэме %length сімвалаў; больш за %limit на тэлефонах часта абразаецца.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>У прэхедары (клас %class) %length сімвалаў; рэкамендуецца не больш за %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>У афармленні няма прэхедара (элемента з класам %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Няма спасылкі для адпіскі.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Адсутнічае абавязковы тэкст «%text» (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>У выявы няма альтэрнатыўнага тэксту.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>У спасылкі няма мэты.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Праверка спасылак прызнала гэты адрас несапраўдным (апошняя праверка: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Праверка спасылак яшчэ не правярала гэты адрас.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Тэма напісана пераважна вялікімі літарамі, за што спам-фільтры часта караюць.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>У тэме %count клічнікаў; больш за %limit часта запускаюць спам-фільтры.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-версія мае выявы, але толькі %count сімвалаў тэксту (рэкамендуецца не менш за %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Поле «%field» аб’екта «%object» усё яшчэ змяшчае тэкст ШІ, які ніхто не праверыў.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Праверка тэксту</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Праверка тэксту нічога не знайшла.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Заўвагі з’яўляюцца папярэджаннямі і не спыняюць адпраўку, калі толькі адміністратар не зрабіў праверку блакавальнай. Тэставая адпраўка ніколі не спыняецца.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Заўвага</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Фармат вываду</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Дзе</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>блакуе адпраўку</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>нататка</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>папярэджанне</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>выпуск</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ШІ — праверыць</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Выкарыстаць</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Запыт да сэрвісу ШІ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>арфаграфія</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматыка</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам-фільтр</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>незразумела</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Прапановы тэмы</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Сэрвіс ШІ прапануе тэмы для A/B-тэсту на аснове зместу выпуску. «Выкарыстаць» устаўляе прапанову ў першы пусты варыянт тэмы; нічога з таго, што вы ўвялі, не замяняецца. Праверце кожную прапанову перад адпраўкай.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Прапанаваць тэмы</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Ва ўсіх варыянтах тэмы ёсць тэкст: ачысціце адзін, каб выкарыстаць прапанову.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Праверка ШІ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Сэрвіс ШІ правярае тэкст на арфаграфію, граматыку, тон і фармулёўкі, якія не любяць спам-фільтры. Заўвагі — гэта падказкі; у выпуску нічога не змяняецца.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Мова</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Праверыць тэкст</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>У сэрвіс ШІ адпраўляецца толькі ўласны змест выпуску з нераскрытымі запаўняльнікамі; ніякіх даных падпісчыкаў.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Прапанова ШІ</translation>
+    </message>
+</context>
 </TS>

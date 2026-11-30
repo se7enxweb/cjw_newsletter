@@ -7772,4 +7772,251 @@ mur do chuir sibh an iarrtas seo, na gabhaibh dragh mun phost seo: chan atharrai
         <translation>Chan eil an ceangal seo dligheach (tuilleadh).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Chan eil an t-seirbheis AI ri fhaighinn.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Chan fhaod sibh an t-seirbheis AI a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Chan fhaod sibh modail na seirbheis AI a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Chan eil an t-seirbheis AI air a rèiteachadh mar bu chòir.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Chan fhaodar an t-seirbheis AI a chleachdadh airson an deasachaidh seo: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Cha tug an t-seirbheis AI freagairt.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Cha tug an t-seirbheis AI molaidhean a ghabhas cleachdadh. Feuchaibh a-rithist.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Cha b' urrainn dhuinn freagairt na seirbheis AI a leughadh.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Dh'fhàillig an t-iarrtas dhan t-seirbheis AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Cha do lorg lèirmheas AI càil.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Tha an deasachadh nas fhaide na crìoch an lèirmheis: cha deach ach a' chiad %count caractar a sgrùdadh.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Cha deach an deasachadh a lorg.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Cha b' urrainn dhuinn an deasachadh a reandaradh.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Chan e deasachadh cuairt-litreach a tha seo.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Cha ghabhar ach ri iarrtasan POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Àithne neo-aithnichte.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Chan fhaod sibh cuairt-litrichean a chur.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Sgrùdadh an teacsa: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>neo-aithnichte</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tha %length caractar sa chuspair; thèid còrr is %limit a ghearradh gu tric air fònaichean.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Tha %length caractar sa ro-cheann-sgrìobhadh (clas %class); thathar a' moladh %limit air a' char as motha.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Chan eil ro-cheann-sgrìobhadh aig a' chraiceann (eileamaid leis a' chlas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Chan eil ceangal ann airson crìoch a chur air an fho-sgrìobhadh.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Tha an teacsa riatanach "%text" a dhìth (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Chan eil teacsa eile aig dealbh.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Chan eil targaid aig ceangal.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Lorg sgrùdadh nan ceanglaichean nach eil an seòladh seo dligheach (sgrùdadh mu dheireadh: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Cha do sgrùd sgrùdadh nan ceanglaichean an seòladh seo fhathast.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tha a' mhòr-chuid dhen chuspair ann an litrichean mòra, rud a bhios criathragan spama a' peanasachadh gu tric.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tha %count clisgean sa chuspair; bidh còrr is %limit a' brosnachadh criathragan spama gu tric.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Tha dealbhan san tionndadh HTML ach chan eil ach %count caractar de theacsa ann (thathar a' moladh %limit air a' char as lugha).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Tha teacsa AI nach do sgrùd duine fhathast san raon "%field" aig "%object".</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Sgrùdadh an teacsa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ceart ma-thà</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Cha do lorg sgrùdadh an teacsa càil.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>'S e rabhaidhean a th' anns na co-dhùnaidhean agus cha chuir iad stad air a' chur, ach ma rinn an rianaire sgrùdadh bacach. Cha tèid stad a chur air cur deuchainne idir.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Co-dhùnadh</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Fòrmat an toraidh</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Càite</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>a' bacadh a' chuir</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nòta</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rabhadh</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>an deasachadh</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — sgrùd</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Cleachd</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>A' faighneachd dhen t-seirbheis AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>litreachadh</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gràmar</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>gleus</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>criathrag spama</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>neo-shoilleir</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Molaidhean cuspair</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Molaidh an t-seirbheis AI cuspairean airson na deuchainn A/B o shusbaint an deasachaidh. Cuiridh Cleachd moladh sa chiad tionndadh cuspair falamh; cha tèid càil a sgrìobh sibh a chur na àite. Sgrùdaibh gach moladh mus cuir sibh e.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mol cuspairean</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Tha teacsa anns gach tionndadh cuspair: falamhaichibh fear airson moladh a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Lèirmheas AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Nì an t-seirbheis AI lèirmheas air an teacsa a thaobh litreachaidh, gràmair, gleus agus briathrachais nach toigh le criathragan spama. 'S e molaidhean a th' anns na co-dhùnaidhean; cha tèid càil atharrachadh san deasachadh.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Cànan</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Dèan lèirmheas air an teacsa</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Cha tèid ach susbaint an deasachaidh fhèin a chur dhan t-seirbheis AI, le na h-àitichean-gleidhidh gun fhuasgladh; gun dàta fo-sgrìobhaichean.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Moladh AI</translation>
+    </message>
+</context>
 </TS>

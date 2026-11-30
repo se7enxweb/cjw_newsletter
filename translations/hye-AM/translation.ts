@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Այս հղումը վավեր չէ (այլևս)։</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ԱԲ ծառայությունը հասանելի չէ։</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Դուք չեք կարող օգտագործել ԱԲ ծառայությունը։</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Դուք չեք կարող օգտագործել ԱԲ ծառայության մոդելը։</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ԱԲ ծառայությունը ճիշտ կարգավորված չէ։</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ԱԲ ծառայությունը չի կարող օգտագործվել այս հրատարակության համար: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ԱԲ ծառայությունը պատասխան չտվեց։</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ԱԲ ծառայությունը օգտագործելի առաջարկներ չտվեց։ Կրկին փորձեք։</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ԱԲ ծառայության պատասխանը հնարավոր չեղավ կարդալ։</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>ԱԲ ծառայությանն ուղղված հարցումը ձախողվեց։</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ԱԲ ստուգումը ոչինչ չգտավ։</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Հրատարակությունը ստուգման սահմանից երկար է: ստուգվել են միայն առաջին %count նիշերը։</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Հրատարակությունը չի գտնվել։</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Հրատարակությունը հնարավոր չեղավ ցուցադրել։</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Սա տեղեկագրի հրատարակություն չէ։</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ընդունվում են միայն POST հարցումներ։</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Անհայտ հրաման։</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Դուք չեք կարող տեղեկագրեր ուղարկել։</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Տեքստի ստուգում: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>անհայտ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Թեման ունի %length նիշ: %limit-ից ավելին հեռախոսներում հաճախ կտրվում է։</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Նախավերնագիրը (%class դաս) ունի %length նիշ: խորհուրդ է տրվում առավելագույնը %limit։</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Տեսքը նախավերնագիր չունի (%class դասով տարր)։</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ապաբաժանորդագրման հղում չկա։</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Պարտադիր «%text» տեքստը բացակայում է (%part)։</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Պատկերն այլընտրանքային տեքստ չունի։</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Հղումը նպատակակետ չունի։</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Հղումների ստուգումը այս հասցեն անվավեր է համարել (վերջին ստուգում՝ %checked)։</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Հղումների ստուգումը դեռ չի ստուգել այս հասցեն։</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Թեման հիմնականում մեծատառերով է, ինչը սպամի ֆիլտրերը հաճախ պատժում են։</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Թեման ունի %count բացականչական նշան: %limit-ից ավելին հաճախ գործարկում է սպամի ֆիլտրերը։</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML տարբերակն ունի պատկերներ, բայց միայն %count նիշ տեքստ (խորհուրդ է տրվում առնվազն %limit)։</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>«%object»-ի «%field» դաշտը դեռ պարունակում է ԱԲ տեքստ, որը ոչ ոք չի ստուգել։</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Տեքստի ստուգում</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Լավ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Տեքստի ստուգումը ոչինչ չգտավ։</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Արդյունքները նախազգուշացումներ են և չեն կանգնեցնում ուղարկումը, եթե ադմինիստրատորը որևէ ստուգում արգելափակող չի դարձրել։ Փորձնական ուղարկումը երբեք չի կանգնեցվում։</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Արդյունք</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Ելքային ձևաչափ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Որտեղ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>արգելափակում է ուղարկումը</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>նշում</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>նախազգուշացում</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>հրատարակությունը</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ԱԲ — ստուգել</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Օգտագործել</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Հարցում ԱԲ ծառայությանը …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ուղղագրություն</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>քերականություն</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>տոն</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>սպամի ֆիլտր</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>անհասկանալի</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Թեմայի առաջարկներ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ԱԲ ծառայությունը հրատարակության բովանդակությունից թեմաներ է առաջարկում A/B թեստի համար։ «Օգտագործել»-ը առաջարկը տեղադրում է թեմայի առաջին դատարկ տարբերակում: Ձեր մուտքագրածից ոչինչ չի փոխարինվում։ Ուղարկելուց առաջ ստուգեք յուրաքանչյուր առաջարկ։</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Առաջարկել թեմաներ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Թեմայի բոլոր տարբերակները տեքստ ունեն: դատարկեք մեկը՝ առաջարկ օգտագործելու համար։</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ԱԲ ստուգում</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ԱԲ ծառայությունը ստուգում է տեքստը ուղղագրության, քերականության, տոնի և այն ձևակերպումների համար, որոնք սպամի ֆիլտրերը չեն սիրում։ Արդյունքները հուշումներ են: հրատարակության մեջ ոչինչ չի փոխվում։</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Լեզու</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Ստուգել տեքստը</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ԱԲ ծառայությանն ուղարկվում է միայն հրատարակության սեփական բովանդակությունը՝ չլուծված տեղապահներով: բաժանորդների ոչ մի տվյալ։</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ԱԲ առաջարկ</translation>
+    </message>
+</context>
 </TS>

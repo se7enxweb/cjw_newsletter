@@ -7772,4 +7772,251 @@ Agar bu soʻrovni siz yubormagan boʻlsangiz, bu xatga eʼtibor bermang: hech na
         <translation>Bu havola yaroqsiz (endi yaroqsiz).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>SI xizmati mavjud emas.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Sizga SI xizmatidan foydalanishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Sizga SI xizmati modelidan foydalanishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>SI xizmati toʻgʻri sozlanmagan.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>SI xizmatidan bu son uchun foydalanib boʻlmaydi: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>SI xizmati javob bermadi.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>SI xizmati yaroqli takliflar bermadi. Qayta urinib koʻring.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>SI xizmatining javobini oʻqib boʻlmadi.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>SI xizmatiga soʻrov muvaffaqiyatsiz tugadi.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>SI tekshiruvi hech narsa topmadi.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Son tekshiruv chegarasidan uzun: faqat birinchi %count ta belgi tekshirildi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Son topilmadi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Sonni koʻrsatib boʻlmadi.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Bu axborot byulleteni soni emas.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Faqat POST soʻrovlari qabul qilinadi.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Nomaʼlum buyruq.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Sizga byulleten yuborishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Matnni tekshirish: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nomaʼlum</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mavzuda %length ta belgi bor; %limit dan koʻprogʻi telefonlarda koʻpincha kesiladi.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Oldingi sarlavhada (%class klassi) %length ta belgi bor; koʻpi bilan %limit tavsiya etiladi.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Dizayn mavzusida oldingi sarlavha yoʻq (%class klassli element).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Obunani bekor qilish havolasi yoʻq.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Majburiy “%text” matni yoʻq (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Rasmning muqobil matni yoʻq.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Havolaning manzili yoʻq.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Havolalar tekshiruvi bu manzilni yaroqsiz deb topdi (oxirgi tekshiruv: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Havolalar tekshiruvi bu manzilni hali tekshirmagan.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mavzu asosan bosh harflarda yozilgan, spam filtrlari buni koʻpincha jazolaydi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mavzuda %count ta undov belgisi bor; %limit dan koʻprogʻi koʻpincha spam filtrlarini ishga tushiradi.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML versiyasida rasmlar bor, lekin faqat %count ta belgi matn bor (kamida %limit tavsiya etiladi).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>“%object” obyektining “%field” maydonida hali hech kim tekshirmagan SI matni bor.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Matnni tekshirish</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Matnni tekshirish hech narsa topmadi.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Topilmalar ogohlantirishlardir va yuborishni toʻxtatmaydi, agar administrator biror tekshiruvni bloklovchi qilmagan boʻlsa. Sinov yuborishi hech qachon toʻxtatilmaydi.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Topilma</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Chiqish formati</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Qayerda</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>yuborishni bloklaydi</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>izoh</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ogohlantirish</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>son</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>SI — tekshirish</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Foydalanish</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>SI xizmatidan soʻralmoqda …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>imlo</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ohang</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam filtri</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>tushunarsiz</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mavzu takliflari</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>SI xizmati sonning mazmunidan A/B testi uchun mavzular taklif qiladi. “Foydalanish” taklifni birinchi boʻsh mavzu variantiga qoʻyadi; siz yozgan hech narsa almashtirilmaydi. Yuborishdan oldin har bir taklifni tekshiring.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mavzular taklif qilish</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Barcha mavzu variantlarida matn bor: taklifdan foydalanish uchun bittasini boʻshating.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>SI tekshiruvi</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>SI xizmati matnni imlo, grammatika, ohang va spam filtrlari yoqtirmaydigan iboralar boʻyicha tekshiradi. Topilmalar maslahatlardir; sonda hech narsa oʻzgartirilmaydi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Til</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Matnni tekshirish</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>SI xizmatiga faqat sonning oʻz mazmuni, hal qilinmagan oʻrinbosarlari bilan yuboriladi; obunachilar maʼlumotlari yuborilmaydi.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>SI taklifi</translation>
+    </message>
+</context>
 </TS>

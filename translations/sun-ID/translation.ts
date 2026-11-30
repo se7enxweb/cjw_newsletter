@@ -7772,4 +7772,251 @@ Upami anjeun henteu ngirim paménta ieu, bantun surélék ieu: teu aya nu robih.
         <translation>Tautan ieu henteu (deui) sah.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Layanan AI teu sayogi.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Anjeun teu diidinan ngagunakeun layanan AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Anjeun teu diidinan ngagunakeun modél layanan AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Layanan AI teu dikonfigurasi kalayan leres.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Layanan AI teu kénging dianggo pikeun édisi ieu: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Layanan AI henteu masihan waleran.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Layanan AI henteu masihan usulan anu tiasa dianggo. Cobian deui.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Waleran layanan AI teu tiasa dibaca.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Paménta ka layanan AI gagal.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Tinjauan AI teu mendakan nanaon.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Édisi langkung panjang tibatan wates tinjauan: ngan %count karakter munggaran anu ditinjau.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Édisi teu kapendak.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Édisi teu tiasa dipintonkeun.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ieu sanés édisi buletin.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ngan paménta POST anu ditampi.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Paréntah teu dipikawanoh.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Anjeun teu diidinan ngirim buletin.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Pamariksaan téks: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>teu kanyahoan</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Judul gaduh %length karakter; langkung ti %limit sering kapotong dina telepon.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Praheader (kelas %class) gaduh %length karakter; disarankeun pangseueurna %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Kulit teu gaduh praheader (élémén kalayan kelas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Teu aya tautan mareuman langganan.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Téks wajib "%text" teu aya (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Aya gambar anu teu gaduh téks alternatif.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Aya tautan anu teu gaduh tujuan.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Pamariksaan tautan mendakan alamat ieu teu sah (pamungkas dipariksa: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Pamariksaan tautan teu acan mariksa alamat ieu.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Judul kalolobaanana ku hurup kapital, anu sering dihukum ku saringan spam.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Judul gaduh %count tanda panyeluk; langkung ti %limit sering micu saringan spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Vérsi HTML gaduh gambar tapi ngan %count karakter téks (disarankeun sahenteuna %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Widang "%field" tina "%object" masih ngandung téks AI anu teu acan dipariksa ku saha waé.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Pamariksaan téks</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Pamariksaan téks teu mendakan nanaon.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Pamendak téh mangrupa pépéling sarta henteu ngeureunkeun kiriman, iwal administrator ngajantenkeun hiji pamariksaan janten pameungpeuk. Kiriman uji moal pernah dieureunkeun.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Pamendak</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format kaluaran</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Di mana</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>meungpeuk kiriman</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>catetan</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>pépéling</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>édisi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — pariksa</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Anggo</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Naros ka layanan AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>éjahan</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>tata basa</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>nada</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>saringan spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>teu jelas</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Usulan judul</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Layanan AI ngusulkeun judul pikeun uji A/B tina eusi édisi. Anggo nempatkeun usulan kana varian judul kosong anu munggaran; teu aya anu ku Anjeun diketik anu diganti. Pariksa unggal usulan saméméh ngirim.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Usulkeun judul</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Unggal varian judul aya téksna: kosongkeun hiji pikeun ngagunakeun usulan.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Tinjauan AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Layanan AI ninjau téks ngeunaan éjahan, tata basa, nada sareng kecap anu teu dipikaresep ku saringan spam. Pamendak ngan saukur pituduh; teu aya anu dirobih dina édisi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Basa</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Tinjau téks</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ngan eusi édisi sorangan anu dikirim ka layanan AI, kalayan placeholder anu teu acan dieusian; teu aya data palanggan.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Usulan AI</translation>
+    </message>
+</context>
 </TS>

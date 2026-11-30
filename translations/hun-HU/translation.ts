@@ -7772,4 +7772,251 @@ Ha nem Ön küldte ezt a kérést, hagyja figyelmen kívül ezt a levelet: semmi
         <translation>Ez a hivatkozás nem (már nem) érvényes.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>A MI-szolgáltatás nem érhető el.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Nem használhatja a MI-szolgáltatást.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Nem használhatja a MI-szolgáltatás modelljét.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>A MI-szolgáltatás nincs helyesen beállítva.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>A MI-szolgáltatás nem használható ehhez a kiadáshoz: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>A MI-szolgáltatás nem adott választ.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>A MI-szolgáltatás nem adott használható javaslatokat. Próbálja újra.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>A MI-szolgáltatás válaszát nem sikerült beolvasni.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>A MI-szolgáltatásnak küldött kérés sikertelen.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>A MI-ellenőrzés nem talált semmit.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>A kiadás hosszabb az ellenőrzési korlátnál: csak az első %count karaktert ellenőrizte.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>A kiadás nem található.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>A kiadást nem sikerült megjeleníteni.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ez nem hírlevélkiadás.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Csak POST-kérések fogadhatók el.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ismeretlen parancs.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Nem küldhet hírleveleket.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Szövegellenőrzés: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ismeretlen</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>A tárgy %length karakteres; %limit felett a telefonok gyakran levágják.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Az előfejléc (%class osztály) %length karakteres; legfeljebb %limit ajánlott.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>A megjelenésnek nincs előfejléce (%class osztályú elem).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nincs leiratkozási hivatkozás.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Hiányzik a kötelező „%text” szöveg (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Egy képnek nincs alternatív szövege.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Egy hivatkozásnak nincs célja.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>A hivatkozás-ellenőrzés érvénytelennek találta ezt a címet (utolsó ellenőrzés: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>A hivatkozás-ellenőrzés még nem ellenőrizte ezt a címet.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>A tárgy többnyire nagybetűs, amit a spamszűrők gyakran büntetnek.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>A tárgyban %count felkiáltójel van; %limit felett gyakran bekapcsolnak a spamszűrők.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>A HTML-változatban vannak képek, de csak %count karakter szöveg (legalább %limit ajánlott).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>A(z) „%object” „%field” mezője még mindig olyan MI-szöveget tartalmaz, amelyet senki sem ellenőrzött.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Szövegellenőrzés</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>A szövegellenőrzés nem talált semmit.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>A megállapítások figyelmeztetések, és nem állítják le a küldést, kivéve, ha az adminisztrátor egy ellenőrzést blokkolóvá tett. A tesztküldést soha nem állítja le.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Megállapítás</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Kimeneti formátum</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hol</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokkolja a küldést</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>megjegyzés</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>figyelmeztetés</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>a kiadás</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>MI — ellenőrzés</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Használat</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>A MI-szolgáltatás lekérdezése …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>helyesírás</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>nyelvtan</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>hangnem</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamszűrő</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>nem egyértelmű</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Tárgyjavaslatok</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>A MI-szolgáltatás a kiadás tartalmából tárgyakat javasol az A/B-teszthez. A Használat a javaslatot az első üres tárgyváltozatba teszi; semmi sem íródik felül abból, amit Ön beírt. Küldés előtt ellenőrizzen minden javaslatot.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Tárgyak javaslása</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Minden tárgyváltozat tartalmaz szöveget: ürítsen ki egyet egy javaslat használatához.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>MI-ellenőrzés</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>A MI-szolgáltatás ellenőrzi a szöveg helyesírását, nyelvtanát, hangnemét és azokat a megfogalmazásokat, amelyeket a spamszűrők nem kedvelnek. A megállapítások tippek; a kiadásban semmi sem változik.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Nyelv</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Szöveg ellenőrzése</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>A MI-szolgáltatásnak csak a kiadás saját tartalma kerül elküldésre, feloldatlan helyőrzőkkel; feliratkozói adatok nem.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>MI-javaslat</translation>
+    </message>
+</context>
 </TS>

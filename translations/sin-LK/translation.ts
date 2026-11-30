@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>මෙම සබැඳිය වලංගු නොවේ (තවදුරටත්).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI සේවාව ලබා ගත නොහැක.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ඔබට AI සේවාව භාවිත කිරීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ඔබට AI සේවාවේ මාදිලිය භාවිත කිරීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI සේවාව නිවැරදිව වින්‍යාස කර නැත.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>මෙම නිකුතුව සඳහා AI සේවාව භාවිත කළ නොහැක: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI සේවාව පිළිතුරක් ලබා නොදුන්නේය.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI සේවාව භාවිත කළ හැකි යෝජනා ලබා නොදුන්නේය. නැවත උත්සාහ කරන්න.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI සේවාවේ පිළිතුර කියවිය නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI සේවාවට ඉල්ලීම අසාර්ථක විය.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI සමාලෝචනයට කිසිවක් හමු නොවීය.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>නිකුතුව සමාලෝචන සීමාවට වඩා දිගය: පළමු අක්ෂර %count පමණක් සමාලෝචනය කරන ලදී.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>නිකුතුව සොයාගත නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>නිකුතුව විදහා දැක්විය නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>මෙය පුවත්පත් නිකුතුවක් නොවේ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST ඉල්ලීම් පමණක් පිළිගනු ලැබේ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>නොදන්නා විධානයකි.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ඔබට පුවත්පත් යැවීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>පාඨ පරීක්ෂාව: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>නොදනී</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>මාතෘකාවේ අක්ෂර %length ක් ඇත; %limit ට වඩා වැඩි නම් දුරකථනවල බොහෝ විට කපා හැරේ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>පෙර ශීර්ෂයේ (පන්තිය %class) අක්ෂර %length ක් ඇත; උපරිම %limit නිර්දේශ කෙරේ.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>තේමාවේ පෙර ශීර්ෂයක් නැත (%class පන්තිය සහිත මූලද්‍රව්‍යයක්).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>දායකත්වය අවලංගු කිරීමේ සබැඳියක් නැත.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>අවශ්‍ය පාඨය "%text" නොමැත (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>රූපයකට විකල්ප පාඨයක් නැත.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>සබැඳියකට ඉලක්කයක් නැත.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>සබැඳි පරීක්ෂාව මෙම ලිපිනය වලංගු නොවන බව සොයා ගත්තේය (අවසන් පරීක්ෂාව: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>සබැඳි පරීක්ෂාව තවමත් මෙම ලිපිනය පරීක්ෂා කර නැත.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>මාතෘකාව බොහෝ දුරට කැපිටල් අකුරින් ඇත, එයට අයාචිත තැපැල් පෙරහන් බොහෝ විට දඬුවම් කරයි.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>මාතෘකාවේ විස්මයාර්ථ ලකුණු %count ක් ඇත; %limit ට වඩා වැඩි නම් බොහෝ විට අයාචිත තැපැල් පෙරහන් ක්‍රියාත්මක වේ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML අනුවාදයේ රූප ඇත නමුත් පාඨ අක්ෂර %count ක් පමණි (අවම වශයෙන් %limit නිර්දේශ කෙරේ).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" හි "%field" ක්ෂේත්‍රයේ කිසිවෙකු පරීක්ෂා නොකළ AI පාඨයක් තවමත් ඇත.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>පාඨ පරීක්ෂාව</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>හරි</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>පාඨ පරීක්ෂාවට කිසිවක් හමු නොවීය.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>සොයාගැනීම් අනතුරු ඇඟවීම් වන අතර යැවීම නතර නොකරයි, පරිපාලක යම් පරීක්ෂාවක් අවහිර කරන ලෙස සකසා නොමැති නම්. පරීක්ෂණ යැවීමක් කිසිදා නතර නොකෙරේ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>සොයාගැනීම</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ප්‍රතිදාන ආකෘතිය</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>කොහේද</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>යැවීම අවහිර කරයි</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>සටහන</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>අනතුරු ඇඟවීම</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>නිකුතුව</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>භාවිත කරන්න</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI සේවාවෙන් විමසමින් …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>අක්ෂර වින්‍යාසය</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ව්‍යාකරණ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ස්වරය</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>අයාචිත තැපැල් පෙරහන</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>අපැහැදිලි</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>මාතෘකා යෝජනා</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI සේවාව නිකුතුවේ අන්තර්ගතයෙන් A/B පරීක්ෂණය සඳහා මාතෘකා යෝජනා කරයි. භාවිත කරන්න යෝජනාවක් පළමු හිස් මාතෘකා ප්‍රභේදයට දමයි; ඔබ ටයිප් කළ කිසිවක් ප්‍රතිස්ථාපනය නොවේ. යැවීමට පෙර සෑම යෝජනාවක්ම පරීක්ෂා කරන්න.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>මාතෘකා යෝජනා කරන්න</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>සෑම මාතෘකා ප්‍රභේදයකම පාඨ ඇත: යෝජනාවක් භාවිත කිරීමට එකක් හිස් කරන්න.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI සමාලෝචනය</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI සේවාව අක්ෂර වින්‍යාසය, ව්‍යාකරණ, ස්වරය සහ අයාචිත තැපැල් පෙරහන්වලට අකමැති වචන සඳහා පාඨය සමාලෝචනය කරයි. සොයාගැනීම් ඉඟි වේ; නිකුතුවේ කිසිවක් වෙනස් නොවේ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>භාෂාව</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>පාඨය සමාලෝචනය කරන්න</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI සේවාවට යවනු ලබන්නේ නිකුතුවේම අන්තර්ගතය පමණි, නොවිසඳූ ස්ථාන දරන්නන් සමඟ; දායකයන්ගේ කිසිදු දත්තයක් නොවේ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI යෝජනාව</translation>
+    </message>
+</context>
 </TS>
