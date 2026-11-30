@@ -599,3 +599,21 @@ Indexes: `cjwnl_series_member_sub` (series_id, subscription_id, unique); `cjwnl_
 | `cjwnl_edition_send` | `segment_id` | int, default `0` | Segment the send goes to; 0 = the whole list. |
 | `cjwnl_edition_send_item` | `person_tracking` | tinyint, default `0` | Bit field: 1 = links tracked per person, 2 = open pixel tracked per person. |
 | `cjwnl_edition_send` | `series_step_id` | int, default `0` | Series step the send belongs to; 0 = not a series send. |
+
+## 5.2.0: layout editions
+
+### cjwnl_edition_layout
+
+Class `CjwNewsletterEditionLayout` (`classes/layout/cjwnewslettereditionlayout.php`), [layout-editions.md](layout-editions.md).
+The mail layout of Exponential Layouts an edition is composed of. One row per edition object, not per version: the
+layout has draft and published states of its own. An edition without a row is rendered by its skin. The layout is
+found by its identifier (`cjwnl_edition_<contentobject_id>`); `layout_id` follows the published row.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `contentobject_id` | int, default `0` | Key: content object id of the edition. |
+| `layout_id` | int, default `0` | Id of the layout (`explayouts_layout.id`). |
+| `created` | int, default `0` | When the edition was composed of blocks (Unix time). |
+| `creator_id` | int, default `0` | Content object id of the user who did it. |
+
+Indexes: primary key `contentobject_id`; `cjwnl_edition_layout_layout` (layout_id).

@@ -17,6 +17,7 @@ extension points and translation strings. Only the markup changes.
 | Object edit form | The attributes of a list, a virtual list (with its filters), an edition and a subscription, and the list parts of the feature areas (`[ExtensionPointSettings] ListEditParts[]`: approval and article pool, skins and languages, tracking, SMS) |
 | Object view | The subscription attribute (yes and no as badges) |
 | Notification settings | The newsletter card (`notification/handler/cjwnewsletter/settings/edit.tpl`) |
+| Layout editions (5.2.0) | The layout part of the edition window (`newsletter/layout/edition_part.tpl`), the mail check (`newsletter/layout/check.tpl`, `warnings.tpl`) and the send form part (`newsletter/layout/send_form_part.tpl`); shared components and badges only, no stylesheet rule of their own |
 
 The admin4 based siteaccesses keep design admin in their design list (for extensions that only have admin
 templates). Without an admin4 copy, the extension's `design/admin` template would win over `design/standard`. The

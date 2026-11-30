@@ -77,6 +77,30 @@ doc/upgrade-5.1.md, doc/ai-assist.md):
 - Added: [AiAssistSettings] (Enabled=enabled: offered only where expai is active and its own switch is on). Only the
   edition's own content with unresolved placeholders is sent to the AI service, never subscriber data.
 
+Layout editions (planned for 5.2.0; database update `update/database/<engine>/5.2/dbupdate-5.1.0-to-5.2.0.sql`,
+doc/upgrade-5.2.md, doc/layout-editions.md; needs explayouts and explayouts_ui_api with mail layouts, without them
+nothing changes):
+
+- Added: A layout edition: "Compose with blocks" gives an edition a mail layout of Exponential Layouts and opens the
+  layout editor on it (group mail, back to the edition); one layout per edition, kept in the new table
+  cjwnl_edition_layout. "Detach layout" makes it a classic edition again until its first send.
+- Added: The mail rendering of the blocks: mail-safe HTML (tables, inline styles, images with width and alt, absolute
+  links, no script, form or media) and a text part for title, text, rich text, HTML snippet, image, button, spacer,
+  divider, card, quote, list, single content, column and two columns, declared in settings/explayouts.ini.append.php
+  ([MailBlockSettings], [MailBlock_<id>]) with the mail layout types mail_1_column and mail_header_main_footer.
+- Added: The newsletter blocks for mail layouts only: edition articles (pool picks included), articles for your
+  interests and conditional blocks with the settings of the newsletter condition tag.
+- Added: The skins frame a layout edition with outputformat/layout_html.tpl and layout_text.tpl (all four bundled
+  skins); the send form offers only such skins for it. New skin settings ContentWidth, FontFamily, TextColor,
+  LinkColor, BackgroundColor and DarkMode.
+- Added: The mail check of a layout edition (images without alternative text or given by address, blocks without a
+  mail rendering, filtered or styled free HTML, a mail above [LayoutEditionSettings] ClippingLimit, block text on a
+  list with several languages): warnings on the check page and in the send form that never stop a send.
+- Added: A send of a layout edition renders the published layout and keeps its output; a layout never published is
+  refused in the send form, unpublished changes are noted there.
+- Added: A copy of a template edition (recurring sends, new articles) gets its own published copy of the template's
+  layout; removing an edition removes its layout.
+
 4.3.3
 =====
 
