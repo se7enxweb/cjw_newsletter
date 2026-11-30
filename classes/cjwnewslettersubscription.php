@@ -123,6 +123,15 @@ class CjwNewsletterSubscription extends eZPersistentObject
                                                                    'datatype' => 'integer',
                                                                    'default' => 0,
                                                                    'required' => false ),
+                                         // the consent version a sign-up showed and its channel (form, graphql); empty for every other way in
+                                         'consent_version' => array( 'name' => 'ConsentVersion',
+                                                                     'datatype' => 'string',
+                                                                     'default' => '',
+                                                                     'required' => false ),
+                                         'consent_channel' => array( 'name' => 'ConsentChannel',
+                                                                     'datatype' => 'string',
+                                                                     'default' => '',
+                                                                     'required' => false ),
 
 
 

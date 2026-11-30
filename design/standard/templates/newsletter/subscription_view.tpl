@@ -186,6 +186,16 @@ full view of an subscription - with all related data
                                         {/if}
                                     </td>
                                 </tr>
+                                {if and( is_set( $subscription.consent_version ), $subscription.consent_version|ne( '' ) )}
+                                <tr>
+                                    <th>
+                                        {'Consent'|i18n( 'cjw_newsletter/subscription_view',, hash() )}
+                                    </th>
+                                    <td>
+                                        {$subscription.consent_version|wash} ({$subscription.consent_channel|wash})
+                                    </td>
+                                </tr>
+                                {/if}
                             </table>
 
                     </div>

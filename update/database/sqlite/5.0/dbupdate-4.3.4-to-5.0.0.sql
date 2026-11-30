@@ -1,0 +1,7 @@
+-- cjw_newsletter 4.3.4 -> 5.0.0, SQLite
+--
+-- Sign-up consent: cjwnl_subscription.consent_version and cjwnl_subscription.consent_channel.
+-- Run it once: it has no IF NOT EXISTS and fails on a database that has it already.
+
+ALTER TABLE cjwnl_subscription ADD COLUMN consent_version varchar(64) NOT NULL DEFAULT '';
+ALTER TABLE cjwnl_subscription ADD COLUMN consent_channel varchar(16) NOT NULL DEFAULT '';

@@ -492,7 +492,9 @@ CREATE TABLE cjwnl_subscription (
   approved INTEGER(11) NOT NULL DEFAULT '0',
   removed INTEGER(11) NOT NULL DEFAULT '0',
   remote_id varchar(255) NOT NULL DEFAULT '',
-  import_id INTEGER(11) NOT NULL DEFAULT '0'
+  import_id INTEGER(11) NOT NULL DEFAULT '0',
+  consent_version varchar(64) NOT NULL DEFAULT '',
+  consent_channel varchar(16) NOT NULL DEFAULT ''
 );
 CREATE  INDEX cjwnl_subscription__import_id ON cjwnl_subscription  ( import_id );
 CREATE  INDEX cjwnl_subscription__list_contentobject_id ON cjwnl_subscription  ( list_contentobject_id );

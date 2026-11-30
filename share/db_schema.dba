@@ -3297,6 +3297,20 @@ $schema = array (
         'not_null' => '1',
         'default' => 0,
       ),
+      'consent_version' => 
+      array (
+        'length' => 64,
+        'type' => 'varchar',
+        'not_null' => '1',
+        'default' => '',
+      ),
+      'consent_channel' => 
+      array (
+        'length' => 16,
+        'type' => 'varchar',
+        'not_null' => '1',
+        'default' => '',
+      ),
     ),
     'indexes' => 
     array (
