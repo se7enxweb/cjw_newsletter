@@ -257,6 +257,8 @@ CREATE TABLE cjwnl_subscription (
   removed integer NOT NULL DEFAULT 0,
   remote_id character varying(255) NOT NULL,
   import_id integer NOT NULL DEFAULT 0,
+  consent_version character varying(64) DEFAULT ''::character varying NOT NULL,
+  consent_channel character varying(16) DEFAULT ''::character varying NOT NULL,
   CONSTRAINT cjwnl_subscription_pkey PRIMARY KEY (id)
 );
 

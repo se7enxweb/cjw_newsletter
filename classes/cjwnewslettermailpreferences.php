@@ -11,7 +11,8 @@
  *    them; the gate adds the footer and the List-Unsubscribe headers (sendThroughGate()).
  *  - Consent log: subscribing, confirming, approving and unsubscribing (by the person or an administrator) are
  *    recorded with the source "bridge"; a confirmed subscription switches the category on, the last one
- *    removed switches it off (subscriptionChanged()).
+ *    removed switches it off (subscriptionChanged()). The row of a sign-up's new subscription carries the source
+ *    "signup" and the consent text shown with its version instead (withSignupConsent()).
  *  - Blacklist and suppression list: an address put on the blacklist is suppressed, one taken off is lifted,
  *    and the other way round ([SuppressionSettings] Listeners[] of mailpreferences.ini names this class).
  *
@@ -28,6 +29,46 @@ class CjwNewsletterMailPreferences
 
     /** @var bool a change this class makes is not mirrored back */
     protected static $busy = false;
+
+    /** @var string|array|null the wording of the sign-up running now (withSignupConsent()), by list object id when an array */
+    protected static $signupWording = null;
+
+    /**
+     * Runs the creation of a sign-up's subscriptions: the consent log rows written meanwhile for a subscription that
+     * starts (pending, or confirmed at once for the own account address) carry the source "signup" and the consent
+     * text shown with its version, instead of the system text. Outside of it nothing changes.
+     *
+     * @param string|array $wording the wording (CjwNewsletterConsent::wording()), or list object id => wording
+     * @param callable $create
+     * @return mixed what $create returns
+     */
+    public static function withSignupConsent( $wording, callable $create )
+    {
+        $previous = self::$signupWording;
+        self::$signupWording = $wording;
+        try
+        {
+            return $create();
+        }
+        finally
+        {
+            self::$signupWording = $previous;
+        }
+    }
+
+    /**
+     * @param CjwNewsletterSubscription $subscription
+     * @return string|null the sign-up wording for the subscription's list, null outside a sign-up
+     */
+    protected static function signupWordingFor( $subscription )
+    {
+        if ( self::$signupWording === null )
+            return null;
+        if ( !is_array( self::$signupWording ) )
+            return (string)self::$signupWording;
+        $listId = (int)$subscription->attribute( 'list_contentobject_id' );
+        return isset( self::$signupWording[$listId] ) ? (string)self::$signupWording[$listId] : null;
+    }
 
     /**
      * @return bool the e-mail preferences exist (classes and tables)
@@ -155,15 +196,20 @@ class CjwNewsletterMailPreferences
             $byAdmin = $new === CjwNewsletterSubscription::STATUS_REMOVED_ADMIN || $new === CjwNewsletterSubscription::STATUS_APPROVED;
             $prefs = expMailPreferences::forRecipient( $recipient );
             $state = $prefs->state( self::CATEGORY );
+            $signup = $kind === 'pending' || ( $kind === 'on' && $oldStatus === null ) ? self::signupWordingFor( $subscription ) : null;
             if ( $kind === 'pending' )
             {
-                $context = self::context( self::tr( 'Newsletter "%list": subscribed, waiting for the confirmation of the e-mail address', $list ) );
+                $context = $signup !== null ? expConsentContext::fromRequest( 'signup', $signup )
+                                            : self::context( self::tr( 'Newsletter "%list": subscribed, waiting for the confirmation of the e-mail address', $list ) );
                 expConsentLog::record( $recipient, self::CATEGORY, 'pending', $state, $state, $context );
             }
             else if ( $kind === 'on' )
             {
-                $context = self::context( $byAdmin ? self::tr( 'Newsletter "%list": subscription approved by an administrator', $list )
-                                                   : self::tr( 'Newsletter "%list": subscription confirmed', $list ) );
+                if ( $signup !== null )
+                    $context = expConsentContext::fromRequest( 'signup', $signup );
+                else
+                    $context = self::context( $byAdmin ? self::tr( 'Newsletter "%list": subscription approved by an administrator', $list )
+                                                       : self::tr( 'Newsletter "%list": subscription confirmed', $list ) );
                 if ( $state === expMailPreferences::ON && $prefs->isStored( self::CATEGORY ) )
                     expConsentLog::record( $recipient, self::CATEGORY, 'on', $state, $state, $context );
                 else

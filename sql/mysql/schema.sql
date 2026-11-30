@@ -203,6 +203,8 @@ CREATE TABLE cjwnl_subscription (
   removed int(11) NOT NULL,
   remote_id varchar(255) NOT NULL,
   import_id int(11) NOT NULL,
+  consent_version varchar(64) NOT NULL DEFAULT '',
+  consent_channel varchar(16) NOT NULL DEFAULT '',
   PRIMARY KEY (id),
   KEY list_contentobject_id (list_contentobject_id),
   KEY newsletter_user_id (newsletter_user_id),

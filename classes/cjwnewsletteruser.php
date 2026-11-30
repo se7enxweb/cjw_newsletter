@@ -595,10 +595,11 @@ class CjwNewsletterUser extends eZPersistentObject
      * This function is only a helpfunction
      *
      * @param $mailTemplate
+     * @param array $extraVariables more template variables, e.g. confirm_url (the link of a sign-up through the API)
      * @param bool $retry hand a temporary failure to the job queue (queue delivery); false for the job's own send
      * @return unknown_type
      */
-    function sendSubcriptionMail( $mailTemplate, $retry = true )
+    function sendSubcriptionMail( $mailTemplate, array $extraVariables = array(), $retry = true )
     {
         $tplResource = eZTemplateDesignResource::instance();
         $ini = eZINI::instance( 'site.ini' );
@@ -612,6 +613,9 @@ class CjwNewsletterUser extends eZPersistentObject
         $tpl = eZTemplate::factory();
         $tpl->setVariable( 'newsletter_user', $newsletterUser );
         $tpl->setVariable( 'hostname', $hostName );
+        $tpl->setVariable( 'confirm_url', '' );
+        foreach ( $extraVariables as $name => $value )
+            $tpl->setVariable( $name, $value );
         $templateResult = $tpl->fetch( $template ) ;
 
         // get subject from template var definition

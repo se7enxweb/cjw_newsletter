@@ -39,6 +39,8 @@ What you get:
 - Exponential 6.0.15 or later. The module views, the cronjob parts and the console commands are built on the
   kernel's `Exponential\Runnable` classes, and the deliverability, consent and approval features use the kernel's
   e-mail preferences and collaboration inbox (see [doc/upgrade-4.2.md](doc/upgrade-4.2.md#1-requirements)).
+- The newsletter on the GraphQL API ([doc/graphql.md](doc/graphql.md)) needs Exponential 6.0.15 or later, 7.0.0
+  included, with the GraphQL API switched on.
 - PHP 8.0 or later (tested up to 8.5).
 - MySQL / MariaDB, PostgreSQL or SQLite.
 - The PHP command line on the server, for the cron, the preview and background jobs.
@@ -243,6 +245,56 @@ The public views are on any siteaccess:
 Give the Anonymous role the functions `newsletter/subscribe`, `newsletter/configure`, `newsletter/unsubscribe` and
 `newsletter/archive`.
 
+The form checks every field (a list chosen, a valid address, the consent box, the fields of the feature areas) before
+it looks the address up, so a known and a new address get the same warnings and the same page. A known address gets
+the information mail with its configure link instead of a new subscription; nothing of the person changes. A
+blacklisted or suppressed address gets no mail.
+
+**Mail limit per address.** One address gets at most `SubscribeLimitPerAddress` opt-in and information mails per
+`SubscribeLimitPerAddressWindow` seconds (`cjw_newsletter.ini [GraphQLSettings]`, default 3 per day), through the
+form and the GraphQL API together; over it, no further mail goes out and the page stays the same. The counters use the
+rate limiter of the kernel's GraphQL API; a kernel without it has no such limit.
+
+### Consent text and version
+
+A sign-up shows a consent text, records the text and its version, and refuses a sign-up for a text that is no longer
+current. `cjw_newsletter.ini [ConsentSettings]`, per siteaccess (one text per language) or for the installation:
+
+```ini
+[ConsentSettings]
+# raise the version whenever the text changes
+Version=2026-12
+# plain text; empty: the package's default text, translated into the siteaccess's language
+Text=Yes, I would like to receive the newsletter of Example Ltd. by e-mail ...
+# a list's own text and version, by its content object id (both needed)
+ListVersion[123]=members-1
+ListText[123]=Yes, I would like to receive the members' newsletter ...
+```
+
+The shipped settings have `Version=1` and an empty `Text`: the package's short default text, in English and German.
+Have it reviewed for your site and set your own text. An empty `Version` switches the consent off: the form asks for
+none (as before 5.0) and the API offers no list.
+
+- The form shows the text of every consent that applies, each with a box to tick, and sends the version it showed. A
+  sign-up without the tick, or with a version that has changed since the form was shown, gets a warning and the form
+  again with the current text; nothing is stored or sent.
+- Every subscription a sign-up creates carries the version and the channel (`form` or `graphql`); the subscription
+  page of the administration shows them as "Consent: <version> (<channel>)".
+- With the kernel's e-mail preferences, the consent log gets the row of the sign-up with the source `signup`, the
+  action `pending` and the wording `<text> [consent version <version>, <channel>]`. The confirmation and the
+  unsubscribe are recorded as before. Without them, only the columns are written.
+- **Raise `Version` whenever you change `Text`.** The log row carries the text itself, so it stays true, but the
+  version on the subscription would name two texts.
+
+### Sign-up from a headless front end (GraphQL)
+
+On Exponential 6.0.15 or later (7.0.0 included) with the GraphQL API switched on, a front end can list the public
+lists (`newsletterLists`), sign up (`newsletterSubscribe`, double opt-in), confirm (`newsletterConfirm`) and
+unsubscribe (`newsletterUnsubscribe`), and other systems hear about confirmed and ended subscriptions through webhooks
+and GraphQL subscriptions. Nothing of it is in the schema until `cjw_newsletter.ini [GraphQLSettings]
+PublicListList[]` names a list. Settings, answers, limits, examples and what anonymous callers need:
+[doc/graphql.md](doc/graphql.md).
+
 ### Template operators and fetch functions
 
 ```
@@ -379,6 +431,12 @@ Administrator role of a standard installation has `newsletter/*`.
 Replace the files (or run `composer update se7enxweb/cjw_newsletter`), run the database updates of the releases in
 between from `update/database/<engine>/`, regenerate the autoloads and clear the caches. From 4.1, follow
 [doc/upgrade-4.2.md](doc/upgrade-4.2.md) step by step; from 4.2, follow [doc/upgrade-4.3.md](doc/upgrade-4.3.md). Every release is described in [CHANGELOG](CHANGELOG).
+
+To 5.0: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` **once**, before the new files are used (it
+adds `cjwnl_subscription.consent_version` and `consent_channel`; the persistent class needs them). Then check the
+consent text (README, "Consent text and version"): the shipped settings switch the consent box of the form on with the
+package's default text. An override of `newsletter/subscribe.tpl` needs the consent block of the standard template
+(`Subscription_ConsentVersion[]`, `Subscription_ConsentTicked[]`), or every sign-up is refused.
 
 ## Known limits
 

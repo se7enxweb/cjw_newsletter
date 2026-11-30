@@ -3,6 +3,33 @@
 Unreleased
 ==========
 
+Release note: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` once before the new files are used (two
+new columns of `cjwnl_subscription`). The shipped settings switch a consent box on the subscribe form on, with the
+package's default text (`[ConsentSettings] Version=1`); set your own text, or `Version=` to switch it off. A site
+with its own override of `newsletter/subscribe.tpl` must add the consent block of the standard template (the hidden
+`Subscription_ConsentVersion[]` and the box `Subscription_ConsentTicked[]`), or every sign-up is refused with "The
+consent text has changed".
+
+- Added: The newsletter on the GraphQL API of Exponential 6.0.15 or later (7.0.0 included): the query
+  `newsletterLists` and the mutations `newsletterSubscribe` (double opt-in), `newsletterConfirm` and
+  `newsletterUnsubscribe`, for the lists named in `[GraphQLSettings] PublicListList[]` (doc/graphql.md).
+- Added: The newsletter mutations have a guard of their own that applies the kernel's rules of every mutation except
+  the refusal of anonymous callers; they work only on public lists and are limited per caller and per address.
+- Added: Limits per address for opt-in and information mails (form and API together) and per caller for the API
+  (`SubscribeLimitPerAddress`, `SubscribeLimitPerClient`, `HashLimitPerClient`).
+- Added: A consent text and version per siteaccess and per list (`[ConsentSettings]`), with a short default text in
+  English and German. The form shows it with a box to tick, the API answers it; a sign-up for a version that is no
+  longer current is refused.
+- Added: The consent of a sign-up is recorded: the version and channel on each new subscription (new columns
+  `cjwnl_subscription.consent_version` and `consent_channel`, shown on the subscription page of the administration)
+  and the text shown with its version in the kernel's consent log (source `signup`).
+- Added: The opt-in and information mails of an API sign-up can link to a page of the front end (`ConfirmUrl`).
+- Added: Confirmed and ended subscriptions are events of the kernel's GraphQL event journal (kind `mutation`, names
+  `newsletterSubscriptionConfirmed` and `newsletterUnsubscribed`, the list's object id, nothing of the person), for
+  webhooks and GraphQL subscriptions.
+- Updated: The subscribe form checks every field before it looks the address up and answers the same for a known and
+  a new address: a known address no longer skips the checks, and the form no longer tells templates that the address
+  exists (`user_email_already_exists` is always false). A blacklisted or suppressed address gets no mail.
 - Added: Queue delivery through the job queue expqueue, off by default (`[QueueDeliverySettings] QueueDelivery`). The
   queue of a send is created by a job as soon as it is due, each send is delivered batch by batch by one job (the
   next run when the rate limit, a pause or a retry lets the next batch go), and sends of different transports run
