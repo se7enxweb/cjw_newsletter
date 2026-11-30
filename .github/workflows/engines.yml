@@ -1,0 +1,369 @@
+# cjw_newsletter on the seven databases that carry a whole Exponential site: SQLite, PostgreSQL, MongoDB, MariaDB,
+# MySQL, Oracle (extension ezoracle, oci8) and Microsoft SQL Server (sqlsrv, pdo_sqlsrv, PDO_ODBC).
+#
+# Each leg checks out the kernel (se7enxweb/exponential, main) as the host, installs it with Composer, puts this
+# checkout at extension/cjw_newsletter, installs a site on the leg's database (exp:install), switches the newsletter
+# on and creates its tables the way an existing site does (exp:upgrade:database, step 6.0.15-active-extension-tables),
+# creates a newsletter list, and then runs:
+#   - the package tests (extension/cjw_newsletter/tests),
+#   - the kernel's live suite (testsuite cjw_newsletter) against the site,
+#   - the schema check: the newsletter tables of the site's database equal share/db_schema.dba,
+#   - the upgrade check: the schema of an older release plus every update file of the leg's engine equals a new
+#     installation of this checkout, from the engine's baseline (bin/php/dbschema.php --baseline) and from the
+#     newest release tag,
+#   - and that the generated schema files (sql/oracle, sql/sqlserver, sql/mongodb) are current.
+# Where the site cannot be installed, the leg writes the database settings itself and still runs the package tests,
+# the schema install and the upgrade check; the summary says which parts ran. A failing part fails the leg.
+#
+# A later release adds its update file for every engine (doc/databases.md); this matrix proves install, upgrade and
+# suite for all of them without a change here.
+name: Engines
+
+on:
+  push:
+    branches: [ master, main, 'feature/engines' ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  COMPOSER_ROOT_VERSION: dev-main
+  CI_COMPOSER_FILE: composer.ci-engines.json
+
+jobs:
+  engine:
+    name: ${{ matrix.label }}
+    # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      # the runners are shared with the kernel's CI
+      max-parallel: 4
+      matrix:
+        include:
+          - { engine: sqlite,     label: 'SQLite',            install: sqlite,    php_ext: '',                              password: '' }
+          - { engine: postgresql, label: 'PostgreSQL 17',     install: pgsql,     php_ext: 'pgsql, pdo_pgsql',              password: 'CiNewsletter2026' }
+          - { engine: mongodb,    label: 'MongoDB 7',         install: mongodb,   php_ext: 'mongodb',                       password: '' }
+          - { engine: mariadb,    label: 'MariaDB 11.8',      install: mariadb,   php_ext: 'mysqli, pdo_mysql',             password: 'CiNewsletter2026' }
+          - { engine: mysql,      label: 'MySQL 8.0',         install: mysql,     php_ext: 'mysqli, pdo_mysql',             password: 'CiNewsletter2026' }
+          - { engine: oracle,     label: 'Oracle Free 23',    install: oracle,    php_ext: 'oci8',                          password: 'CiNewsletter2026' }
+          - { engine: sqlserver,  label: 'SQL Server 2022',   install: sqlserver, php_ext: 'sqlsrv, pdo_sqlsrv, pdo_odbc',  password: 'Ci-Newsletter-2026!' }
+
+    env:
+      ENGINE: ${{ matrix.engine }}
+      DB_PASSWORD: ${{ matrix.password }}
+      REPORT: ${{ github.workspace }}/engine-report
+
+    steps:
+      - name: Check out the kernel (the host)
+        uses: actions/checkout@v4
+        with:
+          repository: se7enxweb/exponential
+          ref: main
+
+      - name: Start the database
+        run: |
+          mkdir -p "$REPORT"
+          wait_for() { for i in $(seq 1 "$1"); do if eval "$2" >/dev/null 2>&1; then return 0; fi; sleep 5; done; docker logs --tail 60 db || true; echo "::error::$ENGINE did not answer"; return 1; }
+          case "$ENGINE" in
+            sqlite) ;;
+            postgresql)
+              docker run -d --name db -p 5432:5432 -e POSTGRES_PASSWORD="$DB_PASSWORD" postgres:17
+              wait_for 60 "docker exec db pg_isready -h 127.0.0.1 -U postgres"
+              for d in exponential cjwnl_upgrade cjwnl_fresh; do docker exec db psql -v ON_ERROR_STOP=1 -U postgres -c "CREATE DATABASE $d"; done
+              ;;
+            mongodb)
+              docker run -d --name db -p 27017:27017 mongo:7
+              wait_for 60 "docker exec db mongosh --quiet --eval 'db.runCommand({ping:1})'"
+              ;;
+            mariadb)
+              docker run -d --name db -p 3306:3306 -e MARIADB_ROOT_PASSWORD="$DB_PASSWORD" mariadb:11.8
+              wait_for 60 "docker exec db mariadb -uroot -p\"$DB_PASSWORD\" -e 'SELECT 1'"
+              docker exec db mariadb -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE exponential CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
+              ;;
+            mysql)
+              docker run -d --name db -p 3306:3306 -e MYSQL_ROOT_PASSWORD="$DB_PASSWORD" mysql:8.0 --default-authentication-plugin=mysql_native_password
+              wait_for 60 "docker exec db mysql -h127.0.0.1 -uroot -p\"$DB_PASSWORD\" -e 'SELECT 1'"
+              docker exec db mysql -h127.0.0.1 -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE exponential CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
+              ;;
+            oracle)
+              docker run -d --name db -p 1521:1521 -e ORACLE_PASSWORD="$DB_PASSWORD" -e APP_USER=exponential -e APP_USER_PASSWORD="$DB_PASSWORD" gvenzl/oracle-free:23-slim
+              wait_for 120 "docker exec db healthcheck.sh"
+              # the two databases of the upgrade check are users (schemas) on Oracle
+              printf '%s\n' \
+                "CREATE USER cjwnl_upgrade IDENTIFIED BY \"$DB_PASSWORD\" QUOTA UNLIMITED ON USERS;" \
+                "CREATE USER cjwnl_fresh IDENTIFIED BY \"$DB_PASSWORD\" QUOTA UNLIMITED ON USERS;" \
+                "GRANT CREATE SESSION, CREATE TABLE, CREATE SEQUENCE, CREATE TRIGGER, CREATE VIEW TO cjwnl_upgrade, cjwnl_fresh;" \
+                "EXIT;" | docker exec -i db sqlplus -s "system/$DB_PASSWORD@//localhost/FREEPDB1"
+              ;;
+            sqlserver)
+              docker run -d --name db -p 1433:1433 -e ACCEPT_EULA=Y -e MSSQL_PID=Developer -e MSSQL_SA_PASSWORD="$DB_PASSWORD" -e MSSQL_MEMORY_LIMIT_MB=2048 mcr.microsoft.com/mssql/server:2022-latest
+              wait_for 100 "docker exec db /opt/mssql-tools18/bin/sqlcmd -C -No -S localhost -U sa -P \"$DB_PASSWORD\" -Q 'SELECT 1'"
+              for d in exponential cjwnl_upgrade cjwnl_fresh; do
+                docker exec db /opt/mssql-tools18/bin/sqlcmd -C -No -b -S localhost -U sa -P "$DB_PASSWORD" \
+                  -Q "CREATE DATABASE $d COLLATE Latin1_General_100_CI_AS_SC_UTF8; ALTER DATABASE $d SET READ_COMMITTED_SNAPSHOT ON;"
+              done
+              ;;
+          esac
+
+      - name: Install Microsoft ODBC Driver 18
+        if: matrix.engine == 'sqlserver'
+        run: |
+          if ! ls /opt/microsoft/msodbcsql18/lib64/libmsodbcsql-18.*.so.* >/dev/null 2>&1; then
+            if ! grep -rqs packages.microsoft.com /etc/apt/sources.list /etc/apt/sources.list.d/; then
+              curl -fsSL https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --batch --yes --dearmor -o /usr/share/keyrings/microsoft-prod.gpg
+              echo "deb [arch=amd64 signed-by=/usr/share/keyrings/microsoft-prod.gpg] https://packages.microsoft.com/ubuntu/$(lsb_release -rs)/prod $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/mssql-release.list
+            fi
+            sudo apt-get -o Acquire::Retries=3 update
+            sudo ACCEPT_EULA=Y apt-get -o Acquire::Retries=3 install -y msodbcsql18 unixodbc-dev
+          fi
+          ls /opt/microsoft/msodbcsql18/lib64/
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, libxml, mbstring, pcre, json, iconv, reflection, session, spl, simplexml, gd, intl, xsl, curl, zlib, zip, pdo, pdo_sqlite, sqlite3, ${{ matrix.php_ext }}
+          ini-values: memory_limit=2G
+          coverage: none
+          tools: composer:v2
+
+      - name: Install the kernel's dependencies
+        run: |
+          cp composer.json "${CI_COMPOSER_FILE}"
+          # PHP 8.3: PHPUnit 11.5 (Composer would pick PHPUnit 13, which needs 8.4)
+          COMPOSER="${CI_COMPOSER_FILE}" composer require --dev --no-update --no-interaction "phpunit/phpunit:^11.5"
+          if [ "$ENGINE" = mongodb ]; then
+            COMPOSER="${CI_COMPOSER_FILE}" composer require --no-update --no-interaction "mongodb/mongodb:^1.21 || ^2.0"
+          fi
+          for attempt in 1 2 3; do
+            COMPOSER="${CI_COMPOSER_FILE}" composer update --with-all-dependencies --prefer-dist --no-progress --no-interaction --ignore-platform-req=php --ignore-platform-req=ext-mongodb && break
+            [ "$attempt" = 3 ] && exit 1
+            echo "::warning::composer update failed (attempt $attempt of 3)"
+            sleep $((attempt * 15))
+          done
+          test -x vendor/bin/phpunit
+          test -d extension/ezoracle || echo "::warning::extension/ezoracle is missing"
+
+      - name: Check out this package at extension/cjw_newsletter
+        uses: actions/checkout@v4
+        with:
+          path: extension/cjw_newsletter
+          # the tags: the upgrade check starts from released schemas
+          fetch-depth: 0
+
+      - name: Generate autoloads
+        run: php bin/php/ezpgenerateautoloads.php -s -e
+
+      - name: Install a site
+        id: install
+        continue-on-error: true
+        run: |
+          mkdir -p settings/override
+          printf '<?php /* #?ini charset="utf-8"?\n[ManualSettings]\nBuildOnInstall=disabled\n*/ ?>\n' > settings/override/exphelp.ini.append.php
+          case "$ENGINE" in
+            sqlite)     set -- --db=sqlite ;;
+            postgresql) set -- --db=pgsql --db-host=127.0.0.1 --db-port=5432 --db-name=exponential --db-user=postgres ;;
+            mongodb)    set -- --db=mongodb --db-host=127.0.0.1 --db-port=27017 --db-name=exponential ;;
+            mariadb)    set -- --db=mariadb --db-host=127.0.0.1 --db-port=3306 --db-name=exponential --db-user=root ;;
+            mysql)      set -- --db=mysql --db-host=127.0.0.1 --db-port=3306 --db-name=exponential --db-user=root ;;
+            oracle)     set -- --db=oracle --db-host=127.0.0.1 --db-port=1521 --db-name=FREEPDB1 --db-user=exponential ;;
+            sqlserver)  set -- --db=sqlserver --db-host=127.0.0.1 --db-port=1433 --db-name=exponential --db-user=sa --db-trust-server-certificate ;;
+          esac
+          start=$(date +%s)
+          EXP_INSTALL_DB_PASSWORD="$DB_PASSWORD" php bin/php/install.php "$@" --apply --password=Ci-Newsletter-Admin-2026 --no-crontab 2>&1 | tee "$REPORT/install.log"
+          status=${PIPESTATUS[0]}
+          echo "installed in $(( $(date +%s) - start )) s, exit $status"
+          exit $status
+
+      # Without a site the package's schema tools still need the database settings and the extensions
+      - name: Database settings without a site
+        if: steps.install.outcome != 'success'
+        run: |
+          case "$ENGINE" in
+            sqlite)     impl=sqlite3;      server=;          port=;      user=;            db=exponential.db ;;
+            postgresql) impl=ezpostgresql; server=127.0.0.1; port=5432;  user=postgres;    db=exponential ;;
+            mongodb)    impl=mongodb;      server=127.0.0.1; port=27017; user=;            db=exponential ;;
+            mariadb|mysql) impl=ezmysqli;  server=127.0.0.1; port=3306;  user=root;        db=exponential ;;
+            oracle)     impl=ezoracle;     server=127.0.0.1; port=1521;  user=exponential; db=127.0.0.1:1521/FREEPDB1 ;;
+            sqlserver)  impl=sqlserver;    server=127.0.0.1; port=1433;  user=sa;          db=exponential ;;
+          esac
+          {
+            echo '<?php /* #?ini charset="utf-8"?'
+            echo '[DatabaseSettings]'
+            echo "DatabaseImplementation=$impl"
+            echo "Server=$server"
+            echo "Port=$port"
+            echo "User=$user"
+            echo "Password=$DB_PASSWORD"
+            echo "Database=$db"
+            echo '[SQLServerSettings]'
+            echo 'Encrypt=yes'
+            echo 'TrustServerCertificate=yes'
+            echo '[ExtensionSettings]'
+            echo 'ActiveExtensions[]'
+            echo 'ActiveExtensions[]=ezoracle'
+            echo 'ActiveExtensions[]=cjw_newsletter'
+            echo '*/ ?>'
+          } > settings/override/site.ini.append.php
+          echo "NO_SITE=1" >> "$GITHUB_ENV"
+
+      - name: Switch the newsletter on and create its tables
+        id: tables
+        continue-on-error: true
+        run: |
+          f=settings/override/site.ini.append.php
+          if ! grep -q '^ActiveExtensions\[\]=cjw_newsletter$' "$f"; then
+            # before the first entry, after the list's reset line
+            sed -i '0,/^ActiveExtensions\[\]=/s//ActiveExtensions[]=cjw_newsletter\n&/' "$f"
+          fi
+          grep -q '^ActiveExtensions\[\]=cjw_newsletter$' "$f"
+          php bin/php/ezpgenerateautoloads.php -e
+          php bin/php/ezcache.php --clear-all || true
+          if [ -n "${NO_SITE:-}" ]; then
+            # no site: the tables straight from share/db_schema.dba with the engine's schema handler
+            php extension/cjw_newsletter/bin/php/dbschema.php --install 2>&1 | tee "$REPORT/tables.log"
+            test "${PIPESTATUS[0]}" = 0
+            exit 0
+          fi
+          php bin/php/console exp:upgrade:database --apply --only=6.0.15-active-extension-tables --no-backup 2>&1 | tee "$REPORT/tables.log"
+          test "${PIPESTATUS[0]}" = 0
+
+      - name: Generated schema files are current
+        id: files
+        continue-on-error: true
+        run: php extension/cjw_newsletter/bin/php/dbschema.php --check-files
+
+      - name: Schema check
+        id: schema
+        if: steps.tables.outcome == 'success'
+        continue-on-error: true
+        run: |
+          sa="-s admin"; [ -n "${NO_SITE:-}" ] && sa=
+          php extension/cjw_newsletter/bin/php/dbschema.php $sa --check 2>&1 | tee "$REPORT/schema.log"
+          test "${PIPESTATUS[0]}" = 0
+
+      - name: Upgrade check
+        id: upgrade
+        continue-on-error: true
+        run: |
+          sa="-s admin"; [ -n "${NO_SITE:-}" ] && sa=
+          read -r engine baseline < <(php extension/cjw_newsletter/bin/php/dbschema.php $sa --baseline | tail -n 1)
+          newest=$(git -C extension/cjw_newsletter tag -l '[0-9]*' --sort=version:refname | tail -n 1)
+          echo "engine $engine, baseline $baseline, newest release $newest"
+          case "$ENGINE" in
+            sqlite) up=cjwnl_upgrade.db; fresh=cjwnl_fresh.db ;;
+            *)      up=cjwnl_upgrade;    fresh=cjwnl_fresh ;;
+          esac
+          [ "$ENGINE" = oracle ] && export CJWNL_SCRATCH_DB_PASSWORD="$DB_PASSWORD"
+          # every starting point runs, also after one failed
+          set +e +o pipefail
+          failed=0
+          for from in $(printf '%s\n' "$baseline" "$newest" | sort -uV); do
+            git -C extension/cjw_newsletter show "$from:share/db_schema.dba" > "$RUNNER_TEMP/cjwnl-$from.dba"
+            # a release that shipped its own schema file for this engine: its sites were made from that file, which
+            # can name indexes and defaults otherwise than the installer; tables and columns must match, the rest is
+            # reported as notes
+            dir=$engine; extra=()
+            if git -C extension/cjw_newsletter show "$from:sql/$dir/schema.sql" > "$RUNNER_TEMP/cjwnl-$from-$dir.sql" 2>/dev/null \
+               && ! grep -q 'Generated from share/db_schema.dba' "$RUNNER_TEMP/cjwnl-$from-$dir.sql"; then
+              extra=(--from-sql="$RUNNER_TEMP/cjwnl-$from-$dir.sql" --level=columns)
+            fi
+            echo "::group::upgrade check from $from ${extra[*]}"
+            php extension/cjw_newsletter/bin/php/dbschema.php $sa --upgrade-check --from="$from" --from-schema="$RUNNER_TEMP/cjwnl-$from.dba" \
+              --upgrade-db="$up" --fresh-db="$fresh" "${extra[@]}" 2>&1 | tee -a "$REPORT/upgrade.log"
+            [ "${PIPESTATUS[0]}" = 0 ] || failed=1
+            echo "::endgroup::"
+          done
+          exit $failed
+
+      - name: Newsletter list
+        id: list
+        if: steps.tables.outcome == 'success' && steps.install.outcome == 'success'
+        continue-on-error: true
+        run: |
+          php extension/cjw_newsletter/tests/ci/newsletter-list.php -s admin 2>&1 | tee "$REPORT/list.log"
+          id=$(sed -n 's/^CJWNL_TEST_LIST_OBJECT_ID=\([0-9][0-9]*\)$/\1/p' "$REPORT/list.log" | tail -n 1)
+          test -n "$id"
+          echo "CJWNL_TEST_LIST_OBJECT_ID=$id" >> "$GITHUB_ENV"
+
+      - name: Package tests
+        id: package
+        continue-on-error: true
+        run: vendor/bin/phpunit --colors=always --log-junit "$REPORT/package.xml" extension/cjw_newsletter/tests
+
+      - name: Live suite (testsuite cjw_newsletter)
+        id: live
+        if: steps.list.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 75
+        env:
+          EXP_TEST_SITEACCESS: admin
+        run: vendor/bin/phpunit --colors=always --log-junit "$REPORT/live.xml" --testsuite cjw_newsletter
+
+      - name: Summary
+        if: always()
+        run: |
+          counts() {
+            [ -s "$1" ] || { echo "not run"; return; }
+            python3 -I - "$1" <<'PY'
+          import sys, xml.etree.ElementTree as ET
+          root = ET.parse(sys.argv[1]).getroot()
+          s = root if root.tag == 'testsuite' else root.find('testsuite')
+          a = {k: int(s.get(k, 0)) for k in ('tests', 'assertions', 'failures', 'errors', 'skipped')}
+          print('{tests} tests, {failures} failures, {errors} errors, {skipped} skipped'.format(**a))
+          PY
+          }
+          row="| ${{ matrix.label }} | ${{ steps.install.outcome }} | ${{ steps.tables.outcome }} | $(counts "$REPORT/package.xml") | $(counts "$REPORT/live.xml") | ${{ steps.schema.outcome }} | ${{ steps.upgrade.outcome }} | ${{ steps.files.outcome }} |"
+          {
+            echo "| Engine | Site install | Tables | Package tests | Live suite | Schema check | Upgrade check | Schema files |"
+            echo "|---|---|---|---|---|---|---|---|"
+            echo "$row"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "$row" > "$REPORT/row.md"
+
+      - name: Logs
+        if: always()
+        run: |
+          cp var/log/*.log "$REPORT/" 2>/dev/null || true
+          for f in var/log/error.log var/log/setup.log; do
+            [ -f "$f" ] || continue
+            echo "== $f (last 80 lines)"; tail -n 80 "$f"
+          done
+
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine-${{ matrix.engine }}
+          path: engine-report
+          if-no-files-found: ignore
+
+      - name: Fail when a part failed
+        run: |
+          for part in "install:${{ steps.install.outcome }}" "tables:${{ steps.tables.outcome }}" "files:${{ steps.files.outcome }}" \
+                      "schema:${{ steps.schema.outcome }}" "upgrade:${{ steps.upgrade.outcome }}" "list:${{ steps.list.outcome }}" \
+                      "package:${{ steps.package.outcome }}" "live:${{ steps.live.outcome }}"; do
+            echo "$part"
+          done
+          test "${{ steps.install.outcome }}" = success
+          test "${{ steps.tables.outcome }}" = success
+          test "${{ steps.files.outcome }}" = success
+          test "${{ steps.schema.outcome }}" = success
+          test "${{ steps.upgrade.outcome }}" = success
+          test "${{ steps.list.outcome }}" = success
+          test "${{ steps.package.outcome }}" = success
+          test "${{ steps.live.outcome }}" = success
+
+      - name: Clean up
+        if: always()
+        run: |
+          rm -f "${CI_COMPOSER_FILE}" "${CI_COMPOSER_FILE%.json}.lock"
+          docker rm -f db || true

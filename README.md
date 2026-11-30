@@ -42,7 +42,9 @@ What you get:
 - The newsletter on the GraphQL API ([doc/graphql.md](doc/graphql.md)) needs Exponential 6.0.15 or later, 7.0.0
   included, with the GraphQL API switched on.
 - PHP 8.0 or later (tested up to 8.5).
-- MySQL / MariaDB, PostgreSQL or SQLite.
+- One of the seven site databases: SQLite, PostgreSQL, MongoDB, MariaDB, MySQL, Oracle (extension ezoracle) or
+  Microsoft SQL Server / Azure SQL. The schema of each, its update files and the CI that proves them are described in
+  [doc/databases.md](doc/databases.md).
 - The PHP command line on the server, for the cron, the preview and background jobs.
 - A way to send mail: SMTP, sendmail, or the `file` transport for testing.
 
@@ -75,18 +77,19 @@ If you use the website toolbar (`ezwt`), list `cjw_newsletter` before it.
 
 ### 3. Create the database tables
 
-A new installation takes the schema of its database engine:
+A site installed with the newsletter active gets its tables from the installer. On an existing site, after step 2:
 
 ```bash
-# MySQL / MariaDB
-mysql -u <user> -p <database> < extension/cjw_newsletter/sql/mysql/schema.sql
-# PostgreSQL
-psql -U <user> -d <database> -f extension/cjw_newsletter/sql/postgresql/schema.sql
-# SQLite
-sqlite3 var/storage/sqlite3/sqlite.db < extension/cjw_newsletter/sql/sqlite/schema.sql
+./console exp:upgrade:database --apply      # step 6.0.15-active-extension-tables, every engine
+# or the package's own command (creates only what is missing)
+php extension/cjw_newsletter/bin/php/dbschema.php -s <admin siteaccess> --install
 ```
 
-`share/db_schema.dba` holds the same schema in the kernel's database-independent format, for installers.
+Both create the tables from `share/db_schema.dba` with the schema handler of the site's database. To create them by
+hand, each engine has its file: `sql/mysql/schema.sql` (MariaDB too), `sql/postgresql/schema.sql`,
+`sql/sqlite/schema.sql`, `sql/oracle/schema.sql`, `sql/sqlserver/schema.sql` and `sql/mongodb/schema.json`
+(collections and indexes). The last three are written from `share/db_schema.dba` by
+`bin/php/dbschema.php --write-files`. See [doc/databases.md](doc/databases.md).
 
 ### 4. Regenerate the autoloads and clear the caches
 
@@ -396,6 +399,7 @@ Every command shows its options with `--help`; most have `--dry-run`.
 ./console ext:cjw_newsletter:import-eznewsletter --dry-run  # migrate from eznewsletter
 ./console ext:cjw_newsletter:translatable-fields --dry-run  # upgrade step of 4.2.0
 ./console ext:cjw_newsletter:class-languages --dry-run      # upgrade step of 4.2.1
+./console ext:cjw_newsletter:dbschema --check               # tables against share/db_schema.dba (--update, --upgrade-check)
 ```
 
 Without `./console`, run the scripts directly, for example `php extension/cjw_newsletter/bin/php/status.php`.
@@ -429,7 +433,9 @@ Administrator role of a standard installation has `newsletter/*`.
 ## Upgrading
 
 Replace the files (or run `composer update se7enxweb/cjw_newsletter`), run the database updates of the releases in
-between from `update/database/<engine>/`, regenerate the autoloads and clear the caches. From 4.1, follow
+between from `update/database/<engine>/` (`./console ext:cjw_newsletter:dbschema --update --from=<old release> --apply`
+lists and runs them on every engine; Oracle, SQL Server and MongoDB have files from 4.3.3 on, see
+[doc/databases.md](doc/databases.md)), regenerate the autoloads and clear the caches. From 4.1, follow
 [doc/upgrade-4.2.md](doc/upgrade-4.2.md) step by step; from 4.2, follow [doc/upgrade-4.3.md](doc/upgrade-4.3.md). Every release is described in [CHANGELOG](CHANGELOG).
 
 To 5.0: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` **once**, before the new files are used (it
@@ -440,7 +446,9 @@ package's default text. An override of `newsletter/subscribe.tpl` needs the cons
 
 ## Known limits
 
-- Oracle works only through the kernel's driver and is untested for 4.2.
+- Oracle, SQL Server and MongoDB have update files from 4.3.3 on; a site on them with an older release installs the
+  newsletter tables fresh. The CI (`.github/workflows/engines.yml`) runs every engine; its last results are in the
+  pull request that added it.
 - Tracking, SMS, rate limits and mail-in are off until you switch them on.
 - On a kernel older than 6.0.15 the extension does not run.
 - The content tree shows the newsletter classes with Bootstrap icons only on a kernel whose icon operator falls back

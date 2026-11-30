@@ -50,6 +50,15 @@ consent text has changed".
 - Updated: The send figures count items being sent and of unknown outcome on their own (`items_sending`,
   `items_unknown`); a send without them shows the figures it always showed.
 - Updated: composer.json suggests se7enxweb/expqueue.
+- Added: The newsletter tables on Oracle (sql/oracle/schema.sql), SQL Server and Azure SQL (sql/sqlserver/schema.sql)
+  and MongoDB (sql/mongodb/schema.json), written from share/db_schema.dba with the kernel's schema handlers, and the
+  update directories update/database/{oracle,sqlserver,mongodb}/, which start at 4.3.3 (doc/databases.md).
+- Added: ext:cjw_newsletter:dbschema (bin/php/dbschema.php): writes and checks the generated schema files, creates
+  missing tables, compares a database with share/db_schema.dba, lists and runs the update files of the database's
+  engine, and proves that an older release's schema plus the update files equals a new installation.
+- Added: The workflow .github/workflows/engines.yml installs a site with the newsletter on SQLite, PostgreSQL,
+  MongoDB, MariaDB, MySQL, Oracle and SQL Server and runs the package tests, the kernel's live suite, the schema check
+  and the upgrade check on each.
 
 4.3.3
 =====
