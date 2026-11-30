@@ -267,4 +267,27 @@ $FunctionList['segment_send_options'] = array( 'name' => 'segment_send_options',
                                'parameter_type' => 'standard',
                                'parameters' => array( array( 'name' => 'object_version', 'type' => 'mixed', 'required' => true ) ) );
 // ---- end N7 fetch functions
+// ---- 5.1.0 AI assist: fetch functions
+// {fetch( 'newsletter', 'copy_check', hash( 'node_id', $node_id ) )} the rule checks of the edition before it is sent
+$FunctionList['copy_check'] = array( 'name' => 'copy_check',
+                               'operation_types' => array( 'read' ),
+                               'call_method' => array( 'class' => 'CjwNewsletterAiAssistHooks',
+                                                       'method' => 'fetchCopyCheck' ),
+                               'parameter_type' => 'standard',
+                               'parameters' => array( array( 'name' => 'node_id', 'type' => 'integer', 'required' => true ) ) );
+// {fetch( 'newsletter', 'ai_available', hash() )} true when the AI parts may be offered to the current user
+$FunctionList['ai_available'] = array( 'name' => 'ai_available',
+                               'operation_types' => array( 'read' ),
+                               'call_method' => array( 'class' => 'CjwNewsletterAiAssistHooks',
+                                                       'method' => 'fetchAiAvailable' ),
+                               'parameter_type' => 'standard',
+                               'parameters' => array() );
+// {fetch( 'newsletter', 'ai_languages', hash( 'node_id', $node_id ) )} locale => name, the languages of an AI review
+$FunctionList['ai_languages'] = array( 'name' => 'ai_languages',
+                               'operation_types' => array( 'read' ),
+                               'call_method' => array( 'class' => 'CjwNewsletterAiAssistHooks',
+                                                       'method' => 'fetchAiLanguages' ),
+                               'parameter_type' => 'standard',
+                               'parameters' => array( array( 'name' => 'node_id', 'type' => 'integer', 'required' => true ) ) );
+// ---- end AI assist fetch functions
 ?>
