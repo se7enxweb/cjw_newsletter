@@ -1,0 +1,2 @@
+{* Text of the layout block "card": title, text and link. *}
+{if $block.values.title|ne( '' )}{$block.values.title|cjwnl_text_underline( '-' )}{"\n"}{/if}{if $block.values.content|ne( '' )}{$block.values.content|cjwnl_text_wrap( 72 )}{"\n"}{/if}{if first_set( $block.values.link_url, '' )|ne( '' )}{$block.values.link_label}: {cond( $block.values.link_url|begins_with( '[[' ), $block.values.link_url, $block.values.link_url|cjwnl_abs_url )}{"\n"}{/if}{"\n"}

@@ -1,0 +1,2 @@
+{* Text of the layout block "single": name, intro and the absolute address of the content item. *}
+{if $block.values.link|ne( '' )}{if $block.values.name|ne( '' )}{$block.values.name|cjwnl_text_underline( '-' )}{"\n"}{/if}{if $block.values.intro|ne( '' )}{$block.values.intro|striptags|shorten( 300 )|cjwnl_text_wrap( 72 )}{"\n"}{/if}{'Read more'|i18n( 'cjw_newsletter/layout' )}: {$block.values.link|cjwnl_abs_url}{"\n"}{"\n"}{/if}

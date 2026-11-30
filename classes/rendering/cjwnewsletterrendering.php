@@ -38,21 +38,40 @@ class CjwNewsletterRendering
     }
 
     /**
+     * The settings of a skin. The keys from content_width on are what the mail templates of layout blocks write
+     * inline (5.2.0); every value is checked, an invalid one gives the default.
+     *
      * @param string $skin
-     * @return array hash( name, description, preview_image, text_format, accent )
+     * @param eZINI|null $ini cjw_newsletter.ini (null: the current one)
+     * @return array hash( name, description, preview_image, text_format, accent, content_width, font_family,
+     *               text_color, link_color, background_color, dark_mode )
      */
-    static function skinSettings( $skin )
+    static function skinSettings( $skin, $ini = null )
     {
-        $ini = eZINI::instance( 'cjw_newsletter.ini' );
+        if ( $ini === null )
+            $ini = eZINI::instance( 'cjw_newsletter.ini' );
         $group = 'Skin_' . $skin;
         $get = function ( $name, $default ) use ( $ini, $group ) {
-            return $ini->hasVariable( $group, $name ) ? (string)$ini->variable( $group, $name ) : $default;
+            return $ini->hasVariable( $group, $name ) ? trim( (string)$ini->variable( $group, $name ) ) : $default;
         };
+        $colour = function ( $name, $default ) use ( $get ) {
+            $value = $get( $name, '' );
+            return preg_match( '/^#[0-9a-f]{6}$/i', $value ) ? $value : $default;
+        };
+        $accent = $colour( 'AccentColor', '#1f5f8b' );
+        $width = $get( 'ContentWidth', '' );
+        $font = $get( 'FontFamily', '' );
         return array( 'name' => (string)$skin,
                       'description' => $get( 'Description', ucfirst( (string)$skin ) ),
                       'preview_image' => $get( 'PreviewImage', '' ),
                       'text_format' => $get( 'TextFormat', 'html' ) === 'plain' ? 'plain' : 'html',
-                      'accent' => preg_match( '/^#[0-9a-f]{6}$/i', $get( 'AccentColor', '' ) ) ? $get( 'AccentColor', '' ) : '#1f5f8b' );
+                      'accent' => $accent,
+                      'content_width' => ctype_digit( $width ) && (int)$width >= 320 && (int)$width <= 900 ? (int)$width : 600,
+                      'font_family' => $font !== '' && preg_match( '/^[A-Za-z0-9 ,\'-]{1,120}$/', $font ) ? $font : 'Arial, Helvetica, sans-serif',
+                      'text_color' => $colour( 'TextColor', '#222222' ),
+                      'link_color' => $colour( 'LinkColor', $accent ),
+                      'background_color' => $colour( 'BackgroundColor', '#ffffff' ),
+                      'dark_mode' => $get( 'DarkMode', 'disabled' ) === 'enabled' );
     }
 
     /** @return string plain (the skin writes its text part with the plaintext views) or html (the old conversion) */
@@ -69,20 +88,54 @@ class CjwNewsletterRendering
      * The skins a list allows (skin_name_array_string; empty = every skin), the list's own skin first.
      *
      * @param CjwNewsletterList $list
+     * @param bool $layoutEdition true: only the skins that can frame a layout edition (layoutSkinExists())
      * @return string[]
      */
-    static function allowedSkins( $list )
+    static function allowedSkins( $list, $layoutEdition = false )
     {
         $available = self::availableSkins();
         if ( !is_object( $list ) )
-            return $available;
-        $allowed = array_values( array_intersect( CjwNewsletterList::stringToArray( (string)$list->attribute( 'skin_name_array_string' ) ), $available ) );
-        if ( !$allowed )
             $allowed = $available;
-        $own = (string)$list->attribute( 'skin_name' );
-        if ( $own !== '' && in_array( $own, $available, true ) && !in_array( $own, $allowed, true ) )
-            array_unshift( $allowed, $own );
+        else
+        {
+            $allowed = array_values( array_intersect( CjwNewsletterList::stringToArray( (string)$list->attribute( 'skin_name_array_string' ) ), $available ) );
+            if ( !$allowed )
+                $allowed = $available;
+            $own = (string)$list->attribute( 'skin_name' );
+            if ( $own !== '' && in_array( $own, $available, true ) && !in_array( $own, $allowed, true ) )
+                array_unshift( $allowed, $own );
+        }
+        if ( $layoutEdition )
+            $allowed = array_filter( $allowed, array( 'CjwNewsletterRendering', 'layoutSkinExists' ) );
         return array_values( array_unique( $allowed ) );
+    }
+
+    /**
+     * A skin can frame a layout edition when it has both layout templates (outputformat/layout_html.tpl and
+     * layout_text.tpl) in an active design.
+     *
+     * @param string $skin
+     * @return bool
+     */
+    static function layoutSkinExists( $skin )
+    {
+        if ( !preg_match( '/^[a-z0-9_]{1,40}$/i', (string)$skin ) || !class_exists( 'eZTemplateDesignResource' ) )
+            return false;
+        foreach ( array( 'layout_html.tpl', 'layout_text.tpl' ) as $file )
+        {
+            $found = false;
+            foreach ( eZTemplateDesignResource::allDesignBases() as $base )
+            {
+                if ( is_file( $base . '/templates/newsletter/skin/' . $skin . '/outputformat/' . $file ) )
+                {
+                    $found = true;
+                    break;
+                }
+            }
+            if ( !$found )
+                return false;
+        }
+        return true;
     }
 
     // ------------------------------------------------------------------ languages

@@ -1,0 +1,2 @@
+{* Text of the layout block "title": the title, underlined (=== for a top heading, --- else). *}
+{if $block.values.title|ne( '' )}{$block.values.title|cjwnl_text_underline( cond( array( 'h1', 'h2' )|contains( $block.values.tag ), '=', '-' ) )}{"\n"}{if and( $block.values.has_link, $block.values.link_href|ne( '' ) )}{cond( $block.values.link_href|begins_with( '[[' ), $block.values.link_href, $block.values.link_href|cjwnl_abs_url )}{"\n"}{/if}{"\n"}{/if}
