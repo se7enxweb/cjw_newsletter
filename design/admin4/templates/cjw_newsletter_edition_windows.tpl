@@ -1,4 +1,7 @@
 {* The tab panels of a newsletter edition (previews per output format, then the kernel's panels), admin4. Same data and actions as design/standard/templates/cjw_newsletter_edition_windows.tpl. *}
+{* Layout edition (5.2.0): composed of blocks or rendered by the skin, and the actions *}
+{include uri='design:newsletter/layout/edition_part.tpl' node_id=$node.node_id}
+
 {* Preview window *}
 {if $tabs_disabled|not}
 

@@ -192,4 +192,37 @@ class cjwNewsletterLayoutOutputLiveTest extends cjwNewsletterLayoutLiveTestCase
         $this->assertFalse( $out['layout']['published'] );
         $this->assertStringContainsString( '[[unsubscribe_url]]', $out['body']['html'] );
     }
+
+    public function testMailPreview()
+    {
+        $edition = $this->newEdition();
+        $row = $this->compose( $edition );
+        $this->addBlock( $row, 'text', array( 'content' => 'NLTEST in the preview' ) );
+        $this->publish( $row );
+        $content = $this->editionContent( $edition );
+        // what newsletter/preview shows: the mail in the chosen skin, its text part beside it
+        $preview = CjwNewsletterEdition::getOutput( (int)$edition->attribute( 'id' ), (int)$content->attribute( 'contentobject_attribute_version' ),
+            0, (string)$content->attribute( 'list_attribute_content' )->attribute( 'main_siteaccess' ), 'company', 0 );
+        $this->assertSame( 'multipart/alternative', $preview['content_type'] );
+        $this->assertStringContainsString( 'images/newsletter/skin/company/logo.png', $preview['body']['html'], 'the frame of company' );
+        $this->assertStringContainsString( 'NLTEST in the preview', $preview['body']['html'] );
+        $this->assertStringContainsString( 'NLTEST in the preview', $preview['body']['text'] );
+    }
+
+    public function testTestMailIsTheMailRendering()
+    {
+        $edition = $this->newEdition();
+        $row = $this->compose( $edition );
+        $this->addBlock( $row, 'text', array( 'content' => 'NLTESTTESTMAILBLOCK' ) );
+        $this->publish( $row );
+        $to = $this->newEmail( 'layouttest' );
+        $r = $this->runView( 'send', array( $edition->attribute( 'main_node_id' ) ), array( 'SendNewsletterTestButton' => '1', 'EmailReseiverTestInput' => $to ) );
+        $this->assertSame( eZModule::STATUS_OK, $r['exit'] );
+        $files = $this->outbox();
+        $this->assertNotEmpty( $files, 'a test mail was written' );
+        $text = $this->mailText( $files[0] );
+        $this->assertStringContainsString( $to, $text );
+        $this->assertSame( 2, substr_count( $text, 'NLTESTTESTMAILBLOCK' ), 'the block in the HTML and in the text part' );
+        $this->assertStringNotContainsString( 'NLTEST article title', $text, 'not the classic body' );
+    }
 }

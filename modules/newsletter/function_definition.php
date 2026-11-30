@@ -290,4 +290,21 @@ $FunctionList['ai_languages'] = array( 'name' => 'ai_languages',
                                'parameter_type' => 'standard',
                                'parameters' => array( array( 'name' => 'node_id', 'type' => 'integer', 'required' => true ) ) );
 // ---- end AI assist fetch functions
+
+// ---- 5.2.0 layout editions
+// {fetch( 'newsletter', 'layout_edition', hash( 'node_id', $node_id ) )} the layout state of an edition (its window)
+$FunctionList['layout_edition'] = array( 'name' => 'layout_edition',
+                               'operation_types' => array( 'read' ),
+                               'call_method' => array( 'class' => 'CjwNewsletterLayoutHooks',
+                                                       'method' => 'fetchEdition' ),
+                               'parameter_type' => 'standard',
+                               'parameters' => array( array( 'name' => 'node_id', 'type' => 'integer', 'required' => true ) ) );
+// {fetch( 'newsletter', 'layout_check', hash( 'node_id', $node_id ) )} the mail check of a layout edition (renders the mail)
+$FunctionList['layout_check'] = array( 'name' => 'layout_check',
+                               'operation_types' => array( 'read' ),
+                               'call_method' => array( 'class' => 'CjwNewsletterLayoutHooks',
+                                                       'method' => 'fetchCheck' ),
+                               'parameter_type' => 'standard',
+                               'parameters' => array( array( 'name' => 'node_id', 'type' => 'integer', 'required' => true ) ) );
+// ---- end layout editions fetch functions
 ?>
