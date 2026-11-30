@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ndërprit</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Po dërgohet</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Rezultat i panjohur</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Për të redaktuar cilësimet e buletinit tuaj, vizitoni lidhjen e mëposhtme:
         <source>No newsletters available.</source>
         <translation>Nuk ka buletine të disponueshme.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Pajtohem.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Për të redaktuar cilësimet e buletinit tuaj, vizitoni lidhjen e mëposhtme:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email-i përdoret tashmë nga një përdorues tjetër i buletinit.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pëlqim</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Në listën %list nuk mund të abonoheni këtu.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lista %list nuk ofron formatin dalës %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Listat e zgjedhura nuk ofrojnë interesin %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versioni i pëlqimit nuk është ai aktual: versioni aktual është %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Teksti i pëlqimit ka ndryshuar. Ju lutemi lexojeni sërish.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Duhet të pajtoheni me tekstin e pëlqimit.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Për të redaktuar cilësimet e buletinit tuaj, vizitoni lidhjen e mëposhtme:
     <message>
         <source>Remove subscription</source>
         <translation>Hiq abonimin</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pëlqim</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Nëse nuk e keni dërguar ju këtë kërkesë, shpërfilleni këtë email: nuk n
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, dërguar më %date: %sent nga %items email-e</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Dorëzimi</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dorëzuar nga cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Radha e punëve: ende asnjë punë</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Radha e punëve: puna e dorëzimit dështoi</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Radha e punëve: po dërgohet</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Radha e punëve: provë e re</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Radha e punëve: përfunduar</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Radha e punëve: në pritje</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Gjendja e punës</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Ekzekutimi i radhës</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Përpjekje</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Gabimi i fundit</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Puna e dorëzimit të kësaj dërgese dështoi në çdo përpjekje. Asgjë nuk dërgohet derisa të provohet sërish në radhën e punëve.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>në pritje</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>po dërgohet</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>dërguar</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>në pritje të një prove të re</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>mbyllur</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>rezultat i panjohur</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Mesazhet për %count marrës mund të kenë dalë ose jo: procesi që i dërgonte u ndal para se të regjistronte rezultatin. Nuk dërgohen sërish, përveç nëse e zgjidhni ju.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Dërgo sërish</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mbyll</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Dorëzim përmes radhës</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Dërgesat kalojnë përmes radhës së punëve</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>I aktivizuar, por jo i disponueshëm</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Shtesa expqueue nuk është aktive në këtë qasje në sajt: buletinet i dërgojnë pjesët e cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Mungojnë tabelat e radhës së punëve: buletinet i dërgojnë pjesët e cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Elementet me rezultat të panjohur (%count) dërgohen sërish.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Elementet me rezultat të panjohur (%count) mbyllen.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Po, dëshiroj ta marr buletinin me e-mail. Adresa ime e e-mailit dhe të dhënat që fus përdoren vetëm për dërgimin e buletinit. Mund ta tërheq pëlqimin tim në çdo kohë me lidhjen e çabonimit në çdo buletin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nuk ju lejohet të përdorni funksionin e buletinit %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Shumë kërkesa për buletinin: më së shumti %limit. Provoni sërish pas %reset sekondash.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Kjo lidhje nuk është (më) e vlefshme.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Shërbimi i IA-së nuk është i disponueshëm.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Nuk ju lejohet të përdorni shërbimin e IA-së.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Nuk ju lejohet të përdorni modelin e shërbimit të IA-së.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Shërbimi i IA-së nuk është konfiguruar saktë.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Shërbimi i IA-së nuk mund të përdoret për këtë botim: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Shërbimi i IA-së nuk dha përgjigje.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Shërbimi i IA-së nuk dha propozime të përdorshme. Provoni sërish.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Përgjigja e shërbimit të IA-së nuk u lexua dot.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Kërkesa drejtuar shërbimit të IA-së dështoi.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Rishikimi me IA nuk gjeti asgjë.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Botimi është më i gjatë se kufiri i rishikimit: u rishikuan vetëm %count shenjat e para.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Botimi nuk u gjet.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Botimi nuk u paraqit dot.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ky nuk është botim buletini.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Pranohen vetëm kërkesa POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Komandë e panjohur.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Nuk ju lejohet të dërgoni buletine.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontrolli i tekstit: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>i panjohur</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Subjekti ka %length shenja; mbi %limit shpesh priten në telefona.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Paratitulli (klasa %class) ka %length shenja; rekomandohen më së shumti %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Tema nuk ka paratitull (një element me klasën %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nuk ka lidhje çabonimi.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Mungon teksti i detyrueshëm „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Një figurë nuk ka tekst alternativ.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Një lidhje nuk ka objektiv.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kontrolli i lidhjeve e gjeti këtë adresë të pavlefshme (kontrolli i fundit: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kontrolli i lidhjeve nuk e ka kontrolluar ende këtë adresë.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Subjekti është kryesisht me shkronja të mëdha, gjë që filtrat e spamit shpesh e ndëshkojnë.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Subjekti ka %count pikëçuditëse; më shumë se %limit shpesh aktivizojnë filtrat e spamit.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Versioni HTML ka figura, por vetëm %count shenja tekst (rekomandohen të paktën %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Fusha „%field“ e „%object“ ende përmban tekst IA që nuk e ka kontrolluar askush.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontrolli i tekstit</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kontrolli i tekstit nuk gjeti asgjë.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Gjetjet janë paralajmërime dhe nuk e ndalin dërgimin, përveç nëse administratori e ka bërë një kontroll bllokues. Një dërgim prove nuk ndalet kurrë.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Gjetje</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formati dalës</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ku</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bllokon dërgimin</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>shënim</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>paralajmërim</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>botimi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — kontrollo</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Përdor</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Po pyetet shërbimi i IA-së …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>drejtshkrim</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatikë</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtër spami</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>e paqartë</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Propozime për subjektin</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Shërbimi i IA-së propozon subjekte për testin A/B nga përmbajtja e botimit. Përdor e vendos një propozim në variantin e parë bosh të subjektit; asgjë nga ajo që keni shkruar nuk zëvendësohet. Kontrolloni çdo propozim para se të dërgoni.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Propozo subjekte</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Çdo variant i subjektit përmban tekst: zbrazni njërin për të përdorur një propozim.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Rishikim me IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Shërbimi i IA-së e rishikon tekstin për drejtshkrimin, gramatikën, tonin dhe shprehjet që filtrat e spamit nuk i pëlqejnë. Gjetjet janë sugjerime; në botim nuk ndryshohet asgjë.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Gjuha</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Rishiko tekstin</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Shërbimit të IA-së i dërgohet vetëm përmbajtja e vetë botimit, me vendmbajtësit të pazgjidhur; asnjë e dhënë e abonentëve.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Propozim i IA-së</translation>
     </message>
 </context>
 </TS>

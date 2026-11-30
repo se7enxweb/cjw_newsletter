@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>നിർത്തലാക്കുക</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>അയയ്ക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ഫലം അജ്ഞാതം</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>വാർത്താക്കുറിപ്പുകളൊന്നും ലഭ്യമല്ല.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ഞാൻ സമ്മതിക്കുന്നു.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ഈ ഇമെയിൽ ഇതിനകം മറ്റൊരു വാർത്താക്കുറിപ്പ് ഉപയോക്താവ് ഉപയോഗിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>സമ്മതം</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ലിസ്റ്റ് %list ഇവിടെ സബ്‌സ്ക്രൈബ് ചെയ്യാൻ കഴിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ലിസ്റ്റ് %list ഔട്ട്പുട്ട് ഫോർമാറ്റ് %format നൽകുന്നില്ല.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>തിരഞ്ഞെടുത്ത ലിസ്റ്റുകൾ താൽപ്പര്യം %interest നൽകുന്നില്ല.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>സമ്മതത്തിന്റെ പതിപ്പ് നിലവിലുള്ളതല്ല: നിലവിലെ പതിപ്പ് %version ആണ്.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>സമ്മതത്തിന്റെ വാചകം മാറിയിരിക്കുന്നു. ദയവായി അത് വീണ്ടും വായിക്കുക.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>നിങ്ങൾ സമ്മതത്തിന്റെ വാചകത്തോട് യോജിക്കണം.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>സബ്സ്ക്രിപ്ഷൻ നീക്കം ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>സമ്മതം</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, %date ന് അയച്ചു: %items മെയിലുകളിൽ %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>വിതരണം</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron വഴി വിതരണം ചെയ്തു</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ജോബ് ക്യൂ: ഇതുവരെ ജോബ് ഇല്ല</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ജോബ് ക്യൂ: വിതരണ ജോബ് പരാജയപ്പെട്ടു</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ജോബ് ക്യൂ: അയയ്ക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ജോബ് ക്യൂ: വീണ്ടും ശ്രമിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ജോബ് ക്യൂ: പൂർത്തിയായി</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ജോബ് ക്യൂ: കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ജോബിന്റെ നില</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>അടുത്ത റൺ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ശ്രമങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>അവസാന പിശക്</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ഈ അയയ്ക്കലിന്റെ വിതരണ ജോബ് എല്ലാ ശ്രമങ്ങളിലും പരാജയപ്പെട്ടു. ജോബ് ക്യൂവിൽ വീണ്ടും ശ്രമിക്കുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>അയച്ചുകൊണ്ടിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>അയച്ചു</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>വീണ്ടും ശ്രമത്തിനായി കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>അടച്ചു</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ഫലം അജ്ഞാതം</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count സ്വീകർത്താക്കളുടെ മെയിലുകൾ പോയിരിക്കാം, പോയില്ലെന്നും വരാം: അവ അയച്ചുകൊണ്ടിരുന്ന പ്രക്രിയ ഫലം രേഖപ്പെടുത്തുന്നതിന് മുമ്പ് നിന്നുപോയി. നിങ്ങൾ തിരഞ്ഞെടുക്കാത്തപക്ഷം അവ വീണ്ടും അയയ്ക്കില്ല.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>വീണ്ടും അയയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ക്യൂ വഴിയുള്ള വിതരണം</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>അയയ്ക്കലുകൾ ജോബ് ക്യൂവിലൂടെ പോകുന്നു</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ഓണാണ്, പക്ഷേ ലഭ്യമല്ല</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue എക്സ്റ്റൻഷൻ ഈ സൈറ്റ് ആക്സസിൽ സജീവമല്ല: cronjob ഭാഗങ്ങളാണ് വാർത്താക്കുറിപ്പുകൾ അയയ്ക്കുന്നത്.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ജോബ് ക്യൂവിന്റെ പട്ടികകൾ ഇല്ല: cronjob ഭാഗങ്ങളാണ് വാർത്താക്കുറിപ്പുകൾ അയയ്ക്കുന്നത്.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ഫലം അജ്ഞാതമായ %count ഇനങ്ങൾ വീണ്ടും അയയ്ക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ഫലം അജ്ഞാതമായ %count ഇനങ്ങൾ അടയ്ക്കുന്നു.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>അതെ, വാർത്താക്കുറിപ്പ് ഇമെയിൽ വഴി ലഭിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു. എന്റെ ഇമെയിൽ വിലാസവും ഞാൻ നൽകുന്ന വിവരങ്ങളും വാർത്താക്കുറിപ്പ് അയയ്ക്കാൻ മാത്രമാണ് ഉപയോഗിക്കുന്നത്. ഓരോ വാർത്താക്കുറിപ്പിലുമുള്ള അൺസബ്സ്ക്രൈബ് ലിങ്ക് വഴി എപ്പോൾ വേണമെങ്കിലും എനിക്ക് സമ്മതം പിൻവലിക്കാം.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>വാർത്താക്കുറിപ്പ് ഫംഗ്ഷൻ %function ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>വളരെയധികം വാർത്താക്കുറിപ്പ് അഭ്യർത്ഥനകൾ: പരമാവധി %limit. %reset സെക്കൻഡിനുശേഷം വീണ്ടും ശ്രമിക്കുക.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ഈ ലിങ്ക് സാധുവല്ല (ഇനി).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI സേവനം ലഭ്യമല്ല.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI സേവനം ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI സേവനത്തിന്റെ മോഡൽ ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI സേവനം ശരിയായി കോൺഫിഗർ ചെയ്തിട്ടില്ല.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ഈ ലക്കത്തിന് AI സേവനം ഉപയോഗിക്കാൻ കഴിയില്ല: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI സേവനം മറുപടി നൽകിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI സേവനം ഉപയോഗയോഗ്യമായ നിർദ്ദേശങ്ങൾ നൽകിയില്ല. വീണ്ടും ശ്രമിക്കുക.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI സേവനത്തിന്റെ മറുപടി വായിക്കാൻ കഴിഞ്ഞില്ല.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI സേവനത്തിലേക്കുള്ള അഭ്യർത്ഥന പരാജയപ്പെട്ടു.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI അവലോകനം ഒന്നും കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ലക്കം അവലോകന പരിധിയേക്കാൾ നീളമുള്ളതാണ്: ആദ്യ %count അക്ഷരങ്ങൾ മാത്രമേ അവലോകനം ചെയ്തുള്ളൂ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ലക്കം കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ലക്കം റെൻഡർ ചെയ്യാൻ കഴിഞ്ഞില്ല.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ഇത് ഒരു വാർത്താക്കുറിപ്പ് ലക്കമല്ല.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST അഭ്യർത്ഥനകൾ മാത്രമേ സ്വീകരിക്കൂ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>അജ്ഞാത കമാൻഡ്.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>വാർത്താക്കുറിപ്പുകൾ അയയ്ക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>വാചക പരിശോധന: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>അജ്ഞാതം</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>വിഷയത്തിൽ %length അക്ഷരങ്ങളുണ്ട്; %limit-ൽ കൂടുതൽ ഫോണുകളിൽ പലപ്പോഴും മുറിഞ്ഞുപോകും.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>പ്രീഹെഡറിൽ (ക്ലാസ് %class) %length അക്ഷരങ്ങളുണ്ട്; പരമാവധി %limit ശുപാർശ ചെയ്യുന്നു.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>സ്കിനിൽ പ്രീഹെഡർ ഇല്ല (%class ക്ലാസുള്ള ഘടകം).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>അൺസബ്സ്ക്രൈബ് ലിങ്ക് ഇല്ല.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ആവശ്യമായ വാചകം "%text" ഇല്ല (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ഒരു ചിത്രത്തിന് പകരം വാചകമില്ല.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ഒരു ലിങ്കിന് ലക്ഷ്യമില്ല.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ലിങ്ക് പരിശോധന ഈ വിലാസം അസാധുവാണെന്ന് കണ്ടെത്തി (അവസാന പരിശോധന: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ലിങ്ക് പരിശോധന ഈ വിലാസം ഇതുവരെ പരിശോധിച്ചിട്ടില്ല.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>വിഷയം ഏറെയും വലിയക്ഷരങ്ങളിലാണ്, ഇതിന് സ്പാം ഫിൽട്ടറുകൾ പലപ്പോഴും ശിക്ഷിക്കും.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>വിഷയത്തിൽ %count ആശ്ചര്യചിഹ്നങ്ങളുണ്ട്; %limit-ൽ കൂടുതൽ പലപ്പോഴും സ്പാം ഫിൽട്ടറുകളെ പ്രവർത്തിപ്പിക്കും.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML പതിപ്പിൽ ചിത്രങ്ങളുണ്ട്, പക്ഷേ %count അക്ഷരങ്ങളുടെ വാചകം മാത്രം (കുറഞ്ഞത് %limit ശുപാർശ ചെയ്യുന്നു).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object"-ന്റെ "%field" ഫീൽഡിൽ ആരും പരിശോധിക്കാത്ത AI വാചകം ഇപ്പോഴും ഉണ്ട്.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>വാചക പരിശോധന</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ശരി</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>വാചക പരിശോധന ഒന്നും കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>കണ്ടെത്തലുകൾ മുന്നറിയിപ്പുകളാണ്, അയയ്ക്കൽ നിർത്തില്ല, അഡ്മിനിസ്ട്രേറ്റർ ഏതെങ്കിലും പരിശോധന തടയുന്നതാക്കിയിട്ടില്ലെങ്കിൽ. ടെസ്റ്റ് അയയ്ക്കൽ ഒരിക്കലും നിർത്തില്ല.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>കണ്ടെത്തൽ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ഔട്ട്പുട്ട് ഫോർമാറ്റ്</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>എവിടെ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>അയയ്ക്കൽ തടയുന്നു</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>കുറിപ്പ്</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>മുന്നറിയിപ്പ്</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ലക്കം</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ഉപയോഗിക്കുക</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI സേവനത്തോട് ചോദിക്കുന്നു …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>അക്ഷരത്തെറ്റ്</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>വ്യാകരണം</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ശൈലി</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>സ്പാം ഫിൽട്ടർ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>അവ്യക്തം</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>വിഷയ നിർദ്ദേശങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI സേവനം ലക്കത്തിന്റെ ഉള്ളടക്കത്തിൽ നിന്ന് A/B ടെസ്റ്റിനായി വിഷയങ്ങൾ നിർദ്ദേശിക്കുന്നു. ഉപയോഗിക്കുക ഒരു നിർദ്ദേശം ആദ്യത്തെ ശൂന്യമായ വിഷയ വകഭേദത്തിൽ ഇടുന്നു; നിങ്ങൾ ടൈപ്പ് ചെയ്ത ഒന്നും മാറ്റില്ല. അയയ്ക്കുന്നതിന് മുമ്പ് ഓരോ നിർദ്ദേശവും പരിശോധിക്കുക.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>വിഷയങ്ങൾ നിർദ്ദേശിക്കുക</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>എല്ലാ വിഷയ വകഭേദങ്ങളിലും വാചകമുണ്ട്: ഒരു നിർദ്ദേശം ഉപയോഗിക്കാൻ ഒന്ന് ശൂന്യമാക്കുക.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI അവലോകനം</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI സേവനം വാചകം അക്ഷരത്തെറ്റ്, വ്യാകരണം, ശൈലി, സ്പാം ഫിൽട്ടറുകൾക്ക് ഇഷ്ടമല്ലാത്ത പദപ്രയോഗങ്ങൾ എന്നിവയ്ക്കായി അവലോകനം ചെയ്യുന്നു. കണ്ടെത്തലുകൾ സൂചനകളാണ്; ലക്കത്തിൽ ഒന്നും മാറ്റില്ല.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ഭാഷ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>വാചകം അവലോകനം ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ലക്കത്തിന്റെ സ്വന്തം ഉള്ളടക്കം മാത്രം, പരിഹരിക്കാത്ത പ്ലേസ്‌ഹോൾഡറുകളോടെ, AI സേവനത്തിലേക്ക് അയയ്ക്കുന്നു; സബ്‌സ്ക്രൈബർമാരുടെ ഡാറ്റ ഒന്നുമില്ല.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI നിർദ്ദേശം</translation>
     </message>
 </context>
 </TS>

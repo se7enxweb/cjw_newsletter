@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Перервати</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Надсилається</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Результат невідомий</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Немає доступних розсилок.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Я погоджуюся.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Цю адресу електронної пошти вже використовує інший користувач розсилки.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Згода</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>На список %list тут підписатися не можна.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Список %list не пропонує формат виводу %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Вибрані списки не пропонують інтерес %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Версія згоди не поточна: поточна версія — %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Текст згоди змінився. Будь ласка, прочитайте його ще раз.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Ви повинні погодитися з текстом згоди.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Вилучити підписку</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Згода</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», надіслано %date: %sent із %items листів</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Доставка</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Доставлено через cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Черга завдань: завдань ще немає</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Черга завдань: завдання надсилання не виконано</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Черга завдань: надсилається</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Черга завдань: повторна спроба</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Черга завдань: виконано</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Черга завдань: очікує</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Стан завдання</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Наступний запуск</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Спроби</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Остання помилка</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Завдання доставки цього надсилання не виконалося в жодній спробі. Нічого не надсилається, доки його не буде повторено в черзі завдань.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>очікує</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>надсилається</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>надіслано</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>очікує повторної спроби</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>закрито</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>результат невідомий</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Листи до %count одержувачів, можливо, пішли, а можливо, ні: процес, який їх надсилав, зупинився, перш ніж записав результат. Вони не надсилаються повторно, якщо ви цього не виберете.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Надіслати ще раз</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Закрити</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Доставка через чергу</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Надсилання йдуть через чергу завдань</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Увімкнено, але недоступно</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Розширення expqueue не активне в цьому доступі до сайту: розсилки надсилають частини cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Таблиці черги завдань відсутні: розсилки надсилають частини cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Елементи з невідомим результатом (%count) надсилаються ще раз.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Елементи з невідомим результатом (%count) закриваються.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Так, я хочу отримувати розсилку електронною поштою. Моя адреса електронної пошти та дані, які я вводжу, використовуються лише для надсилання розсилки. Я можу будь-коли відкликати свою згоду за посиланням для відписки, яке є в кожній розсилці.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Вам не дозволено використовувати функцію розсилки %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Забагато запитів розсилки: не більше %limit. Спробуйте ще раз через %reset с.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Це посилання недійсне (більше не дійсне).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Сервіс ШІ недоступний.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Вам не дозволено використовувати сервіс ШІ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Вам не дозволено використовувати модель сервісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Сервіс ШІ налаштовано неправильно.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Сервіс ШІ не можна використовувати для цього випуску: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Сервіс ШІ не дав відповіді.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Сервіс ШІ не дав придатних пропозицій. Спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Не вдалося прочитати відповідь сервісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Запит до сервісу ШІ не виконано.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Перевірка ШІ нічого не знайшла.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Випуск довший за ліміт перевірки: перевірено лише перші %count символів.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Випуск не знайдено.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Не вдалося сформувати випуск.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Це не випуск розсилки.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Приймаються лише запити POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Невідома команда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Вам не дозволено надсилати розсилки.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Перевірка тексту: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>невідомо</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>У темі %length символів; понад %limit на телефонах часто обрізається.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>У прехедері (клас %class) %length символів; рекомендовано не більше %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Тема оформлення не має прехедера (елемента з класом %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Немає посилання для відписки.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Бракує обов’язкового тексту «%text» (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Зображення не має альтернативного тексту.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Посилання не має цілі.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Перевірка посилань визнала цю адресу недійсною (остання перевірка: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Перевірка посилань ще не перевіряла цю адресу.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Тема написана переважно великими літерами, за що спам-фільтри часто карають.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>У темі %count знаків оклику; понад %limit часто спрацьовують спам-фільтри.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-версія має зображення, але лише %count символів тексту (рекомендовано щонайменше %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Поле «%field» об’єкта «%object» досі містить текст ШІ, який ніхто не перевірив.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Перевірка тексту</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Перевірка тексту нічого не знайшла.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Зауваження є попередженнями й не зупиняють надсилання, якщо тільки адміністратор не зробив перевірку блокувальною. Тестове надсилання ніколи не зупиняється.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Зауваження</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Формат виводу</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Де</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>блокує надсилання</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>примітка</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>попередження</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>випуск</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ШІ — перевірити</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Використати</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Запит до сервісу ШІ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>орфографія</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам-фільтр</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>незрозуміло</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Пропозиції теми</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Сервіс ШІ пропонує теми для A/B-тесту на основі вмісту випуску. «Використати» вставляє пропозицію в перший порожній варіант теми; нічого з того, що ви ввели, не замінюється. Перевірте кожну пропозицію перед надсиланням.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Запропонувати теми</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Усі варіанти теми містять текст: очистьте один, щоб використати пропозицію.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Перевірка ШІ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Сервіс ШІ перевіряє текст на орфографію, граматику, тон і формулювання, які не люблять спам-фільтри. Зауваження — це підказки; у випуску нічого не змінюється.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Мова</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Перевірити текст</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>До сервісу ШІ надсилається лише власний вміст випуску з нерозкритими заповнювачами; жодних даних підписників.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Пропозиція ШІ</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Скасаваць</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Адпраўляецца</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Вынік невядомы</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Няма даступных рассылак.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Я згодны(ая).</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Гэты адрас электроннай пошты ўжо выкарыстоўвае іншы карыстальнік рассылкі.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Згода</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>На спіс %list тут падпісацца нельга.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Спіс %list не прапануе фармат вываду %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Выбраныя спісы не прапануюць інтарэс %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Версія згоды не бягучая: бягучая версія — %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Тэкст згоды змяніўся. Калі ласка, прачытайце яго яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Вы павінны пагадзіцца з тэкстам згоды.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Прыбраць падпіску</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Згода</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, адпраўлена %date: %sent з %items лістоў</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Дастаўка</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Дастаўлена праз cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Чарга заданняў: заданняў пакуль няма</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Чарга заданняў: заданне адпраўкі не выканана</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Чарга заданняў: адпраўляецца</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Чарга заданняў: паўторная спроба</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Чарга заданняў: выканана</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Чарга заданняў: чакае</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Стан задання</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Наступны запуск</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Спробы</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Апошняя памылка</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Заданне дастаўкі гэтай адпраўкі не выканалася ні ў адной спробе. Нічога не адпраўляецца, пакуль яго не паўтораць у чарзе заданняў.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>чакае</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>адпраўляецца</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>адпраўлена</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>чакае паўторнай спробы</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>закрыта</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>вынік невядомы</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Лісты %count атрымальнікам, магчыма, пайшлі, а магчыма, і не: працэс, які іх адпраўляў, спыніўся раней, чым запісаў вынік. Яны не адпраўляюцца паўторна, калі вы гэтага не выберце.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Адправіць яшчэ раз</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Закрыць</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Дастаўка праз чаргу</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Адпраўкі ідуць праз чаргу заданняў</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Уключана, але недаступна</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Пашырэнне expqueue не актыўнае ў гэтым доступе да сайта: рассылкі адпраўляюць часткі cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Табліцы чаргі заданняў адсутнічаюць: рассылкі адпраўляюць часткі cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Элементы з невядомым вынікам (%count) адпраўляюцца яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Элементы з невядомым вынікам (%count) закрываюцца.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Так, я хачу атрымліваць рассылку па электроннай пошце. Мой адрас электроннай пошты і даныя, якія я ўводжу, выкарыстоўваюцца толькі для адпраўкі рассылкі. Я магу ў любы час адклікаць сваю згоду па спасылцы для адпіскі, якая ёсць у кожнай рассылцы.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Вам нельга выкарыстоўваць функцыю рассылкі %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Занадта шмат запытаў рассылкі: не больш за %limit. Паспрабуйце яшчэ раз праз %reset с.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Гэтая спасылка несапраўдная (ужо несапраўдная).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Сэрвіс ШІ недаступны.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Вам нельга выкарыстоўваць сэрвіс ШІ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Вам нельга выкарыстоўваць мадэль сэрвісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Сэрвіс ШІ наладжаны няправільна.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Сэрвіс ШІ нельга выкарыстоўваць для гэтага выпуску: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Сэрвіс ШІ не даў адказу.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Сэрвіс ШІ не даў прыдатных прапаноў. Паспрабуйце яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Не ўдалося прачытаць адказ сэрвісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Запыт да сэрвісу ШІ не выкананы.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Праверка ШІ нічога не знайшла.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Выпуск даўжэйшы за ліміт праверкі: правераны толькі першыя %count сімвалаў.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Выпуск не знойдзены.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Не ўдалося сфармаваць выпуск.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Гэта не выпуск рассылкі.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Прымаюцца толькі запыты POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Невядомая каманда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Вам нельга адпраўляць рассылкі.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Праверка тэксту: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>невядома</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>У тэме %length сімвалаў; больш за %limit на тэлефонах часта абразаецца.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>У прэхедары (клас %class) %length сімвалаў; рэкамендуецца не больш за %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>У афармленні няма прэхедара (элемента з класам %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Няма спасылкі для адпіскі.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Адсутнічае абавязковы тэкст «%text» (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>У выявы няма альтэрнатыўнага тэксту.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>У спасылкі няма мэты.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Праверка спасылак прызнала гэты адрас несапраўдным (апошняя праверка: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Праверка спасылак яшчэ не правярала гэты адрас.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Тэма напісана пераважна вялікімі літарамі, за што спам-фільтры часта караюць.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>У тэме %count клічнікаў; больш за %limit часта запускаюць спам-фільтры.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-версія мае выявы, але толькі %count сімвалаў тэксту (рэкамендуецца не менш за %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Поле «%field» аб’екта «%object» усё яшчэ змяшчае тэкст ШІ, які ніхто не праверыў.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Праверка тэксту</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Праверка тэксту нічога не знайшла.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Заўвагі з’яўляюцца папярэджаннямі і не спыняюць адпраўку, калі толькі адміністратар не зрабіў праверку блакавальнай. Тэставая адпраўка ніколі не спыняецца.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Заўвага</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Фармат вываду</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Дзе</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>блакуе адпраўку</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>нататка</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>папярэджанне</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>выпуск</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ШІ — праверыць</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Выкарыстаць</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Запыт да сэрвісу ШІ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>арфаграфія</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматыка</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам-фільтр</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>незразумела</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Прапановы тэмы</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Сэрвіс ШІ прапануе тэмы для A/B-тэсту на аснове зместу выпуску. «Выкарыстаць» устаўляе прапанову ў першы пусты варыянт тэмы; нічога з таго, што вы ўвялі, не замяняецца. Праверце кожную прапанову перад адпраўкай.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Прапанаваць тэмы</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Ва ўсіх варыянтах тэмы ёсць тэкст: ачысціце адзін, каб выкарыстаць прапанову.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Праверка ШІ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Сэрвіс ШІ правярае тэкст на арфаграфію, граматыку, тон і фармулёўкі, якія не любяць спам-фільтры. Заўвагі — гэта падказкі; у выпуску нічога не змяняецца.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Мова</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Праверыць тэкст</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>У сэрвіс ШІ адпраўляецца толькі ўласны змест выпуску з нераскрытымі запаўняльнікамі; ніякіх даных падпісчыкаў.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Прапанова ШІ</translation>
     </message>
 </context>
 </TS>

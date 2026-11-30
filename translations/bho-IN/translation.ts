@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>रोकीं</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>भेजल जा रहल बा</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>नतीजा पता नइखे</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>कवनो न्यूज़लेटर उपलब्ध नइखे।</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>हम सहमत बानी।</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ईमेल दोसर न्यूज़लेटर उपयोगकर्ता पहिलहीं इस्तेमाल कर रहल बा।</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>सहमति</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>सूची %list के सदस्यता इहाँ ना लिहल जा सकेला।</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>सूची %list आउटपुट फ़ॉर्मेट %format ना देला।</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>चुनल सूची सब रुचि %interest ना देले।</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>सहमति के संस्करण अबहीं वाला ना ह: अबहीं के संस्करण %version बा।</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>सहमति के पाठ बदल गइल बा। किरपा करके एकरा के फेर से पढ़ीं।</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>रउआ सहमति के पाठ से सहमत होखे के पड़ी।</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>सब्सक्रिप्शन हटाईं</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>सहमति</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date पर भेजल: %items मेल में से %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>डिलीवरी</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron से डिलीवर भइल</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>जॉब कतार: अबहीं कवनो जॉब नइखे</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>जॉब कतार: डिलीवरी जॉब फेल हो गइल</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>जॉब कतार: भेजल जा रहल बा</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>जॉब कतार: फेर से कोसिस</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>जॉब कतार: पूरा</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>जॉब कतार: इंतजार में</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>जॉब के हालत</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>अगिला रन</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>कोसिस</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>आखिरी गलती</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>एह भेजाई के डिलीवरी जॉब हर कोसिस में फेल भइल। जब ले जॉब कतार में एकरा के फेर से ना आजमावल जाई, कुछुओ ना भेजाई।</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>इंतजार में</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>भेजल जा रहल बा</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>भेजा गइल</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>फेर से कोसिस के इंतजार में</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>बंद</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>नतीजा पता नइखे</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count पावे वाला लोग के ईमेल सायद चल गइल होखे, सायद ना: ओकरा के भेजे वाला प्रक्रिया नतीजा दर्ज करे से पहिले रुक गइल। जब ले रउआ ई ना चुनब, ऊ फेर से ना भेजाई।</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>फेर से भेजीं</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बंद करीं</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>कतार से डिलीवरी</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>भेजाई सब जॉब कतार से होके जाला</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>चालू बा, बाकिर उपलब्ध नइखे</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>एक्सटेंशन expqueue एह साइट एक्सेस में सक्रिय नइखे: cronjob के हिस्सा न्यूज़लेटर भेजेला।</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>जॉब कतार के तालिका नइखे: cronjob के हिस्सा न्यूज़लेटर भेजेला।</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>पता ना नतीजा वाला %count आइटम फेर से भेजल जा रहल बा।</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>पता ना नतीजा वाला %count आइटम बंद कइल जा रहल बा।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>हँ, हम न्यूज़लेटर ईमेल से पावे के चाहत बानी। हमार ईमेल पता आ हमार भरल विवरण खाली न्यूज़लेटर भेजे खातिर इस्तेमाल होला। हम हर न्यूज़लेटर में दिहल सदस्यता खतम करे वाला लिंक से कबो आपन सहमति वापस ले सकत बानी।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>रउआ के न्यूज़लेटर फंक्शन %function इस्तेमाल करे के अनुमति नइखे।</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>बहुत जादे न्यूज़लेटर अनुरोध: जादे से जादे %limit। %reset सेकंड बाद फेर से कोसिस करीं।</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ई लिंक (अब) मान्य नइखे।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>एआई सेवा उपलब्ध नइखे।</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>रउआ के एआई सेवा इस्तेमाल करे के अनुमति नइखे।</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>रउआ के एआई सेवा के मॉडल इस्तेमाल करे के अनुमति नइखे।</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>एआई सेवा ठीक से सेट नइखे।</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>एह अंक खातिर एआई सेवा इस्तेमाल ना हो सकेला: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>एआई सेवा कवनो जवाब ना दिहलस।</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>एआई सेवा कवनो काम के सुझाव ना दिहलस। फेर से कोसिस करीं।</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>एआई सेवा के जवाब पढ़ल ना जा सकल।</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>एआई सेवा के भेजल अनुरोध फेल हो गइल।</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>एआई समीक्षा के कुछुओ ना मिलल।</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>अंक समीक्षा के सीमा से लमहर बा: खाली पहिला %count अक्षर के समीक्षा भइल।</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>अंक ना मिलल।</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>अंक रेंडर ना हो सकल।</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ई न्यूज़लेटर के अंक ना ह।</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>खाली POST अनुरोध मानल जाला।</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>अनजान कमांड।</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>रउआ के न्यूज़लेटर भेजे के अनुमति नइखे।</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>पाठ जाँच: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>पता नइखे</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>विषय में %length अक्षर बा; %limit से जादे अक्सर फोन पर कट जाला।</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>प्रीहेडर (क्लास %class) में %length अक्षर बा; जादे से जादे %limit के सलाह बा।</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>स्किन में कवनो प्रीहेडर नइखे (क्लास %class वाला तत्व)।</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>सदस्यता खतम करे वाला कवनो लिंक नइखे।</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>जरूरी पाठ "%text" नइखे (%part)।</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>एगो छवि के कवनो वैकल्पिक पाठ नइखे।</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>एगो लिंक के कवनो लक्ष्य नइखे।</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>लिंक जाँच एह पता के अमान्य पवलस (आखिरी जाँच: %checked)।</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>लिंक जाँच अबहीं ले एह पता के ना जँचलस।</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>विषय जादेतर बड़ अक्षर में बा, जेकरा खातिर स्पैम फ़िल्टर अक्सर सजा देला।</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>विषय में %count विस्मयादिबोधक चिह्न बा; %limit से जादे अक्सर स्पैम फ़िल्टर चालू कर देला।</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML संस्करण में छवि बा बाकिर खाली %count अक्षर पाठ बा (कम से कम %limit के सलाह)।</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" के फ़ील्ड "%field" में अबहियों एआई के पाठ बा जेकरा के केहू ना जँचलस।</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>पाठ जाँच</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ठीक बा</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>पाठ जाँच के कुछुओ ना मिलल।</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>निष्कर्ष चेतावनी हवे आ भेजाई ना रोकेला, जब ले प्रबंधक कवनो जाँच के रोके वाला ना बनवले होखे। परीक्षण भेजाई कबो ना रोकल जाला।</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>निष्कर्ष</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>आउटपुट फ़ॉर्मेट</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>कहाँ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>भेजाई रोकेला</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>टिप्पणी</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>चेतावनी</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>अंक</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>एआई — जाँचीं</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>इस्तेमाल करीं</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>एआई सेवा से पूछल जा रहल बा …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>वर्तनी</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>व्याकरण</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>लहजा</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>स्पैम फ़िल्टर</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>साफ ना</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>विषय के सुझाव</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>एआई सेवा अंक के सामग्री से A/B परीक्षण खातिर विषय सुझावेला। इस्तेमाल करीं सुझाव के पहिला खाली विषय-रूप में रखेला; रउआ लिखल कुछुओ ना बदलाला। भेजे से पहिले हर सुझाव जाँचीं।</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>विषय सुझाईं</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>हर विषय-रूप में पाठ बा: सुझाव इस्तेमाल करे खातिर एगो के खाली करीं।</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>एआई समीक्षा</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>एआई सेवा पाठ के वर्तनी, व्याकरण, लहजा आ ओह सब शब्द के समीक्षा करेला जवन स्पैम फ़िल्टर के पसंद ना होला। निष्कर्ष संकेत हवे; अंक में कुछुओ ना बदलाला।</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>भाषा</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>पाठ के समीक्षा करीं</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>एआई सेवा के खाली अंक के आपन सामग्री, बिना सुलझल प्लेसहोल्डर के साथ, भेजल जाला; सदस्य लोग के कवनो डेटा ना।</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>एआई सुझाव</translation>
     </message>
 </context>
 </TS>

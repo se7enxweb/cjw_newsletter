@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Rũgamia</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Nĩ kũratũmwo</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ũrĩa gwathirĩire ndũũĩkaine</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Gũcenjia mĩtaratara ya marũa maku ma ũhoro, ndagũthaitha ũhĩtũkĩre kĩg
         <source>No newsletters available.</source>
         <translation>Gũtirĩ marũa ma ũhoro marĩ gũkorũo.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nĩ ndetĩkĩra.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Gũcenjia mĩtaratara ya marũa maku ma ũhoro, ndagũthaitha ũhĩtũkĩre kĩg
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeili ĩyo nĩ ĩhũthĩrĩtwo nĩ mũhũthiri ũngĩ wa marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Wĩtĩkĩrio</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Mũhari %list ndũngĩĩandĩkithio haha.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Mũhari %list ndũheanaga mũhianĩre wa kũrutwo %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Mĩhari ĩrĩa ĩthuurĩtwo ndĩheanaga ũndũ wa ihoya %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Mũhianĩre wa wĩtĩkĩrio ti ũrĩa wa rĩu: mũhianĩre wa rĩu nĩ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Mwandĩko wa wĩtĩkĩrio nĩ wagarũrũkire. Ndagũthaitha ũthome rĩngĩ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>No mũhaka wĩtĩkĩre mwandĩko wa wĩtĩkĩrio.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Gũcenjia mĩtaratara ya marũa maku ma ũhoro, ndagũthaitha ũhĩtũkĩre kĩg
     <message>
         <source>Remove subscription</source>
         <translation>Ehereria kwĩandĩkithia</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Wĩtĩkĩrio</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Angĩkorwo ti wee watũmire ihoya rĩĩrĩ, tiga imeili ĩno: gũtirĩ ũndũ ũ
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, nĩ yatũmĩtwo %date: imeili %sent kuuma %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Gũkinyĩria</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Gwakinyĩrio nĩ cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Mũhari wa wĩra: gũtirĩ wĩra o na rĩu</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Mũhari wa wĩra: wĩra wa gũkinyĩria nĩ waremwo</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Mũhari wa wĩra: nĩ kũratũmwo</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Mũhari wa wĩra: nĩ kũrageragio rĩngĩ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Mũhari wa wĩra: nĩ kwarĩkĩtie</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Mũhari wa wĩra: nĩ kũraeterera</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ũrĩa wĩra ũrĩ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Kũhanyũka kũrĩa kũrũmĩrĩire</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Mageria</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ihĩtia rĩa mũthia</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Wĩra wa gũkinyĩria wa gũtũma gũkũ nĩ waremwo harĩ o kĩgeria. Gũtirĩ kĩndũ gĩgũtũmwo nginya kĩgerio rĩngĩ mũhari-inĩ wa wĩra.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>nĩ kũraeterera</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>nĩ kũratũmwo</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>nĩ gwatũmirwo</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>nĩ kũraeterera kĩgeria kĩngĩ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>nĩ kũhingĩtwo</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ũrĩa gwathirĩire ndũũĩkaine</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Marũa ma amũkĩri %count no makorwo maumĩte kana matiumĩte: wĩra ũrĩa warĩ ũkĩmatũma warũgamire o mbere ya kwandĩka ũrĩa gwathirĩire. Matigũcooka gũtũmwo tiga wathuura ũguo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tũma rĩngĩ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Hinga</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Gũkinyĩria na mũhari</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Gũtũma nĩ gũtuĩkagĩra mũhari-inĩ wa wĩra</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Nĩ kwakĩtio, no ndĩkũoneka</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Kĩongerero expqueue gĩtirarũta wĩra gũtoonya-inĩ gũkũ kwa website: icunjĩ cia cronjob nĩcio ituumaga marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Metha cia mũhari wa wĩra itirĩ ho: icunjĩ cia cronjob nĩcio ituumaga marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Indo %count iria ũrĩa ciathirĩire ũtooĩkaine nĩ irĩratũmwo rĩngĩ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Indo %count iria ũrĩa ciathirĩire ũtooĩkaine nĩ irĩrahingwo.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ĩĩ, nĩ ngwenda kwamũkagĩra marũa ma ũhoro na email. Email yakwa na ũhoro ũrĩa ndonyagia ũhũthagĩrwo o gũtũma marũa ma ũhoro. No njehererie wĩtĩkĩrio wakwa hĩndĩ o yothe na kahinda ka gũtiga kwĩyandĩkithia karĩa karĩ marũa-inĩ ma ũhoro o mamwe.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ndwĩtĩkĩrĩtio kũhũthĩra wĩra wa marũa ma ũhoro %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Mahooya ma marũa ma ũhoro nĩ maingĩ mũno: matikĩrĩrie %limit. Geria rĩngĩ thutha wa thekondi %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Kahinda gaka gatirĩ ka ma (rĩngĩ).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Ũteithio wa AI ndũkũoneka.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ndwĩtĩkĩrĩtio kũhũthĩra ũteithio wa AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ndwĩtĩkĩrĩtio kũhũthĩra mũhianĩre wa ũteithio wa AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Ũteithio wa AI ndũthondeketwo wega.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ũteithio wa AI ndũngĩhũthĩrwo harĩ kĩrutwo gĩkĩ: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Ũteithio wa AI ndwacookia ũhoro.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Ũteithio wa AI ndwaheana mataaro mangĩhũthĩka. Geria rĩngĩ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Ũhoro ũrĩa ũteithio wa AI wacookirie ndũngĩathomeka.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ihooya kũrĩ ũteithio wa AI nĩ rĩaremwo.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ũthuthuria wa AI ndwona kĩndũ.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Kĩrutwo nĩ kĩraihu gũkĩra mũhaka wa ũthuthuria: no ndemwa %count cia mbere ciathuthurio.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Kĩrutwo gĩtionekire.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Kĩrutwo gĩtingĩonanirio.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Gĩkĩ ti kĩrutwo kĩa marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>No mahooya ma POST mamũkagĩrwo.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Watho ũtooĩkaine.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ndwĩtĩkĩrĩtio gũtũma marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Gũthuthuria mwandĩko: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ndũũĩkaine</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Ũhoro wa kĩongo ũrĩ na ndemwa %length; iria ikĩrĩtie %limit kaingĩ nĩ itinagwo thimu-inĩ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Kĩongo kĩa mbere (kĩrathi %class) kĩrĩ na ndemwa %length; nĩ kwĩguĩtwo gĩtikĩrĩrie %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Mũonekere ndũrĩ na kĩongo kĩa mbere (kĩndũ kĩrĩ na kĩrathi %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Gũtirĩ kahinda ka gũtiga kwĩyandĩkithia.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Mwandĩko ũrĩa wendekaga "%text" ndũrĩ ho (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Mbica ĩmwe ĩtirĩ na mwandĩko wa kũmĩĩrũgamĩrĩra.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Kahinda kamwe gatirĩ na kũrĩa gagũthiĩ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Gũthuthuria tũhinda nĩ kwonire atĩ adress ĩno ti ya ma (gũthuthuria kwa mũthia: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Gũthuthuria tũhinda gũtirĩ gwathuthuria adress ĩno.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Ũhoro wa kĩongo mũnene ũandĩkĩtwo na ndemwa nene, ũndũ ũrĩa icungi cia spam ciherithagia kaingĩ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Ũhoro wa kĩongo ũrĩ na imenyithia cia kũgega %count; iria ikĩrĩtie %limit kaingĩ nĩ ciarahũraga icungi cia spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Mũhianĩre wa HTML ũrĩ na mbica no ũrĩ na ndemwa %count tu cia mwandĩko (nĩ kwĩguĩtwo nĩ ũndũ mwega gũkorwo na %limit kana makĩria).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Kĩhumo "%field" kĩa "%object" o na rĩu kĩrĩ na mwandĩko wa AI ũtathuthuritio nĩ mũndũ.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Gũthuthuria mwandĩko</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Nĩ wega</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Gũthuthuria mwandĩko gũtiona kĩndũ.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Maũndũ marĩa monekete nĩ mathabu na matirũgamagia gũtũma, tiga mũrũgamĩrĩri ekĩte gũthuthuria kũmwe gũkorwo gwa kũgiria. Gũtũma kwa kũgeria gũtirĩ hĩndĩ kũrũgamagio.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Ũndũ ũrĩa wonekete</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Mũhianĩre wa kũrutwo</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kũ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>nĩ kũgiragia gũtũma</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ũhoro wa kũririkana</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>thabu</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>kĩrutwo</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — thuthuria</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Hũthĩra</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Nĩ kũrooria ũteithio wa AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ũandĩki wa ciugo</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>mũtaratara wa rũthiomi</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>mũgambo</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>gĩcungi kĩa spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>gũtiri na ũtheri</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mataaro ma ũhoro wa kĩongo</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Ũteithio wa AI nĩ ũheanaga mataaro ma ũhoro wa kĩongo wa kũgeria A/B kuuma maũndũ-inĩ ma kĩrutwo. Hũthĩra nĩ ĩigaga ritaaro mũhianĩre-inĩ wa mbere wa ũhoro wa kĩongo ũrĩa ũtarĩ na kĩndũ; gũtirĩ kĩrĩa wandĩkĩte gĩkũgarũrwo. Thuthuria o ritaaro mbere ya gũtũma.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Heana mataaro ma ũhoro wa kĩongo</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>O mũhianĩre wa ũhoro wa kĩongo ũrĩ na mwandĩko: theria ũmwe nĩguo ũhũthĩre ritaaro.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Ũthuthuria wa AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Ũteithio wa AI nĩ ũthuthuragia mwandĩko ũkĩrora ũandĩki wa ciugo, mũtaratara wa rũthiomi, mũgambo na ciugo iria icungi cia spam itendaga. Maũndũ marĩa monekete no mataaro; gũtirĩ kĩndũ kĩgarũragwo kĩrutwo-inĩ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Rũthiomi</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Thuthuria mwandĩko</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>No maũndũ ma kĩrutwo kĩo kĩene matũmagwo kũrĩ ũteithio wa AI, hamwe na handũ ha kũiga hatanathondekwo; gũtirĩ ũhoro wa arĩa meyandĩkithĩtie.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Ritaaro rĩa AI</translation>
     </message>
 </context>
 </TS>

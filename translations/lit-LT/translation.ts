@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Nutraukti</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Siunčiama</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Nežinomas rezultatas</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Norėdami redaguoti savo naujienlaiškio nustatymus, apsilankykite šia nuoroda:
         <source>No newsletters available.</source>
         <translation>Naujienlaiškių nėra.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Sutinku.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Norėdami redaguoti savo naujienlaiškio nustatymus, apsilankykite šia nuoroda:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Šį el. pašto adresą jau naudoja kitas naujienlaiškio naudotojas.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sutikimas</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Sąrašo %list čia prenumeruoti negalima.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Sąrašas %list nesiūlo išvesties formato %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Pasirinkti sąrašai nesiūlo pomėgio %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Sutikimo versija nėra dabartinė: dabartinė versija yra %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Sutikimo tekstas pasikeitė. Perskaitykite jį dar kartą.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Turite sutikti su sutikimo tekstu.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Norėdami redaguoti savo naujienlaiškio nustatymus, apsilankykite šia nuoroda:
     <message>
         <source>Remove subscription</source>
         <translation>Pašalinti prenumeratą</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sutikimas</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Jei šio prašymo nesiuntėte, nekreipkite dėmesio į šį laišką: niekas nep
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, išsiųsta %date: %sent iš %items laiškų</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Pristatymas</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Pristatyta per cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Užduočių eilė: dar nėra užduoties</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Užduočių eilė: pristatymo užduotis nepavyko</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Užduočių eilė: siunčiama</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Užduočių eilė: bandoma iš naujo</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Užduočių eilė: atlikta</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Užduočių eilė: laukia</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Užduoties būsena</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Kitas paleidimas</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Bandymai</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Paskutinė klaida</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Šio siuntimo pristatymo užduotis nepavyko nė vieno bandymo metu. Niekas nesiunčiama, kol ji nebus pakartota užduočių eilėje.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>laukia</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>siunčiama</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>išsiųsta</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>laukia pakartotinio bandymo</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>uždaryta</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>nežinomas rezultatas</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Laiškai %count gavėjams galėjo būti išsiųsti, o galėjo ir ne: juos siuntęs procesas sustojo prieš užregistruodamas rezultatą. Jie nesiunčiami iš naujo, nebent jūs taip pasirinksite.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Siųsti dar kartą</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uždaryti</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Pristatymas per eilę</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Siuntimai eina per užduočių eilę</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Įjungta, bet nepasiekiama</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Plėtinys expqueue šioje prieigoje prie svetainės neaktyvus: naujienlaiškius siunčia cronjob dalys.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Trūksta užduočių eilės lentelių: naujienlaiškius siunčia cronjob dalys.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Elementai su nežinomu rezultatu (%count) siunčiami dar kartą.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Elementai su nežinomu rezultatu (%count) uždaromi.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Taip, noriu gauti naujienlaiškį el. paštu. Mano el. pašto adresas ir mano įvesti duomenys naudojami tik naujienlaiškiui siųsti. Savo sutikimą galiu bet kada atšaukti per prenumeratos atsisakymo nuorodą, esančią kiekviename naujienlaiškyje.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Jums neleidžiama naudoti naujienlaiškio funkcijos %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Per daug naujienlaiškio užklausų: daugiausia %limit. Bandykite dar kartą po %reset s.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ši nuoroda negalioja (nebegalioja).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>DI paslauga nepasiekiama.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Jums neleidžiama naudoti DI paslaugos.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Jums neleidžiama naudoti DI paslaugos modelio.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>DI paslauga netinkamai sukonfigūruota.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>DI paslaugos negalima naudoti šiam leidimui: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>DI paslauga nepateikė atsakymo.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>DI paslauga nepateikė tinkamų pasiūlymų. Bandykite dar kartą.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Nepavyko perskaityti DI paslaugos atsakymo.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Užklausa DI paslaugai nepavyko.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>DI peržiūra nieko nerado.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Leidimas ilgesnis už peržiūros ribą: peržiūrėti tik pirmieji %count simboliai.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Leidimas nerastas.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Nepavyko atvaizduoti leidimo.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Tai ne naujienlaiškio leidimas.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Priimamos tik POST užklausos.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Nežinoma komanda.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Jums neleidžiama siųsti naujienlaiškių.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Teksto patikra: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nežinoma</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Temoje yra %length simbolių; daugiau nei %limit telefonuose dažnai nukerpama.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Antraštės įžangoje (klasė %class) yra %length simbolių; rekomenduojama daugiausia %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Apvalkalas neturi antraštės įžangos (elemento su klase %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nėra prenumeratos atsisakymo nuorodos.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Trūksta privalomo teksto „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Paveikslėlis neturi alternatyviojo teksto.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Nuoroda neturi tikslo.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Nuorodų patikra nustatė, kad šis adresas negalioja (paskutinį kartą tikrinta: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Nuorodų patikra šio adreso dar netikrino.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tema daugiausia parašyta didžiosiomis raidėmis, o tai šlamšto filtrai dažnai baudžia.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Temoje yra %count šauktukų; daugiau nei %limit dažnai suaktyvina šlamšto filtrus.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML versijoje yra paveikslėlių, bet tik %count teksto simbolių (rekomenduojama bent %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Objekto „%object“ laukelyje „%field“ vis dar yra DI teksto, kurio niekas nepatikrino.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Teksto patikra</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Gerai</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Teksto patikra nieko nerado.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Radiniai yra įspėjimai ir nesustabdo siuntimo, nebent administratorius kurią nors patikrą padarė blokuojančia. Bandomasis siuntimas niekada nesustabdomas.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Radinys</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Išvesties formatas</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kur</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokuoja siuntimą</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>pastaba</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>įspėjimas</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>leidimas</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>DI — tikrinti</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Naudoti</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Klausiama DI paslaugos …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>rašyba</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tonas</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>šlamšto filtras</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>neaišku</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Temos pasiūlymai</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>DI paslauga pagal leidimo turinį siūlo temas A/B testui. Naudoti įrašo pasiūlymą į pirmą tuščią temos variantą; niekas, ką įvedėte, nepakeičiama. Prieš siųsdami patikrinkite kiekvieną pasiūlymą.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Pasiūlyti temas</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Visuose temos variantuose yra teksto: išvalykite vieną, kad galėtumėte naudoti pasiūlymą.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>DI peržiūra</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>DI paslauga peržiūri tekstą dėl rašybos, gramatikos, tono ir formuluočių, kurių nemėgsta šlamšto filtrai. Radiniai yra užuominos; leidime niekas nekeičiama.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Kalba</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Peržiūrėti tekstą</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>DI paslaugai siunčiamas tik paties leidimo turinys su neišskleistais vietos rezervavimo ženklais; jokių prenumeratorių duomenų.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>DI pasiūlymas</translation>
     </message>
 </context>
 </TS>

@@ -933,6 +933,14 @@
         <source>Abort</source>
         <translation>yImev</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ngeHlu'taH</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ghIq qaSpu'bogh Sovbe'lu'</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1888,6 +1896,10 @@ QIn nav DuHmeylIj DachoHmeH rarwI&apos;vam yIlo&apos;:
         <source>No newsletters available.</source>
         <translation>QIn navmey lo&apos;laH tu&apos;lu&apos;be&apos;.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>jIQoch be'.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2029,6 +2041,34 @@ QIn nav DuHmeylIj DachoHmeH rarwI&apos;vam yIlo&apos;:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>De&apos;wI&apos; QIn Daqvam lo&apos;taH QIn nav lo&apos;wI&apos; latlh.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>chaw' nob</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>naDev tetlh %list DajeSlaHbe'.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>tetlh %list 'aghmeH Segh %format nobbe'.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>tetlhmey wIvlu'ta'bogh neHghach %interest nobbe'.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>chaw' nob mI' DaHbogh ghaHbe': DaHbogh mI' %version ghaH.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>chaw' nob ghItlh choHlu'pu'. yIlaDqa' 'ej yIyaj.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>chaw' nob ghItlh DaQochbe'nIS.</translation>
     </message>
 </context>
 <context>
@@ -2522,6 +2562,10 @@ QIn nav DuHmeylIj DachoHmeH rarwI&apos;vam yIlo&apos;:
     <message>
         <source>Remove subscription</source>
         <translation>jeSghach yIteq</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>chaw' nob</translation>
     </message>
 </context>
 <context>
@@ -7588,6 +7632,394 @@ tlhobghachvam DangeHbe&apos;chugh, De&apos;wI&apos; QInvam yIbuSHa&apos;: pagh c
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date ngeHlu&apos;ta&apos;: %sent / %items De&apos;wI&apos; QIn</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ngeHghach</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ngeHta'</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Qu' ghom: Qu' tu'lu'be' 'ach</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Qu' ghom: ngeHmeH Qu' Qapbe'pu'</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Qu' ghom: ngeHlu'taH</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Qu' ghom: nIDqa'lu'taH</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Qu' ghom: rInpu'</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Qu' ghom: loStaH</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Qu' Dotlh</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ruch veb</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>nIDmey</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Qagh Qav</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ngeHghachvam ngeHmeH Qu' Qapbe'pu' nID Hoch. Qu' ghomDaq nIDqa'lu'pa' pagh ngeHlu'be'.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>loStaH</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ngeHlu'taH</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ngeHlu'ta'</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>nIDqa'ghach loStaH</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>SoQmoHlu'ta'</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ghIq qaSpu'bogh Sovbe'lu'</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>HevwI'pu' %count QIn ngeHlu'pu' 'e' Sovbe'lu' — ngeHlu'pu'be' 'e' Sovbe'lu' je: QInmey ngeHbogh mIw mevpu' ghIq qaSpu'bogh qonpa'. DaH DawIvbe'chugh, QInmey ngeHqa'lu'be'.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>yIngeHqa'</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>yISoQmoH</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Qu' ghom lo'meH ngeHghach</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Qu' ghomvo' ngeHghachmey jaH</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>chu'lu'ta', 'ach lo'laHbe'lu'</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>yoS lojmItvamDaq expqueue chelwI' Qapbe': QIn navmey ngeH cronjob 'ay'mey.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Qu' ghom SuStelmey tu'lu'be': QIn navmey ngeH cronjob 'ay'mey.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Dochmey %count — ghIq qaSpu'bogh Sovbe'lu'bogh — ngeHqa'lu'.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Dochmey %count — ghIq qaSpu'bogh Sovbe'lu'bogh — SoQmoHlu'.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>HIja', De'wI' QIn Daq vIlo'taHvIS QIn nav vIHev vIneH. QIn nav vIngeHmeH neH De'wI' QIn Daqwij De'mey vIghItlhbogh je lo'lu'. QIn nav Hoch jeSghach yImev rarwI'Hom vIlo'DI' reH chaw' nobwIj vItlhapqa'laH.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>QIn nav QapmeH mIw %function Dalo'meH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>QIn nav tlhobmey law' law'qu': %limit tlhobmey neH chaw'lu'. lup %reset pIHtaHvIS yInIDqa'.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>rarwI'Homvam lo'laHbe'lu' (DaH).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>De'wI' val QaH lo'laHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>De'wI' val QaH Dalo'meH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>De'wI' val QaH tIq Dalo'meH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>De'wI' val QaH lughbe'qu'moHlu'.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>QIn nav chovnatlhvamvaD De'wI' val QaH lo'laHbe'lu': %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>De'wI' val QaH jangbe'.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>De'wI' val QaH ghItlhmey lo'laHbogh nobbe'. yInIDqa'.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>De'wI' val QaH jang laDlaHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>De'wI' val QaHvaD tlhobghach Qapbe'pu'.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>De'wI' val noD pagh tu'.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>QIn nav chovnatlh nI' law' noDmeH veH nI' puS: ngutlh %count wa'DIch neH noDlu'.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>QIn nav chovnatlh tu'laHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>QIn nav chovnatlh 'aghlaHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>QIn nav chovnatlh ghaHbe'.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST tlhobmey neH laj.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ra'ghach Sovbe'lu'bogh.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>QIn navmey DangeHmeH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ghItlh noDghach: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>Sovbe'lu'</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>QIn pong ngutlh %length ghaj; %limit ngutlh law' tu'lu'chugh, ghogh HablI'Daq pe'lu'qu'.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>nav nach wa'DIch (Segh %class) ngutlh %length ghaj; %limit ngutlh neH chup.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Dir nav nach wa'DIch ghajbe' (Doch Segh %class ghajbogh).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>jeSghach yImev rarwI'Hom tu'lu'be'.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ghItlh ponlu'bogh "%text" tu'lu'be' (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>mIllogh wa' latlh ghItlh ghajbe'.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>rarwI'Hom wa' Ququ' ghajbe'.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>rarwI'Hom noDghach Daqvam lo'laHbe'lu' 'e' tu' (noDghach Qav: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>rarwI'Hom noDghach Daqvam noDbe' 'ach.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>QIn pong ngutlh tIn law' ghaj, 'ej ngutlh tIn law' tu'DI' QIn naQ wIghoS 'IjwI'mey ghaHmey bIjqu'.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>QIn pong mu'ghom Qoch rItlh %count ghaj; %limit law' tu'lu'chugh QIn naQ 'IjwI'mey vemqu'.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML mIllogh ghaj, 'ach ghItlh ngutlh %count neH ghaj (%limit ngutlh puS chup).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" yoS "%field" De'wI' val ghItlh ghajtaH — pagh noDpu'.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ghItlh noDghach</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>lu'</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ghItlh noDghach pagh tu'.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>ghu'mey tu'lu'bogh ghuHmoHmey ghaH, ngeHghach mevmoHbe' — noDghach wa' bachmoHwI' chenmoHpu'chugh loH neH mevmoH. waH ngeHghach not mevmoHlu'.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>ghu' tu'lu'bogh</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>'aghmeH Segh</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>nuqDaq</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ngeHghach bot</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>qonwI'</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ghuHmoH</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>QIn nav chovnatlh</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>De'wI' val — yInoD</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>yIlo'</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>De'wI' val QaH yu'lu'taH …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ngutlh ghItlhghach</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>pab</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ghogh Segh</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>QIn naQ wIghoS 'IjwI'</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>Huvbe'</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>QIn pong chupmey</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>QIn nav chovnatlh ngaSbogh De'vo' A/B waHvaD QIn pongmey chup De'wI' val QaH. yIlo' chup lan QIn pong Segh chIm wa'DIchDaq; ghItlhpu'bogh Doch pagh tamlu'. bIngeHpa' chup Hoch yInoD.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>QIn pongmey yIchup</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>QIn pong Segh Hoch ghItlh ghaj: chup Dalo'meH wa' yIchImmoH.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>De'wI' val noD</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ngutlh ghItlhghach, pab, ghogh Segh, mu'mey QIn naQ wIghoS 'IjwI'mey muSbogh je noD De'wI' val QaH. ghu'mey tu'lu'bogh qeSmey neH ghaH; QIn nav chovnatlhDaq pagh choHlu'.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Hol</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ghItlh yInoD</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>De'wI' val QaHvaD QIn nav chovnatlh De' neH ngeHlu', Daqmey lanlu'bogh tamlu'be'; jeSwI'pu' De' pagh ngeHlu'.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>De'wI' val chup</translation>
     </message>
 </context>
 </TS>

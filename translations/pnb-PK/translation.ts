@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>روکو</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>گھلیا جا رہیا اے</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نتیجہ پتہ نئیں</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>کوئی نیوزلیٹر موجود نہیں۔</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>میں راضی ہاں۔</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ای میل پہلاں ای کسے ہور نیوزلیٹر ورتݨ والے ولوں ورتی جا رہی اے۔</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضامندی</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ایتھے لسٹ %list دی رکنیت نئیں لئی جا سکدی۔</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>لسٹ %list آؤٹ پٹ فارمیٹ %format نئیں دیندی۔</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>چنیاں لسٹاں دلچسپی %interest نئیں دیندیاں۔</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>رضامندی دا ورژن ہݨ والا نئیں: ہݨ والا ورژن %version اے۔</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>رضامندی دی لکھت بدل گئی اے۔ مہربانی کر کے ایہنوں فیر پڑھو۔</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>تہانوں رضامندی دی لکھت نال راضی ہوݨا پوے گا۔</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>سبسکرپشن ہٹاؤ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضامندی</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، %date نوں گھلیا: %items میلاں وچوں %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>پہنچائی</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron راہیں پہنچایا گیا</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>جاب قطار: اجے کوئی جاب نئیں</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>جاب قطار: پہنچائی دا جاب فیل ہو گیا</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>جاب قطار: گھلیا جا رہیا اے</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>جاب قطار: فیر کوشش</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>جاب قطار: پورا</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>جاب قطار: اڈیک وچ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>جاب دی حالت</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>اگلا رن</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>کوششاں</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>پچھلی غلطی</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ایس گھلن دا پہنچائی جاب ہر کوشش وچ فیل ہویا۔ جدوں تک جاب قطار وچ ایہنوں فیر نہ ازمایا جاوے، کجھ وی نئیں گھلیا جاندا۔</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>اڈیک وچ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>گھلیا جا رہیا اے</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>گھل دتا</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>فیر کوشش دی اڈیک وچ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>بند</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نتیجہ پتہ نئیں</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count لین والیاں دیاں ای میلاں شاید چلیاں گئیاں ہون، شاید نئیں: اوہناں نوں گھلن والا عمل نتیجہ لکھن توں پہلاں رک گیا۔ جدوں تک تسیں ایہہ نہ چنو، اوہ فیر نئیں گھلیاں جاندیاں۔</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>فیر گھلو</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بند کرو</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>قطار راہیں پہنچائی</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>گھلائیاں جاب قطار وچوں لنگھدیاں نیں</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>چالو اے، پر ملدا نئیں</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ایکسٹینشن expqueue ایس سائٹ رسائی وچ چالو نئیں: cronjob دے حصے نیوز لیٹر گھلدے نیں۔</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>جاب قطار دے ٹیبل موجود نئیں: cronjob دے حصے نیوز لیٹر گھلدے نیں۔</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>پتہ نئیں نتیجے والے %count آئٹم فیر گھلے جا رہے نیں۔</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>پتہ نئیں نتیجے والے %count آئٹم بند کیتے جا رہے نیں۔</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ہاں، میں نیوز لیٹر ای میل راہیں لینا چاہندا/چاہندی ہاں۔ میرا ای میل پتہ تے میریاں لکھیاں تفصیلاں صرف نیوز لیٹر گھلن لئی ورتیاں جاندیاں نیں۔ میں ہر نیوز لیٹر وچ رکنیت ختم کرن والے لنک نال کسے ویلے وی اپݨی رضامندی واپس لے سکدا/سکدی ہاں۔</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>تہانوں نیوز لیٹر فنکشن %function ورتݨ دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>نیوز لیٹر دیاں بہت ساریاں درخواستاں: ودھ توں ودھ %limit۔ %reset سیکنڈ مگروں فیر کوشش کرو۔</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ایہہ لنک (ہݨ) ٹھیک نئیں۔</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>اے آئی سروس نئیں مل رہی۔</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>تہانوں اے آئی سروس ورتݨ دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>تہانوں اے آئی سروس دا ماڈل ورتݨ دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>اے آئی سروس ٹھیک طرحاں سیٹ نئیں۔</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ایس ایڈیشن لئی اے آئی سروس نئیں ورتی جا سکدی: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>اے آئی سروس نے کوئی جواب نئیں دتا۔</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>اے آئی سروس نے ورتݨ جوگیاں تجویزاں نئیں دتیاں۔ فیر کوشش کرو۔</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>اے آئی سروس دا جواب پڑھیا نئیں جا سکیا۔</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>اے آئی سروس نوں درخواست فیل ہو گئی۔</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>اے آئی جائزے نوں کجھ نئیں لبھیا۔</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ایڈیشن جائزے دی حد توں لمبا اے: صرف پہلے %count اکھر ویکھے گئے۔</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ایڈیشن نئیں لبھیا۔</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ایڈیشن وکھایا نئیں جا سکیا۔</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ایہہ نیوز لیٹر دا ایڈیشن نئیں۔</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>صرف POST درخواستاں منیاں جاندیاں نیں۔</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>انجان کمانڈ۔</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>تہانوں نیوز لیٹر گھلن دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>لکھت دی جانچ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>پتہ نئیں</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>موضوع وچ %length اکھر نیں؛ %limit توں ودھ اکثر فون اتے کٹ جاندے نیں۔</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>پری ہیڈر (کلاس %class) وچ %length اکھر نیں؛ ودھ توں ودھ %limit دی صلاح اے۔</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>سکن وچ کوئی پری ہیڈر نئیں (کلاس %class والا عنصر)۔</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>رکنیت ختم کرن دا کوئی لنک نئیں۔</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>لازمی لکھت "%text" موجود نئیں (%part)۔</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>اک تصویر دی کوئی متبادل لکھت نئیں۔</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>اک لنک دا کوئی ٹکانا نئیں۔</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>لنک جانچ نے ایہہ پتہ غلط لبھیا (پچھلی جانچ: %checked)۔</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>لنک جانچ نے اجے ایہہ پتہ نئیں جانچیا۔</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>موضوع بہتا وڈے اکھراں وچ اے، جس اتے سپیم فلٹر اکثر سزا دیندے نیں۔</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>موضوع وچ %count فجائیہ نشان نیں؛ %limit توں ودھ اکثر سپیم فلٹر چلا دیندے نیں۔</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML ورژن وچ تصویراں نیں پر صرف %count اکھر لکھت اے (گھٹ توں گھٹ %limit دی صلاح)۔</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" دے فیلڈ "%field" وچ اجے وی اے آئی دی لکھت اے جیہنوں کسے نئیں جانچیا۔</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>لکھت دی جانچ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ٹھیک اے</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>لکھت دی جانچ نوں کجھ نئیں لبھیا۔</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>لبھتاں انتباہ نیں تے گھلن نوں نئیں روکدیاں، جدوں تک منتظم نے کسے جانچ نوں روکݨ والی نہ بݨایا ہووے۔ ازمائشی گھلائی کدی نئیں روکی جاندی۔</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>لبھت</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>آؤٹ پٹ فارمیٹ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>کتھے</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>گھلن نوں روکدا اے</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>نوٹ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>انتباہ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ایڈیشن</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>اے آئی — جانچو</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ورتو</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>اے آئی سروس توں پچھیا جا رہیا اے …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>املا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>گرامر</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>لہجہ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>سپیم فلٹر</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>صاف نئیں</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>موضوع دیاں تجویزاں</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>اے آئی سروس ایڈیشن دے مواد توں A/B ٹیسٹ لئی موضوع تجویز کردی اے۔ ورتو تجویز نوں پہلی خالی موضوع شکل وچ رکھدا اے؛ تہاڈا لکھیا کجھ وی نئیں بدلدا۔ گھلن توں پہلاں ہر تجویز جانچو۔</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>موضوع تجویز کرو</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ہر موضوع شکل وچ لکھت اے: تجویز ورتݨ لئی اک نوں خالی کرو۔</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>اے آئی جائزہ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>اے آئی سروس لکھت دا املا، گرامر، لہجے تے اوہناں لفظاں لئی جائزہ لیندی اے جیہڑے سپیم فلٹراں نوں پسند نئیں۔ لبھتاں اشارے نیں؛ ایڈیشن وچ کجھ نئیں بدلدا۔</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>بولی</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>لکھت دا جائزہ لوو</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>اے آئی سروس نوں صرف ایڈیشن دا اپݨا مواد، حل نہ ہوئے پلیس ہولڈراں نال، گھلیا جاندا اے؛ رکناں دا کوئی ڈیٹا نئیں۔</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>اے آئی تجویز</translation>
     </message>
 </context>
 </TS>

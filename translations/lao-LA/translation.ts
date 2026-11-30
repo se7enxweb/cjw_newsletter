@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ຢຸດ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ກຳລັງສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ບໍ່ຮູ້ຜົນ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ບໍ່ມີຈົດໝາຍຂ່າວ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ຂ້ອຍຍິນຍອມ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ອີເມວນີ້ຖືກໃຊ້ໂດຍຜູ້ໃຊ້ຈົດໝາຍຂ່າວຄົນອື່ນແລ້ວ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ການຍິນຍອມ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ບໍ່ສາມາດສະໝັກຮັບລາຍການ %list ຢູ່ບ່ອນນີ້ໄດ້.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ລາຍການ %list ບໍ່ມີຮູບແບບຜົນລັບ %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ລາຍການທີ່ເລືອກບໍ່ມີຄວາມສົນໃຈ %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ເວີຊັນຂອງການຍິນຍອມບໍ່ແມ່ນເວີຊັນປັດຈຸບັນ: ເວີຊັນປັດຈຸບັນແມ່ນ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ຂໍ້ຄວາມການຍິນຍອມໄດ້ປ່ຽນແປງ. ກະລຸນາອ່ານອີກຄັ້ງ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ທ່ານຕ້ອງຍອມຮັບຂໍ້ຄວາມການຍິນຍອມ.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ເອົາການສະໝັກຮັບອອກ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ການຍິນຍອມ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, ສົ່ງເມື່ອ %date: %sent ຈາກ %items ອີເມວ</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ການນຳສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>ນຳສົ່ງໂດຍ cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ຄິວວຽກ: ຍັງບໍ່ມີວຽກ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ຄິວວຽກ: ວຽກນຳສົ່ງລົ້ມເຫຼວ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ຄິວວຽກ: ກຳລັງສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ຄິວວຽກ: ກຳລັງລອງໃໝ່</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ຄິວວຽກ: ສຳເລັດ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ຄິວວຽກ: ກຳລັງລໍຖ້າ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ສະຖານະວຽກ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ການແລ່ນຄັ້ງຕໍ່ໄປ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ຈຳນວນຄັ້ງທີ່ລອງ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ຂໍ້ຜິດພາດລ່າສຸດ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ວຽກນຳສົ່ງຂອງການສົ່ງນີ້ລົ້ມເຫຼວທຸກຄັ້ງທີ່ລອງ. ຈະບໍ່ມີຫຍັງຖືກສົ່ງຈົນກວ່າຈະລອງໃໝ່ໃນຄິວວຽກ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ກຳລັງລໍຖ້າ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ກຳລັງຖືກສົ່ງ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ສົ່ງແລ້ວ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ລໍຖ້າການລອງໃໝ່</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ປິດແລ້ວ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ບໍ່ຮູ້ຜົນ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ອີເມວເຖິງຜູ້ຮັບ %count ຄົນອາດຈະອອກໄປແລ້ວ ຫຼື ບໍ່: ຂະບວນການທີ່ສົ່ງມັນໄດ້ຢຸດກ່ອນບັນທຶກຜົນ. ມັນຈະບໍ່ຖືກສົ່ງຊ້ຳ ເວັ້ນເສຍແຕ່ທ່ານເລືອກແບບນັ້ນ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ສົ່ງອີກຄັ້ງ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ການນຳສົ່ງຜ່ານຄິວ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ການສົ່ງຜ່ານຄິວວຽກ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ເປີດຢູ່, ແຕ່ໃຊ້ບໍ່ໄດ້</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ສ່ວນຂະຫຍາຍ expqueue ບໍ່ໄດ້ເປີດໃຊ້ໃນການເຂົ້າເຖິງໄຊນີ້: ສ່ວນ cronjob ເປັນຜູ້ສົ່ງຈົດໝາຍຂ່າວ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ບໍ່ມີຕາຕະລາງຂອງຄິວວຽກ: ສ່ວນ cronjob ເປັນຜູ້ສົ່ງຈົດໝາຍຂ່າວ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ລາຍການທີ່ບໍ່ຮູ້ຜົນ %count ລາຍການຈະຖືກສົ່ງອີກຄັ້ງ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ລາຍການທີ່ບໍ່ຮູ້ຜົນ %count ລາຍການຈະຖືກປິດ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ແມ່ນ, ຂ້ອຍຕ້ອງການຮັບຈົດໝາຍຂ່າວທາງອີເມວ. ທີ່ຢູ່ອີເມວຂອງຂ້ອຍ ແລະ ລາຍລະອຽດທີ່ຂ້ອຍປ້ອນຈະໃຊ້ເພື່ອສົ່ງຈົດໝາຍຂ່າວເທົ່ານັ້ນ. ຂ້ອຍສາມາດຖອນການຍິນຍອມໄດ້ທຸກເວລາດ້ວຍລິ້ງຍົກເລີກການສະໝັກຮັບໃນຈົດໝາຍຂ່າວທຸກສະບັບ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້ຟັງຊັນຈົດໝາຍຂ່າວ %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ຄຳຂໍຈົດໝາຍຂ່າວຫຼາຍເກີນໄປ: ສູງສຸດ %limit. ລອງອີກຄັ້ງໃນ %reset ວິນາທີ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ລິ້ງນີ້ບໍ່ຖືກຕ້ອງ (ອີກຕໍ່ໄປ).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ບໍລິການ AI ບໍ່ພ້ອມໃຊ້ງານ.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້ບໍລິການ AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້ໂມເດວຂອງບໍລິການ AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ບໍລິການ AI ບໍ່ໄດ້ຕັ້ງຄ່າຢ່າງຖືກຕ້ອງ.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ບໍ່ສາມາດໃຊ້ບໍລິການ AI ກັບສະບັບນີ້ໄດ້: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ບໍລິການ AI ບໍ່ໄດ້ໃຫ້ຄຳຕອບ.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ບໍລິການ AI ບໍ່ໄດ້ໃຫ້ຂໍ້ສະເໜີທີ່ໃຊ້ໄດ້. ລອງອີກຄັ້ງ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ບໍ່ສາມາດອ່ານຄຳຕອບຂອງບໍລິການ AI ໄດ້.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>ຄຳຂໍໄປຫາບໍລິການ AI ລົ້ມເຫຼວ.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ການກວດທານໂດຍ AI ບໍ່ພົບຫຍັງ.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ສະບັບນີ້ຍາວເກີນຂີດຈຳກັດການກວດທານ: ກວດທານພຽງ %count ຕົວອັກສອນທຳອິດ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ບໍ່ພົບສະບັບນີ້.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ບໍ່ສາມາດສະແດງສະບັບນີ້ໄດ້.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ນີ້ບໍ່ແມ່ນສະບັບຂອງຈົດໝາຍຂ່າວ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ຮັບສະເພາະຄຳຂໍ POST ເທົ່ານັ້ນ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ຄຳສັ່ງທີ່ບໍ່ຮູ້ຈັກ.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ສົ່ງຈົດໝາຍຂ່າວ.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ການກວດຂໍ້ຄວາມ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ບໍ່ຮູ້</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ຫົວເລື່ອງມີ %length ຕົວອັກສອນ; ເກີນ %limit ມັກຖືກຕັດໃນໂທລະສັບ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ພຣີເຮດເດີ (ຄລາສ %class) ມີ %length ຕົວອັກສອນ; ແນະນຳບໍ່ເກີນ %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>ສກິນບໍ່ມີພຣີເຮດເດີ (ອົງປະກອບທີ່ມີຄລາສ %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>ບໍ່ມີລິ້ງຍົກເລີກການສະໝັກຮັບ.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ບໍ່ມີຂໍ້ຄວາມທີ່ຈຳເປັນ "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ມີຮູບພາບທີ່ບໍ່ມີຂໍ້ຄວາມແທນ.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ມີລິ້ງທີ່ບໍ່ມີປາຍທາງ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ການກວດລິ້ງພົບວ່າທີ່ຢູ່ນີ້ບໍ່ຖືກຕ້ອງ (ກວດຄັ້ງລ່າສຸດ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ການກວດລິ້ງຍັງບໍ່ໄດ້ກວດທີ່ຢູ່ນີ້.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ຫົວເລື່ອງສ່ວນຫຼາຍເປັນຕົວພິມໃຫຍ່, ເຊິ່ງຕົວກອງສະແປມມັກລົງໂທດ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ຫົວເລື່ອງມີເຄື່ອງໝາຍອັດສະຈັນ %count ອັນ; ຫຼາຍກວ່າ %limit ມັກເຮັດໃຫ້ຕົວກອງສະແປມເຮັດວຽກ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>ເວີຊັນ HTML ມີຮູບພາບແຕ່ມີຂໍ້ຄວາມພຽງ %count ຕົວອັກສອນ (ແນະນຳຢ່າງໜ້ອຍ %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>ຊ່ອງ "%field" ຂອງ "%object" ຍັງມີຂໍ້ຄວາມຈາກ AI ທີ່ຍັງບໍ່ມີໃຜກວດ.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ການກວດຂໍ້ຄວາມ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ຕົກລົງ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ການກວດຂໍ້ຄວາມບໍ່ພົບຫຍັງ.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>ສິ່ງທີ່ພົບເປັນຄຳເຕືອນ ແລະ ບໍ່ຢຸດການສົ່ງ, ເວັ້ນເສຍແຕ່ຜູ້ເບິ່ງແຍງລະບົບຕັ້ງການກວດໃຫ້ເປັນການບລັອກ. ການສົ່ງທົດສອບຈະບໍ່ຖືກຢຸດເລີຍ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>ສິ່ງທີ່ພົບ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ຮູບແບບຜົນລັບ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ບ່ອນໃດ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ບລັອກການສົ່ງ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ໝາຍເຫດ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ຄຳເຕືອນ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ສະບັບນີ້</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ກວດສອບ</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ໃຊ້</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>ກຳລັງຖາມບໍລິການ AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ການສະກົດ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ໄວຍາກອນ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ນ້ຳສຽງ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ຕົວກອງສະແປມ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ບໍ່ຊັດເຈນ</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ຂໍ້ສະເໜີຫົວເລື່ອງ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ບໍລິການ AI ສະເໜີຫົວເລື່ອງສຳລັບການທົດສອບ A/B ຈາກເນື້ອຫາຂອງສະບັບ. ໃຊ້ ຈະໃສ່ຂໍ້ສະເໜີລົງໃນຕົວແປຫົວເລື່ອງທີ່ຫວ່າງອັນທຳອິດ; ສິ່ງທີ່ທ່ານພິມຈະບໍ່ຖືກແທນທີ່. ກວດທຸກຂໍ້ສະເໜີກ່ອນສົ່ງ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ສະເໜີຫົວເລື່ອງ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ຕົວແປຫົວເລື່ອງທຸກອັນມີຂໍ້ຄວາມແລ້ວ: ລຶບອັນໜຶ່ງໃຫ້ຫວ່າງເພື່ອໃຊ້ຂໍ້ສະເໜີ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ການກວດທານໂດຍ AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ບໍລິການ AI ກວດທານຂໍ້ຄວາມດ້ານການສະກົດ, ໄວຍາກອນ, ນ້ຳສຽງ ແລະ ຖ້ອຍຄຳທີ່ຕົວກອງສະແປມບໍ່ມັກ. ສິ່ງທີ່ພົບເປັນພຽງຄຳແນະນຳ; ບໍ່ມີຫຍັງປ່ຽນແປງໃນສະບັບ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ພາສາ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ກວດທານຂໍ້ຄວາມ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ສົ່ງສະເພາະເນື້ອຫາຂອງສະບັບເອງໄປຫາບໍລິການ AI ໂດຍບໍ່ແທນຄ່າຕົວຍຶດບ່ອນ; ບໍ່ມີຂໍ້ມູນຂອງຜູ້ສະໝັກຮັບ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ຂໍ້ສະເໜີຈາກ AI</translation>
     </message>
 </context>
 </TS>

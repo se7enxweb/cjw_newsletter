@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>రద్దు చేయండి</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>పంపుతోంది</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ఫలితం తెలియదు</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>వార్తాలేఖలు అందుబాటులో లేవు.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>నేను అంగీకరిస్తున్నాను.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ఈ ఇమెయిల్‌ను మరొక వార్తాలేఖ వినియోగదారు ఇప్పటికే ఉపయోగిస్తున్నారు.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>సమ్మతి</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>జాబితా %list కు ఇక్కడ సబ్‌స్క్రైబ్ చేయలేరు.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>జాబితా %list అవుట్‌పుట్ ఫార్మాట్ %format ను అందించదు.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ఎంచుకున్న జాబితాలు ఆసక్తి %interest ను అందించవు.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>సమ్మతి వెర్షన్ ప్రస్తుతది కాదు: ప్రస్తుత వెర్షన్ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>సమ్మతి పాఠ్యం మారింది. దయచేసి దాన్ని మళ్లీ చదవండి.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>మీరు సమ్మతి పాఠ్యానికి అంగీకరించాలి.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>సభ్యత్వాన్ని తీసివేయండి</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>సమ్మతి</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date న పంపబడింది: %items మెయిల్‌లలో %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>డెలివరీ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ద్వారా డెలివరీ అయింది</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>జాబ్ క్యూ: ఇంకా జాబ్ లేదు</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>జాబ్ క్యూ: డెలివరీ జాబ్ విఫలమైంది</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>జాబ్ క్యూ: పంపుతోంది</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>జాబ్ క్యూ: మళ్లీ ప్రయత్నిస్తోంది</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>జాబ్ క్యూ: పూర్తయింది</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>జాబ్ క్యూ: వేచి ఉంది</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>జాబ్ స్థితి</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>తదుపరి రన్</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ప్రయత్నాలు</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>చివరి లోపం</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ఈ పంపకం యొక్క డెలివరీ జాబ్ ప్రతి ప్రయత్నంలో విఫలమైంది. జాబ్ క్యూలో మళ్లీ ప్రయత్నించే వరకు ఏదీ పంపబడదు.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>వేచి ఉంది</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>పంపబడుతోంది</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>పంపబడింది</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>మళ్లీ ప్రయత్నం కోసం వేచి ఉంది</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>మూసివేయబడింది</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ఫలితం తెలియదు</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count స్వీకర్తల మెయిల్‌లు వెళ్లి ఉండవచ్చు, వెళ్లకపోయి ఉండవచ్చు: వాటిని పంపుతున్న ప్రక్రియ ఫలితాన్ని నమోదు చేసే ముందే ఆగిపోయింది. మీరు ఎంచుకుంటే తప్ప అవి మళ్లీ పంపబడవు.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>మళ్లీ పంపండి</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>మూసివేయండి</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>క్యూ ద్వారా డెలివరీ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>పంపకాలు జాబ్ క్యూ ద్వారా వెళ్తాయి</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ఆన్ చేయబడింది, కానీ అందుబాటులో లేదు</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue ఎక్స్‌టెన్షన్ ఈ సైట్ యాక్సెస్‌లో సక్రియంగా లేదు: cronjob భాగాలు వార్తాలేఖలను పంపుతాయి.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>జాబ్ క్యూ పట్టికలు లేవు: cronjob భాగాలు వార్తాలేఖలను పంపుతాయి.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ఫలితం తెలియని %count అంశాలు మళ్లీ పంపబడుతున్నాయి.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ఫలితం తెలియని %count అంశాలు మూసివేయబడుతున్నాయి.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>అవును, నేను వార్తాలేఖను ఇమెయిల్ ద్వారా పొందాలనుకుంటున్నాను. నా ఇమెయిల్ చిరునామా మరియు నేను నమోదు చేసే వివరాలు వార్తాలేఖను పంపడానికి మాత్రమే ఉపయోగించబడతాయి. ప్రతి వార్తాలేఖలో ఉండే చందా రద్దు లింక్‌తో నేను ఎప్పుడైనా నా సమ్మతిని ఉపసంహరించుకోవచ్చు.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>వార్తాలేఖ ఫంక్షన్ %function ను ఉపయోగించడానికి మీకు అనుమతి లేదు.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>చాలా ఎక్కువ వార్తాలేఖ అభ్యర్థనలు: గరిష్ఠంగా %limit. %reset సెకన్లలో మళ్లీ ప్రయత్నించండి.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ఈ లింక్ చెల్లదు (ఇకపై).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI సేవ అందుబాటులో లేదు.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI సేవను ఉపయోగించడానికి మీకు అనుమతి లేదు.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI సేవ యొక్క మోడల్‌ను ఉపయోగించడానికి మీకు అనుమతి లేదు.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI సేవ సరిగ్గా కాన్ఫిగర్ చేయబడలేదు.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ఈ సంచిక కోసం AI సేవను ఉపయోగించలేరు: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI సేవ సమాధానం ఇవ్వలేదు.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI సేవ ఉపయోగపడే ప్రతిపాదనలు ఇవ్వలేదు. మళ్లీ ప్రయత్నించండి.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI సేవ సమాధానాన్ని చదవలేకపోయింది.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI సేవకు అభ్యర్థన విఫలమైంది.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI సమీక్షకు ఏమీ కనిపించలేదు.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>సంచిక సమీక్ష పరిమితి కంటే పొడవుగా ఉంది: మొదటి %count అక్షరాలు మాత్రమే సమీక్షించబడ్డాయి.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>సంచిక కనుగొనబడలేదు.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>సంచికను రెండర్ చేయలేకపోయింది.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ఇది వార్తాలేఖ సంచిక కాదు.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST అభ్యర్థనలు మాత్రమే అంగీకరించబడతాయి.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>తెలియని ఆదేశం.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>వార్తాలేఖలను పంపడానికి మీకు అనుమతి లేదు.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>పాఠ్య తనిఖీ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>తెలియదు</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>విషయంలో %length అక్షరాలు ఉన్నాయి; %limit కంటే ఎక్కువ తరచుగా ఫోన్‌లలో కత్తిరించబడతాయి.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ప్రీహెడర్‌లో (క్లాస్ %class) %length అక్షరాలు ఉన్నాయి; గరిష్ఠంగా %limit సిఫార్సు చేయబడింది.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>స్కిన్‌లో ప్రీహెడర్ లేదు (%class క్లాస్ ఉన్న ఎలిమెంట్).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>చందా రద్దు లింక్ లేదు.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>తప్పనిసరి పాఠ్యం "%text" లేదు (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ఒక చిత్రానికి ప్రత్యామ్నాయ పాఠ్యం లేదు.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ఒక లింక్‌కు లక్ష్యం లేదు.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>లింక్ తనిఖీ ఈ చిరునామా చెల్లదని గుర్తించింది (చివరి తనిఖీ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>లింక్ తనిఖీ ఈ చిరునామాను ఇంకా తనిఖీ చేయలేదు.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>విషయం ఎక్కువగా పెద్ద అక్షరాలలో ఉంది, దీనికి స్పామ్ ఫిల్టర్‌లు తరచుగా శిక్షిస్తాయి.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>విషయంలో %count ఆశ్చర్యార్థక గుర్తులు ఉన్నాయి; %limit కంటే ఎక్కువ తరచుగా స్పామ్ ఫిల్టర్‌లను ప్రేరేపిస్తాయి.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML వెర్షన్‌లో చిత్రాలు ఉన్నాయి కానీ %count అక్షరాల పాఠ్యం మాత్రమే ఉంది (కనీసం %limit సిఫార్సు చేయబడింది).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" యొక్క "%field" ఫీల్డ్‌లో ఎవరూ తనిఖీ చేయని AI పాఠ్యం ఇంకా ఉంది.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>పాఠ్య తనిఖీ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>సరే</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>పాఠ్య తనిఖీకి ఏమీ కనిపించలేదు.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>కనుగొన్నవి హెచ్చరికలు మరియు పంపకాన్ని ఆపవు, నిర్వాహకుడు ఏదైనా తనిఖీని నిరోధించేదిగా చేస్తే తప్ప. పరీక్ష పంపకం ఎప్పుడూ ఆపబడదు.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>కనుగొన్నది</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>అవుట్‌పుట్ ఫార్మాట్</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ఎక్కడ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>పంపకాన్ని నిరోధిస్తుంది</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>గమనిక</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>హెచ్చరిక</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>సంచిక</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — తనిఖీ చేయండి</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ఉపయోగించండి</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI సేవను అడుగుతోంది …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>అక్షరక్రమం</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>వ్యాకరణం</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>స్వరం</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>స్పామ్ ఫిల్టర్</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>అస్పష్టం</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>విషయ ప్రతిపాదనలు</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI సేవ సంచిక కంటెంట్ నుండి A/B పరీక్ష కోసం విషయాలను ప్రతిపాదిస్తుంది. ఉపయోగించండి ఒక ప్రతిపాదనను మొదటి ఖాళీ విషయ రూపాంతరంలో ఉంచుతుంది; మీరు టైప్ చేసినది ఏదీ భర్తీ చేయబడదు. పంపే ముందు ప్రతి ప్రతిపాదనను తనిఖీ చేయండి.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>విషయాలను ప్రతిపాదించండి</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ప్రతి విషయ రూపాంతరంలో పాఠ్యం ఉంది: ప్రతిపాదనను ఉపయోగించడానికి ఒకదాన్ని ఖాళీ చేయండి.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI సమీక్ష</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI సేవ పాఠ్యాన్ని అక్షరక్రమం, వ్యాకరణం, స్వరం మరియు స్పామ్ ఫిల్టర్‌లకు నచ్చని పదజాలం కోసం సమీక్షిస్తుంది. కనుగొన్నవి సూచనలు; సంచికలో ఏదీ మార్చబడదు.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>భాష</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>పాఠ్యాన్ని సమీక్షించండి</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>సంచిక స్వంత కంటెంట్ మాత్రమే, పరిష్కరించని ప్లేస్‌హోల్డర్‌లతో, AI సేవకు పంపబడుతుంది; సబ్‌స్క్రైబర్ డేటా ఏదీ కాదు.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI ప్రతిపాదన</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Hủy bỏ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Đang gửi</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Không rõ kết quả</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Cảm ơn bạn đã sử dụng bản tin của chúng tôi.
         <source>No newsletters available.</source>
         <translation>Không có bản tin nào.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Tôi đồng ý.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Cảm ơn bạn đã sử dụng bản tin của chúng tôi.
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email đã được người dùng bản tin khác sử dụng.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sự đồng ý</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Không thể đăng ký theo dõi danh sách %list tại đây.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Danh sách %list không cung cấp định dạng đầu ra %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Các danh sách đã chọn không cung cấp sở thích %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Phiên bản đồng ý không phải là phiên bản hiện tại: phiên bản hiện tại là %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Nội dung đồng ý đã thay đổi. Vui lòng đọc lại.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Bạn phải đồng ý với nội dung đồng ý.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Cảm ơn bạn đã sử dụng bản tin của chúng tôi.
     <message>
         <source>Remove subscription</source>
         <translation>Xóa đăng ký</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sự đồng ý</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Nếu bạn không gửi yêu cầu này, hãy bỏ qua thư này: không có g�
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, đã gửi %date: %sent trên %items thư</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Phân phối</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Được phân phối bởi cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Hàng đợi công việc: chưa có công việc</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Hàng đợi công việc: công việc phân phối thất bại</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Hàng đợi công việc: đang gửi</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Hàng đợi công việc: đang thử lại</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Hàng đợi công việc: hoàn tất</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Hàng đợi công việc: đang chờ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Trạng thái công việc</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Lần chạy tiếp theo</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Số lần thử</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Lỗi gần nhất</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Công việc phân phối của lần gửi này đã thất bại ở mọi lần thử. Không có gì được gửi cho đến khi nó được thử lại trong hàng đợi công việc.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>đang chờ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>đang được gửi</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>đã gửi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>đang chờ thử lại</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>đã đóng</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>không rõ kết quả</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Thư của %count người nhận có thể đã đi hoặc chưa: tiến trình gửi chúng đã dừng trước khi ghi lại kết quả. Chúng sẽ không được gửi lại trừ khi bạn chọn như vậy.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Gửi lại</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Phân phối qua hàng đợi</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Các lần gửi đi qua hàng đợi công việc</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Đã bật, nhưng không khả dụng</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Tiện ích mở rộng expqueue không hoạt động trong truy cập trang này: các phần cronjob gửi bản tin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Thiếu các bảng của hàng đợi công việc: các phần cronjob gửi bản tin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count mục không rõ kết quả sẽ được gửi lại.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count mục không rõ kết quả sẽ được đóng.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Có, tôi muốn nhận bản tin qua email. Địa chỉ email của tôi và thông tin tôi nhập chỉ được dùng để gửi bản tin. Tôi có thể rút lại sự đồng ý bất cứ lúc nào bằng liên kết hủy đăng ký trong mỗi bản tin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Bạn không được phép sử dụng chức năng bản tin %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Quá nhiều yêu cầu bản tin: tối đa %limit. Hãy thử lại sau %reset giây.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Liên kết này không (còn) hợp lệ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Dịch vụ AI không khả dụng.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Bạn không được phép sử dụng dịch vụ AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Bạn không được phép sử dụng mô hình của dịch vụ AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Dịch vụ AI chưa được cấu hình đúng.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Không được dùng dịch vụ AI cho ấn bản này: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Dịch vụ AI không trả lời.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Dịch vụ AI không đưa ra đề xuất dùng được. Hãy thử lại.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Không đọc được câu trả lời của dịch vụ AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Yêu cầu tới dịch vụ AI thất bại.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Đánh giá AI không tìm thấy gì.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ấn bản dài hơn giới hạn đánh giá: chỉ %count ký tự đầu tiên được đánh giá.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Không tìm thấy ấn bản.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Không thể hiển thị ấn bản.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Đây không phải là ấn bản bản tin.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Chỉ chấp nhận yêu cầu POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Lệnh không xác định.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Bạn không được phép gửi bản tin.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kiểm tra văn bản: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>không rõ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Chủ đề có %length ký tự; quá %limit ký tự thường bị cắt trên điện thoại.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Phần tiền tiêu đề (lớp %class) có %length ký tự; khuyến nghị tối đa %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Giao diện không có tiền tiêu đề (một phần tử có lớp %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Không có liên kết hủy đăng ký.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Thiếu văn bản bắt buộc "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Một hình ảnh không có văn bản thay thế.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Một liên kết không có đích.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kiểm tra liên kết cho thấy địa chỉ này không hợp lệ (kiểm tra lần cuối: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kiểm tra liên kết chưa kiểm tra địa chỉ này.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Chủ đề chủ yếu viết hoa, điều mà bộ lọc thư rác thường phạt.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Chủ đề có %count dấu chấm than; nhiều hơn %limit thường kích hoạt bộ lọc thư rác.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Phiên bản HTML có hình ảnh nhưng chỉ có %count ký tự văn bản (khuyến nghị ít nhất %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Trường "%field" của "%object" vẫn chứa văn bản AI chưa ai kiểm tra.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kiểm tra văn bản</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kiểm tra văn bản không tìm thấy gì.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Các phát hiện là cảnh báo và không chặn việc gửi, trừ khi quản trị viên đặt một mục kiểm tra là chặn. Lần gửi thử không bao giờ bị chặn.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Phát hiện</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Định dạng đầu ra</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Vị trí</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>chặn việc gửi</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ghi chú</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>cảnh báo</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ấn bản</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kiểm tra</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Dùng</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Đang hỏi dịch vụ AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>chính tả</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ngữ pháp</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>giọng văn</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>bộ lọc thư rác</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>không rõ ràng</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Đề xuất chủ đề</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Dịch vụ AI đề xuất chủ đề cho thử nghiệm A/B từ nội dung của ấn bản. Dùng sẽ đặt một đề xuất vào biến thể chủ đề trống đầu tiên; không có gì bạn đã nhập bị thay thế. Hãy kiểm tra từng đề xuất trước khi gửi.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Đề xuất chủ đề</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Mọi biến thể chủ đề đều có văn bản: hãy xóa trống một biến thể để dùng đề xuất.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Đánh giá AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Dịch vụ AI đánh giá văn bản về chính tả, ngữ pháp, giọng văn và cách diễn đạt mà bộ lọc thư rác không ưa. Các phát hiện là gợi ý; không có gì trong ấn bản bị thay đổi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Ngôn ngữ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Đánh giá văn bản</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Chỉ nội dung riêng của ấn bản, với các phần giữ chỗ chưa được thay thế, được gửi tới dịch vụ AI; không có dữ liệu người đăng ký.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Đề xuất của AI</translation>
     </message>
 </context>
 </TS>

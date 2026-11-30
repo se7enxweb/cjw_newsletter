@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ihinto</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ipinapadala</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Hindi alam ang resulta</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Para i-edit ang iyong mga setting ng newsletter, bisitahin ang sumusunod na link
         <source>No newsletters available.</source>
         <translation>Walang available na newsletter.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Sumasang-ayon ako.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Para i-edit ang iyong mga setting ng newsletter, bisitahin ang sumusunod na link
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Ginagamit na ng ibang newsletter user ang email na ito.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pahintulot</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Hindi maaaring mag-subscribe dito sa listahang %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Hindi nag-aalok ang listahang %list ng format ng output na %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Hindi nag-aalok ang mga napiling listahan ng interes na %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Hindi kasalukuyan ang bersyon ng pahintulot: ang kasalukuyang bersyon ay %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Nagbago ang teksto ng pahintulot. Pakibasa itong muli.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Kailangan mong sumang-ayon sa teksto ng pahintulot.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Para i-edit ang iyong mga setting ng newsletter, bisitahin ang sumusunod na link
     <message>
         <source>Remove subscription</source>
         <translation>Alisin ang subscription</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pahintulot</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Kung hindi ikaw ang nagpadala ng kahilingang ito, huwag pansinin ang mail na ito
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, naipadala %date: %sent sa %items mail</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Paghahatid</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Inihatid ng cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Pila ng gawain: wala pang gawain</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Pila ng gawain: nabigo ang gawain sa paghahatid</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Pila ng gawain: ipinapadala</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Pila ng gawain: sinusubukang muli</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Pila ng gawain: tapos na</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Pila ng gawain: naghihintay</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Katayuan ng gawain</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Susunod na takbo</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Mga pagsubok</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Huling error</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Nabigo sa bawat pagsubok ang gawain sa paghahatid ng padalang ito. Walang ipapadala hangga't hindi ito sinusubukang muli sa pila ng gawain.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>naghihintay</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ipinapadala</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>naipadala</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>naghihintay ng muling pagsubok</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>isinara</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>hindi alam ang resulta</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Maaaring naipadala o hindi ang mga mail sa %count na tatanggap: huminto ang prosesong nagpapadala ng mga ito bago nito naitala ang resulta. Hindi na ito ipapadala muli maliban kung piliin mo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Ipadala muli</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Isara</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Paghahatid sa pamamagitan ng pila</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Dumaraan ang mga padala sa pila ng gawain</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Naka-on, pero hindi magagamit</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Hindi aktibo ang extension na expqueue sa siteaccess na ito: ang mga bahagi ng cronjob ang nagpapadala ng mga newsletter.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Wala ang mga table ng pila ng gawain: ang mga bahagi ng cronjob ang nagpapadala ng mga newsletter.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ipinapadalang muli ang %count na item na hindi alam ang resulta.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Isinasara ang %count na item na hindi alam ang resulta.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Oo, nais kong matanggap ang newsletter sa pamamagitan ng e-mail. Ang aking e-mail address at ang mga detalyeng inilalagay ko ay gagamitin lamang para ipadala ang newsletter. Maaari kong bawiin ang aking pahintulot anumang oras gamit ang unsubscribe link sa bawat newsletter.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Hindi ka pinapayagang gamitin ang function ng newsletter na %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Masyadong maraming kahilingan sa newsletter: hanggang %limit lamang. Subukang muli pagkalipas ng %reset segundo.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Hindi (na) wasto ang link na ito.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Hindi magagamit ang serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Hindi ka pinapayagang gamitin ang serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Hindi ka pinapayagang gamitin ang modelo ng serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Hindi tama ang pagka-configure ng serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Hindi maaaring gamitin ang serbisyo ng AI para sa edisyong ito: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Walang ibinigay na sagot ang serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Walang magagamit na mungkahi ang serbisyo ng AI. Subukang muli.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Hindi mabasa ang sagot ng serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Nabigo ang kahilingan sa serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Walang nakita ang pagsusuri ng AI.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Mas mahaba ang edisyon kaysa sa limitasyon ng pagsusuri: ang unang %count na karakter lamang ang nasuri.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Hindi makita ang edisyon.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Hindi ma-render ang edisyon.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Hindi ito edisyon ng newsletter.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Mga kahilingang POST lamang ang tinatanggap.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Hindi kilalang utos.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Hindi ka pinapayagang magpadala ng mga newsletter.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Pagsusuri ng teksto: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>hindi alam</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>May %length na karakter ang paksa; madalas naputol sa mga telepono ang higit sa %limit.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>May %length na karakter ang preheader (class %class); inirerekomenda ang hanggang %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Walang preheader ang skin (isang element na may class na %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Walang unsubscribe link.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Kulang ang kinakailangang tekstong "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>May larawang walang alternatibong teksto.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>May link na walang target.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Nakita ng pagsusuri ng link na hindi wasto ang address na ito (huling sinuri: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Hindi pa nasusuri ng pagsusuri ng link ang address na ito.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Halos puro malalaking titik ang paksa, na madalas pinaparusahan ng mga spam filter.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>May %count tandang padamdam ang paksa; madalas nagpapagana ng mga spam filter ang higit sa %limit.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>May mga larawan ang bersyong HTML pero %count na karakter lamang ng teksto (inirerekomenda ang hindi bababa sa %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Ang field na "%field" ng "%object" ay may laman pang tekstong AI na wala pang nagsusuri.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Pagsusuri ng teksto</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Walang nakita ang pagsusuri ng teksto.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Mga babala ang mga natuklasan at hindi nito pinipigilan ang pagpapadala, maliban kung ginawang humaharang ng administrator ang isang pagsusuri. Hindi kailanman pinipigilan ang test na padala.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Natuklasan</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format ng output</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Saan</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>hinaharang ang pagpapadala</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>tala</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>babala</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ang edisyon</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — suriin</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Gamitin</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Tinatanong ang serbisyo ng AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>baybay</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tono</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam filter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>malabo</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mga mungkahing paksa</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Nagmumungkahi ang serbisyo ng AI ng mga paksa para sa A/B test mula sa nilalaman ng edisyon. Inilalagay ng Gamitin ang mungkahi sa unang bakanteng bersyon ng paksa; walang papalitan sa iyong tinype. Suriin ang bawat mungkahi bago magpadala.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Magmungkahi ng mga paksa</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>May teksto ang bawat bersyon ng paksa: bakantehin ang isa para gumamit ng mungkahi.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Pagsusuri ng AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Sinusuri ng serbisyo ng AI ang teksto para sa baybay, gramatika, tono at mga salitang ayaw ng mga spam filter. Mga pahiwatig lamang ang mga natuklasan; walang binabago sa edisyon.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Wika</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Suriin ang teksto</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ang sariling nilalaman lamang ng edisyon ang ipinapadala sa serbisyo ng AI, na hindi pinapalitan ang mga placeholder; walang data ng mga subscriber.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Mungkahi ng AI</translation>
     </message>
 </context>
 </TS>

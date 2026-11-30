@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Jooji</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Waa la dirayaa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Natiijada lama yaqaan</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Si aad dejinta wargeys-gaabankaaga u tafatirto, fadlan booqo xiriirkan:
         <source>No newsletters available.</source>
         <translation>Ma jiraan wargeysyo-gaaban oo diyaar ah.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Waan ogolahay.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Si aad dejinta wargeys-gaabankaaga u tafatirto, fadlan booqo xiriirkan:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Iimeelkan waxaa hore u isticmaalay isticmaale kale oo wargeys-gaaban ah.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Oggolaansho</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Liiska %list halkan laguma diiwaangelin karo.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Liiska %list ma bixiyo qaabka wax-soo-saarka %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Liisaska la doortay ma bixiyaan xiisaha %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Nooca oggolaanshuhu ma aha kan hadda: nooca hadda waa %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Qoraalka oggolaanshuhu wuu isbeddelay. Fadlan mar kale akhri.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Waa inaad ogolaataa qoraalka oggolaanshaha.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Si aad dejinta wargeys-gaabankaaga u tafatirto, fadlan booqo xiriirkan:
     <message>
         <source>Remove subscription</source>
         <translation>Ka saar isdiwaangelinta</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Oggolaansho</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Haddii aadan codsigan dirin, iska dhaaf iimeelkan: waxba isma beddelayaan.</tran
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, la diray %date: %sent ee %items iimeel</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Gaarsiin</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Waxaa gaarsiiyay cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Safka shaqada: weli shaqo ma jirto</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Safka shaqada: shaqadii gaarsiinta way fashilantay</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Safka shaqada: waa la dirayaa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Safka shaqada: mar kale ayaa la isku dayayaa</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Safka shaqada: waa la dhammeeyay</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Safka shaqada: waa la sugayaa</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Xaaladda shaqada</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Orodka xiga</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Isku dayo</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Khaladkii ugu dambeeyay</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Shaqada gaarsiinta ee diritaankan way fashilantay isku day kasta. Waxba lama diro ilaa mar kale laga isku dayo safka shaqada.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>waa la sugayaa</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>waa la dirayaa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>waa la diray</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>waxay sugaysaa isku day kale</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>waa la xiray</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>natiijada lama yaqaan</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Fariimaha %count qaate waxaa laga yaabaa inay baxeen ama aysan bixin: hawshii diraysay way joogsatay ka hor intaysan diiwaangelin natiijada. Mar kale lama diro haddii aadan adigu dooran.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Mar kale dir</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Gaarsiin safka ah</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Diritaannadu waxay maraan safka shaqada</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Waa shidan yahay, laakiin lama heli karo</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Kordhinta expqueue kuma shaqeyso galitaanka goobtan: qaybaha cronjob ayaa dira wargeysyada-gaaban.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Jadwalada safka shaqada ma jiraan: qaybaha cronjob ayaa dira wargeysyada-gaaban.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count shay oo natiijadoodu aan la aqoon mar kale ayaa la dirayaa.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count shay oo natiijadoodu aan la aqoon waa la xirayaa.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Haa, waxaan jeclahay inaan wargeyska-gaaban ku helo iimayl. Ciwaanka iimaylkayga iyo faahfaahinta aan geliyo waxaa loo isticmaalaa oo keliya dirista wargeyska-gaaban. Waxaan oggolaanshahayga kala noqon karaa wakhti kasta anigoo isticmaalaya xiriirka iska bixidda ee ku jira wargeys-gaaban kasta.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Looma oggola inaad isticmaasho shaqada wargeyska-gaaban %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Codsiyo wargeys-gaaban oo aad u badan: ugu badnaan %limit. Isku day mar kale %reset ilbiriqsi kadib.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Xiriirkan sax ma aha (mar dambe).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Adeegga AI lama heli karo.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Looma oggola inaad isticmaasho adeegga AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Looma oggola inaad isticmaasho moodelka adeegga AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Adeegga AI si sax ah looma dejin.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Adeegga AI looma isticmaali karo daabacaaddan: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Adeegga AI wax jawaab ah ma bixin.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Adeegga AI ma bixin soo jeedin la isticmaali karo. Isku day mar kale.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Jawaabta adeegga AI lama akhrin karin.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Codsigii adeegga AI wuu fashilmay.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Dib-u-eegista AI waxba ma helin.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Daabacaaddu way ka dheer tahay xadka dib-u-eegista: kaliya %count xaraf ee ugu horreeya ayaa dib loo eegay.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Daabacaadda lama helin.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Daabacaadda lama soo bandhigi karin.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Tani ma aha daabacaad wargeys-gaaban.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Kaliya codsiyada POST ayaa la aqbalaa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Amar aan la aqoon.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Looma oggola inaad dirto wargeysyo-gaaban.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Hubinta qoraalka: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>lama yaqaan</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mawduucu wuxuu leeyahay %length xaraf; wixii ka badan %limit inta badan waa la gooyaa taleefannada.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Ciwaanka hore (fasalka %class) wuxuu leeyahay %length xaraf; waxaa lagu taliyaa ugu badnaan %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Muuqaalku ma laha ciwaan hore (curiye leh fasalka %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ma jiro xiriir iska bixid.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Qoraalka loo baahan yahay "%text" waa maqan yahay (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Sawir ma laha qoraal beddel ah.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Xiriir ma laha meel uu u socdo.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Hubinta xiriirka waxay ogaatay in ciwaankan aanu sax ahayn (hubintii ugu dambeysay: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Hubinta xiriirka weli ma hubin ciwaankan.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mawduuca inta badan waa xarfo waaweyn, taas oo shaandhada spam-ku inta badan ciqaabto.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mawduucu wuxuu leeyahay %count calaamadood oo yaab; wixii ka badan %limit inta badan waxay kiciyaan shaandhada spam-ka.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Nooca HTML wuxuu leeyahay sawirro laakiin kaliya %count xaraf oo qoraal ah (ugu yaraan %limit ayaa lagu taliyaa).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Goobta "%field" ee "%object" weli waxay haysaa qoraal AI ah oo aan qofna hubin.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Hubinta qoraalka</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Hagaag</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Hubinta qoraalka waxba ma helin.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Natiijooyinku waa digniino mana joojiyaan dirista, haddii aanu maamuluhu hubin ka dhigin mid xannibaysa mooyee. Dirista tijaabada weligeed lama joojiyo.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Natiijo</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Qaabka wax-soo-saarka</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Halkee</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>waxay xannibtaa dirista</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>xusuus-qor</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>digniin</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>daabacaadda</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — hubi</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Isticmaal</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Waxaa la weydiinayaa adeegga AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>higgaad</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>naxwe</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>cod</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>shaandhada spam-ka</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>aan caddayn</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Soo jeedinta mawduuca</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Adeegga AI wuxuu soo jeediyaa mawduucyo tijaabada A/B laga soo qaatay waxa ku jira daabacaadda. Isticmaal wuxuu soo jeedinta gelinayaa nooca mawduuca madhan ee ugu horreeya; waxa aad qortay midna lama beddelo. Hubi soo jeedin kasta ka hor intaadan dirin.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Soo jeedi mawduucyo</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Nooc kasta oo mawduuc ah wuxuu leeyahay qoraal: mid madhi si aad u isticmaasho soo jeedin.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Dib-u-eegista AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Adeegga AI wuxuu dib u eegaa qoraalka higgaadda, naxwaha, codka iyo erayada aysan shaandhada spam-ku jeclayn. Natiijooyinku waa tilmaamo; waxba lagama beddelo daabacaadda.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Luqadda</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Dib u eeg qoraalka</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Adeegga AI waxaa loo diraa kaliya waxa ku jira daabacaadda lafteeda, iyadoo meel-hayeyaashu aan la xallin; xog macmiil midna lama diro.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Soo jeedinta AI</translation>
     </message>
 </context>
 </TS>

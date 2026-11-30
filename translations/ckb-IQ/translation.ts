@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>هەڵوەشاندنەوە</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>لە ناردندایە</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ئەنجامی نەزانراو</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>هیچ نامەی هەواڵێک بەردەست نییە.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ڕازیم.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ئیمەیڵەکە پێشتر لەلایەن بەکارهێنەرێکی تری نامەی هەواڵەوە بەکار هاتووە.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ڕەزامەندی</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>لێرەدا ناتوانرێت بەشداری لە لیستی %list بکرێت.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>لیستی %list فۆرماتی دەرچوونی %format پێشکەش ناکات.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>لیستە هەڵبژێردراوەکان حەزی %interest پێشکەش ناکەن.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>وەشانی ڕەزامەندی وەشانی ئێستا نییە: وەشانی ئێستا %version ە.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>دەقی ڕەزامەندی گۆڕاوە. تکایە دووبارە بیخوێنەوە.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>دەبێت ڕازی بیت بە دەقی ڕەزامەندی.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>لابردنی ئابوونە</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ڕەزامەندی</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، نێردرا %date: %sent لە %items نامە</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>گەیاندن</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>لەلایەن cron ەوە گەیەنراوە</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ڕیزی کارەکان: هێشتا هیچ کارێک نییە</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ڕیزی کارەکان: کاری گەیاندن سەرنەکەوت</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ڕیزی کارەکان: لە ناردندایە</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ڕیزی کارەکان: هەوڵدانەوە</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ڕیزی کارەکان: تەواو بوو</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ڕیزی کارەکان: چاوەڕێیە</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>دۆخی کار</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>جێبەجێکردنی داهاتوو</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>هەوڵەکان</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>دوایین هەڵە</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>کاری گەیاندنی ئەم ناردنە لە هەموو هەوڵێکدا سەرنەکەوت. هیچ شتێک نانێردرێت تا لە ڕیزی کارەکاندا دووبارە هەوڵ نەدرێتەوە.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>چاوەڕێیە</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>لە ناردندایە</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>نێردرا</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>چاوەڕێی هەوڵێکی تر</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>داخراو</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ئەنجامی نەزانراو</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>لەوانەیە نامەکانی %count وەرگر ڕۆیشتبن یان نا: ئەو پرۆسەیەی دەینارد پێش تۆمارکردنی ئەنجامەکە وەستا. دووبارە نانێردرێنەوە مەگەر خۆت ئەوە هەڵبژێریت.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>دووبارە بینێرە</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>دایبخە</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>گەیاندن لە ڕێگەی ڕیزەوە</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ناردنەکان بە ڕیزی کارەکاندا تێدەپەڕن</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>هەڵکراوە، بەڵام بەردەست نییە</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>پاشکۆی expqueue لەم دەستگەیشتنی ماڵپەڕەدا چالاک نییە: بەشەکانی cronjob نامەکانی هەواڵ دەنێرن.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>خشتەکانی ڕیزی کارەکان بوونیان نییە: بەشەکانی cronjob نامەکانی هەواڵ دەنێرن.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>بڕگەکانی خاوەن ئەنجامی نەزانراو (%count) دووبارە دەنێردرێنەوە.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>بڕگەکانی خاوەن ئەنجامی نەزانراو (%count) دادەخرێن.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>بەڵێ، دەمەوێت نامەی هەواڵ بە ئیمەیڵ وەربگرم. ناونیشانی ئیمەیڵەکەم و ئەو زانیارییانەی دەینووسم تەنها بۆ ناردنی نامەی هەواڵ بەکاردەهێنرێن. دەتوانم لە هەر کاتێکدا ڕەزامەندییەکەم بە بەستەری لابردنی بەشداربوون کە لە هەموو نامەیەکی هەواڵدا هەیە بکشێنمەوە.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ڕێگەت پێ نەدراوە فەنکشنی نامەی هەواڵی %function بەکاربهێنیت.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>داواکاری زۆری نامەی هەواڵ: لانی زۆر %limit. دوای %reset چرکە دووبارە هەوڵ بدەرەوە.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ئەم بەستەرە (ئیتر) دروست نییە.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد بەردەست نییە.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ڕێگەت پێ نەدراوە خزمەتگوزاری ژیریی دەستکرد بەکاربهێنیت.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ڕێگەت پێ نەدراوە مۆدێلی خزمەتگوزاری ژیریی دەستکرد بەکاربهێنیت.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد بە دروستی ڕێکنەخراوە.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد بۆ ئەم ژمارەیە بەکارناهێنرێت: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد هیچ وەڵامێکی نەدایەوە.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد هیچ پێشنیارێکی بەسوودی نەدا. دووبارە هەوڵ بدەرەوە.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>وەڵامی خزمەتگوزاری ژیریی دەستکرد نەخوێندرایەوە.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>داواکاری بۆ خزمەتگوزاری ژیریی دەستکرد سەرنەکەوت.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>پێداچوونەوەی ژیریی دەستکرد هیچی نەدۆزیەوە.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ژمارەکە لە سنووری پێداچوونەوە درێژترە: تەنها یەکەم %count پیت پێداچوونەوەی بۆ کرا.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ژمارەکە نەدۆزرایەوە.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ژمارەکە پیشان نەدرا.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ئەمە ژمارەیەکی نامەی هەواڵ نییە.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>تەنها داواکارییەکانی POST وەردەگیرێن.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>فەرمانی نەزانراو.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ڕێگەت پێ نەدراوە نامەی هەواڵ بنێریت.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>پشکنینی دەق: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>نەزانراو</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>بابەتەکە %length پیتی هەیە؛ زیاتر لە %limit زۆرجار لە مۆبایلەکاندا دەبڕدرێت.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>پێشسەردێڕ (پۆلی %class) %length پیتی هەیە؛ لانی زۆر %limit پێشنیار دەکرێت.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>پێستەکە پێشسەردێڕی نییە (توخمێک بە پۆلی %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>بەستەری لابردنی بەشداربوون نییە.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>دەقی پێویستی "%text" بوونی نییە (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>وێنەیەک دەقی جێگرەوەی نییە.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>بەستەرێک ئامانجی نییە.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>پشکنینی بەستەرەکان ئەم ناونیشانەی بە نادروست دۆزیەوە (دوایین پشکنین: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>پشکنینی بەستەرەکان هێشتا ئەم ناونیشانەی نەپشکنیوە.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>بابەتەکە زۆربەی بە پیتی گەورەیە، کە پاڵاوتەکانی سپام زۆرجار سزای دەدەن.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>بابەتەکە %count نیشانەی سەرسوڕمانی هەیە؛ زیاتر لە %limit زۆرجار پاڵاوتەکانی سپام چالاک دەکات.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>وەشانی HTML وێنەی هەیە بەڵام تەنها %count پیت دەق (لانی کەم %limit پێشنیار دەکرێت).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>خانەی "%field"ی "%object" هێشتا دەقی ژیریی دەستکردی تێدایە کە کەس نەیپشکنیوە.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>پشکنینی دەق</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>باشە</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>پشکنینی دەق هیچی نەدۆزیەوە.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>دۆزینەوەکان ئاگادارکردنەوەن و ناردن ناوەستێنن، مەگەر بەڕێوەبەر پشکنینێکی کردبێت بە ڕێگر. ناردنی تاقیکردنەوە هەرگیز ناوەستێنرێت.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>دۆزینەوە</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>فۆرماتی دەرچوون</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>لە کوێ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ناردن ڕادەگرێت</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>تێبینی</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ئاگادارکردنەوە</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ژمارەکە</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ژیریی دەستکرد — پشکنین</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>بەکارهێنان</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>پرسیار لە خزمەتگوزاری ژیریی دەستکرد دەکرێت …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ڕێنووس</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ڕێزمان</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ئاواز</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>پاڵاوتەی سپام</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ناڕوون</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>پێشنیاری بابەت</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد لە ناوەڕۆکی ژمارەکە بابەت بۆ تاقیکردنەوەی A/B پێشنیار دەکات. بەکارهێنان پێشنیارێک دەخاتە یەکەم جۆری بەتاڵی بابەت؛ هیچ شتێک لەوەی نووسیوتە ناگۆڕدرێت. پێش ناردن هەموو پێشنیارێک بپشکنە.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>پێشنیاری بابەت بکە</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>هەموو جۆرەکانی بابەت دەقیان تێدایە: یەکێکیان بەتاڵ بکە بۆ بەکارهێنانی پێشنیارێک.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>پێداچوونەوەی ژیریی دەستکرد</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>خزمەتگوزاری ژیریی دەستکرد دەقەکە بۆ ڕێنووس، ڕێزمان، ئاواز و دەربڕینە کە پاڵاوتەکانی سپام حەزیان لێ ناکەن پێدادەچێتەوە. دۆزینەوەکان ئاماژەن؛ هیچ شتێک لە ژمارەکەدا ناگۆڕدرێت.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>زمان</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>پێداچوونەوەی دەق</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>تەنها ناوەڕۆکی خودی ژمارەکە، بە شوێنگرە چارەسەرنەکراوەکانەوە، دەنێردرێت بۆ خزمەتگوزاری ژیریی دەستکرد؛ هیچ داتایەکی بەشداربووان نانێردرێت.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>پێشنیاری ژیریی دەستکرد</translation>
     </message>
 </context>
 </TS>

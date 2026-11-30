@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>중단</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>보내는 중</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>결과 알 수 없음</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>사용할 수 있는 뉴스레터가 없습니다.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>동의합니다.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>이 이메일은 이미 다른 뉴스레터 사용자가 사용하고 있습니다.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>동의</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>여기에서는 목록 %list을(를) 구독할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>목록 %list은(는) 출력 형식 %format을(를) 제공하지 않습니다.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>선택한 목록은 관심 분야 %interest을(를) 제공하지 않습니다.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>동의 버전이 최신이 아닙니다. 최신 버전은 %version입니다.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>동의 문구가 변경되었습니다. 다시 읽어 주십시오.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>동의 문구에 동의해야 합니다.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>구독 제거</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>동의</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date 발송: 메일 %items개 중 %sent개</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>배송</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron으로 배송됨</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>작업 대기열: 아직 작업 없음</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>작업 대기열: 배송 작업 실패</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>작업 대기열: 보내는 중</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>작업 대기열: 재시도 중</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>작업 대기열: 완료</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>작업 대기열: 대기 중</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>작업 상태</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>다음 실행</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>시도 횟수</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>마지막 오류</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>이 발송의 배송 작업이 모든 시도에서 실패했습니다. 작업 대기열에서 다시 시도할 때까지 아무것도 보내지 않습니다.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>대기 중</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>보내는 중</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>보냄</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>재시도 대기 중</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>닫힘</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>결과 알 수 없음</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>수신자 %count명의 메일이 발송되었는지 알 수 없습니다. 메일을 보내던 프로세스가 결과를 기록하기 전에 중지되었습니다. 직접 선택하지 않는 한 다시 보내지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>다시 보내기</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>대기열을 통한 배송</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>발송이 작업 대기열을 거칩니다</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>켜져 있지만 사용할 수 없음</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>확장 기능 expqueue가 이 사이트 접근에서 활성화되어 있지 않습니다. cronjob 파트가 뉴스레터를 보냅니다.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>작업 대기열 테이블이 없습니다. cronjob 파트가 뉴스레터를 보냅니다.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>결과를 알 수 없는 항목 %count개를 다시 보냅니다.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>결과를 알 수 없는 항목 %count개를 닫습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>예, 뉴스레터를 이메일로 받고 싶습니다. 제 이메일 주소와 제가 입력한 정보는 뉴스레터 발송에만 사용됩니다. 각 뉴스레터에 있는 구독 취소 링크로 언제든지 동의를 철회할 수 있습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>뉴스레터 기능 %function을(를) 사용할 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>뉴스레터 요청이 너무 많습니다. 최대 %limit회입니다. %reset초 후에 다시 시도하십시오.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>이 링크는 유효하지 않습니다(더 이상).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI 서비스를 사용할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI 서비스를 사용할 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI 서비스의 모델을 사용할 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI 서비스가 올바르게 구성되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>이 호에는 AI 서비스를 사용할 수 없습니다: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI 서비스가 응답하지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI 서비스가 사용할 수 있는 제안을 하지 않았습니다. 다시 시도하십시오.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI 서비스의 응답을 읽을 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI 서비스에 대한 요청이 실패했습니다.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI 검토에서 아무것도 발견되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>호가 검토 한도보다 깁니다. 처음 %count자만 검토했습니다.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>호를 찾을 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>호를 렌더링할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>뉴스레터 호가 아닙니다.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST 요청만 허용됩니다.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>알 수 없는 명령입니다.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>뉴스레터를 보낼 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>텍스트 검사: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>알 수 없음</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>제목이 %length자입니다. %limit자를 넘으면 휴대폰에서 자주 잘립니다.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>프리헤더(클래스 %class)가 %length자입니다. 최대 %limit자를 권장합니다.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>스킨에 프리헤더(클래스 %class인 요소)가 없습니다.</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>구독 취소 링크가 없습니다.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>필수 텍스트 "%text"이(가) 없습니다(%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>대체 텍스트가 없는 이미지가 있습니다.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>대상이 없는 링크가 있습니다.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>링크 검사에서 이 주소가 유효하지 않은 것으로 확인되었습니다(마지막 검사: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>링크 검사에서 이 주소를 아직 확인하지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>제목이 대부분 대문자로 되어 있어 스팸 필터에서 자주 불이익을 받습니다.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>제목에 느낌표가 %count개 있습니다. %limit개를 넘으면 스팸 필터에 자주 걸립니다.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML 버전에 이미지는 있지만 텍스트는 %count자뿐입니다(최소 %limit자 권장).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object"의 "%field" 필드에 아무도 확인하지 않은 AI 텍스트가 아직 있습니다.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>텍스트 검사</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>확인</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>텍스트 검사에서 아무것도 발견되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>발견 사항은 경고이며, 관리자가 검사를 차단으로 설정하지 않는 한 발송을 막지 않습니다. 테스트 발송은 막히지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>발견 사항</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>출력 형식</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>위치</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>발송 차단</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>참고</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>경고</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>호</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — 검사</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>사용</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI 서비스에 요청하는 중…</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>맞춤법</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>문법</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>어조</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>스팸 필터</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>불명확</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>제목 제안</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI 서비스가 호의 내용으로 A/B 테스트용 제목을 제안합니다. 사용을 누르면 제안이 첫 번째 빈 제목 변형에 들어가며, 입력한 내용은 바뀌지 않습니다. 보내기 전에 모든 제안을 확인하십시오.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>제목 제안</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>모든 제목 변형에 텍스트가 있습니다. 제안을 사용하려면 하나를 비우십시오.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI 검토</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI 서비스가 맞춤법, 문법, 어조 및 스팸 필터가 싫어하는 표현을 기준으로 텍스트를 검토합니다. 발견 사항은 참고용이며 호는 변경되지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>언어</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>텍스트 검토</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI 서비스에는 호 자체의 내용만 자리 표시자를 해석하지 않은 상태로 전송되며, 구독자 데이터는 전송되지 않습니다.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI 제안</translation>
     </message>
 </context>
 </TS>

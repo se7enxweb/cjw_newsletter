@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>མཚམས་འཇོག</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>བསྐུར་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས།</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>སྤྱོད་རུང་བའི་གསར་འཕྲིན་ཡིག་ཐོ་མེད།</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ངས་ཁས་ལེན་བྱེད།</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>གློག་འཕྲིན་འདི་གསར་འཕྲིན་སྤྱོད་མཁན་གཞན་གྱིས་སྔར་ནས་བེད་སྤྱད་ཟིན།</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>མོས་མཐུན།</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ཐོ་གཞུང་ %list འདིར་མངགས་འདེབས་བྱེད་མི་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ཐོ་གཞུང་ %list གིས་ཐོན་རྣམ་ %format མཁོ་སྤྲོད་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>འདེམས་པའི་ཐོ་གཞུང་རྣམས་ཀྱིས་དོ་སྣང་ %interest མཁོ་སྤྲོད་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>མོས་མཐུན་གྱི་པར་གཞི་ད་ལྟའི་པར་གཞི་མིན། ད་ལྟའི་པར་གཞི་ནི་ %version ཡིན།</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>མོས་མཐུན་གྱི་ཡི་གེ་བསྒྱུར་ཟིན། ཡང་བསྐྱར་ཀློག་རོགས།</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ཁྱེད་ཀྱིས་མོས་མཐུན་གྱི་ཡི་གེ་ལ་ཁས་ལེན་དགོས།</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>མངགས་ཐོ་ཕྱིར་འདོན།</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>མོས་མཐུན།</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;། %date ལ་བསྐུར། གློག་འཕྲིན་ %items ལས་ %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>སྐྱེལ་འདྲེན།</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron བརྒྱུད་སྐྱེལ་ཟིན།</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། ད་དུང་ལས་ཀ་མེད།</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། སྐྱེལ་འདྲེན་ལས་ཀ་ཕམ་སོང་།</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། བསྐུར་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། ཡང་བསྐྱར་ཚོད་ལྟ།</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། ལེགས་གྲུབ།</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། སྒུག་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ལས་ཀའི་གནས་སྟངས།</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>རྗེས་མའི་འཁོར་སྐྱོད།</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ཚོད་ལྟ།</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>མཐའ་མའི་ནོར་འཁྲུལ།</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>བསྐུར་བ་འདིའི་སྐྱེལ་འདྲེན་ལས་ཀ་ཚོད་ལྟ་རེ་རེར་ཕམ་སོང་། ལས་ཀའི་གྲལ་རིམ་ནང་ཡང་བསྐྱར་ཚོད་ལྟ་མ་བྱས་བར་ཅི་ཡང་བསྐུར་མི་འགྱུར།</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>སྒུག་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>བསྐུར་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>བསྐུར་ཟིན།</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ཡང་བསྐྱར་ཚོད་ལྟར་སྒུག་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>སྒོ་བརྒྱབ་ཟིན།</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས།</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ལེན་མཁན་ %count ཡི་གློག་འཕྲིན་བསྐུར་ཟིན་ཡོད་སྲིད་ལ་མེད་ཀྱང་སྲིད། དེ་དག་བསྐུར་བཞིན་པའི་བརྒྱུད་རིམ་དེ་མཇུག་འབྲས་ཐོ་འགོད་མ་བྱས་གོང་ལ་མཚམས་ཆད་སོང་། ཁྱེད་ཀྱིས་དེ་ལྟར་མ་བདམས་ན་ཡང་བསྐྱར་བསྐུར་མི་འགྱུར།</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ཡང་བསྐྱར་བསྐུར།</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>སྒོ་རྒྱག</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>གྲལ་རིམ་བརྒྱུད་སྐྱེལ་འདྲེན།</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>བསྐུར་བ་རྣམས་ལས་ཀའི་གྲལ་རིམ་བརྒྱུད་འགྲོ།</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ཁ་ཕྱེ་ཡོད། འོན་ཀྱང་སྤྱོད་མི་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>རྒྱ་སྐྱེད་ expqueue དྲ་ཚིགས་ནང་འཛུལ་འདིར་སྤྱོད་ལམ་དུ་མེད། cronjob ཡི་ཆ་ཤས་ཀྱིས་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་གྱི་ཡོད།</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ་གྱི་རེའུ་མིག་མེད། cronjob ཡི་ཆ་ཤས་ཀྱིས་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་གྱི་ཡོད།</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས་པའི་རྣམ་གྲངས་ %count ཡང་བསྐྱར་བསྐུར་གྱི་ཡོད།</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས་པའི་རྣམ་གྲངས་ %count སྒོ་རྒྱག་གི་ཡོད།</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ལགས་ཡིན། ངས་གསར་འགྱུར་འཕྲིན་ཡིག་གློག་འཕྲིན་བརྒྱུད་ལེན་འདོད། ངའི་གློག་འཕྲིན་ཁ་བྱང་དང་ངས་འཇུག་པའི་ཞིབ་ཕྲ་རྣམས་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་བར་ཁོ་ན་བེད་སྤྱོད་བྱེད། གསར་འགྱུར་འཕྲིན་ཡིག་རེ་རེའི་ནང་གི་མིང་ཕྱིར་འདོན་གྱི་སྦྲེལ་ཐག་བརྒྱུད་ངས་དུས་ནམ་ཡིན་ཡང་ངའི་མོས་མཐུན་ཕྱིར་འཐེན་བྱེད་ཐུབ།</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ཁྱེད་ལ་གསར་འགྱུར་འཕྲིན་ཡིག་གི་ནུས་པ་ %function བེད་སྤྱོད་བྱེད་པའི་ཆོག་མཆན་མེད།</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>གསར་འགྱུར་འཕྲིན་ཡིག་གི་རེ་ཞུ་མང་དྲགས་འདུག མང་མཐའ་ %limit སྐར་ཆ་ %reset རྗེས་ཡང་བསྐྱར་ཚོད་ལྟ་གྱིས།</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>སྦྲེལ་ཐག་འདི་ནུས་ལྡན་མིན། (ད་ནས་བཟུང་།)</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI ཞབས་ཞུ་སྤྱོད་མི་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ཁྱེད་ལ་ AI ཞབས་ཞུ་བེད་སྤྱོད་བྱེད་པའི་ཆོག་མཆན་མེད།</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ཁྱེད་ལ་ AI ཞབས་ཞུའི་དཔེ་དབྱིབས་བེད་སྤྱོད་བྱེད་པའི་ཆོག་མཆན་མེད།</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI ཞབས་ཞུ་ཡང་དག་པར་སྒྲིག་འགོད་བྱས་མེད།</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>དེབ་གྲངས་འདིར་ AI ཞབས་ཞུ་བེད་སྤྱོད་བྱེད་མི་ཆོག %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI ཞབས་ཞུས་ལན་གང་ཡང་མ་བྱུང་།</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI ཞབས་ཞུས་བེད་སྤྱོད་རུང་བའི་གྲོས་འཆར་མ་བྱུང་། ཡང་བསྐྱར་ཚོད་ལྟ་གྱིས།</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI ཞབས་ཞུའི་ལན་ཀློག་མ་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI ཞབས་ཞུར་རེ་ཞུ་ཕམ་སོང་།</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI ཞིབ་བཤེར་གྱིས་ཅི་ཡང་མ་རྙེད།</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>དེབ་གྲངས་འདི་ཞིབ་བཤེར་གྱི་ཚད་ལས་རིང་། ཡིག་འབྲུ་དང་པོ་ %count ཁོ་ན་ཞིབ་བཤེར་བྱས།</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>དེབ་གྲངས་མ་རྙེད།</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>དེབ་གྲངས་མངོན་མ་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>འདི་གསར་འགྱུར་འཕྲིན་ཡིག་གི་དེབ་གྲངས་མིན།</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST རེ་ཞུ་ཁོ་ན་དང་ལེན་བྱེད།</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>བཀའ་བརྡ་མི་ཤེས།</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ཁྱེད་ལ་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་བའི་ཆོག་མཆན་མེད།</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ཡི་གེ་ཞིབ་དཔྱད། %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>མི་ཤེས།</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>བརྗོད་གཞིར་ཡིག་འབྲུ་ %length ཡོད། %limit ལས་བརྒལ་ན་ཁ་པར་ཐོག་རྒྱུན་དུ་བཅད་འགྲོ།</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>སྔོན་འགོའི་ཁ་བྱང་ (རིགས་ %class) ལ་ཡིག་འབྲུ་ %length ཡོད། མང་མཐའ་ %limit འོས་སྦྱོར་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>ཕྱི་ཚུལ་ལ་སྔོན་འགོའི་ཁ་བྱང་མེད། (རིགས་ %class ཡོད་པའི་ཆ་ཤས།)</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>མིང་ཕྱིར་འདོན་གྱི་སྦྲེལ་ཐག་མེད།</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ངེས་པར་དགོས་པའི་ཡི་གེ "%text" མེད། (%part)</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>པར་རིས་ཤིག་ལ་ཚབ་བྱེད་ཡི་གེ་མེད།</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>སྦྲེལ་ཐག་ཅིག་ལ་དམིགས་ཡུལ་མེད།</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>སྦྲེལ་ཐག་ཞིབ་དཔྱད་ཀྱིས་ཁ་བྱང་འདི་ནུས་མེད་དུ་རྙེད། (མཐའ་མའི་ཞིབ་དཔྱད། %checked)</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>སྦྲེལ་ཐག་ཞིབ་དཔྱད་ཀྱིས་ཁ་བྱང་འདི་ད་དུང་ཞིབ་དཔྱད་བྱས་མེད།</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>བརྗོད་གཞི་ཕལ་ཆེར་ཡིག་འབྲུ་ཆེན་པོས་བྲིས་ཡོད། འདི་ལ་ཁུངས་མེད་འཕྲིན་ཡིག་འཚག་མ་ཚོས་རྒྱུན་དུ་ཉེས་ཆད་གཏོང་།</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>བརྗོད་གཞིར་ཡ་མཚན་རྟགས་ %count ཡོད། %limit ལས་མང་ན་ཁུངས་མེད་འཕྲིན་ཡིག་འཚག་མ་རྒྱུན་དུ་སློང་།</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML པར་གཞིར་པར་རིས་ཡོད་ཀྱང་ཡི་གེ་ཡིག་འབྲུ་ %count ཁོ་ན་ཡོད། (མ་མཐའ་ %limit འོས་སྦྱོར།)</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" ཡི་ཁོངས་ "%field" ནང་སུས་ཀྱང་ཞིབ་དཔྱད་མ་བྱས་པའི་ AI ཡི་གེ་ད་དུང་ཡོད།</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ཡི་གེ་ཞིབ་དཔྱད།</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>འགྲིག</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ཡི་གེ་ཞིབ་དཔྱད་ཀྱིས་ཅི་ཡང་མ་རྙེད།</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>རྙེད་དོན་རྣམས་ཉེན་བརྡ་ཡིན་ཞིང་བསྐུར་བ་མཚམས་འཇོག་མི་བྱེད། དོ་དམ་པས་ཞིབ་དཔྱད་ཅིག་འགོག་བྱེད་དུ་བཟོས་ན་མ་གཏོགས། ཚོད་ལྟའི་བསྐུར་བ་ནམ་ཡང་མཚམས་འཇོག་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>རྙེད་དོན།</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ཐོན་རྣམ།</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>གང་དུ།</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>བསྐུར་བ་འགོག</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>མཆན།</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ཉེན་བརྡ།</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>དེབ་གྲངས།</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ཞིབ་དཔྱད།</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>བེད་སྤྱོད།</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI ཞབས་ཞུར་འདྲི་བཞིན་པ། …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>དག་ཆ།</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>བརྡ་སྤྲོད།</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>སྐད་གདངས།</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ཁུངས་མེད་འཕྲིན་ཡིག་འཚག་མ།</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>གསལ་པོ་མིན།</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>བརྗོད་གཞིའི་གྲོས་འཆར།</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI ཞབས་ཞུས་དེབ་གྲངས་ཀྱི་ནང་དོན་ལས་ A/B ཚོད་ལྟའི་ཆེད་བརྗོད་གཞི་གྲོས་འཆར་འདོན། བེད་སྤྱོད་ཀྱིས་གྲོས་འཆར་བརྗོད་གཞིའི་རྣམ་པ་སྟོང་པ་དང་པོར་འཇོག ཁྱེད་ཀྱིས་བྲིས་པ་ཅི་ཡང་བརྗེ་མི་འགྱུར། མ་བསྐུར་གོང་ལ་གྲོས་འཆར་རེ་རེ་ཞིབ་དཔྱད་གྱིས།</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>བརྗོད་གཞི་གྲོས་འཆར་འདོན།</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>བརྗོད་གཞིའི་རྣམ་པ་ཚང་མར་ཡི་གེ་ཡོད། གྲོས་འཆར་བེད་སྤྱོད་བྱེད་པར་གཅིག་སྟོང་པ་བཟོས།</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI ཞིབ་བཤེར།</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI ཞབས་ཞུས་ཡི་གེའི་དག་ཆ། བརྡ་སྤྲོད། སྐད་གདངས། ཁུངས་མེད་འཕྲིན་ཡིག་འཚག་མས་མི་དགའ་བའི་ཚིག་རྣམས་ཞིབ་བཤེར་བྱེད། རྙེད་དོན་རྣམས་བརྡ་སྟོན་ཡིན། དེབ་གྲངས་ནང་ཅི་ཡང་བསྒྱུར་མི་འགྱུར།</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>སྐད་ཡིག</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ཡི་གེ་ཞིབ་བཤེར།</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI ཞབས་ཞུར་དེབ་གྲངས་རང་གི་ནང་དོན་ཁོ་ན། ཚབ་རྟགས་ཐག་མ་བཅད་པ་དང་བཅས་བསྐུར། མངགས་འདེབས་པའི་གཞི་གྲངས་གང་ཡང་མི་བསྐུར།</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI གྲོས་འཆར།</translation>
     </message>
 </context>
 </TS>

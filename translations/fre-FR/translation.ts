@@ -974,6 +974,14 @@
         <source>Abort</source>
         <translation>Annuler</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Envoi en cours</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Résultat inconnu</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2134,6 +2142,10 @@ Pour éditer et configurer vos newsletter, veuillez visiter le lien suivant :
         <source>No newsletters available.</source>
         <translation>Pas de newsletter disponible.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>J'accepte.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2275,6 +2287,34 @@ Pour éditer et configurer vos newsletter, veuillez visiter le lien suivant :
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Cet email est déjà utilisé par un autre utilisateur.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentement</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Il n'est pas possible de s'abonner ici à la liste %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>La liste %list ne propose pas le format de sortie %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Les listes choisies ne proposent pas le centre d'intérêt %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>La version du consentement n'est pas la version actuelle : la version actuelle est %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Le texte du consentement a changé. Veuillez le relire.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Vous devez accepter le texte du consentement.</translation>
     </message>
 </context>
 <context>
@@ -2796,6 +2836,10 @@ Pour éditer et configurer vos newsletter, veuillez visiter le lien suivant :
     <message>
         <source>Remove subscription</source>
         <translation>Supprimer la souscription</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentement</translation>
     </message>
 </context>
 <context>
@@ -7968,6 +8012,394 @@ Si vous n&apos;avez pas envoyé cette demande, ignorez cet e-mail : rien ne chan
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>« %name », envoyé le %date : %sent sur %items e-mails</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Distribution</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Distribué par le cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>File de tâches : aucune tâche pour l'instant</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>File de tâches : la tâche d'envoi a échoué</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>File de tâches : envoi en cours</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>File de tâches : nouvelle tentative</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>File de tâches : terminé</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>File de tâches : en attente</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>État de la tâche</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Prochaine exécution</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Tentatives</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Dernière erreur</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>La tâche d'envoi de cet envoi a échoué à chaque tentative. Rien n'est envoyé tant qu'elle n'est pas relancée dans la file de tâches.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>en attente</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>en cours d'envoi</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>envoyé</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>en attente d'une nouvelle tentative</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>clôturé</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>résultat inconnu</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Les e-mails de %count destinataires sont peut-être partis, peut-être pas : le processus qui les envoyait s'est arrêté avant d'enregistrer le résultat. Ils ne sont pas renvoyés, sauf si vous le choisissez.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Renvoyer</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Clôturer</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Distribution par la file de tâches</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Les envois passent par la file de tâches</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activé, mais non disponible</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>L'extension expqueue n'est pas active dans ce siteaccess : ce sont les parties cronjob qui envoient les lettres d'information.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Les tables de la file de tâches sont absentes : ce sont les parties cronjob qui envoient les lettres d'information.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count éléments au résultat inconnu sont renvoyés.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count éléments au résultat inconnu sont clôturés.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Oui, je souhaite recevoir la lettre d'information par e-mail. Mon adresse e-mail et les informations que je saisis sont utilisées uniquement pour envoyer la lettre d'information. Je peux retirer mon consentement à tout moment grâce au lien de désabonnement présent dans chaque lettre d'information.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Vous n'êtes pas autorisé à utiliser la fonction de lettre d'information %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Trop de requêtes de lettre d'information : %limit au maximum. Réessayez dans %reset secondes.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ce lien n'est pas (ou plus) valide.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Le service d'IA n'est pas disponible.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Vous n'êtes pas autorisé à utiliser le service d'IA.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Vous n'êtes pas autorisé à utiliser le modèle du service d'IA.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Le service d'IA n'est pas configuré correctement.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Le service d'IA ne peut pas être utilisé pour cette édition : %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Le service d'IA n'a donné aucune réponse.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Le service d'IA n'a fait aucune proposition utilisable. Réessayez.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>La réponse du service d'IA n'a pas pu être lue.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>La requête au service d'IA a échoué.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>La relecture par l'IA n'a rien trouvé.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>L'édition dépasse la limite de relecture : seuls les %count premiers caractères ont été relus.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>L'édition est introuvable.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>L'édition n'a pas pu être rendue.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ceci n'est pas une édition de lettre d'information.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Seules les requêtes POST sont acceptées.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Commande inconnue.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Vous n'êtes pas autorisé à envoyer des lettres d'information.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Vérification du texte : %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>inconnu</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Le sujet compte %length caractères ; au-delà de %limit, il est souvent tronqué sur les téléphones.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Le pré-en-tête (classe %class) compte %length caractères ; %limit au maximum sont recommandés.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>L'apparence n'a pas de pré-en-tête (un élément avec la classe %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Aucun lien de désabonnement.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Le texte obligatoire « %text » est absent (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Une image n'a pas de texte alternatif.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Un lien n'a pas de cible.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>La vérification des liens a trouvé cette adresse non valide (dernière vérification : %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>La vérification des liens n'a pas encore vérifié cette adresse.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Le sujet est surtout en majuscules, ce que les filtres anti-spam pénalisent souvent.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Le sujet contient %count points d'exclamation ; au-delà de %limit, les filtres anti-spam réagissent souvent.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>La version HTML contient des images mais seulement %count caractères de texte (au moins %limit recommandés).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Le champ « %field » de « %object » contient encore un texte d'IA que personne n'a vérifié.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Vérification du texte</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>La vérification du texte n'a rien trouvé.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Les constats sont des avertissements et n'empêchent pas l'envoi, sauf si l'administrateur a rendu une vérification bloquante. Un envoi de test n'est jamais bloqué.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Constat</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format de sortie</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Emplacement</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bloque l'envoi</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>remarque</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>avertissement</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>l'édition</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — vérifier</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Utiliser</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Interrogation du service d'IA …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>orthographe</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammaire</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtre anti-spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>peu clair</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Propositions de sujet</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Le service d'IA propose des sujets pour le test A/B à partir du contenu de l'édition. Utiliser place une proposition dans la première variante de sujet vide ; rien de ce que vous avez saisi n'est remplacé. Vérifiez chaque proposition avant l'envoi.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Proposer des sujets</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Chaque variante de sujet contient du texte : videz-en une pour utiliser une proposition.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Relecture par l'IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Le service d'IA relit le texte pour l'orthographe, la grammaire, le ton et les formulations que les filtres anti-spam n'aiment pas. Les constats sont des indications ; rien n'est modifié dans l'édition.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Langue</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Relire le texte</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Seul le contenu propre de l'édition est envoyé au service d'IA, avec ses espaces réservés non résolus ; aucune donnée d'abonné.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Proposition de l'IA</translation>
     </message>
 </context>
 </TS>

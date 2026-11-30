@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Cancelar</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Enviando</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Resultado descoñecido</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Para editar os axustes do seu boletín, visite a seguinte ligazón:
         <source>No newsletters available.</source>
         <translation>Non hai boletíns dispoñibles.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Acepto.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Para editar os axustes do seu boletín, visite a seguinte ligazón:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Outro usuario do boletín xa usa este correo electrónico.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentimento</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Non é posible subscribirse aquí á lista %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>A lista %list non ofrece o formato de saída %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>As listas escollidas non ofrecen o interese %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>A versión do consentimento non é a actual: a versión actual é %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>O texto do consentimento cambiou. Léao de novo, por favor.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Debe aceptar o texto do consentimento.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Para editar os axustes do seu boletín, visite a seguinte ligazón:
     <message>
         <source>Remove subscription</source>
         <translation>Quitar a subscrición</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentimento</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Se vostede non enviou esta solicitude, ignore este correo: non cambia nada.</tra
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, enviado o %date: %sent de %items correos</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Entrega</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Entregado polo cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Cola de traballos: aínda ningún traballo</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Cola de traballos: o traballo de envío fallou</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Cola de traballos: enviando</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Cola de traballos: reintentando</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Cola de traballos: feito</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Cola de traballos: en espera</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Estado do traballo</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Próxima execución</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Intentos</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Último erro</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>O traballo de entrega deste envío fallou en todos os intentos. Non se envía nada ata que se reintente na cola de traballos.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>en espera</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>enviándose</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>enviado</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>á espera dun reintento</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>pechado</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>resultado descoñecido</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Os correos de %count destinatarios poden ter saído ou non: o proceso que os enviaba detívose antes de rexistrar o resultado. Non se volven enviar a menos que vostede o escolla.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Enviar de novo</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pechar</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Entrega pola cola</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Os envíos pasan pola cola de traballos</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activado, pero non dispoñible</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>A extensión expqueue non está activa neste acceso ao sitio: as partes do cronjob envían os boletíns.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Faltan as táboas da cola de traballos: as partes do cronjob envían os boletíns.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Vólvense enviar %count elementos de resultado descoñecido.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Péchanse %count elementos de resultado descoñecido.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Si, quero recibir o boletín por correo electrónico. O meu enderezo de correo electrónico e os datos que introduzo úsanse só para enviar o boletín. Podo retirar o meu consentimento en calquera momento coa ligazón para darse de baixa que hai en cada boletín.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Non pode usar a función de boletín %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Demasiadas solicitudes de boletín: como máximo %limit. Ténteo de novo dentro de %reset segundos.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Esta ligazón non é (ou xa non é) válida.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>O servizo de IA non está dispoñible.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Non pode usar o servizo de IA.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Non pode usar o modelo do servizo de IA.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>O servizo de IA non está configurado correctamente.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>O servizo de IA non se pode usar para esta edición: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>O servizo de IA non deu ningunha resposta.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>O servizo de IA non deu propostas utilizables. Ténteo de novo.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Non se puido ler a resposta do servizo de IA.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>A solicitude ao servizo de IA fallou.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>A revisión da IA non atopou nada.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>A edición supera o límite de revisión: só se revisaron os primeiros %count caracteres.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Non se atopou a edición.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Non se puido xerar a edición.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Isto non é unha edición de boletín.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Só se aceptan solicitudes POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Orde descoñecida.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Non pode enviar boletíns.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Comprobación do texto: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>descoñecido</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>O asunto ten %length caracteres; máis de %limit adoitan cortarse nos teléfonos.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>O preencabezado (clase %class) ten %length caracteres; recoméndanse como máximo %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>O aspecto non ten preencabezado (un elemento coa clase %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Non hai ligazón para darse de baixa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Falta o texto obrigatorio "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Unha imaxe non ten texto alternativo.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Unha ligazón non ten destino.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>A comprobación de ligazóns considerou este enderezo non válido (última comprobación: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>A comprobación de ligazóns aínda non comprobou este enderezo.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>O asunto está case todo en maiúsculas, algo que os filtros de spam adoitan penalizar.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>O asunto ten %count signos de exclamación; máis de %limit adoitan activar os filtros de spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>A versión HTML ten imaxes pero só %count caracteres de texto (recoméndanse polo menos %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>O campo "%field" de "%object" aínda contén texto de IA que ninguén revisou.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Comprobación do texto</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Aceptar</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>A comprobación do texto non atopou nada.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Os achados son avisos e non deteñen o envío, agás que o administrador fixese bloqueante unha comprobación. Un envío de proba nunca se detén.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Achado</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formato de saída</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Onde</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bloquea o envío</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nota</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>aviso</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>a edición</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — comprobar</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Usar</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Consultando o servizo de IA …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ortografía</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramática</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtro de spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>pouco claro</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Propostas de asunto</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>O servizo de IA propón asuntos para a proba A/B a partir do contido da edición. Usar pon unha proposta na primeira variante de asunto baleira; non se substitúe nada do que escribiu. Revise cada proposta antes de enviar.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Propor asuntos</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Todas as variantes de asunto teñen texto: baleire unha para usar unha proposta.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Revisión da IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>O servizo de IA revisa o texto en canto a ortografía, gramática, ton e expresións que non lles gustan aos filtros de spam. Os achados son indicacións; non se cambia nada na edición.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Lingua</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Revisar o texto</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ao servizo de IA só se envía o contido propio da edición, cos marcadores sen resolver; ningún dato de subscritores.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Proposta da IA</translation>
     </message>
 </context>
 </TS>

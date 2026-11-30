@@ -933,6 +933,14 @@
         <source>Abort</source>
         <translation>Abrumpere</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Mittitur</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Exitus ignotus</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1888,6 +1896,10 @@ Ut optiones litterarum nuntiarum tuarum recenseas, hunc nexum, quaeso, visita:
         <source>No newsletters available.</source>
         <translation>Nullae litterae nuntiae praesto sunt.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Consentio.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2029,6 +2041,34 @@ Ut optiones litterarum nuntiarum tuarum recenseas, hunc nexum, quaeso, visita:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Inscriptio electronica iam ab alio usore litterarum nuntiarum adhibetur.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consensus</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Index %list hic subscribi non potest.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Index %list formam exitus %format non praebet.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Indices electi studium %interest non praebent.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versio consensus non est hodierna: versio hodierna est %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Textus consensus mutatus est. Quaesumus, iterum lege.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Textui consensus assentiri debes.</translation>
     </message>
 </context>
 <context>
@@ -2522,6 +2562,10 @@ Ut optiones litterarum nuntiarum tuarum recenseas, hunc nexum, quaeso, visita:
     <message>
         <source>Remove subscription</source>
         <translation>Subscriptionem removere</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consensus</translation>
     </message>
 </context>
 <context>
@@ -7588,6 +7632,394 @@ Si hanc petitionem non misisti, hanc epistulam neglege: nihil mutatur.</translat
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, missum %date: epistulae %sent ex %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Traditio</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Per cron traditum</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ordo operum: nullum adhuc opus</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ordo operum: opus mittendi defecit</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ordo operum: mittitur</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ordo operum: iterum temptatur</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ordo operum: perfectum</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ordo operum: exspectat</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Status operis</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Proximus cursus</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Conatus</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ultimus error</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Opus traditionis huius missionis in omni conatu defecit. Nihil mittitur donec in ordine operum iterum temptetur.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>exspectat</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>mittitur</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>missum</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>novum conatum exspectat</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>clausum</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>exitus ignotus</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Epistulae %count recipientium fortasse exierunt, fortasse non: processus qui eas mittebat constitit antequam exitum notavit. Iterum non mittuntur nisi tu ita eligis.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Iterum mittere</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Claudere</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Traditio per ordinem</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Missiones per ordinem operum eunt</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activatum, sed non praesto</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Extensio expqueue in hoc aditu situs non est activa: partes cronjob litteras nuntias mittunt.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabulae ordinis operum desunt: partes cronjob litteras nuntias mittunt.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count res exitus ignoti iterum mittuntur.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count res exitus ignoti clauduntur.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ita, litteras nuntias per epistulam electronicam accipere volo. Inscriptio mea electronica et notitiae quas inscribo solum ad litteras nuntias mittendas adhibentur. Consensum meum quovis tempore revocare possum per nexum subscriptionis revocandae qui in omnibus litteris nuntiis est.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Functione litterarum nuntiarum %function uti non licet.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Nimis multae petitiones litterarum nuntiarum: summum %limit. Iterum tempta post %reset secundas.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Hic nexus non (iam) validus est.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Ministerium IA non praesto est.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ministerio IA uti non licet.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Exemplari ministerii IA uti non licet.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Ministerium IA non recte constitutum est.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ministerium IA huic editioni adhiberi non potest: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Ministerium IA nullum responsum dedit.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Ministerium IA nulla proposita utilia dedit. Iterum tempta.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Responsum ministerii IA legi non potuit.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Petitio ad ministerium IA defecit.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Recognitio IA nihil invenit.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Editio longior est quam finis recognitionis: soli primi %count characteres recogniti sunt.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Editio inveniri non potuit.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Editio reddi non potuit.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Haec non est editio litterarum nuntiarum.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Solae petitiones POST accipiuntur.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Mandatum ignotum.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Litteras nuntias mittere non licet.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Probatio textus: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ignotum</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Argumentum %length characteres habet; plures quam %limit in telephonis saepe truncantur.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Praecaput (classis %class) %length characteres habet; summum %limit commendantur.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Species praecaput non habet (elementum classis %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nullus nexus subscriptionis revocandae.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Textus necessarius "%text" deest (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Imago textum alternum non habet.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Nexus metam non habet.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Probatio nexuum hanc inscriptionem non validam invenit (ultimo probata: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Probatio nexuum hanc inscriptionem nondum probavit.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Argumentum plerumque litteris maiusculis scriptum est, quod colatoria spam saepe puniunt.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Argumentum %count signa exclamationis habet; plura quam %limit colatoria spam saepe excitant.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Versio HTML imagines habet sed solum %count characteres textus (saltem %limit commendantur).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Campus "%field" rei "%object" adhuc textum IA continet quem nemo probavit.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Probatio textus</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Bene</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Probatio textus nihil invenit.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Inventa sunt monita nec missionem impediunt, nisi administrator probationem impedientem fecit. Missio probationis numquam impeditur.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Inventum</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Forma exitus</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ubi</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>missionem impedit</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nota</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>monitum</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>editio</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — proba</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Adhibe</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ministerium IA interrogatur …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>orthographia</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatica</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tonus</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>colum spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>obscurum</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Argumenta proposita</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Ministerium IA argumenta ad probationem A/B ex contento editionis proponit. Adhibe propositum in primam variantem argumenti vacuam ponit; nihil quod scripsisti substituitur. Omne propositum proba antequam mittis.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Argumenta propone</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Omnis variatio argumenti textum habet: unam vacua ut propositum adhibeas.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Recognitio IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Ministerium IA textum recognoscit de orthographia, grammatica, tono et verbis quae colatoriis spam displicent. Inventa sunt indicia; nihil in editione mutatur.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Lingua</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Textum recognosce</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Solum contentum proprium editionis ad ministerium IA mittitur, signis locorum non resolutis; nullae notitiae subscriptorum.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Propositum IA</translation>
     </message>
 </context>
 </TS>

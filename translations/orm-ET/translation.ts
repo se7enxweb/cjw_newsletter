@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Dhaabi</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ergamaa jira</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Bu'aan hin beekamu</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Qindaa&apos;ina ergaa oduu keessanii gulaaluuf, maaloo hidhaa aanu kana ilaalaa:
         <source>No newsletters available.</source>
         <translation>Ergaan oduu tokko illee hin jiru.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nan waliigala.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Qindaa&apos;ina ergaa oduu keessanii gulaaluuf, maaloo hidhaa aanu kana ilaalaa:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeeliin fayyadamaa ergaa oduu biraatiin duraanuu fayyadamameera.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Hayyama</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Tarree %list asitti hordofuun hin danda'amu.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Tarreen %list bifa ba'umsaa %format hin dhiyeessu.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Tarreewwan filataman hawwii %interest hin dhiyeessan.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Gosti hayyamaa kan ammaa miti: gosti ammaa %version dha.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Barreeffamni hayyamaa jijjiirameera. Maaloo irra deebi'aa dubbisaa.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Barreeffama hayyamaatiin waliigaluu qabdu.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Qindaa&apos;ina ergaa oduu keessanii gulaaluuf, maaloo hidhaa aanu kana ilaalaa:
     <message>
         <source>Remove subscription</source>
         <translation>Miseensummaa baasi</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Hayyama</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Gaaffiin kun kan keessan yoo hin taane, imeelii kana dhiisaa: homaa hin jijjiira
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date ergame: ergaawwan %items keessaa %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Geessuu</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron-iin geeffame</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Tarree hojii: ammas hojiin hin jiru</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Tarree hojii: hojiin geessuu hin milkoofne</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Tarree hojii: ergamaa jira</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Tarree hojii: irra deebi'ee yaalamaa jira</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Tarree hojii: xumurameera</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Tarree hojii: eegaa jira</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Haala hojii</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Hojii itti aanu</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Yaaliiwwan</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Dogoggora dhumaa</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Hojiin geessuu ergaa kanaa yaalii hundatti hin milkoofne. Hanga tarree hojii keessatti irra deebi'ee yaalamutti homtuu hin ergamu.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>eegaa jira</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ergamaa jira</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ergameera</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>yaalii biraa eegaa jira</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>cufameera</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>bu'aan hin beekamu</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Imeelonni fudhattoota %count ba'anii ta'uu ykn ba'uu dhiisuu danda'u: adeemsi isaan ergaa ture bu'aa galmeessuu dura dhaabbateera. Isin yoo hin filanne irra deebi'anii hin ergaman.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Irra deebi'ii ergi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cufi</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Tarree keessaan geessuu</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Ergaawwan tarree hojii keessa darbu</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Banameera, garuu hin argamu</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Dabalataan expqueue seensa marsariitii kana keessatti hojii irra hin jiru: kutaaleen cronjob ergaawwan yeroo yeroo ergu.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Gabateewwan tarree hojii hin jiran: kutaaleen cronjob ergaawwan yeroo yeroo ergu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Wantoonni bu'aan isaanii hin beekamne %count irra deebi'anii ergamu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Wantoonni bu'aan isaanii hin beekamne %count ni cufamu.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Eeyyee, ergaa yeroo yeroo imeeliin fudhachuun barbaada. Teessoon imeelii koo fi odeeffannoon ani galchu ergaa yeroo yeroo erguuf qofa itti fayyadamu. Hayyama koo yeroo kamiyyuu liinkii hordoffii dhiisuu ergaa yeroo yeroo hunda keessa jiruun deebisuu nan danda'a.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Hojii ergaa yeroo yeroo %function fayyadamuuf hin hayyamamne.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Gaaffiiwwan ergaa yeroo yeroo baay'ee heddu: yoo baay'ate %limit. Sekondii %reset booda irra deebi'aa yaalaa.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Liinkiin kun (kana booda) sirrii miti.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Tajaajilli AI hin argamu.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Tajaajila AI fayyadamuuf hin hayyamamne.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Moodela tajaajila AI fayyadamuuf hin hayyamamne.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Tajaajilli AI sirriitti hin qindaa'in.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Tajaajilli AI baasii kanaaf hojiirra ooluu hin danda'u: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Tajaajilli AI deebii hin kennine.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Tajaajilli AI yaada itti fayyadamuu danda'amu hin kennine. Irra deebi'aa yaalaa.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Deebiin tajaajila AI dubbifamuu hin dandeenye.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Gaaffiin tajaajila AI-tti ergame hin milkoofne.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Sakatta'iinsi AI homaa hin arganne.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Baasiin daangaa sakatta'iinsaa caalaa dheeraa dha: qubee jalqabaa %count qofatu sakatta'ame.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Baasiin hin argamne.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Baasiin agarsiifamuu hin dandeenye.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Kun baasii ergaa yeroo yeroo miti.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Gaaffiiwwan POST qofatu fudhatama.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ajaja hin beekamne.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ergaa yeroo yeroo erguuf hin hayyamamne.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Sakatta'iinsa barreeffamaa: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>hin beekamu</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Dhimmichi qubee %length qaba; %limit caalaa yeroo baay'ee bilbila irratti ni muramu.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Mataduree duraa (kutaa %class) qubee %length qaba; yoo baay'ate %limit gorfama.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Bifti mataduree duraa hin qabu (qabiyyee kutaa %class qabu).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Liinkiin hordoffii dhiisuu hin jiru.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Barreeffamni barbaachisaan "%text" hin jiru (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Suuraan tokko barreeffama bakka bu'aa hin qabu.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Liinkiin tokko bakka itti geessu hin qabu.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Sakatta'iinsi liinkii teessoon kun sirrii akka hin taane argeera (sakatta'iinsa dhumaa: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Sakatta'iinsi liinkii teessoo kana ammas hin sakatta'in.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Dhimmichi baay'inaan qubee gurguddaan barreeffame, kunis calaltuuwwan spam yeroo baay'ee ni adabu.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Dhimmichi mallattoo raajeffannoo %count qaba; %limit caalaa yeroo baay'ee calaltuuwwan spam kakaasa.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Gosti HTML suuraawwan qaba garuu qubee barreeffamaa %count qofa (yoo xiqqaate %limit gorfama).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Dirreen "%field" kan "%object" ammas barreeffama AI namni hin sakatta'in qaba.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Sakatta'iinsa barreeffamaa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Tole</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Sakatta'iinsi barreeffamaa homaa hin arganne.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Argannoowwan akeekkachiisa dha, ergaas hin dhaabsisan, yoo bulchaan sakatta'iinsa tokko kan dhorku hin goone malee. Ergaan yaalii gonkumaa hin dhaabbatu.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Argannoo</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Bifa ba'umsaa</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Eessatti</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ergaa ni dhorka</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>yaadannoo</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>akeekkachiisa</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>baasicha</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — sakatta'i</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Itti fayyadami</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Tajaajila AI gaafachaa jira …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>qubeessuu</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>seerluga</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>sagalee</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>calaltuu spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ifa miti</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Yaadota dhimmaa</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Tajaajilli AI qabiyyee baasii irraa yaalii A/B-f dhimmoota ni yaada. Itti fayyadami yaada tokko gosa dhimmaa duwwaa jalqabaa keessa kaa'a; wanti isin barreessitan tokkollee hin bakka bu'amu. Osoo hin ergin dura yaada hunda sakatta'aa.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Dhimmoota yaadi</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Gosti dhimmaa hundi barreeffama qaba: yaada fayyadamuuf tokko duwwaa godhaa.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Sakatta'iinsa AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Tajaajilli AI barreeffama qubeessuu, seerluga, sagalee fi jechoota calaltuuwwan spam hin jaallanne ilaalchisee ni sakatta'a. Argannoowwan akeekota qofa; baasii keessatti homtuu hin jijjiiramu.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Afaan</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Barreeffama sakatta'i</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Tajaajila AI-tti qabiyyee baasichaa qofatu, bakka qabdoota hin furamin waliin, ergama; odeeffannoon hordoftootaa tokkollee hin ergamu.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Yaada AI</translation>
     </message>
 </context>
 </TS>

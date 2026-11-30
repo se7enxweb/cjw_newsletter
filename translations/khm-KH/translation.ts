@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>បោះបង់</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>កំពុងផ្ញើ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>មិនដឹងលទ្ធផល</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>មិនមានព្រឹត្តិប័ត្រទេ។</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ខ្ញុំយល់ព្រម។</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>អ៊ីមែលត្រូវបានប្រើរួចហើយដោយអ្នកប្រើព្រឹត្តិប័ត្រផ្សេងទៀត។</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ការយល់ព្រម</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>មិនអាចជាវបញ្ជី %list នៅទីនេះបានទេ។</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>បញ្ជី %list មិនផ្តល់ទម្រង់លទ្ធផល %format ទេ។</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>បញ្ជីដែលបានជ្រើសមិនផ្តល់ចំណាប់អារម្មណ៍ %interest ទេ។</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>កំណែនៃការយល់ព្រមមិនមែនជាកំណែបច្ចុប្បន្នទេ៖ កំណែបច្ចុប្បន្នគឺ %version។</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>អត្ថបទការយល់ព្រមបានផ្លាស់ប្តូរ។ សូមអានវាម្តងទៀត។</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>អ្នកត្រូវតែយល់ព្រមនឹងអត្ថបទការយល់ព្រម។</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ដកការជាវចេញ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ការយល់ព្រម</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot; បានផ្ញើ %date ៖ សំបុត្រ %sent នៃ %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ការបញ្ជូន</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>បានបញ្ជូនដោយ cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ជួរការងារ៖ មិនទាន់មានការងារ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ជួរការងារ៖ ការងារបញ្ជូនបានបរាជ័យ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ជួរការងារ៖ កំពុងផ្ញើ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ជួរការងារ៖ កំពុងព្យាយាមម្តងទៀត</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ជួរការងារ៖ រួចរាល់</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ជួរការងារ៖ កំពុងរង់ចាំ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ស្ថានភាពការងារ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ដំណើរការបន្ទាប់</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ការព្យាយាម</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>កំហុសចុងក្រោយ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ការងារបញ្ជូននៃការផ្ញើនេះបានបរាជ័យគ្រប់ការព្យាយាម។ គ្មានអ្វីត្រូវបានផ្ញើទេ រហូតដល់វាត្រូវបានព្យាយាមម្តងទៀតក្នុងជួរការងារ។</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>កំពុងរង់ចាំ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>កំពុងត្រូវបានផ្ញើ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>បានផ្ញើ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>កំពុងរង់ចាំការព្យាយាមម្តងទៀត</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>បានបិទ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>មិនដឹងលទ្ធផល</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>អ៊ីមែលរបស់អ្នកទទួល %count នាក់ប្រហែលជាបានចេញទៅ ឬប្រហែលមិនទាន់៖ ដំណើរការដែលផ្ញើវាបានឈប់មុនពេលកត់ត្រាលទ្ធផល។ វានឹងមិនត្រូវបានផ្ញើម្តងទៀតទេ លុះត្រាតែអ្នកជ្រើសរើសដូច្នោះ។</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ផ្ញើម្តងទៀត</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>បិទ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ការបញ្ជូនតាមជួរ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ការផ្ញើឆ្លងកាត់ជួរការងារ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>បានបើក ប៉ុន្តែមិនអាចប្រើបាន</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ផ្នែកបន្ថែម expqueue មិនសកម្មក្នុងការចូលប្រើគេហទំព័រនេះទេ៖ ផ្នែក cronjob ជាអ្នកផ្ញើព្រឹត្តិប័ត្រព័ត៌មាន។</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>តារាងនៃជួរការងារមិនមាន៖ ផ្នែក cronjob ជាអ្នកផ្ញើព្រឹត្តិប័ត្រព័ត៌មាន។</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ធាតុ %count ដែលមិនដឹងលទ្ធផលកំពុងត្រូវបានផ្ញើម្តងទៀត។</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ធាតុ %count ដែលមិនដឹងលទ្ធផលកំពុងត្រូវបានបិទ។</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>បាទ/ចាស ខ្ញុំចង់ទទួលព្រឹត្តិប័ត្រព័ត៌មានតាមអ៊ីមែល។ អាសយដ្ឋានអ៊ីមែលរបស់ខ្ញុំ និងព័ត៌មានលម្អិតដែលខ្ញុំបញ្ចូល ត្រូវបានប្រើសម្រាប់តែផ្ញើព្រឹត្តិប័ត្រព័ត៌មានប៉ុណ្ណោះ។ ខ្ញុំអាចដកការយល់ព្រមរបស់ខ្ញុំវិញបានគ្រប់ពេល តាមតំណឈប់ទទួលនៅក្នុងព្រឹត្តិប័ត្រព័ត៌មាននីមួយៗ។</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យប្រើមុខងារព្រឹត្តិប័ត្រព័ត៌មាន %function ទេ។</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>សំណើព្រឹត្តិប័ត្រព័ត៌មានច្រើនពេក៖ អតិបរមា %limit។ សូមព្យាយាមម្តងទៀតក្នុងរយៈពេល %reset វិនាទី។</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>តំណនេះមិនត្រឹមត្រូវ (ទៀតទេ)។</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>សេវា AI មិនអាចប្រើបានទេ។</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យប្រើសេវា AI ទេ។</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យប្រើគំរូរបស់សេវា AI ទេ។</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>សេវា AI មិនត្រូវបានកំណត់រចនាសម្ព័ន្ធត្រឹមត្រូវទេ។</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>មិនអាចប្រើសេវា AI សម្រាប់ការចេញផ្សាយនេះទេ៖ %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>សេវា AI មិនបានផ្តល់ចម្លើយទេ។</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>សេវា AI មិនបានផ្តល់សំណើដែលអាចប្រើបានទេ។ សូមព្យាយាមម្តងទៀត។</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>មិនអាចអានចម្លើយរបស់សេវា AI បានទេ។</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>សំណើទៅសេវា AI បានបរាជ័យ។</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ការត្រួតពិនិត្យដោយ AI មិនបានរកឃើញអ្វីទេ។</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ការចេញផ្សាយវែងជាងដែនកំណត់ត្រួតពិនិត្យ៖ មានតែតួអក្សរ %count ដំបូងប៉ុណ្ណោះដែលត្រូវបានត្រួតពិនិត្យ។</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>រកមិនឃើញការចេញផ្សាយទេ។</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>មិនអាចបង្ហាញការចេញផ្សាយបានទេ។</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>នេះមិនមែនជាការចេញផ្សាយព្រឹត្តិប័ត្រព័ត៌មានទេ។</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ទទួលយកតែសំណើ POST ប៉ុណ្ណោះ។</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ពាក្យបញ្ជាមិនស្គាល់។</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យផ្ញើព្រឹត្តិប័ត្រព័ត៌មានទេ។</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ការពិនិត្យអត្ថបទ៖ %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>មិនស្គាល់</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ប្រធានបទមាន %length តួអក្សរ។ លើសពី %limit ច្រើនតែត្រូវកាត់នៅលើទូរសព្ទ។</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ផ្នែកមុនក្បាល (ថ្នាក់ %class) មាន %length តួអក្សរ។ ណែនាំឱ្យមិនលើស %limit។</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>សំបកមិនមានផ្នែកមុនក្បាលទេ (ធាតុដែលមានថ្នាក់ %class)។</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>គ្មានតំណឈប់ទទួល។</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ខ្វះអត្ថបទចាំបាច់ "%text" (%part)។</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>រូបភាពមួយគ្មានអត្ថបទជំនួស។</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>តំណមួយគ្មានគោលដៅ។</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ការពិនិត្យតំណបានរកឃើញថាអាសយដ្ឋាននេះមិនត្រឹមត្រូវ (ពិនិត្យចុងក្រោយ៖ %checked)។</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ការពិនិត្យតំណមិនទាន់បានពិនិត្យអាសយដ្ឋាននេះទេ។</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ប្រធានបទភាគច្រើនជាអក្សរធំ ដែលតម្រងសារឥតបានការច្រើនតែដាក់ពិន័យ។</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ប្រធានបទមានសញ្ញាឧទាន %count។ លើសពី %limit ច្រើនតែធ្វើឱ្យតម្រងសារឥតបានការដំណើរការ។</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>កំណែ HTML មានរូបភាព ប៉ុន្តែមានអត្ថបទតែ %count តួអក្សរ (ណែនាំយ៉ាងហោចណាស់ %limit)។</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>វាល "%field" នៃ "%object" នៅតែមានអត្ថបទ AI ដែលគ្មាននរណាពិនិត្យ។</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ការពិនិត្យអត្ថបទ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>យល់ព្រម</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ការពិនិត្យអត្ថបទមិនបានរកឃើញអ្វីទេ។</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>លទ្ធផលរកឃើញជាការព្រមាន ហើយមិនបញ្ឈប់ការផ្ញើទេ លុះត្រាតែអ្នកគ្រប់គ្រងបានកំណត់ការពិនិត្យមួយជាការរារាំង។ ការផ្ញើសាកល្បងមិនដែលត្រូវបានបញ្ឈប់ទេ។</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>លទ្ធផលរកឃើញ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ទម្រង់លទ្ធផល</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>កន្លែង</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>រារាំងការផ្ញើ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>កំណត់ចំណាំ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ការព្រមាន</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ការចេញផ្សាយ</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ពិនិត្យ</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ប្រើ</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>កំពុងសួរសេវា AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>អក្ខរាវិរុទ្ធ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>វេយ្យាករណ៍</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>សំនៀង</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>តម្រងសារឥតបានការ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>មិនច្បាស់</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>សំណើប្រធានបទ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>សេវា AI ស្នើប្រធានបទសម្រាប់ការសាកល្បង A/B ពីខ្លឹមសារនៃការចេញផ្សាយ។ ប្រើ ដាក់សំណើមួយក្នុងបំរែបំរួលប្រធានបទទទេដំបូង។ គ្មានអ្វីដែលអ្នកបានវាយត្រូវបានជំនួសទេ។ សូមពិនិត្យសំណើនីមួយៗមុនពេលផ្ញើ។</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ស្នើប្រធានបទ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>បំរែបំរួលប្រធានបទទាំងអស់មានអត្ថបទ៖ សូមសម្អាតមួយដើម្បីប្រើសំណើ។</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ការត្រួតពិនិត្យដោយ AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>សេវា AI ត្រួតពិនិត្យអត្ថបទលើអក្ខរាវិរុទ្ធ វេយ្យាករណ៍ សំនៀង និងពាក្យពេចន៍ដែលតម្រងសារឥតបានការមិនចូលចិត្ត។ លទ្ធផលរកឃើញគ្រាន់តែជាការណែនាំ គ្មានអ្វីត្រូវបានផ្លាស់ប្តូរក្នុងការចេញផ្សាយទេ។</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ភាសា</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ត្រួតពិនិត្យអត្ថបទ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>មានតែខ្លឹមសារផ្ទាល់នៃការចេញផ្សាយប៉ុណ្ណោះ ដែលត្រូវបានផ្ញើទៅសេវា AI ជាមួយកន្លែងដាក់ដែលមិនទាន់ដោះស្រាយ។ គ្មានទិន្នន័យអ្នកជាវទេ។</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>សំណើរបស់ AI</translation>
     </message>
 </context>
 </TS>

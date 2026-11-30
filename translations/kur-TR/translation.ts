@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Betal kirin</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Tê şandin</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Encam nenas e</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Ji bo sererastkirina mîhengên nûçenameya xwe, ji kerema xwe serdana girêdan
         <source>No newsletters available.</source>
         <translation>Tu nûçename tune ne.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ez dipejirînim.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Ji bo sererastkirina mîhengên nûçenameya xwe, ji kerema xwe serdana girêdan
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-name jixwe ji aliyê bikarhênerekî din ê nûçenameyê ve tê bikaranîn.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razîbûn</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Li vir abonetiya lîsteya %list nabe.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lîsteya %list formata derketinê %format pêşkêş nake.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Lîsteyên hilbijartî eleqeya %interest pêşkêş nakin.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Guhertoya razîbûnê ne ya niha ye: guhertoya niha %version e.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Nivîsa razîbûnê guherî. Ji kerema xwe dîsa bixwînin.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Divê hûn nivîsa razîbûnê bipejirînin.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Ji bo sererastkirina mîhengên nûçenameya xwe, ji kerema xwe serdana girêdan
     <message>
         <source>Remove subscription</source>
         <translation>Abonetiyê rakirin</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razîbûn</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Heke we ev daxwaz neşandibe, guh nedin vê nameyê: tu tişt naguhere.</transla
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, di %date de hate şandin: %sent ji %items nameyan</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Gihandin</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Bi cron hat gihandin</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Rêza karan: hêj kar tune</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Rêza karan: karê gihandinê bi ser neket</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Rêza karan: tê şandin</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Rêza karan: dîsa tê ceribandin</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Rêza karan: qediya</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Rêza karan: li bendê ye</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Rewşa karî</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Xebitandina din</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Ceribandin</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Çewtiya dawî</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Karê gihandinê yê vê şandinê di her ceribandinê de bi ser neket. Heta ku di rêza karan de dîsa neyê ceribandin, tiştek nayê şandin.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>li bendê ye</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>tê şandin</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>hat şandin</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>li benda ceribandineke din e</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>girtî</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>encam nenas e</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Dibe ku e-nameyên %count wergiran derketibin an jî ne: pêvajoya ku ew dişandin berî ku encamê tomar bike rawestiya. Heta ku hûn wisa hilnebijêrin, ew dîsa nayên şandin.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Dîsa bişîne</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Bigire</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Gihandin bi rêzê</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Şandin di rêza karan re derbas dibin</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Vekirî ye, lê ne berdest e</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Pêveka expqueue di vê gihîştina malperê de ne çalak e: beşên cronjob nûçenameyan dişînin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabloyên rêza karan tune ne: beşên cronjob nûçenameyan dişînin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Hêmanên bi encama nenas (%count) dîsa tên şandin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Hêmanên bi encama nenas (%count) tên girtin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Erê, ez dixwazim nûçenameyê bi e-nameyê bistînim. Navnîşana min a e-nameyê û agahiyên ku ez dinivîsim tenê ji bo şandina nûçenameyê tên bikaranîn. Ez dikarim her gav razîbûna xwe bi girêdana betalkirina abonetiyê ya di her nûçenameyê de paşve bikişînim.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Destûra we tune ku hûn fonksiyona nûçenameyê %function bikar bînin.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Gelek daxwazên nûçenameyê: herî zêde %limit. Piştî %reset saniyeyan dîsa biceribînin.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ev girêdan (êdî) ne derbasdar e.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Xizmeta ZA ne berdest e.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Destûra we tune ku hûn xizmeta ZA bikar bînin.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Destûra we tune ku hûn modela xizmeta ZA bikar bînin.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Xizmeta ZA bi rêkûpêk nehatiye mîhengkirin.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Xizmeta ZA ji bo vê hejmarê nayê bikaranîn: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Xizmeta ZA tu bersiv neda.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Xizmeta ZA tu pêşniyarên bikêr nedan. Dîsa biceribînin.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Bersiva xizmeta ZA nehat xwendin.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Daxwaza ji xizmeta ZA re bi ser neket.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Venêrîna ZA tiştek nedît.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Hejmar ji sînorê venêrînê dirêjtir e: tenê %count tîpên pêşîn hatin venêrîn.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Hejmar nehat dîtin.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Hejmar nehat nîşandan.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ev ne hejmareke nûçenameyê ye.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Tenê daxwazên POST tên pejirandin.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Fermana nenas.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Destûra we tune ku hûn nûçenameyan bişînin.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontrola nivîsê: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nenas</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mijar %length tîp e; ji %limit zêdetir pir caran li ser telefonan tê birîn.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Pêşserî (çîna %class) %length tîp e; herî zêde %limit tê pêşniyarkirin.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Rû (skin) pêşserî tune (hêmanek bi çîna %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Girêdana betalkirina abonetiyê tune.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Nivîsa pêwîst "%text" tune (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Wêneyek nivîsa alternatîf tune.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Girêdanek armanc tune.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kontrola girêdanan ev navnîşan ne derbasdar dît (kontrola dawî: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kontrola girêdanan hêj ev navnîşan kontrol nekiriye.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mijar bi piranî bi tîpên mezin e, ku parzûnên spamê pir caran ceza dikin.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mijar %count nîşanên baneşanê hene; ji %limit zêdetir pir caran parzûnên spamê çalak dikin.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Guhertoya HTML wêne hene lê tenê %count tîpên nivîsê (herî kêm %limit tê pêşniyarkirin).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Qada "%field" ya "%object" hêj nivîsa ZA dihewîne ku kesî kontrol nekiriye.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontrola nivîsê</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Baş e</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kontrola nivîsê tiştek nedît.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Dîtin hişyarî ne û şandinê ranawestînin, heta ku rêveber kontrolekê asteng nekiribe. Şandina ceribandinê qet nayê rawestandin.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Dîtin</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formata derketinê</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Li ku</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>şandinê asteng dike</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nîşe</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>hişyarî</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>hejmar</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ZA — kontrol bike</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Bikar bîne</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ji xizmeta ZA tê pirsîn …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>rastnivîs</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>rêziman</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>awaz</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>parzûna spamê</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ne zelal</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Pêşniyarên mijarê</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Xizmeta ZA ji naveroka hejmarê mijaran ji bo ceribandina A/B pêşniyar dike. Bikar bîne pêşniyarekê dixe guhertoya mijarê ya vala ya yekem; tiştekî ku we nivîsandiye nayê guhertin. Berî şandinê her pêşniyarekê kontrol bikin.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mijaran pêşniyar bike</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Di her guhertoya mijarê de nivîs heye: yekê vala bikin da ku pêşniyarekê bikar bînin.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Venêrîna ZA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Xizmeta ZA nivîsê ji bo rastnivîs, rêziman, awaz û gotinên ku parzûnên spamê hez nakin vedinêre. Dîtin şîret in; di hejmarê de tiştek nayê guhertin.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Ziman</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Nivîsê venêre</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Tenê naveroka hejmarê bi xwe ji xizmeta ZA re tê şandin, bi cîgirên neçareserkirî; tu daneyên aboneyan nayên şandin.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Pêşniyara ZA</translation>
     </message>
 </context>
 </TS>

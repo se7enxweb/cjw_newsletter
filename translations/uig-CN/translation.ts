@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>توختات</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>يوللىنىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نەتىجىسى نامەلۇم</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ئىشلەتكىلى بولىدىغان خەۋەرنامە يوق.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>قوشۇلىمەن.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ئېلخەت باشقا بىر خەۋەرنامە ئىشلەتكۈچىسى تەرىپىدىن ئىشلىتىلگەن.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ماقۇللۇق</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>بۇ يەردە %list تىزىملىكىگە مەشتەرى بولغىلى بولمايدۇ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list تىزىملىكى %format چىقىرىش فورماتىنى تەمىنلىمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>تاللانغان تىزىملىكلەر %interest قىزىقىشىنى تەمىنلىمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ماقۇللۇق نەشرى نۆۋەتتىكىسى ئەمەس: نۆۋەتتىكى نەشرى %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ماقۇللۇق تېكىستى ئۆزگەردى. قايتا ئوقۇپ چىقىڭ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ماقۇللۇق تېكىستىگە قوشۇلۇشىڭىز كېرەك.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>مۇشتەرىلىكنى چىقىرىۋەت</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ماقۇللۇق</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، %date دا يوللانغان: %items ئېلخەتتىن %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>يەتكۈزۈش</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ئارقىلىق يەتكۈزۈلدى</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>خىزمەت ئۆچىرىكى: تېخى خىزمەت يوق</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>خىزمەت ئۆچىرىكى: يەتكۈزۈش خىزمىتى مەغلۇپ بولدى</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>خىزمەت ئۆچىرىكى: يوللىنىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>خىزمەت ئۆچىرىكى: قايتا سىنىلىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>خىزمەت ئۆچىرىكى: تامام</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>خىزمەت ئۆچىرىكى: ساقلاۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>خىزمەت ھالىتى</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>كېيىنكى ئىجرا</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>سىناشلار</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ئاخىرقى خاتالىق</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>بۇ يوللاشنىڭ يەتكۈزۈش خىزمىتى ھەر قېتىملىق سىناشتا مەغلۇپ بولدى. خىزمەت ئۆچىرىكىدە قايتا سىنالمىغۇچە ھېچنېمە يوللانمايدۇ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ساقلاۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>يوللىنىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>يوللاندى</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>قايتا سىناشنى ساقلاۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>تاقالدى</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نەتىجىسى نامەلۇم</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count تاپشۇرۇۋالغۇچىنىڭ خەتلىرى كەتكەن بولۇشىمۇ، كەتمىگەن بولۇشىمۇ مۇمكىن: ئۇلارنى يوللاۋاتقان جەريان نەتىجىنى خاتىرىلەشتىن بۇرۇن توختاپ قالدى. سىز تاللىمىسىڭىز، ئۇلار قايتا يوللانمايدۇ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>قايتا يوللا</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>تاقا</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ئۆچىرەك ئارقىلىق يەتكۈزۈش</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>يوللاشلار خىزمەت ئۆچىرىكىدىن ئۆتىدۇ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ئوچۇق، ئەمما ئىشلەتكىلى بولمايدۇ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue كېڭەيتمىسى بۇ تور بېكەت زىيارىتىدە ئاكتىپ ئەمەس: خەۋەر خەتلىرىنى cronjob نىڭ قىسىملىرى يوللايدۇ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>خىزمەت ئۆچىرىكىنىڭ جەدۋەللىرى يوق: خەۋەر خەتلىرىنى cronjob نىڭ قىسىملىرى يوللايدۇ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>نەتىجىسى نامەلۇم %count تۈر قايتا يوللىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>نەتىجىسى نامەلۇم %count تۈر تاقىلىدۇ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ھەئە، خەۋەر خېتىنى ئېلخەت ئارقىلىق تاپشۇرۇۋېلىشنى خالايمەن. ئېلخەت ئادرېسىم ۋە مەن كىرگۈزگەن ئۇچۇرلار پەقەت خەۋەر خېتى يوللاش ئۈچۈنلا ئىشلىتىلىدۇ. ماقۇللۇقۇمنى ھەر قانداق ۋاقىتتا ھەر بىر خەۋەر خېتىدىكى مەشتەرىلىكتىن چىقىش ئۇلانمىسى ئارقىلىق قايتۇرۇۋالالايمەن.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>سىزنىڭ %function خەۋەر خېتى ئىقتىدارىنى ئىشلىتىش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>خەۋەر خېتى تەلەپلىرى بەك كۆپ: ئەڭ كۆپ بولغاندا %limit. %reset سېكۇنتتىن كېيىن قايتا سىناڭ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>بۇ ئۇلانما ئىناۋەتسىز (ئەمدى ئىناۋەتسىز).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىنى ئىشلەتكىلى بولمايدۇ.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>سىزنىڭ سۈنئىي ئەقىل مۇلازىمىتىنى ئىشلىتىش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>سىزنىڭ سۈنئىي ئەقىل مۇلازىمىتىنىڭ مودېلىنى ئىشلىتىش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى توغرا سەپلەنمىگەن.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىنى بۇ سان ئۈچۈن ئىشلەتكىلى بولمايدۇ: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى جاۋاب بەرمىدى.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى ئىشلەتكىلى بولىدىغان تەكلىپ بەرمىدى. قايتا سىناڭ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىنىڭ جاۋابىنى ئوقۇغىلى بولمىدى.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىگە يوللانغان تەلەپ مەغلۇپ بولدى.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>سۈنئىي ئەقىل تەكشۈرۈشى ھېچنېمە تاپالمىدى.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>سان تەكشۈرۈش چېكىدىن ئۇزۇن: پەقەت ئالدىنقى %count ھەرپلا تەكشۈرۈلدى.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>سان تېپىلمىدى.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ساننى كۆرسەتكىلى بولمىدى.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>بۇ خەۋەر خېتىنىڭ سانى ئەمەس.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>پەقەت POST تەلەپلىرىلا قوبۇل قىلىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>نامەلۇم بۇيرۇق.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>سىزنىڭ خەۋەر خېتى يوللاش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>تېكىست تەكشۈرۈش: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>نامەلۇم</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ماۋزۇدا %length ھەرپ بار؛ %limit دىن ئارتۇقى تېلېفونلاردا دائىم كېسىلىدۇ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ئالدىن ماۋزۇدا (%class تۈرى) %length ھەرپ بار؛ ئەڭ كۆپ بولغاندا %limit تەۋسىيە قىلىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>تېرىدە ئالدىن ماۋزۇ يوق (%class تۈرىدىكى ئېلېمېنت).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>مەشتەرىلىكتىن چىقىش ئۇلانمىسى يوق.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>زۆرۈر «%text» تېكىستى يوق (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>بىر رەسىمنىڭ ئورۇنباسار تېكىستى يوق.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>بىر ئۇلانمىنىڭ نىشانى يوق.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ئۇلانما تەكشۈرۈش بۇ ئادرېسنى ئىناۋەتسىز دەپ تاپتى (ئاخىرقى تەكشۈرۈش: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ئۇلانما تەكشۈرۈش بۇ ئادرېسنى تېخى تەكشۈرمىدى.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ماۋزۇ ئاساسەن چوڭ ھەرپلەر بىلەن يېزىلغان، ئەخلەت خەت سۈزگۈچلىرى بۇنى دائىم جازالايدۇ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ماۋزۇدا %count ئۈندەش بەلگىسى بار؛ %limit دىن ئارتۇقى ئەخلەت خەت سۈزگۈچلىرىنى دائىم قوزغايدۇ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML نەشرىدە رەسىملەر بار، ئەمما پەقەت %count ھەرپ تېكىست بار (ئاز دېگەندە %limit تەۋسىيە قىلىنىدۇ).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>«%object» نىڭ «%field» بۆلىكىدە تېخى ھېچكىم تەكشۈرمىگەن سۈنئىي ئەقىل تېكىستى بار.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>تېكىست تەكشۈرۈش</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>بولىدۇ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>تېكىست تەكشۈرۈش ھېچنېمە تاپالمىدى.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>بايقالمىلار ئاگاھلاندۇرۇش بولۇپ، يوللاشنى توختاتمايدۇ، باشقۇرغۇچى بىرەر تەكشۈرۈشنى توسقۇچ قىلمىغان بولسا. سىناق يوللاش ھەرگىز توختىتىلمايدۇ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>بايقالما</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>چىقىرىش فورماتى</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>قەيەردە</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>يوللاشنى توسىدۇ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ئىزاھ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ئاگاھلاندۇرۇش</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>سان</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>سۈنئىي ئەقىل — تەكشۈر</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ئىشلەت</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىدىن سوراۋاتىدۇ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ئىملا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>گرامماتىكا</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ئاھاڭ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ئەخلەت خەت سۈزگۈچى</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ئېنىق ئەمەس</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ماۋزۇ تەكلىپلىرى</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى ساننىڭ مەزمۇنىدىن A/B سىنىقى ئۈچۈن ماۋزۇ تەكلىپ قىلىدۇ. «ئىشلەت» تەكلىپنى بىرىنچى بوش ماۋزۇ نۇسخىسىغا قويىدۇ؛ سىز يازغان ھېچنەرسە ئالماشتۇرۇلمايدۇ. يوللاشتىن بۇرۇن ھەر بىر تەكلىپنى تەكشۈرۈڭ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ماۋزۇ تەكلىپ قىل</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ھەممە ماۋزۇ نۇسخىسىدا تېكىست بار: تەكلىپ ئىشلىتىش ئۈچۈن بىرىنى بوشىتىڭ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>سۈنئىي ئەقىل تەكشۈرۈشى</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى تېكىستنى ئىملا، گرامماتىكا، ئاھاڭ ۋە ئەخلەت خەت سۈزگۈچلىرى ياقتۇرمايدىغان ئىپادىلەر جەھەتتىن تەكشۈرىدۇ. بايقالمىلار كۆرسەتمە؛ ساندا ھېچنەرسە ئۆزگەرتىلمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>تىل</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>تېكىستنى تەكشۈر</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىگە پەقەت ساننىڭ ئۆز مەزمۇنىلا ھەل قىلىنمىغان ئورۇن ئىگىلىرى بىلەن يوللىنىدۇ؛ مەشتەرىلەرنىڭ ھېچقانداق ئۇچۇرى يوللانمايدۇ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>سۈنئىي ئەقىل تەكلىپى</translation>
     </message>
 </context>
 </TS>

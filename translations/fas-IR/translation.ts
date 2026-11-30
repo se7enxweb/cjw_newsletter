@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>لغو</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>در حال ارسال</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نتیجه نامعلوم</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>هیچ خبرنامه‌ای در دسترس نیست.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>موافقم.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>این ایمیل قبلاً توسط کاربر دیگری از خبرنامه استفاده شده است.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>اشتراک فهرست %list در اینجا ممکن نیست.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>فهرست %list قالب خروجی %format را ارائه نمی‌دهد.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>فهرست‌های انتخاب‌شده علاقه‌مندی %interest را ارائه نمی‌دهند.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>نسخهٔ رضایت، نسخهٔ فعلی نیست: نسخهٔ فعلی %version است.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>متن رضایت تغییر کرده است. لطفاً دوباره آن را بخوانید.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>باید با متن رضایت موافقت کنید.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>برداشتن اشتراک</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name»، ارسال‌شده در %date: %sent از %items ایمیل</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>تحویل</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>تحویل‌شده توسط cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>صف کارها: هنوز کاری نیست</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>صف کارها: کار تحویل ناموفق بود</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>صف کارها: در حال ارسال</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>صف کارها: تلاش دوباره</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>صف کارها: انجام شد</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>صف کارها: در انتظار</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>وضعیت کار</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>اجرای بعدی</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>تلاش‌ها</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>آخرین خطا</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>کار تحویل این ارسال در همهٔ تلاش‌ها ناموفق بود. تا زمانی که در صف کارها دوباره تلاش نشود، چیزی ارسال نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>در انتظار</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>در حال ارسال</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ارسال‌شده</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>در انتظار تلاش دوباره</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>بسته‌شده</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نتیجه نامعلوم</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ایمیل‌های %count گیرنده ممکن است رفته باشند یا نه: فرایندی که آن‌ها را ارسال می‌کرد پیش از ثبت نتیجه متوقف شد. آن‌ها دوباره ارسال نمی‌شوند مگر اینکه شما چنین انتخاب کنید.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ارسال دوباره</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بستن</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>تحویل از طریق صف</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ارسال‌ها از صف کارها می‌گذرند</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>روشن، اما در دسترس نیست</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>افزونهٔ expqueue در این دسترسی سایت فعال نیست: بخش‌های cronjob خبرنامه‌ها را ارسال می‌کنند.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>جدول‌های صف کارها وجود ندارند: بخش‌های cronjob خبرنامه‌ها را ارسال می‌کنند.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>موارد با نتیجهٔ نامعلوم (%count) دوباره ارسال می‌شوند.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>موارد با نتیجهٔ نامعلوم (%count) بسته می‌شوند.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>بله، مایلم خبرنامه را از طریق ایمیل دریافت کنم. نشانی ایمیل من و اطلاعاتی که وارد می‌کنم فقط برای ارسال خبرنامه استفاده می‌شوند. می‌توانم هر زمان با پیوند لغو اشتراک در هر خبرنامه، رضایت خود را پس بگیرم.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>شما مجاز به استفاده از تابع خبرنامهٔ %function نیستید.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>درخواست‌های خبرنامه بیش از حد است: حداکثر %limit. %reset ثانیهٔ دیگر دوباره تلاش کنید.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>این پیوند (دیگر) معتبر نیست.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>سرویس هوش مصنوعی در دسترس نیست.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>شما مجاز به استفاده از سرویس هوش مصنوعی نیستید.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>شما مجاز به استفاده از مدل سرویس هوش مصنوعی نیستید.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>سرویس هوش مصنوعی به‌درستی پیکربندی نشده است.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>سرویس هوش مصنوعی را نمی‌توان برای این شماره استفاده کرد: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>سرویس هوش مصنوعی پاسخی نداد.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>سرویس هوش مصنوعی پیشنهاد قابل استفاده‌ای نداد. دوباره تلاش کنید.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>پاسخ سرویس هوش مصنوعی خوانده نشد.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>درخواست به سرویس هوش مصنوعی ناموفق بود.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>بازبینی هوش مصنوعی چیزی پیدا نکرد.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>این شماره از حد بازبینی طولانی‌تر است: فقط %count نویسهٔ نخست بازبینی شد.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>شماره پیدا نشد.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>شماره نمایش داده نشد.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>این یک شمارهٔ خبرنامه نیست.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>فقط درخواست‌های POST پذیرفته می‌شوند.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>فرمان ناشناخته.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>شما مجاز به ارسال خبرنامه نیستید.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>بررسی متن: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>نامعلوم</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>موضوع %length نویسه دارد؛ بیش از %limit نویسه در تلفن‌ها اغلب بریده می‌شود.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>پیش‌سرصفحه (کلاس %class) %length نویسه دارد؛ حداکثر %limit توصیه می‌شود.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>پوسته پیش‌سرصفحه ندارد (عنصری با کلاس %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>پیوند لغو اشتراک وجود ندارد.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>متن الزامی «%text» وجود ندارد (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>یک تصویر متن جایگزین ندارد.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>یک پیوند مقصد ندارد.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>بررسی پیوندها این نشانی را نامعتبر یافت (آخرین بررسی: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>بررسی پیوندها هنوز این نشانی را بررسی نکرده است.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>موضوع بیشتر با حروف بزرگ نوشته شده است، که فیلترهای هرزنامه اغلب آن را جریمه می‌کنند.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>موضوع %count علامت تعجب دارد؛ بیش از %limit اغلب فیلترهای هرزنامه را فعال می‌کند.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>نسخهٔ HTML تصویر دارد اما فقط %count نویسه متن (دست‌کم %limit توصیه می‌شود).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>فیلد «%field» در «%object» هنوز متن هوش مصنوعی دارد که کسی آن را بررسی نکرده است.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>بررسی متن</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>تأیید</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>بررسی متن چیزی پیدا نکرد.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>یافته‌ها هشدار هستند و ارسال را متوقف نمی‌کنند، مگر اینکه مدیر یک بررسی را مسدودکننده کرده باشد. ارسال آزمایشی هرگز متوقف نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>یافته</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>قالب خروجی</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>کجا</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ارسال را مسدود می‌کند</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>یادداشت</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>هشدار</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>شماره</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>هوش مصنوعی — بررسی</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>استفاده</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>در حال پرسش از سرویس هوش مصنوعی …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>املا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>دستور زبان</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>لحن</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>فیلتر هرزنامه</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>نامشخص</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>پیشنهادهای موضوع</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>سرویس هوش مصنوعی از محتوای شماره، موضوع‌هایی برای آزمون A/B پیشنهاد می‌دهد. «استفاده» یک پیشنهاد را در نخستین گونهٔ خالی موضوع قرار می‌دهد؛ چیزی از آنچه تایپ کرده‌اید جایگزین نمی‌شود. پیش از ارسال هر پیشنهاد را بررسی کنید.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>پیشنهاد موضوع</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>همهٔ گونه‌های موضوع متن دارند: یکی را خالی کنید تا از پیشنهاد استفاده کنید.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>بازبینی هوش مصنوعی</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>سرویس هوش مصنوعی متن را از نظر املا، دستور زبان، لحن و عبارت‌هایی که فیلترهای هرزنامه نمی‌پسندند بازبینی می‌کند. یافته‌ها راهنمایی هستند؛ چیزی در شماره تغییر نمی‌کند.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>زبان</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>بازبینی متن</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>فقط محتوای خود شماره، با جای‌نگهدارهای حل‌نشده، به سرویس هوش مصنوعی فرستاده می‌شود؛ هیچ دادهٔ مشترکی فرستاده نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>پیشنهاد هوش مصنوعی</translation>
     </message>
 </context>
 </TS>

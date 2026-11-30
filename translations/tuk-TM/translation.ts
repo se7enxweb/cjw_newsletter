@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ýatyr</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Iberilýär</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Netijesi näbelli</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Bülleten sazlamalaryňyzy redaktirlemek üçin aşakdaky baglanyşyga giriň:
         <source>No newsletters available.</source>
         <translation>Elýeterli bülleten ýok.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Razy.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Bülleten sazlamalaryňyzy redaktirlemek üçin aşakdaky baglanyşyga giriň:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Bu e-poçtany bülleteniň başga ulanyjysy eýýäm ulanýar.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razylyk</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list sanawyna şu ýerde abuna bolup bolmaýar.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list sanawy %format çykaryş formatyny hödürlemeýär.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Saýlanan sanawlar %interest gyzyklanmasyny hödürlemeýär.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Razylygyň wersiýasy häzirki däl: häzirki wersiýa %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Razylyk teksti üýtgedi. Ony täzeden okaň.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Razylyk tekstine razy bolmaly.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Bülleten sazlamalaryňyzy redaktirlemek üçin aşakdaky baglanyşyga giriň:
     <message>
         <source>Remove subscription</source>
         <translation>Ýazylyşy aýyr</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razylyk</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Eger bu haýyşy siz ibermedik bolsaňyz, bu hata üns bermäň: hiç zat üýtg
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», %date iberildi: %items hatdan %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Eltip bermek</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron arkaly eltildi</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Işler nobaty: entek iş ýok</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Işler nobaty: eltip bermek işi şowsuz boldy</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Işler nobaty: iberilýär</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Işler nobaty: gaýtadan synanyşyk</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Işler nobaty: tamamlandy</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Işler nobaty: garaşýar</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Işiň ýagdaýy</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Indiki işledilme</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Synanyşyklar</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Soňky ýalňyşlyk</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bu iberişiň eltip bermek işi her synanyşykda şowsuz boldy. Işler nobatynda gaýtadan synanyşylýança hiç zat iberilmeýär.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>garaşýar</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>iberilýär</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>iberildi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>gaýtadan synanyşyga garaşýar</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ýapyldy</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>netijesi näbelli</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count alyjynyň hatlary gidip hem bilýär, gitmän hem: olary iberýän proses netijäni ýazmazdan öň durdy. Siz saýlamasaňyz, olar gaýtadan iberilmeýär.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Gaýtadan iber</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ýap</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Nobat arkaly eltip bermek</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Iberişler işler nobatyndan geçýär</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Açyk, ýöne elýeterli däl</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue giňeltmesi bu saýta giriş nokadynda işjeň däl: býulletenleri cronjob bölekleri iberýär.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Işler nobatynyň tablisalary ýok: býulletenleri cronjob bölekleri iberýär.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Netijesi näbelli %count element gaýtadan iberilýär.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Netijesi näbelli %count element ýapylýar.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Hawa, habar býulletenini e-poçta arkaly almak isleýärin. E-poçta salgym we girizýän maglumatlarym diňe býulleteni ibermek üçin ulanylýar. Razylygymy islän wagtym her býulletendäki abunadan çykmak salgylanmasy arkaly yzyna alyp bilerin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Size %function býulleten funksiýasyny ulanmaga rugsat ýok.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Býulleten haýyşlary gaty köp: iň köp %limit. %reset sekuntdan soň gaýtadan synanyşyň.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Bu salgylanma dogry däl (indi dogry däl).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>EA hyzmaty elýeterli däl.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Size EA hyzmatyny ulanmaga rugsat ýok.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Size EA hyzmatynyň modelini ulanmaga rugsat ýok.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>EA hyzmaty dogry sazlanmadyk.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>EA hyzmatyny bu çykarylyş üçin ulanyp bolmaýar: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>EA hyzmaty jogap bermedi.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>EA hyzmaty ulanyp boljak teklip bermedi. Gaýtadan synanyşyň.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>EA hyzmatynyň jogabyny okap bolmady.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>EA hyzmatyna haýyş şowsuz boldy.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>EA barlagy hiç zat tapmady.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Çykarylyş barlag çäginden uzyn: diňe ilkinji %count belgi barlandy.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Çykarylyş tapylmady.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Çykarylyşy görkezip bolmady.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Bu habar býulleteniniň çykarylyşy däl.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Diňe POST haýyşlary kabul edilýär.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Näbelli buýruk.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Size býulleten ibermäge rugsat ýok.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Tekst barlagy: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>näbelli</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Temada %length belgi bar; %limit-den köpi telefonlarda köplenç kesilýär.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Öňki sözbaşyda (%class synpy) %length belgi bar; iň köp %limit maslahat berilýär.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Daşky görnüşde öňki sözbaşy ýok (%class synply element).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Abunadan çykmak salgylanmasy ýok.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Hökmany "%text" teksti ýok (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Suratyň alternatiw teksti ýok.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Salgylanmanyň maksady ýok.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Salgylanma barlagy bu salgyny nädogry diýip tapdy (soňky barlag: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Salgylanma barlagy bu salgyny entek barlamady.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tema esasan baş harplar bilen ýazylan, spam süzgüçleri muny köplenç jezalandyrýar.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Temada %count ýüzlenme belgisi bar; %limit-den köpi köplenç spam süzgüçlerini işjeňleşdirýär.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML wersiýasynda suratlar bar, ýöne diňe %count belgi tekst bar (azyndan %limit maslahat berilýär).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" obýektiniň "%field" meýdanynda entek hiç kimiň barlamadyk EA teksti bar.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Tekst barlagy</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Bolýar</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Tekst barlagy hiç zat tapmady.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Tapyndylar duýduryşlardyr we iberişi saklamaýar, eger administrator haýsydyr bir barlagy petikleýji etmedik bolsa. Synag iberişi hiç haçan saklanmaýar.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Tapyndy</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Çykaryş formaty</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Nirede</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>iberişi petikleýär</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>bellik</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>duýduryş</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>çykarylyş</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>EA — barla</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Ulan</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>EA hyzmatyndan soralýar …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>dürs ýazuw</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>äheň</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam süzgüji</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>düşnüksiz</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Tema teklipleri</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>EA hyzmaty çykarylyşyň mazmunyndan A/B synagy üçin temalary teklip edýär. "Ulan" teklibi temanyň ilkinji boş görnüşine goýýar; siziň ýazanyňyzdan hiç zat çalşylmaýar. Ibermezden öň her teklibi barlaň.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Temalary teklip et</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Temanyň ähli görnüşlerinde tekst bar: teklibi ulanmak üçin birini boşadyň.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>EA barlagy</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>EA hyzmaty teksti dürs ýazuw, grammatika, äheň we spam süzgüçleriniň halamaýan aňlatmalary boýunça barlaýar. Tapyndylar maslahatlardyr; çykarylyşda hiç zat üýtgedilmeýär.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Dil</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Teksti barla</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>EA hyzmatyna diňe çykarylyşyň öz mazmuny, çözülmedik orunbasarlary bilen iberilýär; abunaçylaryň maglumatlary iberilmeýär.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>EA teklibi</translation>
     </message>
 </context>
 </TS>

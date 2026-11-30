@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Megszakítás</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Küldés folyamatban</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ismeretlen eredmény</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Hírlevél-beállításai szerkesztéséhez látogasson el a következő hivatko
         <source>No newsletters available.</source>
         <translation>Nincs elérhető hírlevél.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Elfogadom.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Hírlevél-beállításai szerkesztéséhez látogasson el a következő hivatko
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Ezt az e-mail-címet már egy másik hírlevél-felhasználó használja.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Hozzájárulás</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>A(z) %list listára itt nem lehet feliratkozni.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>A(z) %list lista nem kínálja a(z) %format kimeneti formátumot.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>A kiválasztott listák nem kínálják a(z) %interest érdeklődési kört.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>A hozzájárulás verziója nem az aktuális: az aktuális verzió %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>A hozzájárulás szövege megváltozott. Kérjük, olvassa el újra.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>El kell fogadnia a hozzájárulás szövegét.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Hírlevél-beállításai szerkesztéséhez látogasson el a következő hivatko
     <message>
         <source>Remove subscription</source>
         <translation>Feliratkozás eltávolítása</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Hozzájárulás</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Ha nem Ön küldte ezt a kérést, hagyja figyelmen kívül ezt a levelet: semmi
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name”, elküldve: %date: %sent / %items levél</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Kézbesítés</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>A cron kézbesíti</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Feladatsor: még nincs feladat</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Feladatsor: a kézbesítési feladat sikertelen</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Feladatsor: küldés folyamatban</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Feladatsor: újrapróbálás</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Feladatsor: kész</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Feladatsor: várakozik</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Feladat állapota</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Következő futás</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Próbálkozások</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Utolsó hiba</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>A küldés kézbesítési feladata minden próbálkozáskor sikertelen volt. Semmi sem kerül kiküldésre, amíg újra meg nem próbálják a feladatsorban.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>várakozik</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>küldés alatt</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>elküldve</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>újrapróbálásra vár</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>lezárva</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ismeretlen eredmény</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count címzett levelei lehet, hogy elmentek, lehet, hogy nem: az őket küldő folyamat leállt, mielőtt rögzítette volna az eredményt. Nem küldjük el őket újra, hacsak Ön nem így dönt.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Újraküldés</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Lezárás</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Kézbesítés a soron keresztül</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>A küldések a feladatsoron keresztül mennek</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Bekapcsolva, de nem érhető el</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Az expqueue bővítmény nem aktív ebben a webhely-hozzáférésben: a hírleveleket a cronjob részei küldik.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Hiányoznak a feladatsor táblái: a hírleveleket a cronjob részei küldik.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count ismeretlen eredményű elem újraküldésre kerül.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count ismeretlen eredményű elem lezárásra kerül.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Igen, szeretném e-mailben megkapni a hírlevelet. Az e-mail-címemet és a megadott adataimat kizárólag a hírlevél küldésére használják. A hozzájárulásomat bármikor visszavonhatom az egyes hírlevelekben található leiratkozási hivatkozással.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nem használhatja a(z) %function hírlevélfunkciót.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Túl sok hírlevélkérés: legfeljebb %limit. Próbálja újra %reset másodperc múlva.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ez a hivatkozás nem (már nem) érvényes.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>A MI-szolgáltatás nem érhető el.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Nem használhatja a MI-szolgáltatást.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Nem használhatja a MI-szolgáltatás modelljét.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>A MI-szolgáltatás nincs helyesen beállítva.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>A MI-szolgáltatás nem használható ehhez a kiadáshoz: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>A MI-szolgáltatás nem adott választ.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>A MI-szolgáltatás nem adott használható javaslatokat. Próbálja újra.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>A MI-szolgáltatás válaszát nem sikerült beolvasni.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>A MI-szolgáltatásnak küldött kérés sikertelen.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>A MI-ellenőrzés nem talált semmit.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>A kiadás hosszabb az ellenőrzési korlátnál: csak az első %count karaktert ellenőrizte.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>A kiadás nem található.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>A kiadást nem sikerült megjeleníteni.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ez nem hírlevélkiadás.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Csak POST-kérések fogadhatók el.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ismeretlen parancs.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Nem küldhet hírleveleket.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Szövegellenőrzés: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ismeretlen</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>A tárgy %length karakteres; %limit felett a telefonok gyakran levágják.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Az előfejléc (%class osztály) %length karakteres; legfeljebb %limit ajánlott.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>A megjelenésnek nincs előfejléce (%class osztályú elem).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nincs leiratkozási hivatkozás.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Hiányzik a kötelező „%text” szöveg (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Egy képnek nincs alternatív szövege.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Egy hivatkozásnak nincs célja.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>A hivatkozás-ellenőrzés érvénytelennek találta ezt a címet (utolsó ellenőrzés: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>A hivatkozás-ellenőrzés még nem ellenőrizte ezt a címet.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>A tárgy többnyire nagybetűs, amit a spamszűrők gyakran büntetnek.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>A tárgyban %count felkiáltójel van; %limit felett gyakran bekapcsolnak a spamszűrők.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>A HTML-változatban vannak képek, de csak %count karakter szöveg (legalább %limit ajánlott).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>A(z) „%object” „%field” mezője még mindig olyan MI-szöveget tartalmaz, amelyet senki sem ellenőrzött.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Szövegellenőrzés</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>A szövegellenőrzés nem talált semmit.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>A megállapítások figyelmeztetések, és nem állítják le a küldést, kivéve, ha az adminisztrátor egy ellenőrzést blokkolóvá tett. A tesztküldést soha nem állítja le.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Megállapítás</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Kimeneti formátum</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hol</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokkolja a küldést</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>megjegyzés</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>figyelmeztetés</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>a kiadás</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>MI — ellenőrzés</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Használat</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>A MI-szolgáltatás lekérdezése …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>helyesírás</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>nyelvtan</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>hangnem</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamszűrő</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>nem egyértelmű</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Tárgyjavaslatok</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>A MI-szolgáltatás a kiadás tartalmából tárgyakat javasol az A/B-teszthez. A Használat a javaslatot az első üres tárgyváltozatba teszi; semmi sem íródik felül abból, amit Ön beírt. Küldés előtt ellenőrizzen minden javaslatot.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Tárgyak javaslása</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Minden tárgyváltozat tartalmaz szöveget: ürítsen ki egyet egy javaslat használatához.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>MI-ellenőrzés</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>A MI-szolgáltatás ellenőrzi a szöveg helyesírását, nyelvtanát, hangnemét és azokat a megfogalmazásokat, amelyeket a spamszűrők nem kedvelnek. A megállapítások tippek; a kiadásban semmi sem változik.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Nyelv</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Szöveg ellenőrzése</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>A MI-szolgáltatásnak csak a kiadás saját tartalma kerül elküldésre, feloldatlan helyőrzőkkel; feliratkozói adatok nem.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>MI-javaslat</translation>
     </message>
 </context>
 </TS>

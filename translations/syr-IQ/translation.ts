@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ܒܛܠܐ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ܡܫܬܕܪܐ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ܦܘܠܛܐ ܠܐ ܝܕܝܥܐ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ܠܝܬ ܓܠܝ̈ܘܢܐ ܐܚܒܪܝܐ ܕܡܫܬܟܚܝܢ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ܡܫܬܠܡ ܐܢܐ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ܒܪܝܕܐ ܐܠܩܛܪܘܢܝܐ ܗܢܐ ܗܫܐ ܡܬܦܠܚ ܡܢ ܡܦܠܚܢܐ ܐܚܪܢܐ ܕܓܠܝܘܢܐ ܐܚܒܪܝܐ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ܫܠܡܘܬܐ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ܠܪܫܝܡܬܐ %list ܠܐ ܡܫܟܚܐ ܡܫܬܡܥܢܘܬܐ ܗܪܟܐ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ܪܫܝܡܬܐ %list ܠܐ ܝܗܒܐ ܦܘܪܡܐܛ ܕܦܘܠܛܐ %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ܪܫܝܡܬܐ ܕܓܒܝܬܘܢ ܠܐ ܝܗܒܢ ܢܨܝܚܘܬܐ %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ܢܘܣܚܐ ܕܫܠܡܘܬܐ ܠܐ ܗܝ ܕܗܫܐ: ܢܘܣܚܐ ܕܗܫܐ %version ܗܝ.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ܟܬܒܐ ܕܫܠܡܘܬܐ ܐܫܬܚܠܦ. ܒܒܥܘ ܩܪܘ ܠܗ ܬܘܒ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ܘܠܐ ܠܟܘܢ ܠܡܫܬܠܡܘ ܠܟܬܒܐ ܕܫܠܡܘܬܐ.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ܫܩܠܐ ܕܐܫܬܪܟܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ܫܠܡܘܬܐ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name»، ܐܫܬܕܪ %date: %sent ܡܢ %items ܒܪܝ̈ܕܐ</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ܡܫܠܡܢܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>ܐܫܬܠܡ ܒܝܕܐ ܕcron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܥܕܟܝܠ ܠܝܬ ܥܒܕܐ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܥܒܕܐ ܕܡܫܠܡܢܘܬܐ ܠܐ ܐܨܠܚ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܡܫܬܕܪܐ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܢܣܝܘܢܐ ܬܘܒ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܫܠܡ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܡܣܟܐ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ܡܩܡܐ ܕܥܒܕܐ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ܪܗܛܐ ܕܒܬܪܗ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ܢܣܝܘܢܐ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ܛܥܝܘܬܐ ܐܚܪܝܬܐ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ܥܒܕܐ ܕܡܫܠܡܢܘܬܐ ܕܗܢܐ ܫܘܕܪܐ ܠܐ ܐܨܠܚ ܒܟܠ ܢܣܝܘܢܐ. ܡܕܡ ܠܐ ܡܫܬܕܪ ܥܕܡܐ ܕܢܬܢܣܐ ܬܘܒ ܒܣܕܪܐ ܕܥܒܕܐ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ܡܣܟܐ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ܡܫܬܕܪܐ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ܐܫܬܕܪ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ܡܣܟܐ ܠܢܣܝܘܢܐ ܐܚܪܢܐ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ܐܚܝܕܐ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ܦܘܠܛܐ ܠܐ ܝܕܝܥܐ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ܐܓܪܬܐ ܕܒܪܝܕܐ ܕ%count ܡܩܒܠܢܐ ܐܦܫܪ ܕܢܦܩܘ ܘܐܦܫܪ ܕܠܐ: ܣܘܥܪܢܐ ܕܡܫܕܪ ܗܘܐ ܠܗܝܢ ܩܡ ܩܕܡ ܕܢܟܬܘܒ ܠܦܘܠܛܐ. ܠܐ ܡܫܬܕܪܢ ܬܘܒ ܐܠܐ ܐܢ ܐܢܬܘܢ ܓܒܝܬܘܢ ܗܟܢܐ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ܫܕܪܐ ܬܘܒ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ܐܚܘܕܐ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ܡܫܠܡܢܘܬܐ ܒܣܕܪܐ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ܫܘܕܪܐ ܥܒܪܝܢ ܒܣܕܪܐ ܕܥܒܕܐ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ܡܢܗܪܐ، ܐܠܐ ܠܐ ܡܛܝܐ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ܬܘܣܦܬܐ expqueue ܠܐ ܦܥܠܐ ܒܗܢܐ ܡܥܠܢܐ ܕܐܬܪܐ: ܡܢܘܬܐ ܕcronjob ܡܫܕܪܢ ܠܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ܦܢܩܝܬܐ ܕܣܕܪܐ ܕܥܒܕܐ ܚܣܝܪܢ: ܡܢܘܬܐ ܕcronjob ܡܫܕܪܢ ܠܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ܡܢܘܬܐ ܕܦܘܠܛܐ ܠܐ ܝܕܝܥܐ (%count) ܡܫܬܕܪܢ ܬܘܒ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ܡܢܘܬܐ ܕܦܘܠܛܐ ܠܐ ܝܕܝܥܐ (%count) ܡܬܐܚܕܢ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ܐܝܢ، ܨܒܐ ܐܢܐ ܠܡܩܒܠܘ ܐܓܪܬܐ ܕܚܘܕܬܐ ܒܒܪܝܕܐ ܐܠܩܛܪܘܢܝܐ. ܡܘܢܥܐ ܕܒܪܝܕܐ ܕܝܠܝ ܘܡܠܐ ܕܡܥܠܢܐ ܐܢܐ ܡܫܬܡܫܢ ܒܠܚܘܕ ܠܫܘܕܪܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ. ܡܫܟܚ ܐܢܐ ܠܡܫܩܠ ܫܠܡܘܬܝ ܒܟܠ ܙܒܢ ܒܩܛܪܐ ܕܦܪܝܫܘܬܐ ܡܢ ܡܫܬܡܥܢܘܬܐ ܕܐܝܬ ܒܟܠ ܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ܠܐ ܫܠܝܛ ܠܟܘܢ ܠܡܫܬܡܫܘ ܒܣܘܥܘܪܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ܣܓܝܐܝܢ ܫܐܠܬܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ: ܠܟܠ ܗܝܘܬܪ %limit. ܢܣܘ ܬܘܒ ܒܬܪ %reset ܪܦܦܐ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ܗܢܐ ܩܛܪܐ ܠܐ ܫܪܝܪ (ܬܘܒ).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܡܛܝܐ.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ܠܐ ܫܠܝܛ ܠܟܘܢ ܠܡܫܬܡܫܘ ܒܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ܠܐ ܫܠܝܛ ܠܟܘܢ ܠܡܫܬܡܫܘ ܒܕܡܘܬܐ ܕܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܡܛܟܣܐ ܫܦܝܪ.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܫܠܝܛ ܕܬܫܬܡܫ ܠܗܢܐ ܡܦܩܬܐ: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܝܗܒܬ ܦܬܓܡܐ.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܝܗܒܬ ܡܬܝܘܬܐ ܕܡܬܚܫܚܢ. ܢܣܘ ܬܘܒ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ܦܬܓܡܐ ܕܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܐܫܬܟܚ ܠܡܩܪܝܗ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>ܫܐܠܬܐ ܠܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܠܐ ܐܨܠܚܬ.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ܒܘܚܪܢܐ ܕܗܘܢܐ ܥܒܝܕܐ ܡܕܡ ܠܐ ܐܫܟܚ.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ܡܦܩܬܐ ܐܪܝܟܐ ܡܢ ܬܚܘܡܐ ܕܒܘܚܪܢܐ: ܒܠܚܘܕ %count ܐܬܘܬܐ ܩܕܡܝܬܐ ܐܬܒܚܪܘ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ܡܦܩܬܐ ܠܐ ܐܫܬܟܚܬ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ܡܦܩܬܐ ܠܐ ܐܫܬܟܚܬ ܠܡܬܚܙܝܘ.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ܗܕܐ ܠܐ ܗܝ ܡܦܩܬܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ܒܠܚܘܕ ܫܐܠܬܐ POST ܡܬܩܒܠܢ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ܦܘܩܕܢܐ ܠܐ ܝܕܝܥܐ.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ܠܐ ܫܠܝܛ ܠܟܘܢ ܠܡܫܕܪܘ ܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ܒܘܚܪܢܐ ܕܟܬܒܐ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ܠܐ ܝܕܝܥܐ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ܠܡܠܬܐ ܕܫܠܝܚܘܬܐ ܐܝܬ %length ܐܬܘܬܐ; ܝܬܝܪ ܡܢ %limit ܡܬܦܣܩܢ ܙܒܢܝܢ ܣܓܝܐܢ ܒܛܠܦܘܢܐ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ܠܪܝܫܐ ܩܕܡܝܐ (ܓܢܣܐ %class) ܐܝܬ %length ܐܬܘܬܐ; ܡܬܦܩܕܝܢ ܠܟܠ ܗܝܘܬܪ %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>ܠܥܛܦܐ ܠܝܬ ܪܝܫܐ ܩܕܡܝܐ (ܗܕܡܐ ܥܡ ܓܢܣܐ %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>ܠܝܬ ܩܛܪܐ ܕܦܪܝܫܘܬܐ ܡܢ ܡܫܬܡܥܢܘܬܐ.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ܟܬܒܐ ܕܐܢܓܩܝܐ "%text" ܚܣܝܪ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ܠܨܘܪܬܐ ܚܕܐ ܠܝܬ ܟܬܒܐ ܚܠܘܦܐ.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ܠܩܛܪܐ ܚܕ ܠܝܬ ܢܝܫܐ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ܒܘܚܪܢܐ ܕܩܛܪܐ ܐܫܟܚ ܠܗܢܐ ܡܘܢܥܐ ܕܠܐ ܫܪܝܪ (ܒܘܚܪܢܐ ܐܚܪܝܐ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ܒܘܚܪܢܐ ܕܩܛܪܐ ܥܕܟܝܠ ܠܐ ܒܚܪ ܠܗܢܐ ܡܘܢܥܐ.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ܡܠܬܐ ܕܫܠܝܚܘܬܐ ܒܝܬܝܪܘܬܐ ܒܐܬܘܬܐ ܪܘܪܒܬܐ، ܗܝ ܕܡܣܢܢܐ ܕܣܦܐܡ ܙܒܢܝܢ ܣܓܝܐܢ ܡܬܒܥܝܢ ܥܠܝܗ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ܠܡܠܬܐ ܕܫܠܝܚܘܬܐ ܐܝܬ %count ܪܘܫܡܐ ܕܬܗܪܐ; ܝܬܝܪ ܡܢ %limit ܙܒܢܝܢ ܣܓܝܐܢ ܡܥܝܪܝܢ ܠܡܣܢܢܐ ܕܣܦܐܡ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>ܠܢܘܣܚܐ ܕHTML ܐܝܬ ܨܘܪܬܐ ܐܠܐ ܒܠܚܘܕ %count ܐܬܘܬܐ ܕܟܬܒܐ (ܡܬܦܩܕܝܢ ܠܦܚܘܬ %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>ܚܩܠܐ "%field" ܕ"%object" ܥܕܟܝܠ ܐܝܬ ܒܗ ܟܬܒܐ ܕܗܘܢܐ ܥܒܝܕܐ ܕܐܢܫ ܠܐ ܒܚܪܗ.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ܒܘܚܪܢܐ ܕܟܬܒܐ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ܫܦܝܪ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ܒܘܚܪܢܐ ܕܟܬܒܐ ܡܕܡ ܠܐ ܐܫܟܚ.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>ܡܫܟܚܬܐ ܙܗܝܪܘܬܐ ܐܢܝܢ ܘܠܐ ܟܠܝܝܢ ܠܫܘܕܪܐ، ܐܠܐ ܐܢ ܡܕܒܪܢܐ ܥܒܕ ܒܘܚܪܢܐ ܚܕ ܟܠܝܐ. ܫܘܕܪܐ ܕܢܣܝܘܢܐ ܠܥܠܡ ܠܐ ܡܬܟܠܐ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>ܡܫܟܚܬܐ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ܦܘܪܡܐܛ ܕܦܘܠܛܐ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ܐܝܟܐ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ܟܠܐ ܠܫܘܕܪܐ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ܪܘܫܡܐ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ܙܗܝܪܘܬܐ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ܡܦܩܬܐ</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ܗܘܢܐ ܥܒܝܕܐ — ܒܚܪ</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ܐܫܬܡܫ</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>ܡܫܬܐܠܐ ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ܟܬܝܒܘܬܐ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ܓܪܡܛܝܩܝ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ܩܠܐ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ܡܣܢܢܐ ܕܣܦܐܡ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ܠܐ ܦܨܝܚܐ</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ܡܬܝܘܬܐ ܕܡܠܬܐ ܕܫܠܝܚܘܬܐ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܡܬܝܐ ܡܠܐ ܕܫܠܝܚܘܬܐ ܠܢܣܝܘܢܐ A/B ܡܢ ܡܕܡ ܕܡܦܩܬܐ. ܐܫܬܡܫ ܣܐܡ ܡܬܝܘܬܐ ܒܚܠܘܦܐ ܩܕܡܝܐ ܣܪܝܩܐ ܕܡܠܬܐ ܕܫܠܝܚܘܬܐ; ܡܕܡ ܕܟܬܒܬܘܢ ܠܐ ܡܫܬܚܠܦ. ܒܚܪܘ ܟܠ ܡܬܝܘܬܐ ܩܕܡ ܕܡܫܕܪܝܢ ܐܢܬܘܢ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ܐܬܐ ܡܠܐ ܕܫܠܝܚܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ܟܠ ܚܠܘܦܐ ܕܡܠܬܐ ܕܫܠܝܚܘܬܐ ܐܝܬ ܒܗ ܟܬܒܐ: ܣܪܘܩܘ ܚܕ ܕܬܫܬܡܫܘܢ ܒܡܬܝܘܬܐ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ܒܘܚܪܢܐ ܕܗܘܢܐ ܥܒܝܕܐ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ ܒܚܪܐ ܠܟܬܒܐ ܥܠ ܟܬܝܒܘܬܐ، ܓܪܡܛܝܩܝ، ܩܠܐ ܘܡܠܐ ܕܡܣܢܢܐ ܕܣܦܐܡ ܠܐ ܪܚܡܝܢ. ܡܫܟܚܬܐ ܪܡܙܐ ܐܢܝܢ; ܡܕܡ ܠܐ ܡܫܬܚܠܦ ܒܡܦܩܬܐ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ܠܫܢܐ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ܒܚܪ ܠܟܬܒܐ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ܒܠܚܘܕ ܡܕܡ ܕܝܠܗ ܕܡܦܩܬܐ ܡܫܬܕܪ ܠܬܫܡܫܬܐ ܕܗܘܢܐ ܥܒܝܕܐ، ܥܡ ܕܘܟܝܬܐ ܕܠܐ ܫܪܝܢ; ܠܝܬ ܡܠܐ ܕܡܫܬܡܥܢܝܐ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ܡܬܝܘܬܐ ܕܗܘܢܐ ܥܒܝܕܐ</translation>
     </message>
 </context>
 </TS>

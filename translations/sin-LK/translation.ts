@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>නවතන්න</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>යවමින්</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ප්‍රතිඵලය නොදනී</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>පුවත්ලිපි නොමැත.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>මම එකඟ වෙමි.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ඊමේල් ලිපිනය වෙනත් පුවත්ලිපි පරිශීලකයෙකු විසින් දැනටමත් භාවිතා කර ඇත.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>කැමැත්ත</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list ලැයිස්තුවට මෙහි දායක විය නොහැක.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list ලැයිස්තුව %format ප්‍රතිදාන ආකෘතිය ලබා නොදේ.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>තෝරාගත් ලැයිස්තු %interest රුචිකත්වය ලබා නොදේ.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>කැමැත්තේ අනුවාදය වත්මන් එක නොවේ: වත්මන් අනුවාදය %version වේ.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>කැමැත්තේ පාඨය වෙනස් වී ඇත. කරුණාකර එය නැවත කියවන්න.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ඔබ කැමැත්තේ පාඨයට එකඟ විය යුතුය.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>දායකත්වය ඉවත් කරන්න</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>කැමැත්ත</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date යවන ලදී: ඊමේල් %items න් %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>බෙදාහැරීම</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron මගින් බෙදාහරින ලදී</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>කාර්ය පෝලිම: තවමත් කාර්යයක් නැත</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>කාර්ය පෝලිම: බෙදාහැරීමේ කාර්යය අසාර්ථක විය</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>කාර්ය පෝලිම: යවමින්</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>කාර්ය පෝලිම: නැවත උත්සාහ කරමින්</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>කාර්ය පෝලිම: අවසන්</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>කාර්ය පෝලිම: රැඳී සිටිමින්</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>කාර්යයේ තත්ත්වය</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ඊළඟ ධාවනය</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>උත්සාහයන්</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>අවසාන දෝෂය</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>මෙම යැවීමේ බෙදාහැරීමේ කාර්යය සෑම උත්සාහයකදීම අසාර්ථක විය. කාර්ය පෝලිමේ එය නැවත උත්සාහ කරන තුරු කිසිවක් යවනු නොලැබේ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>රැඳී සිටිමින්</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>යවමින් පවතී</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>යවන ලදී</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>නැවත උත්සාහයක් සඳහා රැඳී සිටිමින්</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>වසා ඇත</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ප්‍රතිඵලය නොදනී</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ලබන්නන් %count දෙනෙකුගේ තැපැල් ගොස් තිබිය හැක, නොගොස් ද තිබිය හැක: ඒවා යවමින් සිටි ක්‍රියාවලිය ප්‍රතිඵලය සටහන් කිරීමට පෙර නතර විය. ඔබ එසේ තෝරා නොගන්නේ නම් ඒවා නැවත යවනු නොලැබේ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>නැවත යවන්න</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>වසන්න</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>පෝලිම හරහා බෙදාහැරීම</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>යැවීම් කාර්ය පෝලිම හරහා යයි</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>සක්‍රිය කර ඇත, නමුත් ලබා ගත නොහැක</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue දිගුව මෙම අඩවි ප්‍රවේශයේ සක්‍රිය නැත: cronjob කොටස් පුවත්පත් යවයි.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>කාර්ය පෝලිමේ වගු නොමැත: cronjob කොටස් පුවත්පත් යවයි.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ප්‍රතිඵලය නොදන්නා අයිතම %count ක් නැවත යවමින් පවතී.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ප්‍රතිඵලය නොදන්නා අයිතම %count ක් වසමින් පවතී.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ඔව්, මට පුවත්පත ඊමේල් මගින් ලබා ගැනීමට අවශ්‍යයි. මගේ ඊමේල් ලිපිනය සහ මා ඇතුළත් කරන විස්තර පුවත්පත යැවීමට පමණක් භාවිත වේ. සෑම පුවත්පතකම ඇති දායකත්වය අවලංගු කිරීමේ සබැඳිය මගින් මට ඕනෑම වේලාවක මගේ කැමැත්ත ඉවත් කර ගත හැක.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ඔබට %function පුවත්පත් ශ්‍රිතය භාවිත කිරීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>පුවත්පත් ඉල්ලීම් ඉතා වැඩිය: උපරිම %limit. තත්පර %reset කින් නැවත උත්සාහ කරන්න.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>මෙම සබැඳිය වලංගු නොවේ (තවදුරටත්).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI සේවාව ලබා ගත නොහැක.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ඔබට AI සේවාව භාවිත කිරීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ඔබට AI සේවාවේ මාදිලිය භාවිත කිරීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI සේවාව නිවැරදිව වින්‍යාස කර නැත.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>මෙම නිකුතුව සඳහා AI සේවාව භාවිත කළ නොහැක: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI සේවාව පිළිතුරක් ලබා නොදුන්නේය.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI සේවාව භාවිත කළ හැකි යෝජනා ලබා නොදුන්නේය. නැවත උත්සාහ කරන්න.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI සේවාවේ පිළිතුර කියවිය නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI සේවාවට ඉල්ලීම අසාර්ථක විය.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI සමාලෝචනයට කිසිවක් හමු නොවීය.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>නිකුතුව සමාලෝචන සීමාවට වඩා දිගය: පළමු අක්ෂර %count පමණක් සමාලෝචනය කරන ලදී.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>නිකුතුව සොයාගත නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>නිකුතුව විදහා දැක්විය නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>මෙය පුවත්පත් නිකුතුවක් නොවේ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST ඉල්ලීම් පමණක් පිළිගනු ලැබේ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>නොදන්නා විධානයකි.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ඔබට පුවත්පත් යැවීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>පාඨ පරීක්ෂාව: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>නොදනී</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>මාතෘකාවේ අක්ෂර %length ක් ඇත; %limit ට වඩා වැඩි නම් දුරකථනවල බොහෝ විට කපා හැරේ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>පෙර ශීර්ෂයේ (පන්තිය %class) අක්ෂර %length ක් ඇත; උපරිම %limit නිර්දේශ කෙරේ.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>තේමාවේ පෙර ශීර්ෂයක් නැත (%class පන්තිය සහිත මූලද්‍රව්‍යයක්).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>දායකත්වය අවලංගු කිරීමේ සබැඳියක් නැත.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>අවශ්‍ය පාඨය "%text" නොමැත (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>රූපයකට විකල්ප පාඨයක් නැත.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>සබැඳියකට ඉලක්කයක් නැත.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>සබැඳි පරීක්ෂාව මෙම ලිපිනය වලංගු නොවන බව සොයා ගත්තේය (අවසන් පරීක්ෂාව: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>සබැඳි පරීක්ෂාව තවමත් මෙම ලිපිනය පරීක්ෂා කර නැත.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>මාතෘකාව බොහෝ දුරට කැපිටල් අකුරින් ඇත, එයට අයාචිත තැපැල් පෙරහන් බොහෝ විට දඬුවම් කරයි.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>මාතෘකාවේ විස්මයාර්ථ ලකුණු %count ක් ඇත; %limit ට වඩා වැඩි නම් බොහෝ විට අයාචිත තැපැල් පෙරහන් ක්‍රියාත්මක වේ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML අනුවාදයේ රූප ඇත නමුත් පාඨ අක්ෂර %count ක් පමණි (අවම වශයෙන් %limit නිර්දේශ කෙරේ).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" හි "%field" ක්ෂේත්‍රයේ කිසිවෙකු පරීක්ෂා නොකළ AI පාඨයක් තවමත් ඇත.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>පාඨ පරීක්ෂාව</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>හරි</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>පාඨ පරීක්ෂාවට කිසිවක් හමු නොවීය.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>සොයාගැනීම් අනතුරු ඇඟවීම් වන අතර යැවීම නතර නොකරයි, පරිපාලක යම් පරීක්ෂාවක් අවහිර කරන ලෙස සකසා නොමැති නම්. පරීක්ෂණ යැවීමක් කිසිදා නතර නොකෙරේ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>සොයාගැනීම</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ප්‍රතිදාන ආකෘතිය</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>කොහේද</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>යැවීම අවහිර කරයි</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>සටහන</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>අනතුරු ඇඟවීම</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>නිකුතුව</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — පරීක්ෂා කරන්න</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>භාවිත කරන්න</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI සේවාවෙන් විමසමින් …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>අක්ෂර වින්‍යාසය</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ව්‍යාකරණ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ස්වරය</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>අයාචිත තැපැල් පෙරහන</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>අපැහැදිලි</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>මාතෘකා යෝජනා</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI සේවාව නිකුතුවේ අන්තර්ගතයෙන් A/B පරීක්ෂණය සඳහා මාතෘකා යෝජනා කරයි. භාවිත කරන්න යෝජනාවක් පළමු හිස් මාතෘකා ප්‍රභේදයට දමයි; ඔබ ටයිප් කළ කිසිවක් ප්‍රතිස්ථාපනය නොවේ. යැවීමට පෙර සෑම යෝජනාවක්ම පරීක්ෂා කරන්න.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>මාතෘකා යෝජනා කරන්න</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>සෑම මාතෘකා ප්‍රභේදයකම පාඨ ඇත: යෝජනාවක් භාවිත කිරීමට එකක් හිස් කරන්න.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI සමාලෝචනය</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI සේවාව අක්ෂර වින්‍යාසය, ව්‍යාකරණ, ස්වරය සහ අයාචිත තැපැල් පෙරහන්වලට අකමැති වචන සඳහා පාඨය සමාලෝචනය කරයි. සොයාගැනීම් ඉඟි වේ; නිකුතුවේ කිසිවක් වෙනස් නොවේ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>භාෂාව</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>පාඨය සමාලෝචනය කරන්න</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI සේවාවට යවනු ලබන්නේ නිකුතුවේම අන්තර්ගතය පමණි, නොවිසඳූ ස්ථාන දරන්නන් සමඟ; දායකයන්ගේ කිසිදු දත්තයක් නොවේ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI යෝජනාව</translation>
     </message>
 </context>
 </TS>

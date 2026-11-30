@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ยกเลิก</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>กำลังส่ง</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ไม่ทราบผลลัพธ์</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ไม่มีจดหมายข่าวให้เลือก</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ฉันยินยอม</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ผู้ใช้จดหมายข่าวรายอื่นใช้อีเมลนี้อยู่แล้ว</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ความยินยอม</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ไม่สามารถสมัครรับรายการ %list ได้ที่นี่</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>รายการ %list ไม่มีรูปแบบเอาต์พุต %format</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>รายการที่เลือกไม่มีความสนใจ %interest</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>เวอร์ชันของความยินยอมไม่ใช่เวอร์ชันปัจจุบัน: เวอร์ชันปัจจุบันคือ %version</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ข้อความความยินยอมมีการเปลี่ยนแปลง โปรดอ่านอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>คุณต้องยอมรับข้อความความยินยอม</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>นำการสมัครรับออก</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ความยินยอม</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot; ส่งเมื่อ %date: ส่งแล้ว %sent จาก %items อีเมล</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>การนำส่ง</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>นำส่งโดย cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>คิวงาน: ยังไม่มีงาน</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>คิวงาน: งานนำส่งล้มเหลว</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>คิวงาน: กำลังส่ง</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>คิวงาน: กำลังลองใหม่</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>คิวงาน: เสร็จสิ้น</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>คิวงาน: กำลังรอ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>สถานะงาน</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>การรันครั้งถัดไป</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>จำนวนครั้งที่ลอง</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ข้อผิดพลาดล่าสุด</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>งานนำส่งของการส่งนี้ล้มเหลวทุกครั้งที่ลอง จะไม่มีการส่งสิ่งใดจนกว่าจะลองใหม่ในคิวงาน</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>กำลังรอ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>กำลังถูกส่ง</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ส่งแล้ว</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>รอการลองใหม่</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ปิดแล้ว</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ไม่ทราบผลลัพธ์</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>อีเมลถึงผู้รับ %count รายอาจส่งออกไปแล้วหรือไม่ก็ได้: กระบวนการที่ส่งอีเมลหยุดก่อนบันทึกผลลัพธ์ จะไม่ส่งซ้ำเว้นแต่คุณเลือกเช่นนั้น</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ส่งอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ปิด</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>การนำส่งผ่านคิว</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>การส่งผ่านคิวงาน</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>เปิดอยู่ แต่ใช้งานไม่ได้</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ส่วนขยาย expqueue ไม่ได้เปิดใช้งานในการเข้าถึงไซต์นี้: ส่วน cronjob เป็นผู้ส่งจดหมายข่าว</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ไม่มีตารางของคิวงาน: ส่วน cronjob เป็นผู้ส่งจดหมายข่าว</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>รายการที่ไม่ทราบผลลัพธ์ %count รายการจะถูกส่งอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>รายการที่ไม่ทราบผลลัพธ์ %count รายการจะถูกปิด</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ใช่ ฉันต้องการรับจดหมายข่าวทางอีเมล ที่อยู่อีเมลของฉันและรายละเอียดที่ฉันกรอกจะใช้เพื่อส่งจดหมายข่าวเท่านั้น ฉันสามารถถอนความยินยอมได้ทุกเมื่อด้วยลิงก์ยกเลิกการสมัครรับในจดหมายข่าวทุกฉบับ</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ใช้ฟังก์ชันจดหมายข่าว %function</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>คำขอจดหมายข่าวมากเกินไป: สูงสุด %limit โปรดลองอีกครั้งใน %reset วินาที</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ลิงก์นี้ไม่ถูกต้อง (อีกต่อไป)</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>บริการ AI ไม่พร้อมใช้งาน</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ใช้บริการ AI</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ใช้โมเดลของบริการ AI</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>บริการ AI ไม่ได้กำหนดค่าอย่างถูกต้อง</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ไม่สามารถใช้บริการ AI กับฉบับนี้ได้: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>บริการ AI ไม่ได้ให้คำตอบ</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>บริการ AI ไม่ได้ให้ข้อเสนอที่ใช้ได้ โปรดลองอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ไม่สามารถอ่านคำตอบของบริการ AI ได้</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>คำขอไปยังบริการ AI ล้มเหลว</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>การตรวจทานโดย AI ไม่พบสิ่งใด</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ฉบับนี้ยาวเกินขีดจำกัดการตรวจทาน: ตรวจทานเฉพาะ %count อักขระแรก</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ไม่พบฉบับนี้</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ไม่สามารถแสดงผลฉบับนี้ได้</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>นี่ไม่ใช่ฉบับของจดหมายข่าว</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>รับเฉพาะคำขอ POST เท่านั้น</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>คำสั่งที่ไม่รู้จัก</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ส่งจดหมายข่าว</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>การตรวจข้อความ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ไม่ทราบ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>หัวเรื่องมี %length อักขระ เกิน %limit มักถูกตัดบนโทรศัพท์</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ข้อความพรีเฮดเดอร์ (คลาส %class) มี %length อักขระ แนะนำไม่เกิน %limit</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>สกินไม่มีพรีเฮดเดอร์ (องค์ประกอบที่มีคลาส %class)</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>ไม่มีลิงก์ยกเลิกการสมัครรับ</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ไม่มีข้อความที่จำเป็น "%text" (%part)</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>มีรูปภาพที่ไม่มีข้อความแทน</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>มีลิงก์ที่ไม่มีปลายทาง</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>การตรวจลิงก์พบว่าที่อยู่นี้ไม่ถูกต้อง (ตรวจล่าสุด: %checked)</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>การตรวจลิงก์ยังไม่ได้ตรวจที่อยู่นี้</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>หัวเรื่องเป็นตัวพิมพ์ใหญ่เป็นส่วนใหญ่ ซึ่งตัวกรองสแปมมักลงโทษ</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>หัวเรื่องมีเครื่องหมายอัศเจรีย์ %count ตัว มากกว่า %limit มักทำให้ตัวกรองสแปมทำงาน</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>เวอร์ชัน HTML มีรูปภาพแต่มีข้อความเพียง %count อักขระ (แนะนำอย่างน้อย %limit)</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>ฟิลด์ "%field" ของ "%object" ยังมีข้อความจาก AI ที่ยังไม่มีใครตรวจ</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>การตรวจข้อความ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ตกลง</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>การตรวจข้อความไม่พบสิ่งใด</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>สิ่งที่พบเป็นคำเตือนและไม่หยุดการส่ง เว้นแต่ผู้ดูแลระบบตั้งการตรวจให้เป็นการบล็อก การส่งทดสอบจะไม่ถูกหยุดเลย</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>สิ่งที่พบ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>รูปแบบเอาต์พุต</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ที่ใด</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>บล็อกการส่ง</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>หมายเหตุ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>คำเตือน</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ฉบับนี้</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ตรวจสอบ</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ใช้</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>กำลังถามบริการ AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>การสะกด</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ไวยากรณ์</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>น้ำเสียง</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ตัวกรองสแปม</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ไม่ชัดเจน</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ข้อเสนอหัวเรื่อง</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>บริการ AI เสนอหัวเรื่องสำหรับการทดสอบ A/B จากเนื้อหาของฉบับ ใช้ จะใส่ข้อเสนอลงในตัวแปรหัวเรื่องที่ว่างอันแรก สิ่งที่คุณพิมพ์จะไม่ถูกแทนที่ โปรดตรวจทุกข้อเสนอก่อนส่ง</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>เสนอหัวเรื่อง</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ตัวแปรหัวเรื่องทุกอันมีข้อความแล้ว: ล้างหนึ่งอันเพื่อใช้ข้อเสนอ</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>การตรวจทานโดย AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>บริการ AI ตรวจทานข้อความด้านการสะกด ไวยากรณ์ น้ำเสียง และถ้อยคำที่ตัวกรองสแปมไม่ชอบ สิ่งที่พบเป็นเพียงคำแนะนำ จะไม่มีการเปลี่ยนแปลงใดในฉบับ</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ภาษา</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ตรวจทานข้อความ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ส่งเฉพาะเนื้อหาของฉบับเองไปยังบริการ AI โดยไม่แทนค่าตัวยึดตำแหน่ง ไม่มีข้อมูลของผู้สมัครรับ</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ข้อเสนอจาก AI</translation>
     </message>
 </context>
 </TS>

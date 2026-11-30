@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ኣቋርጽ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ይለኣኽ ኣሎ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ውጽኢት ኣይፍለጥን</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ዝርከብ ዜና ደብዳቤ የለን።</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>እሰማማዕ እየ።</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>እቲ ኢመይል ብካልእ ተጠቃሚ ዜና ደብዳቤ ድሮ ተጠቒሙሉ ኣሎ።</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ፍቓድ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ኣብዚ ናብ ዝርዝር %list ክትምዝገብ ኣይከኣልን።</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ዝርዝር %list ቅርጺ ውጽኢት %format ኣየቕርብን።</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>እቶም ዝተመርጹ ዝርዝራት ዝግደስ %interest ኣየቕርቡን።</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ስሪት ፍቓድ እቲ ናይ ሕጂ ኣይኮነን፦ ናይ ሕጂ ስሪት %version እዩ።</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ጽሑፍ ፍቓድ ተቐይሩ ኣሎ። በጃኹም እንደገና ኣንብብዎ።</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ምስ ጽሑፍ ፍቓድ ክትሰማምዑ ኣለኩም።</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ምዝገባ ኣውጽእ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ፍቓድ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;፡ ዝተላእከ %date: %sent ካብ %items ኢመይላት</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ምብጻሕ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>ብ cron ተበጺሑ</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>መስርዕ ስራሕ፦ ገና ስራሕ የለን</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>መስርዕ ስራሕ፦ ስራሕ ምብጻሕ ኣይሰለጠን</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>መስርዕ ስራሕ፦ ይለኣኽ ኣሎ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>መስርዕ ስራሕ፦ እንደገና ይፍተን ኣሎ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>መስርዕ ስራሕ፦ ተወዲኡ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>መስርዕ ስራሕ፦ ይጽበ ኣሎ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ኩነታት ስራሕ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ዝቕጽል ምንቅስቓስ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ፈተነታት</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ናይ መወዳእታ ጌጋ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ስራሕ ምብጻሕ ናይዚ ምልኣኽ ኣብ ነፍሲ ወከፍ ፈተነ ኣይሰለጠን። ኣብ መስርዕ ስራሕ እንደገና ክሳብ ዝፍተን ዋላ ሓንቲ ኣይለኣኽን።</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ይጽበ ኣሎ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ይለኣኽ ኣሎ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ተላኢኹ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ዳግማይ ፈተነ ይጽበ ኣሎ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ተዓጽዩ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ውጽኢት ኣይፍለጥን</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ኢመይላት ናይ %count ተቐበልቲ ወጺኦም ክኾኑ ይኽእሉ ወይ ከኣ ኣይወጹን፦ እቲ ዝሰደዶም መስርሕ ውጽኢት ቅድሚ ምምዝጋቡ ደው ኢሉ። ንስኹም እንተዘይመሪጽኩም እንደገና ኣይለኣኹን።</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>እንደገና ስደድ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ዕጸው</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ብመስርዕ ምብጻሕ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ምልኣኻት ብመስርዕ ስራሕ ይሓልፉ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ተወሊዑ ኣሎ፣ ግን ኣይርከብን</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>መስፋሕቲ expqueue ኣብዚ መእተዊ መርበብ ንጡፍ ኣይኮነን፦ ጋዜጣታት ዝሰዱ ክፍልታት cronjob እዮም።</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ሰንጠረዣት መስርዕ ስራሕ የለዉን፦ ጋዜጣታት ዝሰዱ ክፍልታት cronjob እዮም።</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ውጽኢቶም ዘይፍለጥ %count ኣቕሑ እንደገና ይለኣኹ።</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ውጽኢቶም ዘይፍለጥ %count ኣቕሑ ይዕጸዉ።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>እወ፣ ጋዜጣ ብኢመይል ክቕበል እደሊ። ኣድራሻ ኢመይለይን ዘእትዎ ዝርዝራትን ንምልኣኽ ጋዜጣ ጥራይ እዮም ዝጥቀሙሎም። ኣብ ነፍሲ ወከፍ ጋዜጣ ብዘሎ መላግቦ ምዝገባ ምስራዝ ኣብ ዝኾነ ይኹን እዋን ፍቓደይ ክስሕብ እኽእል እየ።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ተግባር ጋዜጣ %function ክትጥቀሙ ኣይፍቀደልኩምን።</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ብዙሓት ሕቶታት ጋዜጣ፦ እንተበዝሐ %limit። ድሕሪ %reset ካልኢት እንደገና ፈትኑ።</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>እዚ መላግቦ (ድሕሪ ሕጂ) ቅኑዕ ኣይኮነን።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ኣገልግሎት AI ኣይርከብን።</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ኣገልግሎት AI ክትጥቀሙ ኣይፍቀደልኩምን።</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ሞዴል ኣገልግሎት AI ክትጥቀሙ ኣይፍቀደልኩምን።</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ኣገልግሎት AI ብግቡእ ኣይተዋደደን።</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ኣገልግሎት AI ንዚ ዕትም ክጥቀመሉ ኣይፍቀድን፦ %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ኣገልግሎት AI ዋላ ሓደ መልሲ ኣይሃበን።</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ኣገልግሎት AI ጠቓሚ ሓሳባት ኣይሃበን። እንደገና ፈትኑ።</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>መልሲ ኣገልግሎት AI ክንበብ ኣይከኣለን።</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>ሕቶ ናብ ኣገልግሎት AI ኣይሰለጠን።</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ግምገማ AI ዋላ ሓንቲ ኣይረኸበን።</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>እቲ ዕትም ካብ ደረት ግምገማ ይነውሕ፦ እቶም ቀዳሞት %count ፊደላት ጥራይ ተገምጊሞም።</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>እቲ ዕትም ኣይተረኽበን።</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>እቲ ዕትም ክርአ ኣይከኣለን።</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>እዚ ዕትም ጋዜጣ ኣይኮነን።</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ሕቶታት POST ጥራይ እዮም ዝቕበሉ።</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ዘይፍለጥ ትእዛዝ።</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ጋዜጣታት ክትሰዱ ኣይፍቀደልኩምን።</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ምርመራ ጽሑፍ፦ %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ዘይፍለጥ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>እቲ ኣርእስቲ %length ፊደላት ኣለዎ፤ ካብ %limit ዝበዝሕ ኣብ ተሌፎናት ብዙሕ ግዜ ይቑረጽ።</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ቅድመ ኣርእስቲ (ክፍሊ %class) %length ፊደላት ኣለዎ፤ እንተበዝሐ %limit ይምከር።</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>እቲ ገጽታ ቅድመ ኣርእስቲ የብሉን (ክፍሊ %class ዘለዎ ኣካል)።</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>መላግቦ ምዝገባ ምስራዝ የለን።</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ኣድላዪ ጽሑፍ "%text" የለን (%part)።</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ሓደ ስእሊ ኣማራጺ ጽሑፍ የብሉን።</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ሓደ መላግቦ መዕለቢ የብሉን።</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ምርመራ መላግቦ እዚ ኣድራሻ ቅኑዕ ከም ዘይኮነ ረኺቡ (ናይ መወዳእታ ምርመራ፦ %checked)።</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ምርመራ መላግቦ ነዚ ኣድራሻ ገና ኣይመርመሮን።</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>እቲ ኣርእስቲ መብዛሕትኡ ብዓበይቲ ፊደላት እዩ፣ እዚ ድማ መጻረዪታት ስፓም ብዙሕ ግዜ ይቐጽዕዎ።</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>እቲ ኣርእስቲ %count ምልክታት ቃለ ኣጋንኖ ኣለዎ፤ ካብ %limit ዝበዝሕ ብዙሕ ግዜ መጻረዪታት ስፓም የበራብሮ።</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>ስሪት HTML ስእልታት ኣለዎ ግን %count ፊደላት ጽሑፍ ጥራይ (እንተወሓደ %limit ይምከር)።</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>መዳይ "%field" ናይ "%object" ገና ሓደ እኳ ዘይመርመሮ ጽሑፍ AI ሒዙ ኣሎ።</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ምርመራ ጽሑፍ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ሕራይ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ምርመራ ጽሑፍ ዋላ ሓንቲ ኣይረኸበን።</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>ረኽበታት መጠንቀቕታታት እዮም፣ ምልኣኽ ድማ ደው ኣየብልዎን፣ ኣመሓዳሪ ሓደ ምርመራ ዓጋቲ እንተዘይገይርዎ። ናይ ፈተነ ምልኣኽ ፈጺሙ ደው ኣይብልን።</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>ረኽበት</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ቅርጺ ውጽኢት</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ኣበይ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ምልኣኽ ይዓግት</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>መዘኻኸሪ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>መጠንቀቕታ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>እቲ ዕትም</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — መርምር</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ተጠቐም</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>ንኣገልግሎት AI ይሓትት ኣሎ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ኣጻሕፋ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ሰዋስው</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ቃና</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>መጻረዪ ስፓም</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ንጹር ዘይኮነ</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ሓሳባት ኣርእስቲ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ኣገልግሎት AI ካብ ትሕዝቶ እቲ ዕትም ንፈተነ A/B ኣርእስትታት የቕርብ። ተጠቐም ሓደ ሓሳብ ኣብቲ ቀዳማይ ባዶ ኣማራጺ ኣርእስቲ የእትዎ፤ ዝጸሓፍኩምዎ ዋላ ሓንቲ ኣይቕየርን። ቅድሚ ምልኣኽኩም ነፍሲ ወከፍ ሓሳብ መርምሩ።</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ኣርእስትታት ኣቕርብ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ነፍሲ ወከፍ ኣማራጺ ኣርእስቲ ጽሑፍ ኣለዎ፦ ሓሳብ ንምጥቃም ሓደ ባዶ ግበሩ።</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ግምገማ AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ኣገልግሎት AI ነቲ ጽሑፍ ብመዳይ ኣጻሕፋ፣ ሰዋስው፣ ቃናን መጻረዪታት ስፓም ዘይፈትውዎም ኣገላልጻታትን ይግምግሞ። ረኽበታት ምልክታት እዮም፤ ኣብቲ ዕትም ዋላ ሓንቲ ኣይቕየርን።</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ቋንቋ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ነቲ ጽሑፍ ገምግም</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ናብ ኣገልግሎት AI ዝለኣኽ ናይቲ ዕትም ናይ ባዕሉ ትሕዝቶ ጥራይ እዩ፣ ምስ ዘይተፈትሑ መትሓዚ ቦታታት፤ ዋላ ሓንቲ ሓበሬታ ተመዝገብቲ የለን።</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ሓሳብ AI</translation>
     </message>
 </context>
 </TS>

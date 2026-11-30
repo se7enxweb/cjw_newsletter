@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Batalake</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Lagi dikirim</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Asil ora dingerteni</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Kanggo nyunting setelan newsletter panjenengan, mangga bukak pranala ing ngisor 
         <source>No newsletters available.</source>
         <translation>Ora ana newsletter sing kasedhiya.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Aku setuju.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Kanggo nyunting setelan newsletter panjenengan, mangga bukak pranala ing ngisor 
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email wis digunakake dening panganggo newsletter liyane.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Idin</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Dhaptar %list ora bisa dilanggani ing kene.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Dhaptar %list ora nyedhiyakake format output %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Dhaptar sing dipilih ora nyedhiyakake minat %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versi idin dudu sing saiki: versi saiki yaiku %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Teks idin wis owah. Mangga diwaca maneh.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Panjenengan kudu sarujuk karo teks idin.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Kanggo nyunting setelan newsletter panjenengan, mangga bukak pranala ing ngisor 
     <message>
         <source>Remove subscription</source>
         <translation>Copot langganan</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Idin</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Yen panjenengan ora ngirim panjaluk iki, abaikan email iki: ora ana sing owah.</
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, dikirim %date: %sent saka %items email</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Pangiriman</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dikirim dening cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Antrian tugas: durung ana tugas</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Antrian tugas: tugas pangiriman gagal</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Antrian tugas: lagi dikirim</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Antrian tugas: dicoba maneh</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Antrian tugas: rampung</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Antrian tugas: ngenteni</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Kahanan tugas</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Lakon sabanjure</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Cobaan</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kasalahan pungkasan</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Tugas pangiriman kanggo kiriman iki gagal ing saben cobaan. Ora ana sing dikirim nganti dicoba maneh ing antrian tugas.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ngenteni</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>lagi dikirim</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>wis dikirim</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ngenteni cobaan maneh</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ditutup</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>asil ora dingerteni</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Email kanggo %count panampa bisa uga wis metu, bisa uga durung: proses sing ngirim mandheg sadurunge nyathet asile. Email kasebut ora dikirim maneh kajaba panjenengan milih ngono.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Kirim maneh</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Pangiriman liwat antrian</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Kiriman liwat antrian tugas</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Diuripake, nanging ora kasedhiya</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ekstensi expqueue ora aktif ing akses situs iki: bagean cronjob sing ngirim buletin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabel antrian tugas ora ana: bagean cronjob sing ngirim buletin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count item kanthi asil ora dingerteni dikirim maneh.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count item kanthi asil ora dingerteni ditutup.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Iya, aku kepengin nampa buletin liwat email. Alamat emailku lan data sing dakisi mung digunakake kanggo ngirim buletin. Aku bisa njabut idinku kapan wae liwat pranala mandheg langganan ing saben buletin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Panjenengan ora diidini nggunakake fungsi buletin %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Panjaluk buletin kakehan: paling akeh %limit. Coba maneh ing %reset detik.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Pranala iki ora (maneh) sah.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Layanan AI ora kasedhiya.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Panjenengan ora diidini nggunakake layanan AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Panjenengan ora diidini nggunakake model layanan AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Layanan AI ora dikonfigurasi kanthi bener.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Layanan AI ora oleh digunakake kanggo edisi iki: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Layanan AI ora menehi wangsulan.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Layanan AI ora menehi usulan sing bisa digunakake. Coba maneh.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Wangsulan layanan AI ora bisa diwaca.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Panjaluk menyang layanan AI gagal.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Tinjauan AI ora nemokake apa-apa.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Edisi luwih dawa tinimbang watesan tinjauan: mung %count aksara wiwitan sing ditinjau.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Edisi ora ditemokake.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Edisi ora bisa ditampilake.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Iki dudu edisi buletin.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Mung panjaluk POST sing ditampa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Prentah ora dingerteni.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Panjenengan ora diidini ngirim buletin.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Pamriksan teks: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ora dingerteni</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Subjek duwe %length aksara; luwih saka %limit asring kepotong ing telpon.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Praheader (kelas %class) duwe %length aksara; disaranake paling akeh %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Skin ora duwe praheader (elemen kanthi kelas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ora ana pranala mandheg langganan.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Teks wajib "%text" ora ana (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Ana gambar sing ora duwe teks alternatif.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Ana pranala sing ora duwe tujuan.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Pamriksan pranala nemokake alamat iki ora sah (pungkasan dipriksa: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Pamriksan pranala durung mriksa alamat iki.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Subjek akeh-akehe nganggo aksara gedhe, sing asring diukum dening saringan spam.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Subjek duwe %count tandha seru; luwih saka %limit asring micu saringan spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Versi HTML duwe gambar nanging mung %count aksara teks (disaranake paling sethithik %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Kolom "%field" saka "%object" isih ngemot teks AI sing durung dipriksa sapa wae.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Pamriksan teks</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Pamriksan teks ora nemokake apa-apa.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Temuan iku pepeling lan ora mandhegake kiriman, kajaba administrator nggawe salah sawijining pamriksan dadi pamblokir. Kiriman uji ora tau dimandhegake.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Temuan</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format output</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ing ngendi</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>mblokir kiriman</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>cathetan</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>pepeling</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>edisi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — priksa</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Gunakake</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Takon marang layanan AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ejaan</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>tata basa</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>nada</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>saringan spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ora cetha</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Usulan subjek</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Layanan AI ngusulake subjek kanggo uji A/B saka isi edisi. Gunakake nyelehake usulan menyang varian subjek kosong sing kapisan; ora ana sing wis panjenengan ketik sing diganti. Priksa saben usulan sadurunge ngirim.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Usulake subjek</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Saben varian subjek ana tekse: kosongna siji kanggo nggunakake usulan.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Tinjauan AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Layanan AI niti teks babagan ejaan, tata basa, nada lan tembung sing ora disenengi saringan spam. Temuan mung pitunjuk; ora ana sing diowahi ing edisi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Basa</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Tinjau teks</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Mung isi edisi dhewe sing dikirim menyang layanan AI, kanthi placeholder sing durung diisi; ora ana data pelanggan.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Usulan AI</translation>
     </message>
 </context>
 </TS>

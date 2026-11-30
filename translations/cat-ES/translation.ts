@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Interromp</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>S'està enviant</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Resultat desconegut</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Per editar els paràmetres del teu butlletí, visita l&apos;enllaç següent:
         <source>No newsletters available.</source>
         <translation>No hi ha cap butlletí disponible.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Hi estic d'acord.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Per editar els paràmetres del teu butlletí, visita l&apos;enllaç següent:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Un altre usuari del butlletí ja utilitza aquest correu electrònic.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentiment</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>No és possible subscriure's aquí a la llista %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>La llista %list no ofereix el format de sortida %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Les llistes triades no ofereixen l'interès %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>La versió del consentiment no és l'actual: la versió actual és %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>El text del consentiment ha canviat. Torneu-lo a llegir, si us plau.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Heu d'acceptar el text del consentiment.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Per editar els paràmetres del teu butlletí, visita l&apos;enllaç següent:
     <message>
         <source>Remove subscription</source>
         <translation>Treu la subscripció</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentiment</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Si no has enviat aquesta sol·licitud, ignora aquest correu: no canvia res.</tra
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», enviat el %date: %sent de %items correus</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Lliurament</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Lliurat pel cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Cua de tasques: encara cap tasca</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Cua de tasques: la tasca d'enviament ha fallat</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Cua de tasques: s'està enviant</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Cua de tasques: s'està tornant a provar</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Cua de tasques: fet</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Cua de tasques: en espera</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Estat de la tasca</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Propera execució</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Intents</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Darrer error</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>La tasca de lliurament d'aquest enviament ha fallat en tots els intents. No s'envia res fins que es torni a provar a la cua de tasques.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>en espera</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>s'està enviant</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>enviat</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>en espera d'un nou intent</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>tancat</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>resultat desconegut</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Els correus de %count destinataris poden haver sortit o no: el procés que els enviava es va aturar abans de registrar-ne el resultat. No es tornen a enviar tret que ho trieu.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Torna a enviar</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tanca</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Lliurament per la cua</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Els enviaments passen per la cua de tasques</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activat, però no disponible</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>L'extensió expqueue no està activa en aquest accés al lloc: les parts del cronjob envien els butlletins.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Falten les taules de la cua de tasques: les parts del cronjob envien els butlletins.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Es tornen a enviar %count elements de resultat desconegut.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Es tanquen %count elements de resultat desconegut.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Sí, vull rebre el butlletí per correu electrònic. La meva adreça de correu electrònic i les dades que introdueixo només s'utilitzen per enviar el butlletí. Puc retirar el meu consentiment en qualsevol moment amb l'enllaç per cancel·lar la subscripció que hi ha a cada butlletí.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>No podeu utilitzar la funció de butlletí %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Massa sol·licituds de butlletí: com a màxim %limit. Torneu-ho a provar d'aquí a %reset segons.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Aquest enllaç no és (o ja no és) vàlid.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>El servei d'IA no està disponible.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>No podeu utilitzar el servei d'IA.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>No podeu utilitzar el model del servei d'IA.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>El servei d'IA no està configurat correctament.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>El servei d'IA no es pot utilitzar per a aquesta edició: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>El servei d'IA no ha donat cap resposta.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>El servei d'IA no ha donat propostes utilitzables. Torneu-ho a provar.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>No s'ha pogut llegir la resposta del servei d'IA.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>La sol·licitud al servei d'IA ha fallat.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>La revisió de la IA no ha trobat res.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>L'edició supera el límit de revisió: només s'han revisat els primers %count caràcters.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>No s'ha trobat l'edició.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>No s'ha pogut generar l'edició.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Això no és una edició de butlletí.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Només s'accepten sol·licituds POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ordre desconeguda.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>No podeu enviar butlletins.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Comprovació del text: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>desconegut</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>L'assumpte té %length caràcters; més de %limit sovint es tallen als telèfons.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>La precapçalera (classe %class) té %length caràcters; se'n recomanen com a màxim %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>L'aparença no té precapçalera (un element amb la classe %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>No hi ha cap enllaç per cancel·lar la subscripció.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Falta el text obligatori «%text» (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Una imatge no té text alternatiu.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Un enllaç no té destinació.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>La comprovació d'enllaços ha trobat aquesta adreça no vàlida (darrera comprovació: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>La comprovació d'enllaços encara no ha comprovat aquesta adreça.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>L'assumpte és gairebé tot en majúscules, cosa que els filtres de correu brossa sovint penalitzen.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>L'assumpte té %count signes d'exclamació; més de %limit sovint activen els filtres de correu brossa.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>La versió HTML té imatges però només %count caràcters de text (se'n recomanen almenys %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>El camp «%field» de «%object» encara conté text d'IA que ningú no ha revisat.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Comprovació del text</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>D'acord</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>La comprovació del text no ha trobat res.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Les troballes són avisos i no aturen l'enviament, tret que l'administrador hagi fet bloquejant una comprovació. Un enviament de prova no s'atura mai.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Troballa</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format de sortida</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bloqueja l'enviament</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nota</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>avís</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>l'edició</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — comprova</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Utilitza</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>S'està consultant el servei d'IA …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ortografia</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramàtica</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>to</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtre de correu brossa</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>poc clar</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Propostes d'assumpte</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>El servei d'IA proposa assumptes per a la prova A/B a partir del contingut de l'edició. Utilitza posa una proposta a la primera variant d'assumpte buida; no se substitueix res del que heu escrit. Reviseu cada proposta abans d'enviar.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Proposa assumptes</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Totes les variants d'assumpte tenen text: buideu-ne una per utilitzar una proposta.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Revisió de la IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>El servei d'IA revisa el text pel que fa a l'ortografia, la gramàtica, el to i les expressions que no agraden als filtres de correu brossa. Les troballes són indicacions; no es canvia res de l'edició.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Llengua</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Revisa el text</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Al servei d'IA només s'envia el contingut propi de l'edició, amb els marcadors sense resoldre; cap dada de subscriptors.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Proposta de la IA</translation>
     </message>
 </context>
 </TS>

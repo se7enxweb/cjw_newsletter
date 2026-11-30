@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Баш тарту</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Җибәрелә</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Нәтиҗә билгесез</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Мөмкин булган хәбәрнамәләр юк.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ризамын.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Бу электрон почтаны хәбәрнамәнең башка кулланучысы инде куллана.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ризалык</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list исемлегенә монда язылып булмый.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list исемлеге %format чыгару форматын тәкъдим итми.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Сайланган исемлекләр %interest кызыксынуын тәкъдим итми.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ризалык версиясе хәзерге түгел: хәзерге версия — %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ризалык тексты үзгәрде. Зинһар, аны кабат укыгыз.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Сез ризалык тексты белән килешергә тиеш.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Язылуны алып ташлау</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ризалык</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», %date көнне җибәрелгән: %items хаттан %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Җиткерү</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron аша җиткерелде</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Биремнәр чираты: әлегә бирем юк</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Биремнәр чираты: җиткерү биреме уңышсыз булды</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Биремнәр чираты: җибәрелә</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Биремнәр чираты: кабат омтылыш</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Биремнәр чираты: тәмам</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Биремнәр чираты: көтә</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Бирем халәте</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Киләсе җибәреп җибәрү</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Омтылышлар</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Соңгы хата</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Бу җибәрүнең җиткерү биреме һәр омтылышта уңышсыз булды. Биремнәр чиратында кабат омтылыш ясалмыйча, бернәрсә дә җибәрелми.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>көтә</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>җибәрелә</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>җибәрелде</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>кабат омтылышны көтә</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ябылды</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>нәтиҗә билгесез</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count алучының хатлары киткән дә булырга мөмкин, китмәгән дә: аларны җибәргән процесс нәтиҗәне язып куйганчы туктады. Сез сайламасагыз, алар кабат җибәрелми.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Кабат җибәрү</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ябу</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Чират аша җиткерү</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Җибәрүләр биремнәр чираты аша уза</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Кабызылган, ләкин мөмкин түгел</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue киңәйтүе бу сайтка керү ноктасында актив түгел: хәбәрнамәләрне cronjob өлешләре җибәрә.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Биремнәр чираты таблицалары юк: хәбәрнамәләрне cronjob өлешләре җибәрә.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Нәтиҗәсе билгесез %count элемент кабат җибәрелә.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Нәтиҗәсе билгесез %count элемент ябыла.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Әйе, мин хәбәрнамәне электрон почта аша аласым килә. Минем электрон почта адресым һәм мин керткән мәгълүматлар хәбәрнамә җибәрү өчен генә кулланыла. Ризалыгымны теләсә кайсы вакытта һәр хәбәрнамәдәге язылудан баш тарту сылтамасы аша кире ала алам.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Сезгә %function хәбәрнамә функциясен кулланырга рөхсәт юк.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Хәбәрнамә сораулары артык күп: иң күбе %limit. %reset секундтан соң кабат тырышып карагыз.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Бу сылтама дөрес түгел (инде дөрес түгел).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ЯИ хезмәте мөмкин түгел.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Сезгә ЯИ хезмәтен кулланырга рөхсәт юк.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Сезгә ЯИ хезмәте моделен кулланырга рөхсәт юк.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ЯИ хезмәте дөрес көйләнмәгән.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ЯИ хезмәтен бу чыгарылыш өчен кулланып булмый: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ЯИ хезмәте җавап бирмәде.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ЯИ хезмәте кулланырлык тәкъдимнәр бирмәде. Кабат тырышып карагыз.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ЯИ хезмәтенең җавабын укып булмады.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>ЯИ хезмәтенә сорау уңышсыз булды.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ЯИ тикшерүе бернәрсә дә тапмады.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Чыгарылыш тикшерү чигеннән озынрак: беренче %count билге генә тикшерелде.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Чыгарылыш табылмады.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Чыгарылышны күрсәтеп булмады.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Бу хәбәрнамә чыгарылышы түгел.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST сораулары гына кабул ителә.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Билгесез боерык.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Сезгә хәбәрнамәләр җибәрергә рөхсәт юк.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Текстны тикшерү: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>билгесез</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Темада %length билге бар; %limit-тан артыгы телефоннарда еш киселә.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Алдан башисемдә (%class классы) %length билге бар; иң күбе %limit тәкъдим ителә.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Тышкы күренештә алдан башисем юк (%class классы булган элемент).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Язылудан баш тарту сылтамасы юк.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Мәҗбүри «%text» тексты юк (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Рәсемнең альтернатив тексты юк.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Сылтаманың максаты юк.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Сылтамаларны тикшерү бу адресны дөрес түгел дип тапты (соңгы тикшерү: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Сылтамаларны тикшерү бу адресны әле тикшермәде.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Тема күбесенчә баш хәрефләр белән язылган, спам фильтрлары моның өчен еш җәзалый.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Темада %count өндәү билгесе бар; %limit-тан артыгы еш кына спам фильтрларын эшләтә.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML версиясендә рәсемнәр бар, ләкин %count билге генә текст бар (ким дигәндә %limit тәкъдим ителә).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>«%object» объектының «%field» кырында әле беркем дә тикшермәгән ЯИ тексты бар.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Текстны тикшерү</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ярый</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Текстны тикшерү бернәрсә дә тапмады.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Табылдыклар — кисәтүләр, алар җибәрүне туктатмый, әгәр администратор берәр тикшерүне блоклаучы итмәгән булса. Сынау җибәрүе беркайчан да туктатылмый.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Табылдык</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Чыгару форматы</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Кайда</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>җибәрүне блоклый</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>искәрмә</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>кисәтү</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>чыгарылыш</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ЯИ — тикшерү</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Куллану</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>ЯИ хезмәтеннән сорала …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>орфография</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>грамматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>аһәң</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам фильтры</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>аңлаешсыз</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Тема тәкъдимнәре</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ЯИ хезмәте чыгарылыш эчтәлегеннән A/B сынавы өчен темалар тәкъдим итә. «Куллану» тәкъдимне теманың беренче буш вариантына куя; сез язганнан бернәрсә дә алыштырылмый. Җибәрер алдыннан һәр тәкъдимне тикшерегез.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Темалар тәкъдим итү</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Теманың барлык вариантларында текст бар: тәкъдимне куллану өчен берсен бушатыгыз.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ЯИ тикшерүе</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ЯИ хезмәте текстны орфография, грамматика, аһәң һәм спам фильтрлары яратмаган әйтелмәләр буенча тикшерә. Табылдыклар — киңәшләр; чыгарылышта бернәрсә дә үзгәртелми.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Тел</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Текстны тикшерү</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ЯИ хезмәтенә чыгарылышның үз эчтәлеге генә, чишелмәгән урынбасарлары белән җибәрелә; язылучыларның мәгълүматлары җибәрелми.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ЯИ тәкъдиме</translation>
     </message>
 </context>
 </TS>

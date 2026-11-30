@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Цуцлах</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Илгээж байна</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Үр дүн тодорхойгүй</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Боломжтой товхимол алга.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Би зөвшөөрч байна.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Энэ имэйлийг товхимлын өөр хэрэглэгч аль хэдийн ашиглаж байна.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Зөвшөөрөл</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list жагсаалтад эндээс захиалах боломжгүй.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list жагсаалт %format гаралтын форматыг санал болгодоггүй.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Сонгосон жагсаалтууд %interest сонирхлыг санал болгодоггүй.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Зөвшөөрлийн хувилбар одоогийнх биш: одоогийн хувилбар нь %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Зөвшөөрлийн текст өөрчлөгдсөн. Дахин уншина уу.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Та зөвшөөрлийн текстийг зөвшөөрөх ёстой.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Захиалгыг хасах</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Зөвшөөрөл</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», %date-нд илгээсэн: %items имэйлээс %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Хүргэлт</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron-оор хүргэсэн</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ажлын дараалал: одоогоор ажил алга</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ажлын дараалал: хүргэлтийн ажил амжилтгүй боллоо</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ажлын дараалал: илгээж байна</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ажлын дараалал: дахин оролдож байна</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ажлын дараалал: дууссан</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ажлын дараалал: хүлээж байна</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ажлын төлөв</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Дараагийн ажиллагаа</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Оролдлогууд</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Сүүлийн алдаа</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Энэ илгээлтийн хүргэлтийн ажил оролдлого бүрт амжилтгүй боллоо. Ажлын дараалалд дахин оролдох хүртэл юу ч илгээгдэхгүй.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>хүлээж байна</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>илгээгдэж байна</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>илгээсэн</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>дахин оролдлогыг хүлээж байна</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>хаагдсан</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>үр дүн тодорхойгүй</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count хүлээн авагчийн захидал явсан ч байж магадгүй, яваагүй ч байж магадгүй: тэдгээрийг илгээж байсан процесс үр дүнг бүртгэхээс өмнө зогссон. Та сонгохгүй бол дахин илгээгдэхгүй.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Дахин илгээх</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Хаах</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Дарааллаар хүргэх</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Илгээлтүүд ажлын дарааллаар дамжина</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Асаалттай, гэхдээ ашиглах боломжгүй</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue өргөтгөл энэ сайтын хандалтад идэвхгүй байна: мэдээллийн товхимлуудыг cronjob-ийн хэсгүүд илгээдэг.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Ажлын дарааллын хүснэгтүүд байхгүй: мэдээллийн товхимлуудыг cronjob-ийн хэсгүүд илгээдэг.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Үр дүн тодорхойгүй %count зүйлийг дахин илгээж байна.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Үр дүн тодорхойгүй %count зүйлийг хааж байна.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Тийм, би мэдээллийн товхимлыг имэйлээр авахыг хүсэж байна. Миний имэйл хаяг болон миний оруулсан мэдээллийг зөвхөн мэдээллийн товхимол илгээхэд ашиглана. Би зөвшөөрлөө хүссэн үедээ товхимол бүрт байгаа бүртгэлээ цуцлах холбоосоор цуцалж болно.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Та мэдээллийн товхимлын %function функцийг ашиглах эрхгүй.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Мэдээллийн товхимлын хүсэлт хэт олон байна: хамгийн ихдээ %limit. %reset секундын дараа дахин оролдоно уу.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Энэ холбоос хүчингүй (цаашид хүчингүй).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ХОУ-ын үйлчилгээ ашиглах боломжгүй.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Та ХОУ-ын үйлчилгээг ашиглах эрхгүй.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Та ХОУ-ын үйлчилгээний загварыг ашиглах эрхгүй.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ХОУ-ын үйлчилгээ зөв тохируулагдаагүй байна.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ХОУ-ын үйлчилгээг энэ дугаарт ашиглах боломжгүй: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ХОУ-ын үйлчилгээ хариу өгсөнгүй.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ХОУ-ын үйлчилгээ ашиглаж болох санал өгсөнгүй. Дахин оролдоно уу.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ХОУ-ын үйлчилгээний хариуг уншиж чадсангүй.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>ХОУ-ын үйлчилгээ рүү илгээсэн хүсэлт амжилтгүй боллоо.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ХОУ-ын шалгалт юу ч олсонгүй.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Дугаар шалгалтын хязгаараас урт байна: зөвхөн эхний %count тэмдэгтийг шалгасан.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Дугаар олдсонгүй.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Дугаарыг харуулж чадсангүй.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Энэ нь мэдээллийн товхимлын дугаар биш.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Зөвхөн POST хүсэлтийг хүлээн авна.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Үл мэдэгдэх команд.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Та мэдээллийн товхимол илгээх эрхгүй.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Текстийн шалгалт: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>тодорхойгүй</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Сэдэв %length тэмдэгттэй; %limit-ээс илүү нь утсан дээр ихэвчлэн тасардаг.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Урьдчилсан гарчиг (%class анги) %length тэмдэгттэй; хамгийн ихдээ %limit-ийг зөвлөж байна.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Дүр төрхөд урьдчилсан гарчиг алга (%class ангитай элемент).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Бүртгэлээ цуцлах холбоос алга.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Заавал байх «%text» текст алга (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Зурагт орлох текст алга.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Холбоост зорилт алга.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Холбоосын шалгалт энэ хаягийг хүчингүй гэж үзсэн (сүүлд шалгасан: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Холбоосын шалгалт энэ хаягийг хараахан шалгаагүй байна.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Сэдэв ихэвчлэн том үсгээр бичигдсэн бөгөөд спам шүүлтүүрүүд үүнийг ихэвчлэн шийтгэдэг.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Сэдэвт %count анхаарлын тэмдэг байна; %limit-ээс илүү нь спам шүүлтүүрийг ихэвчлэн идэвхжүүлдэг.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML хувилбарт зураг байгаа ч зөвхөн %count тэмдэгт текст байна (хамгийн багадаа %limit-ийг зөвлөж байна).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>«%object»-ийн «%field» талбарт хэн ч шалгаагүй ХОУ-ын текст байсаар байна.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Текстийн шалгалт</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Текстийн шалгалт юу ч олсонгүй.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Илэрцүүд нь анхааруулга бөгөөд илгээлтийг зогсоодоггүй, хэрэв админ аль нэг шалгалтыг хориглогч болгоогүй бол. Туршилтын илгээлтийг хэзээ ч зогсоодоггүй.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Илэрц</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Гаралтын формат</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Хаана</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>илгээлтийг хориглоно</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>тэмдэглэл</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>анхааруулга</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>дугаар</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ХОУ — шалгах</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Ашиглах</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>ХОУ-ын үйлчилгээнээс асууж байна …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>үсгийн дүрэм</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>дүрэм зүй</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>өнгө аяс</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам шүүлтүүр</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>тодорхойгүй</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Сэдвийн саналууд</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ХОУ-ын үйлчилгээ дугаарын агуулгаас A/B туршилтад зориулж сэдэв санал болгоно. «Ашиглах» нь саналыг эхний хоосон сэдвийн хувилбарт оруулна; таны бичсэн юу ч солигдохгүй. Илгээхээсээ өмнө санал бүрийг шалгана уу.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Сэдэв санал болгох</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Сэдвийн бүх хувилбарт текст байна: санал ашиглахын тулд нэгийг нь хоосолно уу.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ХОУ-ын шалгалт</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ХОУ-ын үйлчилгээ текстийг үсгийн дүрэм, дүрэм зүй, өнгө аяс болон спам шүүлтүүрт таалагддаггүй хэллэгээр шалгана. Илэрцүүд нь зөвлөмж; дугаарт юу ч өөрчлөгдөхгүй.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Хэл</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Текстийг шалгах</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ХОУ-ын үйлчилгээ рүү зөвхөн дугаарын өөрийн агуулгыг шийдэгдээгүй орлуулагчтай нь илгээнэ; захиалагчдын мэдээлэл илгээхгүй.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ХОУ-ын санал</translation>
     </message>
 </context>
 </TS>

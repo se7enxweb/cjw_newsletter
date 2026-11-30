@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Mira</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Kuri kutumirwa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Mhedzisiro hauzivikanwe</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Kuti mugadzirise zvigadziriso zvetsamba yenyu yenhau, ndapota vhizitai link inot
         <source>No newsletters available.</source>
         <translation>Hapana matsamba enhau aripo.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ndinobvuma.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Kuti mugadzirise zvigadziriso zvetsamba yenyu yenhau, ndapota vhizitai link inot
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeri iyi yashandiswa kare nemumwe mushandisi wetsamba yenhau.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Mvumo</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Rondedzero %list haigone kunyorerwa pano.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Rondedzero %list haipi chimiro chekubuda %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Marondedzero akasarudzwa haape chinofarirwa %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Shanduro yemvumo haisi yazvino: shanduro yazvino ndeye %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Zvinyorwa zvemvumo zvachinja. Ndapota zviverengei zvakare.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Munofanira kubvuma zvinyorwa zvemvumo.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Kuti mugadzirise zvigadziriso zvetsamba yenyu yenhau, ndapota vhizitai link inot
     <message>
         <source>Remove subscription</source>
         <translation>Bvisa kunyorera</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Mvumo</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Kana musina kutumira chikumbiro ichi, regai imeri iyi: hapana chinoshanduka.</tr
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, yakatumirwa %date: imeri: %sent kubva ku %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Kuendesa</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Zvakaendeswa ne cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Mutsetse webasa: hapasati pane basa</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Mutsetse webasa: basa rekuendesa rakundikana</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Mutsetse webasa: kuri kutumirwa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Mutsetse webasa: kuri kuedzwa zvakare</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Mutsetse webasa: zvapera</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Mutsetse webasa: kuri kumirira</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Mamiriro ebasa</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Kumhanya kunotevera</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Kuedza</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kukanganisa kwekupedzisira</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Basa rekuendesa rekutumira uku rakundikana pakuedza kwese. Hapana chinotumirwa kusvikira raedzwa zvakare mumutsetse webasa.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>kuri kumirira</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>kuri kutumirwa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>zvatumirwa</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>kuri kumirira kuedza zvakare</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>zvavharwa</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>mhedzisiro hauzivikanwe</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Tsamba dzevagamuchiri %count dzingangodaro dzabuda kana kuti kwete: maitiro aidzitumira akamira asati anyora mhedzisiro. Hadzitumirwe zvakare kunze kwekunge masarudza saizvozvo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tumira zvakare</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Vhara</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Kuendesa nemutsetse</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Kutumira kunopfuura nemumutsetse webasa</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Yakabatidzwa, asi haiwanikwe</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Chiwedzerwa expqueue hachisi kushanda mukupinda kwesaiti uku: zvikamu zve cronjob ndizvo zvinotumira tsamba dzenhau.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Matafura emutsetse webasa haapo: zvikamu zve cronjob ndizvo zvinotumira tsamba dzenhau.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Zvinhu %count zvine mhedzisiro isingazivikanwe zviri kutumirwa zvakare.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Zvinhu %count zvine mhedzisiro isingazivikanwe zviri kuvharwa.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Hongu, ndinoda kugamuchira tsamba yenhau ne e-mail. Kero yangu ye e-mail nezvinyorwa zvandinoisa zvinoshandiswa chete kutumira tsamba yenhau. Ndinogona kubvisa mvumo yangu chero nguva ne link yekusiya kunyorera iri mutsamba yenhau yega yega.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Hamuna kubvumirwa kushandisa basa retsamba yenhau %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Zvikumbiro zvetsamba yenhau zvakawandisa: kusvika %limit. Edzai zvakare mushure memasekondi %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Iyi link haishande (zvakare).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Sevhisi ye AI haiwanikwe.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Hamuna kubvumirwa kushandisa sevhisi ye AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Hamuna kubvumirwa kushandisa modhi yesevhisi ye AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Sevhisi ye AI haina kugadzirirwa nemazvo.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Sevhisi ye AI haigone kushandiswa pachinyorwa ichi: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Sevhisi ye AI haina kupindura.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Sevhisi ye AI haina kupa zvirevo zvinoshandika. Edzai zvakare.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Mhinduro yesevhisi ye AI haina kugona kuverengwa.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Chikumbiro kusevhisi ye AI chakundikana.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ongororo ye AI haina kuwana chinhu.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Chinyorwa chakareba kupfuura muganhu wekuongorora: mavara %count ekutanga chete ndiwo akaongororwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Chinyorwa hachina kuwanikwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Chinyorwa hachina kugona kuratidzwa.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ichi hachisi chinyorwa chetsamba yenhau.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Zvikumbiro zve POST chete ndizvo zvinogamuchirwa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Murairo usingazivikanwe.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Hamuna kubvumirwa kutumira tsamba dzenhau.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kuongorora zvinyorwa: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>hazvizivikanwe</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Musoro une mavara %length; anopfuura %limit anowanzochekwa pamafoni.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Musoro wekutanga (kirasi %class) une mavara %length; kunokurudzirwa kusapfuura %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Chitarisiko hachina musoro wekutanga (chinhu chine kirasi %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Hapana link yekusiya kunyorera.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Zvinyorwa zvinodiwa "%text" hazvipo (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Mufananidzo mumwe hauna zvinyorwa zvinotsiva.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Link imwe haina kwainoenda.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kuongorora ma link kwawana kuti kero iyi haishande (kwakaongororwa pekupedzisira: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kuongorora ma link hakusati kwaongorora kero iyi.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Musoro wakanyorwa zvakanyanya nemavara makuru, izvo zvinowanzorangwa nezvisefa zve spam.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Musoro une zviratidzo zvekushamisika %count; zvinopfuura %limit zvinowanzomutsa zvisefa zve spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Shanduro ye HTML ine mifananidzo asi ine mavara %count chete ezvinyorwa (kunokurudzirwa kanenge %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Nzvimbo "%field" ye "%object" ichine zvinyorwa zve AI zvisina kuongororwa nemunhu.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kuongorora zvinyorwa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Zvakanaka</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kuongorora zvinyorwa hakuna kuwana chinhu.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Zvakawanikwa yambiro uye hazvimisi kutumira, kunze kwekunge mutungamiri aita kuongorora kumwe kuve kunodzivisa. Kutumira kwekuedza hakumbomiswa.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Zvakawanikwa</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Chimiro chekubuda</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kupi</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>kunodzivisa kutumira</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>chinyorwa</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>yambiro</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>chinyorwa</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ongorora</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Shandisa</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Kuri kubvunzwa sevhisi ye AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>kuperetera</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>girama</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>inzwi</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>chisefa che spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>hazvina kujeka</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Zvirevo zvemusoro</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Sevhisi ye AI inokurudzira misoro yekuedza A/B kubva mune zviri muchinyorwa. Shandisa inoisa chirevo murudzi rwemusoro rwekutanga rusina chinhu; hapana chamakanyora chinotsiviwa. Ongororai chirevo chimwe nechimwe musati matumira.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Kurudzira misoro</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Rudzi rwemusoro rwega rwega rune zvinyorwa: bvisai rumwe kuti mushandise chirevo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Ongororo ye AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Sevhisi ye AI inoongorora zvinyorwa pamusoro pekuperetera, girama, inzwi nemazwi asingadiwe nezvisefa zve spam. Zvakawanikwa zviratidzo; hapana chinochinjwa muchinyorwa.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Mutauro</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Ongorora zvinyorwa</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Zviri muchinyorwa chete ndizvo zvinotumirwa kusevhisi ye AI, nenzvimbo dzakamirirwa dzisina kugadziriswa; hapana ruzivo rwevanyoresi.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Chirevo che AI</translation>
     </message>
 </context>
 </TS>

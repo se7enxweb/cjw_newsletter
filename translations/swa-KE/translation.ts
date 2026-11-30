@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ghairi</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Inatumwa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Matokeo hayajulikani</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Ili kuhariri mipangilio ya jarida lako, tafadhali tembelea kiungo kifuatacho:
         <source>No newsletters available.</source>
         <translation>Hakuna majarida yanayopatikana.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nakubali.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Ili kuhariri mipangilio ya jarida lako, tafadhali tembelea kiungo kifuatacho:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Barua pepe tayari inatumiwa na mtumiaji mwingine wa jarida.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ridhaa</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Orodha %list haiwezi kusajiliwa hapa.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Orodha %list haitoi umbizo la towe %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Orodha zilizochaguliwa hazitoi pendezi %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Toleo la ridhaa si la sasa: toleo la sasa ni %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Maandishi ya ridhaa yamebadilika. Tafadhali yasome tena.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Lazima ukubali maandishi ya ridhaa.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Ili kuhariri mipangilio ya jarida lako, tafadhali tembelea kiungo kifuatacho:
     <message>
         <source>Remove subscription</source>
         <translation>Ondoa usajili</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ridhaa</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Ikiwa hukutuma ombi hili, puuza barua hii: hakuna kinachobadilika.</translation>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, imetumwa %date: barua %sent kati ya %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Uwasilishaji</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Imewasilishwa na cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Foleni ya kazi: bado hakuna kazi</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Foleni ya kazi: kazi ya uwasilishaji imeshindwa</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Foleni ya kazi: inatumwa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Foleni ya kazi: inajaribu tena</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Foleni ya kazi: imekamilika</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Foleni ya kazi: inasubiri</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Hali ya kazi</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Utekelezaji unaofuata</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Majaribio</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Hitilafu ya mwisho</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Kazi ya uwasilishaji ya utumaji huu ilishindwa katika kila jaribio. Hakuna kinachotumwa hadi ijaribiwe tena kwenye foleni ya kazi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>inasubiri</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>inatumwa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>imetumwa</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>inasubiri jaribio jingine</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>imefungwa</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>matokeo hayajulikani</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Barua za wapokeaji %count huenda zimetoka au hazijatoka: mchakato uliokuwa ukizituma ulisimama kabla ya kurekodi matokeo. Hazitumwi tena isipokuwa uchague hivyo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tuma tena</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Funga</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Uwasilishaji kupitia foleni</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Utumaji hupitia foleni ya kazi</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Imewashwa, lakini haipatikani</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Kiendelezi expqueue hakitumiki katika ufikiaji huu wa tovuti: sehemu za cronjob ndizo hutuma majarida.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Majedwali ya foleni ya kazi hayapo: sehemu za cronjob ndizo hutuma majarida.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Vipengee %count vyenye matokeo yasiyojulikana vinatumwa tena.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Vipengee %count vyenye matokeo yasiyojulikana vinafungwa.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ndiyo, ningependa kupokea jarida kwa barua pepe. Anwani yangu ya barua pepe na maelezo ninayoweka hutumika tu kutuma jarida. Ninaweza kuondoa ridhaa yangu wakati wowote kwa kiungo cha kujiondoa kilicho katika kila jarida.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Huruhusiwi kutumia kitendakazi cha jarida %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Maombi mengi mno ya jarida: kiwango cha juu ni %limit. Jaribu tena baada ya sekunde %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Kiungo hiki si halali (tena).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Huduma ya AI haipatikani.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Huruhusiwi kutumia huduma ya AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Huruhusiwi kutumia modeli ya huduma ya AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Huduma ya AI haijasanidiwa ipasavyo.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Huduma ya AI haiwezi kutumika kwa toleo hili: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Huduma ya AI haikutoa jibu.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Huduma ya AI haikutoa mapendekezo yanayofaa. Jaribu tena.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Jibu la huduma ya AI halikuweza kusomwa.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ombi kwa huduma ya AI limeshindwa.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ukaguzi wa AI haukupata chochote.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Toleo ni refu kuliko kikomo cha ukaguzi: ni herufi %count za kwanza tu zilizokaguliwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Toleo halikupatikana.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Toleo halikuweza kuonyeshwa.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Hili si toleo la jarida.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Maombi ya POST pekee ndiyo yanakubaliwa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Amri isiyojulikana.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Huruhusiwi kutuma majarida.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Ukaguzi wa maandishi: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>haijulikani</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mada ina herufi %length; zaidi ya %limit mara nyingi hukatwa kwenye simu.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Kichwa cha awali (darasa %class) kina herufi %length; zinapendekezwa zisizidi %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Mandhari haina kichwa cha awali (kipengele chenye darasa %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Hakuna kiungo cha kujiondoa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Maandishi yanayohitajika "%text" hayapo (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Picha moja haina maandishi mbadala.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Kiungo kimoja hakina lengo.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Ukaguzi wa viungo umeona anwani hii si halali (ilikaguliwa mwisho: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Ukaguzi wa viungo bado haujakagua anwani hii.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mada imeandikwa zaidi kwa herufi kubwa, jambo ambalo vichujio vya barua taka huadhibu mara nyingi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mada ina alama za mshangao %count; zaidi ya %limit mara nyingi huamsha vichujio vya barua taka.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Toleo la HTML lina picha lakini lina herufi %count tu za maandishi (zinapendekezwa angalau %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Sehemu "%field" ya "%object" bado ina maandishi ya AI ambayo hakuna aliyeyakagua.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Ukaguzi wa maandishi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Sawa</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ukaguzi wa maandishi haukupata chochote.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Matokeo ni maonyo na hayazuii utumaji, isipokuwa msimamizi amefanya ukaguzi fulani kuwa wa kuzuia. Utumaji wa majaribio hauzuiwi kamwe.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Tokeo</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Umbizo la towe</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wapi</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>huzuia utumaji</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>dokezo</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>onyo</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>toleo</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kagua</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Tumia</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Inauliza huduma ya AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>tahajia</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>sarufi</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>mtindo</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>kichujio cha barua taka</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>haieleweki</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mapendekezo ya mada</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Huduma ya AI hupendekeza mada kwa jaribio la A/B kutokana na maudhui ya toleo. Tumia huweka pendekezo katika kibadala cha kwanza cha mada kilicho tupu; hakuna ulichoandika kinachobadilishwa. Kagua kila pendekezo kabla ya kutuma.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Pendekeza mada</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Kila kibadala cha mada kina maandishi: futa kimoja ili kutumia pendekezo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Ukaguzi wa AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Huduma ya AI hukagua maandishi kwa tahajia, sarufi, mtindo na maneno yasiyopendwa na vichujio vya barua taka. Matokeo ni vidokezo; hakuna kinachobadilishwa katika toleo.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Lugha</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Kagua maandishi</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ni maudhui ya toleo lenyewe pekee yanayotumwa kwa huduma ya AI, pamoja na vishika nafasi ambavyo havijatatuliwa; hakuna data ya wanaojisajili.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Pendekezo la AI</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>中止</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>傳送中</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>結果不明</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>沒有可用的電子報。</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>我同意。</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>此電子郵件已由其他電子報使用者使用。</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>同意</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>無法在此訂閱清單 %list。</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>清單 %list 不提供輸出格式 %format。</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>所選清單不提供興趣 %interest。</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>同意書版本不是目前版本：目前版本為 %version。</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>同意書內容已變更。請重新閱讀。</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>您必須同意同意書內容。</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>移除訂閱</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>同意</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>「%name」，%date 寄送：%items 封郵件中已寄送 %sent 封</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>遞送</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>由 cron 遞送</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>工作佇列：尚無工作</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>工作佇列：遞送工作失敗</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>工作佇列：傳送中</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>工作佇列：重試中</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>工作佇列：已完成</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>工作佇列：等待中</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>工作狀態</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>下次執行</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>嘗試次數</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>最後錯誤</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>此次傳送的遞送工作每次嘗試都失敗。在工作佇列中重試之前，不會傳送任何內容。</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>等待中</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>傳送中</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>已傳送</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>等待重試</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>已關閉</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>結果不明</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count 位收件者的郵件可能已寄出，也可能沒有：寄送這些郵件的程序在記錄結果前就停止了。除非您選擇，否則不會再次傳送。</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>再次傳送</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>關閉</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>透過佇列遞送</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>傳送透過工作佇列進行</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>已開啟，但無法使用</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>擴充功能 expqueue 在此網站存取中未啟用：由 cronjob 部分傳送電子報。</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>工作佇列的資料表不存在：由 cronjob 部分傳送電子報。</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count 個結果不明的項目將再次傳送。</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count 個結果不明的項目將被關閉。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>是的，我希望透過電子郵件收到電子報。我的電子郵件地址和我填寫的資料僅用於寄送電子報。我可以隨時透過每期電子報中的取消訂閱連結撤回我的同意。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>您無權使用電子報功能 %function。</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>電子報請求過多：最多 %limit 次。請於 %reset 秒後再試。</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>此連結無效（或已失效）。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI 服務無法使用。</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>您無權使用 AI 服務。</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>您無權使用 AI 服務的模型。</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI 服務設定不正確。</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>此期次不得使用 AI 服務：%reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI 服務沒有回答。</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI 服務沒有提供可用的建議。請再試一次。</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>無法讀取 AI 服務的回答。</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>對 AI 服務的請求失敗。</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI 審閱沒有發現任何問題。</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>期次超過審閱長度上限：只審閱了前 %count 個字元。</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>找不到該期次。</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>無法轉譯該期次。</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>這不是電子報期次。</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>只接受 POST 請求。</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>未知的指令。</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>您無權傳送電子報。</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>文字檢查：%finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>不明</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>主旨有 %length 個字元；超過 %limit 個在手機上常被截斷。</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>預覽文字（類別 %class）有 %length 個字元；建議最多 %limit 個。</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>版面樣式沒有預覽文字（類別為 %class 的元素）。</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>沒有取消訂閱連結。</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>缺少必要文字「%text」（%part）。</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>有圖片沒有替代文字。</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>有連結沒有目標。</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>連結檢查發現此位址無效（上次檢查：%checked）。</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>連結檢查尚未檢查此位址。</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>主旨大多為大寫字母，垃圾郵件篩選器常會因此扣分。</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>主旨有 %count 個驚嘆號；超過 %limit 個常會觸發垃圾郵件篩選器。</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML 版本有圖片，但只有 %count 個字元的文字（建議至少 %limit 個）。</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>「%object」的欄位「%field」仍含有無人檢查過的 AI 文字。</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>文字檢查</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>確定</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>文字檢查沒有發現任何問題。</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>檢查結果屬於警告，不會阻止傳送，除非管理員將某項檢查設為封鎖。測試傳送永遠不會被阻止。</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>檢查結果</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>輸出格式</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>阻止傳送</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>提示</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>期次</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — 檢查</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>使用</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>正在詢問 AI 服務…</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>拼字</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>文法</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>語氣</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>垃圾郵件篩選器</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>不清楚</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>主旨建議</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI 服務根據期次內容為 A/B 測試建議主旨。「使用」會將建議放入第一個空白的主旨變體；您輸入的內容不會被取代。傳送前請檢查每一則建議。</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>建議主旨</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>每個主旨變體都有文字：請清空其中一個以使用建議。</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI 審閱</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI 服務審閱文字的拼字、文法、語氣，以及垃圾郵件篩選器不喜歡的用語。檢查結果僅為提示；期次中不會變更任何內容。</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>語言</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>審閱文字</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>只有期次本身的內容（預留位置未解析）會傳送給 AI 服務；不傳送任何訂閱者資料。</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI 建議</translation>
     </message>
 </context>
 </TS>

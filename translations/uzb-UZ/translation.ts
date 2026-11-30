@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Bekor qilish</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Yuborilmoqda</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Natija nomaʼlum</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Axborotnoma sozlamalaringizni tahrirlash uchun iltimos, quyidagi havolaga oʻtin
         <source>No newsletters available.</source>
         <translation>Axborotnomalar mavjud emas.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Roziman.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Axborotnoma sozlamalaringizni tahrirlash uchun iltimos, quyidagi havolaga oʻtin
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Elektron pochta boshqa axborotnoma foydalanuvchisi tomonidan ishlatilmoqda.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Rozilik</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list roʻyxatiga bu yerda obuna boʻlib boʻlmaydi.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list roʻyxati %format chiqish formatini taklif qilmaydi.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Tanlangan roʻyxatlar %interest qiziqishini taklif qilmaydi.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Rozilik versiyasi joriy emas: joriy versiya %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Rozilik matni oʻzgardi. Iltimos, uni qayta oʻqing.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Rozilik matniga rozi boʻlishingiz kerak.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Axborotnoma sozlamalaringizni tahrirlash uchun iltimos, quyidagi havolaga oʻtin
     <message>
         <source>Remove subscription</source>
         <translation>Obunani olib tashlash</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Rozilik</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Agar bu soʻrovni siz yubormagan boʻlsangiz, bu xatga eʼtibor bermang: hech na
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date da yuborilgan: %items ta xatdan %sent tasi</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Yetkazish</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron orqali yetkazildi</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Vazifalar navbati: hali vazifa yoʻq</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Vazifalar navbati: yetkazish vazifasi muvaffaqiyatsiz tugadi</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Vazifalar navbati: yuborilmoqda</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Vazifalar navbati: qayta urinish</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Vazifalar navbati: bajarildi</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Vazifalar navbati: kutmoqda</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Vazifa holati</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Keyingi ishga tushirish</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Urinishlar</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Oxirgi xato</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bu yuborishning yetkazish vazifasi har bir urinishda muvaffaqiyatsiz tugadi. Vazifalar navbatida qayta urinib koʻrilmaguncha hech narsa yuborilmaydi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>kutmoqda</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>yuborilmoqda</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>yuborildi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>qayta urinishni kutmoqda</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>yopilgan</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>natija nomaʼlum</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count ta qabul qiluvchining xatlari ketgan boʻlishi ham, ketmagan boʻlishi ham mumkin: ularni yuborgan jarayon natijani yozib olishdan oldin toʻxtadi. Siz tanlamasangiz, ular qayta yuborilmaydi.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Qayta yuborish</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Yopish</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Navbat orqali yetkazish</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Yuborishlar vazifalar navbati orqali oʻtadi</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Yoqilgan, lekin mavjud emas</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue kengaytmasi bu sayt kirish nuqtasida faol emas: axborot byulletenlarini cronjob qismlari yuboradi.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Vazifalar navbati jadvallari yoʻq: axborot byulletenlarini cronjob qismlari yuboradi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Natijasi nomaʼlum %count ta element qayta yuboriladi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Natijasi nomaʼlum %count ta element yopiladi.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ha, men axborot byulletenini elektron pochta orqali olishni xohlayman. Elektron pochta manzilim va men kiritgan maʼlumotlar faqat byulletenni yuborish uchun ishlatiladi. Roziligimni istalgan vaqtda har bir byulletendagi obunani bekor qilish havolasi orqali qaytarib olishim mumkin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Sizga %function byulleten funksiyasidan foydalanishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Byulleten soʻrovlari juda koʻp: koʻpi bilan %limit. %reset soniyadan keyin qayta urinib koʻring.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Bu havola yaroqsiz (endi yaroqsiz).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>SI xizmati mavjud emas.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Sizga SI xizmatidan foydalanishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Sizga SI xizmati modelidan foydalanishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>SI xizmati toʻgʻri sozlanmagan.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>SI xizmatidan bu son uchun foydalanib boʻlmaydi: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>SI xizmati javob bermadi.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>SI xizmati yaroqli takliflar bermadi. Qayta urinib koʻring.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>SI xizmatining javobini oʻqib boʻlmadi.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>SI xizmatiga soʻrov muvaffaqiyatsiz tugadi.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>SI tekshiruvi hech narsa topmadi.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Son tekshiruv chegarasidan uzun: faqat birinchi %count ta belgi tekshirildi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Son topilmadi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Sonni koʻrsatib boʻlmadi.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Bu axborot byulleteni soni emas.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Faqat POST soʻrovlari qabul qilinadi.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Nomaʼlum buyruq.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Sizga byulleten yuborishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Matnni tekshirish: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nomaʼlum</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mavzuda %length ta belgi bor; %limit dan koʻprogʻi telefonlarda koʻpincha kesiladi.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Oldingi sarlavhada (%class klassi) %length ta belgi bor; koʻpi bilan %limit tavsiya etiladi.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Dizayn mavzusida oldingi sarlavha yoʻq (%class klassli element).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Obunani bekor qilish havolasi yoʻq.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Majburiy “%text” matni yoʻq (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Rasmning muqobil matni yoʻq.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Havolaning manzili yoʻq.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Havolalar tekshiruvi bu manzilni yaroqsiz deb topdi (oxirgi tekshiruv: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Havolalar tekshiruvi bu manzilni hali tekshirmagan.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mavzu asosan bosh harflarda yozilgan, spam filtrlari buni koʻpincha jazolaydi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mavzuda %count ta undov belgisi bor; %limit dan koʻprogʻi koʻpincha spam filtrlarini ishga tushiradi.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML versiyasida rasmlar bor, lekin faqat %count ta belgi matn bor (kamida %limit tavsiya etiladi).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>“%object” obyektining “%field” maydonida hali hech kim tekshirmagan SI matni bor.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Matnni tekshirish</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Matnni tekshirish hech narsa topmadi.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Topilmalar ogohlantirishlardir va yuborishni toʻxtatmaydi, agar administrator biror tekshiruvni bloklovchi qilmagan boʻlsa. Sinov yuborishi hech qachon toʻxtatilmaydi.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Topilma</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Chiqish formati</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Qayerda</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>yuborishni bloklaydi</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>izoh</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ogohlantirish</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>son</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>SI — tekshirish</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Foydalanish</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>SI xizmatidan soʻralmoqda …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>imlo</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ohang</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam filtri</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>tushunarsiz</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mavzu takliflari</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>SI xizmati sonning mazmunidan A/B testi uchun mavzular taklif qiladi. “Foydalanish” taklifni birinchi boʻsh mavzu variantiga qoʻyadi; siz yozgan hech narsa almashtirilmaydi. Yuborishdan oldin har bir taklifni tekshiring.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mavzular taklif qilish</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Barcha mavzu variantlarida matn bor: taklifdan foydalanish uchun bittasini boʻshating.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>SI tekshiruvi</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>SI xizmati matnni imlo, grammatika, ohang va spam filtrlari yoqtirmaydigan iboralar boʻyicha tekshiradi. Topilmalar maslahatlardir; sonda hech narsa oʻzgartirilmaydi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Til</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Matnni tekshirish</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>SI xizmatiga faqat sonning oʻz mazmuni, hal qilinmagan oʻrinbosarlari bilan yuboriladi; obunachilar maʼlumotlari yuborilmaydi.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>SI taklifi</translation>
     </message>
 </context>
 </TS>

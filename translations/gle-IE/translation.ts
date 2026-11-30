@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Tobscoir</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Á sheoladh</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Toradh anaithnid</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Chun socruithe do nuachtlitreach a chur in eagar, tabhair cuairt ar an nasc seo 
         <source>No newsletters available.</source>
         <translation>Níl aon nuachtlitreacha ar fáil.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Aontaím.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Chun socruithe do nuachtlitreach a chur in eagar, tabhair cuairt ar an nasc seo 
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Tá an seoladh ríomhphoist in úsáid ag úsáideoir nuachtlitreach eile cheana féin.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Toiliú</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ní féidir liostáil anseo leis an liosta %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Ní thairgeann an liosta %list an fhormáid aschuir %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Ní thairgeann na liostaí roghnaithe an tsuim %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ní hé leagan an toilithe an leagan reatha: is é %version an leagan reatha.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Tá téacs an toilithe athraithe. Léigh arís é, le do thoil.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Caithfidh tú aontú le téacs an toilithe.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Chun socruithe do nuachtlitreach a chur in eagar, tabhair cuairt ar an nasc seo 
     <message>
         <source>Remove subscription</source>
         <translation>Bain an síntiús</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Toiliú</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Mura tusa a sheol an t-iarratas seo, déan neamhaird den ríomhphost seo: ní at
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, seolta %date: %sent as %items ríomhphost</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Seachadadh</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Seachadta ag an cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Scuaine jabanna: níl aon jab ann fós</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Scuaine jabanna: theip ar an jab seachadta</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Scuaine jabanna: á sheoladh</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Scuaine jabanna: ag triail arís</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Scuaine jabanna: déanta</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Scuaine jabanna: ag fanacht</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Staid an jab</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>An chéad rith eile</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Iarrachtaí</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>An earráid dheireanach</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Theip ar jab seachadta an tseolta seo i ngach iarracht. Ní sheoltar faic go dtí go ndéanfar triail arís air sa scuaine jabanna.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ag fanacht</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>á sheoladh</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>seolta</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ag fanacht le hiarracht eile</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>dúnta</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>toradh anaithnid</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Seans go ndeachaigh ríomhphoist %count faighteoir amach, nó nach ndeachaigh: stop an próiseas a bhí á seoladh sular thaifead sé an toradh. Ní sheoltar arís iad mura roghnaíonn tú é sin.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Seol arís</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Seachadadh tríd an scuaine</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Téann seoltaí tríd an scuaine jabanna</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Casta air, ach níl sé ar fáil</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Níl an síneadh expqueue gníomhach sa rochtain suímh seo: seolann páirteanna an cronjob na nuachtlitreacha.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tá táblaí na scuaine jabanna ar iarraidh: seolann páirteanna an cronjob na nuachtlitreacha.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Seoltar %count mír a bhfuil toradh anaithnid acu arís.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Dúntar %count mír a bhfuil toradh anaithnid acu.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Is ea, ba mhaith liom an nuachtlitir a fháil trí ríomhphost. Ní úsáidtear mo sheoladh ríomhphoist ná na sonraí a chuirim isteach ach chun an nuachtlitir a sheoladh. Is féidir liom mo thoiliú a tharraingt siar am ar bith leis an nasc díliostála i ngach nuachtlitir.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Níl cead agat feidhm nuachtlitreach %function a úsáid.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>An iomarca iarratas nuachtlitreach: %limit ar a mhéad. Bain triail eile as i gceann %reset soicind.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Níl an nasc seo bailí (níos mó).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Níl an tseirbhís IS ar fáil.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Níl cead agat an tseirbhís IS a úsáid.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Níl cead agat samhail na seirbhíse IS a úsáid.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Níl an tseirbhís IS cumraithe i gceart.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ní féidir an tseirbhís IS a úsáid don eagrán seo: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Níor thug an tseirbhís IS aon fhreagra.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Níor thug an tseirbhís IS aon mholtaí inúsáidte. Bain triail eile as.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Níorbh fhéidir freagra na seirbhíse IS a léamh.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Theip ar an iarratas chuig an tseirbhís IS.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ní bhfuair athbhreithniú IS aon rud.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Tá an t-eagrán níos faide ná teorainn an athbhreithnithe: níor athbhreithníodh ach an chéad %count carachtar.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Níorbh fhéidir an t-eagrán a aimsiú.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Níorbh fhéidir an t-eagrán a rindreáil.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ní eagrán nuachtlitreach é seo.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ní ghlactar ach le hiarratais POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ordú anaithnid.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Níl cead agat nuachtlitreacha a sheoladh.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Seiceáil téacs: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>anaithnid</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tá %length carachtar san ábhar; is minic a ghearrtar níos mó ná %limit ar ghutháin.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Tá %length carachtar sa réamhcheanntásc (aicme %class); moltar %limit ar a mhéad.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Níl réamhcheanntásc ag an gcraiceann (eilimint leis an aicme %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Níl nasc díliostála ann.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Tá an téacs riachtanach "%text" ar iarraidh (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Níl téacs malartach ag íomhá.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Níl sprioc ag nasc.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Fuair an tseiceáil nasc go bhfuil an seoladh seo neamhbhailí (seiceáilte go deireanach: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Níor sheiceáil an tseiceáil nasc an seoladh seo fós.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tá an t-ábhar i gceannlitreacha den chuid is mó, rud a ghearrann scagairí turscair pionós air go minic.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tá %count comhartha uaillbhreasa san ábhar; is minic a spreagann níos mó ná %limit scagairí turscair.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Tá íomhánna sa leagan HTML ach níl ann ach %count carachtar téacs (moltar %limit ar a laghad).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Tá téacs IS nár sheiceáil aon duine fós sa réimse "%field" de "%object".</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Seiceáil téacs</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ní bhfuair an tseiceáil téacs aon rud.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Is rabhaidh iad na torthaí agus ní stopann siad an seoladh, mura bhfuil seiceáil déanta bacach ag an riarthóir. Ní stoptar seoladh tástála riamh.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Toradh</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formáid aschuir</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Cá háit</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>cuireann sé bac ar an seoladh</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nóta</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rabhadh</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>an t-eagrán</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IS — seiceáil</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Úsáid</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ag fiafraí den tseirbhís IS …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>litriú</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramadach</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>scagaire turscair</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>doiléir</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Moltaí ábhair</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Molann an tseirbhís IS ábhair don tástáil A/B ó ábhar an eagráin. Cuireann Úsáid moladh sa chéad leagan ábhair folamh; ní athraítear aon rud a chlóscríobh tú. Seiceáil gach moladh sula seolann tú.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mol ábhair</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Tá téacs i ngach leagan ábhair: folmhaigh ceann acu chun moladh a úsáid.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Athbhreithniú IS</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Déanann an tseirbhís IS athbhreithniú ar an téacs ó thaobh litrithe, gramadaí, toin agus foclaíochta nach maith le scagairí turscair. Leideanna iad na torthaí; ní athraítear aon rud san eagrán.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Teanga</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Athbhreithnigh an téacs</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ní sheoltar chuig an tseirbhís IS ach ábhar an eagráin féin, gan a áitchoinneálaithe a réiteach; gan aon sonraí síntiúsóirí.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Moladh IS</translation>
     </message>
 </context>
 </TS>

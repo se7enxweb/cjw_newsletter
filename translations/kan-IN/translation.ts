@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ಸ್ಥಗಿತಗೊಳಿಸು</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿದಿಲ್ಲ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ಯಾವುದೇ ಸುದ್ದಿಪತ್ರಗಳು ಲಭ್ಯವಿಲ್ಲ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ನಾನು ಒಪ್ಪುತ್ತೇನೆ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ಈ ಇಮೇಲ್ ಅನ್ನು ಈಗಾಗಲೇ ಇನ್ನೊಬ್ಬ ಸುದ್ದಿಪತ್ರ ಬಳಕೆದಾರರು ಬಳಸುತ್ತಿದ್ದಾರೆ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ಸಮ್ಮತಿ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ಪಟ್ಟಿ %list ಗೆ ಇಲ್ಲಿ ಚಂದಾದಾರರಾಗಲು ಸಾಧ್ಯವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ಪಟ್ಟಿ %list ಔಟ್‌ಪುಟ್ ಸ್ವರೂಪ %format ಅನ್ನು ನೀಡುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ಆಯ್ದ ಪಟ್ಟಿಗಳು ಆಸಕ್ತಿ %interest ಅನ್ನು ನೀಡುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ಸಮ್ಮತಿಯ ಆವೃತ್ತಿ ಪ್ರಸ್ತುತದ್ದಲ್ಲ: ಪ್ರಸ್ತುತ ಆವೃತ್ತಿ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ಸಮ್ಮತಿಯ ಪಠ್ಯ ಬದಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮತ್ತೆ ಓದಿ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ನೀವು ಸಮ್ಮತಿಯ ಪಠ್ಯಕ್ಕೆ ಒಪ್ಪಬೇಕು.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ಚಂದಾದಾರಿಕೆಯನ್ನು ತೆಗೆದುಹಾಕು</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ಸಮ್ಮತಿ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date ರಂದು ಕಳುಹಿಸಲಾಗಿದೆ: %items ಮೇಲ್‌ಗಳಲ್ಲಿ %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ವಿತರಣೆ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ಮೂಲಕ ವಿತರಿಸಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಇನ್ನೂ ಯಾವುದೇ ಕೆಲಸವಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ವಿತರಣಾ ಕೆಲಸ ವಿಫಲವಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಮರುಪ್ರಯತ್ನ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಮುಗಿದಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಕಾಯುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ಕೆಲಸದ ಸ್ಥಿತಿ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ಮುಂದಿನ ರನ್</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ಪ್ರಯತ್ನಗಳು</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ಕೊನೆಯ ದೋಷ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ಈ ಕಳುಹಿಸುವಿಕೆಯ ವಿತರಣಾ ಕೆಲಸ ಪ್ರತಿ ಪ್ರಯತ್ನದಲ್ಲೂ ವಿಫಲವಾಗಿದೆ. ಕೆಲಸದ ಸರತಿಯಲ್ಲಿ ಮರುಪ್ರಯತ್ನಿಸುವವರೆಗೆ ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ಕಾಯುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ಕಳುಹಿಸಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ಮರುಪ್ರಯತ್ನಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ಮುಚ್ಚಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿದಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count ಸ್ವೀಕರಿಸುವವರ ಮೇಲ್‌ಗಳು ಹೋಗಿರಬಹುದು ಅಥವಾ ಹೋಗದಿರಬಹುದು: ಅವುಗಳನ್ನು ಕಳುಹಿಸುತ್ತಿದ್ದ ಪ್ರಕ್ರಿಯೆ ಫಲಿತಾಂಶವನ್ನು ದಾಖಲಿಸುವ ಮೊದಲೇ ನಿಂತುಹೋಯಿತು. ನೀವು ಆಯ್ಕೆ ಮಾಡದ ಹೊರತು ಅವುಗಳನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ಮತ್ತೆ ಕಳುಹಿಸು</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ಮುಚ್ಚು</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ಸರತಿಯ ಮೂಲಕ ವಿತರಣೆ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ಕಳುಹಿಸುವಿಕೆಗಳು ಕೆಲಸದ ಸರತಿಯ ಮೂಲಕ ಹೋಗುತ್ತವೆ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ಆನ್ ಆಗಿದೆ, ಆದರೆ ಲಭ್ಯವಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue ವಿಸ್ತರಣೆ ಈ ಸೈಟ್ ಪ್ರವೇಶದಲ್ಲಿ ಸಕ್ರಿಯವಾಗಿಲ್ಲ: cronjob ಭಾಗಗಳು ಸುದ್ದಿಪತ್ರಗಳನ್ನು ಕಳುಹಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ಕೆಲಸದ ಸರತಿಯ ಕೋಷ್ಟಕಗಳು ಇಲ್ಲ: cronjob ಭಾಗಗಳು ಸುದ್ದಿಪತ್ರಗಳನ್ನು ಕಳುಹಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿಯದ %count ಐಟಂಗಳನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿಯದ %count ಐಟಂಗಳನ್ನು ಮುಚ್ಚಲಾಗುತ್ತಿದೆ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ಹೌದು, ನಾನು ಸುದ್ದಿಪತ್ರವನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಪಡೆಯಲು ಬಯಸುತ್ತೇನೆ. ನನ್ನ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು ನಾನು ನಮೂದಿಸುವ ವಿವರಗಳನ್ನು ಸುದ್ದಿಪತ್ರ ಕಳುಹಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. ಪ್ರತಿ ಸುದ್ದಿಪತ್ರದಲ್ಲಿರುವ ಅನ್‌ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಲಿಂಕ್ ಮೂಲಕ ನಾನು ಯಾವಾಗ ಬೇಕಾದರೂ ನನ್ನ ಸಮ್ಮತಿಯನ್ನು ಹಿಂಪಡೆಯಬಹುದು.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ಸುದ್ದಿಪತ್ರ ಕಾರ್ಯ %function ಅನ್ನು ಬಳಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ಹೆಚ್ಚು ಸುದ್ದಿಪತ್ರ ವಿನಂತಿಗಳು: ಗರಿಷ್ಠ %limit. %reset ಸೆಕೆಂಡುಗಳ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ಈ ಲಿಂಕ್ ಮಾನ್ಯವಾಗಿಲ್ಲ (ಇನ್ನು ಮುಂದೆ).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI ಸೇವೆ ಲಭ್ಯವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI ಸೇವೆಯನ್ನು ಬಳಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI ಸೇವೆಯ ಮಾದರಿಯನ್ನು ಬಳಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI ಸೇವೆಯನ್ನು ಸರಿಯಾಗಿ ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ಈ ಸಂಚಿಕೆಗೆ AI ಸೇವೆಯನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI ಸೇವೆ ಉತ್ತರ ನೀಡಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI ಸೇವೆ ಬಳಸಬಹುದಾದ ಪ್ರಸ್ತಾವನೆಗಳನ್ನು ನೀಡಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI ಸೇವೆಯ ಉತ್ತರವನ್ನು ಓದಲಾಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI ಸೇವೆಗೆ ವಿನಂತಿ ವಿಫಲವಾಗಿದೆ.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI ಪರಿಶೀಲನೆಗೆ ಏನೂ ಸಿಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ಸಂಚಿಕೆ ಪರಿಶೀಲನಾ ಮಿತಿಗಿಂತ ಉದ್ದವಾಗಿದೆ: ಮೊದಲ %count ಅಕ್ಷರಗಳನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ಸಂಚಿಕೆ ಕಂಡುಬಂದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ಸಂಚಿಕೆಯನ್ನು ರೆಂಡರ್ ಮಾಡಲಾಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ಇದು ಸುದ್ದಿಪತ್ರದ ಸಂಚಿಕೆಯಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST ವಿನಂತಿಗಳನ್ನು ಮಾತ್ರ ಸ್ವೀಕರಿಸಲಾಗುತ್ತದೆ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ಅಜ್ಞಾತ ಆಜ್ಞೆ.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ಸುದ್ದಿಪತ್ರಗಳನ್ನು ಕಳುಹಿಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ಪಠ್ಯ ಪರಿಶೀಲನೆ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ತಿಳಿದಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ವಿಷಯದಲ್ಲಿ %length ಅಕ್ಷರಗಳಿವೆ; %limit ಕ್ಕಿಂತ ಹೆಚ್ಚು ಫೋನ್‌ಗಳಲ್ಲಿ ಹೆಚ್ಚಾಗಿ ಕತ್ತರಿಸಲ್ಪಡುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ಪ್ರೀಹೆಡರ್‌ನಲ್ಲಿ (ವರ್ಗ %class) %length ಅಕ್ಷರಗಳಿವೆ; ಗರಿಷ್ಠ %limit ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>ಸ್ಕಿನ್‌ನಲ್ಲಿ ಪ್ರೀಹೆಡರ್ ಇಲ್ಲ (%class ವರ್ಗದ ಅಂಶ).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>ಅನ್‌ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಲಿಂಕ್ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ಅಗತ್ಯ ಪಠ್ಯ "%text" ಇಲ್ಲ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ಒಂದು ಚಿತ್ರಕ್ಕೆ ಪರ್ಯಾಯ ಪಠ್ಯವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ಒಂದು ಲಿಂಕ್‌ಗೆ ಗುರಿಯಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ಲಿಂಕ್ ಪರಿಶೀಲನೆ ಈ ವಿಳಾಸವನ್ನು ಅಮಾನ್ಯವೆಂದು ಕಂಡಿದೆ (ಕೊನೆಯ ಪರಿಶೀಲನೆ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ಲಿಂಕ್ ಪರಿಶೀಲನೆ ಈ ವಿಳಾಸವನ್ನು ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ವಿಷಯ ಹೆಚ್ಚಾಗಿ ದೊಡ್ಡಕ್ಷರಗಳಲ್ಲಿದೆ, ಇದನ್ನು ಸ್ಪ್ಯಾಮ್ ಫಿಲ್ಟರ್‌ಗಳು ಹೆಚ್ಚಾಗಿ ದಂಡಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ವಿಷಯದಲ್ಲಿ %count ಆಶ್ಚರ್ಯಸೂಚಕ ಚಿಹ್ನೆಗಳಿವೆ; %limit ಕ್ಕಿಂತ ಹೆಚ್ಚು ಹೆಚ್ಚಾಗಿ ಸ್ಪ್ಯಾಮ್ ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML ಆವೃತ್ತಿಯಲ್ಲಿ ಚಿತ್ರಗಳಿವೆ ಆದರೆ %count ಅಕ್ಷರಗಳ ಪಠ್ಯ ಮಾತ್ರ ಇದೆ (ಕನಿಷ್ಠ %limit ಶಿಫಾರಸು).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" ನ "%field" ಕ್ಷೇತ್ರದಲ್ಲಿ ಯಾರೂ ಪರಿಶೀಲಿಸದ AI ಪಠ್ಯ ಇನ್ನೂ ಇದೆ.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ಪಠ್ಯ ಪರಿಶೀಲನೆ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ಸರಿ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ಪಠ್ಯ ಪರಿಶೀಲನೆಗೆ ಏನೂ ಸಿಗಲಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>ಕಂಡುಬಂದವು ಎಚ್ಚರಿಕೆಗಳು ಮತ್ತು ಕಳುಹಿಸುವಿಕೆಯನ್ನು ನಿಲ್ಲಿಸುವುದಿಲ್ಲ, ನಿರ್ವಾಹಕರು ಯಾವುದಾದರೂ ಪರಿಶೀಲನೆಯನ್ನು ತಡೆಯುವಂತೆ ಮಾಡದ ಹೊರತು. ಪರೀಕ್ಷಾ ಕಳುಹಿಸುವಿಕೆಯನ್ನು ಎಂದಿಗೂ ನಿಲ್ಲಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>ಕಂಡುಬಂದದ್ದು</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ಔಟ್‌ಪುಟ್ ಸ್ವರೂಪ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ಎಲ್ಲಿ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ಕಳುಹಿಸುವಿಕೆಯನ್ನು ತಡೆಯುತ್ತದೆ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ಟಿಪ್ಪಣಿ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ಎಚ್ಚರಿಕೆ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ಸಂಚಿಕೆ</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ಪರಿಶೀಲಿಸು</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ಬಳಸು</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI ಸೇವೆಯನ್ನು ಕೇಳಲಾಗುತ್ತಿದೆ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ಕಾಗುಣಿತ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ವ್ಯಾಕರಣ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ಧಾಟಿ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ಸ್ಪ್ಯಾಮ್ ಫಿಲ್ಟರ್</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ಅಸ್ಪಷ್ಟ</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ವಿಷಯ ಪ್ರಸ್ತಾವನೆಗಳು</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI ಸೇವೆ ಸಂಚಿಕೆಯ ವಿಷಯವಸ್ತುವಿನಿಂದ A/B ಪರೀಕ್ಷೆಗೆ ವಿಷಯಗಳನ್ನು ಪ್ರಸ್ತಾಪಿಸುತ್ತದೆ. ಬಳಸು ಪ್ರಸ್ತಾವನೆಯನ್ನು ಮೊದಲ ಖಾಲಿ ವಿಷಯ ರೂಪಾಂತರದಲ್ಲಿ ಇಡುತ್ತದೆ; ನೀವು ಟೈಪ್ ಮಾಡಿದ ಯಾವುದನ್ನೂ ಬದಲಾಯಿಸಲಾಗುವುದಿಲ್ಲ. ಕಳುಹಿಸುವ ಮೊದಲು ಪ್ರತಿ ಪ್ರಸ್ತಾವನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ವಿಷಯಗಳನ್ನು ಪ್ರಸ್ತಾಪಿಸು</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ಪ್ರತಿ ವಿಷಯ ರೂಪಾಂತರದಲ್ಲಿ ಪಠ್ಯವಿದೆ: ಪ್ರಸ್ತಾವನೆಯನ್ನು ಬಳಸಲು ಒಂದನ್ನು ಖಾಲಿ ಮಾಡಿ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI ಪರಿಶೀಲನೆ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI ಸೇವೆ ಪಠ್ಯವನ್ನು ಕಾಗುಣಿತ, ವ್ಯಾಕರಣ, ಧಾಟಿ ಮತ್ತು ಸ್ಪ್ಯಾಮ್ ಫಿಲ್ಟರ್‌ಗಳಿಗೆ ಇಷ್ಟವಾಗದ ಪದಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ. ಕಂಡುಬಂದವು ಸುಳಿವುಗಳು; ಸಂಚಿಕೆಯಲ್ಲಿ ಏನನ್ನೂ ಬದಲಾಯಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ಭಾಷೆ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ಪಠ್ಯವನ್ನು ಪರಿಶೀಲಿಸು</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ಸಂಚಿಕೆಯ ಸ್ವಂತ ವಿಷಯವಸ್ತು ಮಾತ್ರ, ಪರಿಹರಿಸದ ಪ್ಲೇಸ್‌ಹೋಲ್ಡರ್‌ಗಳೊಂದಿಗೆ, AI ಸೇವೆಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ; ಚಂದಾದಾರರ ಯಾವುದೇ ಡೇಟಾ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI ಪ್ರಸ್ತಾವನೆ</translation>
     </message>
 </context>
 </TS>

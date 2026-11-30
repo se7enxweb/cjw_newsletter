@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ڇڏي ڏيو</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>موڪليو پيو وڃي</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نتيجو اڻڄاتل</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ڪو نيوز ليٽر دستياب ناهي.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>مان متفق آهيان.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>اي ميل اڳ ۾ ئي ٻئي نيوز ليٽر استعمال ڪندڙ جي استعمال ۾ آهي.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضامندي</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>هتي فهرست %list جي رڪنيت نٿي وٺي سگهجي.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>فهرست %list آئوٽ پٽ فارميٽ %format نٿي ڏئي.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>چونڊيل فهرستون دلچسپي %interest نٿيون ڏين.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>رضامنديءَ جو ورزن موجوده ناهي: موجوده ورزن %version آهي.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>رضامنديءَ جو متن بدلجي ويو آهي. مهرباني ڪري ان کي ٻيهر پڙهو.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>توهان کي رضامنديءَ جي متن سان متفق ٿيڻو پوندو.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>سبسڪرپشن هٽايو</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضامندي</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، %date تي موڪليو: %items ميلن مان %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>پهچائڻ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ذريعي پهچايو ويو</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>جاب قطار: اڃا ڪا جاب ناهي</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>جاب قطار: پهچائڻ جي جاب ناڪام ٿي</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>جاب قطار: موڪليو پيو وڃي</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>جاب قطار: ٻيهر ڪوشش</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>جاب قطار: مڪمل</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>جاب قطار: انتظار ۾</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>جاب جي حالت</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ايندڙ رن</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ڪوششون</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>آخري غلطي</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>هن موڪل جي پهچائڻ واري جاب هر ڪوشش ۾ ناڪام ٿي. جيستائين جاب قطار ۾ ان کي ٻيهر نه آزمايو وڃي، ڪجهه به نٿو موڪليو وڃي.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>انتظار ۾</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>موڪليو پيو وڃي</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>موڪليو ويو</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ٻيهر ڪوشش جي انتظار ۾</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>بند</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نتيجو اڻڄاتل</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count وصول ڪندڙن جون اي ميلون شايد هليون ويون هجن، شايد نه: انهن کي موڪليندڙ عمل نتيجو درج ڪرڻ کان اڳ رڪجي ويو. جيستائين توهان ائين نه چونڊيو، اهي ٻيهر نه موڪليون وينديون.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ٻيهر موڪليو</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بند ڪريو</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>قطار ذريعي پهچائڻ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>موڪلون جاب قطار مان گذرن ٿيون</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>چالو آهي، پر دستياب ناهي</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ايڪسٽينشن expqueue هن سائيٽ رسائي ۾ فعال ناهي: cronjob جا حصا نيوز ليٽر موڪلين ٿا.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>جاب قطار جا ٽيبل موجود ناهن: cronjob جا حصا نيوز ليٽر موڪلين ٿا.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>اڻڄاتل نتيجي وارا %count آئٽم ٻيهر موڪليا پيا وڃن.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>اڻڄاتل نتيجي وارا %count آئٽم بند ڪيا پيا وڃن.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ها، مان نيوز ليٽر اي ميل ذريعي حاصل ڪرڻ چاهيان ٿو/ٿي. منهنجو اي ميل پتو ۽ منهنجون داخل ڪيل تفصيلون رڳو نيوز ليٽر موڪلڻ لاءِ استعمال ٿين ٿيون. مان هر نيوز ليٽر ۾ ڏنل رڪنيت ختم ڪرڻ واري لنڪ سان ڪنهن به وقت پنهنجي رضامندي واپس وٺي سگهان ٿو/ٿي.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>توهان کي نيوز ليٽر فنڪشن %function استعمال ڪرڻ جي اجازت ناهي.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>نيوز ليٽر جون تمام گهڻيون درخواستون: وڌ ۾ وڌ %limit. %reset سيڪنڊن بعد ٻيهر ڪوشش ڪريو.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>هي لنڪ (هاڻي) صحيح ناهي.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>اي آءِ سروس دستياب ناهي.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>توهان کي اي آءِ سروس استعمال ڪرڻ جي اجازت ناهي.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>توهان کي اي آءِ سروس جو ماڊل استعمال ڪرڻ جي اجازت ناهي.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>اي آءِ سروس صحيح طرح ترتيب ڏنل ناهي.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>هن ايڊيشن لاءِ اي آءِ سروس استعمال نٿي ڪري سگهجي: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>اي آءِ سروس ڪو جواب نه ڏنو.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>اي آءِ سروس ڪارائتيون تجويزون نه ڏنيون. ٻيهر ڪوشش ڪريو.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>اي آءِ سروس جو جواب پڙهي نه سگهيو.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>اي آءِ سروس ڏانهن درخواست ناڪام ٿي.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>اي آءِ جائزي کي ڪجهه نه مليو.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ايڊيشن جائزي جي حد کان ڊگهو آهي: رڳو پهريان %count اکر جانچيا ويا.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ايڊيشن نه مليو.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ايڊيشن رينڊر نه ٿي سگهيو.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>هي نيوز ليٽر جو ايڊيشن ناهي.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>رڳو POST درخواستون قبول ٿين ٿيون.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>اڻڄاتل ڪمانڊ.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>توهان کي نيوز ليٽر موڪلڻ جي اجازت ناهي.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>متن جي جانچ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>اڻڄاتل</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>موضوع ۾ %length اکر آهن؛ %limit کان وڌيڪ اڪثر فون تي ڪٽجي ويندا آهن.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>پري هيڊر (ڪلاس %class) ۾ %length اکر آهن؛ وڌ ۾ وڌ %limit جي سفارش آهي.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>اسڪن ۾ ڪو پري هيڊر ناهي (ڪلاس %class وارو عنصر).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>رڪنيت ختم ڪرڻ جي ڪا لنڪ ناهي.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>لازمي متن "%text" موجود ناهي (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>هڪ تصوير جو ڪو متبادل متن ناهي.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>هڪ لنڪ جو ڪو هدف ناهي.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>لنڪ جانچ هن پتي کي غلط ڏٺو (آخري جانچ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>لنڪ جانچ اڃا هن پتي کي نه جانچيو آهي.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>موضوع گهڻو ڪري وڏن اکرن ۾ آهي، جنهن تي اسپام فلٽر اڪثر سزا ڏيندا آهن.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>موضوع ۾ %count عجب جا نشان آهن؛ %limit کان وڌيڪ اڪثر اسپام فلٽر چالو ڪري ڇڏيندا آهن.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML ورزن ۾ تصويرون آهن پر رڳو %count اکر متن آهي (گهٽ ۾ گهٽ %limit جي سفارش).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" جي فيلڊ "%field" ۾ اڃا به اي آءِ جو متن آهي جنهن کي ڪنهن به نه جانچيو.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>متن جي جانچ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ٺيڪ آهي</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>متن جي جانچ کي ڪجهه نه مليو.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>نتيجا خبرداريون آهن ۽ موڪل نٿا روڪين، جيستائين منتظم ڪنهن جانچ کي روڪيندڙ نه بڻايو هجي. آزمائشي موڪل ڪڏهن به نٿي روڪي وڃي.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>نتيجو</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>آئوٽ پٽ فارميٽ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ڪٿي</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>موڪل روڪي ٿو</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>نوٽ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>خبرداري</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ايڊيشن</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>اي آءِ — جانچيو</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>استعمال ڪريو</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>اي آءِ سروس کان پڇيو پيو وڃي …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>اکر جوڙ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>گرامر</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>لهجو</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>اسپام فلٽر</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>غير واضح</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>موضوع جون تجويزون</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>اي آءِ سروس ايڊيشن جي مواد مان A/B ٽيسٽ لاءِ موضوع تجويز ڪري ٿي. استعمال ڪريو تجويز کي پهرين خالي موضوع شڪل ۾ رکي ٿو؛ توهان جو لکيل ڪجهه به نٿو بدلجي. موڪلڻ کان اڳ هر تجويز جانچيو.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>موضوع تجويز ڪريو</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>هر موضوع شڪل ۾ متن آهي: تجويز استعمال ڪرڻ لاءِ هڪ کي خالي ڪريو.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>اي آءِ جائزو</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>اي آءِ سروس متن جو اکر جوڙ، گرامر، لهجي ۽ انهن لفظن لاءِ جائزو وٺي ٿي جيڪي اسپام فلٽرن کي نه وڻندا آهن. نتيجا اشارا آهن؛ ايڊيشن ۾ ڪجهه به نٿو بدلجي.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ٻولي</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>متن جو جائزو وٺو</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>اي آءِ سروس ڏانهن رڳو ايڊيشن جو پنهنجو مواد، اڻ حل ٿيل پليس هولڊرن سان، موڪليو وڃي ٿو؛ ميمبرن جو ڪو ڊيٽا نه.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>اي آءِ تجويز</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>בטלא</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>משתדרא</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>פולטא לא ידיעא</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>לית גליונא אחבריא דמשתכחין.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>משתלם אנא.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ברידא אלקטרוניא הנא השא מתפלח מן מפלחנא אחרנא דגליונא אחבריא.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>שלמותא</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>לרשימתא %list לא משכחא משתמענותא הרכא.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>רשימתא %list לא יהבא פורמאט דפולטא %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>רשימתא דגביתון לא יהבן נציחותא %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>נוסחא דשלמותא לא הי דהשא: נוסחא דהשא %version הי.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>כתבא דשלמותא אשתחלף. בבעו קרו לה תוב.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ולא לכון למשתלמו לכתבא דשלמותא.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>שקלא דאשתרכותא</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>שלמותא</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name”, אשתדר %date: %sent מן %items ברידא</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>משלמנותא</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>אשתלם בידא דcron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>סדרא דעבדא: עדכיל לית עבדא</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>סדרא דעבדא: עבדא דמשלמנותא לא אצלח</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>סדרא דעבדא: משתדרא</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>סדרא דעבדא: נסיונא תוב</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>סדרא דעבדא: שלם</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>סדרא דעבדא: מסכא</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>מקמא דעבדא</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>רהטא דבתרה</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>נסיונא</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>טעיותא אחריתא</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>עבדא דמשלמנותא דהנא שודרא לא אצלח בכל נסיונא. מדם לא משתדר עדמא דנתנסא תוב בסדרא דעבדא.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>מסכא</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>משתדרא</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>אשתדר</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>מסכא לנסיונא אחרנא</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>אחידא</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>פולטא לא ידיעא</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>אגרתא דברידא ד%count מקבלנא אפשר דנפקו ואפשר דלא: סוערנא דמשדר הוא להין קם קדם דנכתוב לפולטא. לא משתדרן תוב אלא אן אנתון גביתון הכנא.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>שדרא תוב</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>אחודא</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>משלמנותא בסדרא</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>שודרא עברין בסדרא דעבדא</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>מנהרא, אלא לא מטיא</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>תוספתא expqueue לא פעלא בהנא מעלנא דאתרא: מנותא דcronjob משדרן לאגרתא דחודתא.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>פנקיתא דסדרא דעבדא חסירן: מנותא דcronjob משדרן לאגרתא דחודתא.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>מנותא דפולטא לא ידיעא (%count) משתדרן תוב.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>מנותא דפולטא לא ידיעא (%count) מתאחדן.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>אין, צבא אנא למקבלו אגרתא דחודתא בברידא אלקטרוניא. מונעא דברידא דילי ומלא דמעלנא אנא משתמשן בלחוד לשודרא דאגרתא דחודתא. משכח אנא למשקל שלמותי בכל זבן בקטרא דפרישותא מן משתמענותא דאית בכל אגרתא דחודתא.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>לא שליט לכון למשתמשו בסועורא דאגרתא דחודתא %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>סגיאין שאלתא דאגרתא דחודתא: לכל היותר %limit. נסו תוב בתר %reset רפפא.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>הנא קטרא לא שריר (תוב).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>תשמשתא דהונא עבידא לא מטיא.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>לא שליט לכון למשתמשו בתשמשתא דהונא עבידא.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>לא שליט לכון למשתמשו בדמותא דתשמשתא דהונא עבידא.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>תשמשתא דהונא עבידא לא מטכסא שפיר.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>תשמשתא דהונא עבידא לא שליט דתשתמש להנא מפקתא: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>תשמשתא דהונא עבידא לא יהבת פתגמא.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>תשמשתא דהונא עבידא לא יהבת מתיותא דמתחשחן. נסו תוב.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>פתגמא דתשמשתא דהונא עבידא לא אשתכח למקריה.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>שאלתא לתשמשתא דהונא עבידא לא אצלחת.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>בוחרנא דהונא עבידא מדם לא אשכח.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>מפקתא אריכא מן תחומא דבוחרנא: בלחוד %count אתותא קדמיתא אתבחרו.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>מפקתא לא אשתכחת.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>מפקתא לא אשתכחת למתחזיו.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>הדא לא הי מפקתא דאגרתא דחודתא.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>בלחוד שאלתא POST מתקבלן.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>פוקדנא לא ידיעא.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>לא שליט לכון למשדרו אגרתא דחודתא.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>בוחרנא דכתבא: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>לא ידיעא</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>למלתא דשליחותא אית %length אתותא; יתיר מן %limit מתפסקן זבנין סגיאן בטלפונא.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>לרישא קדמיא (גנסא %class) אית %length אתותא; מתפקדין לכל היותר %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>לעטפא לית רישא קדמיא (הדמא עם גנסא %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>לית קטרא דפרישותא מן משתמענותא.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>כתבא דאנגקיא "%text" חסיר (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>לצורתא חדא לית כתבא חלופא.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>לקטרא חד לית נישא.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>בוחרנא דקטרא אשכח להנא מונעא דלא שריר (בוחרנא אחריא: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>בוחרנא דקטרא עדכיל לא בחר להנא מונעא.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>מלתא דשליחותא ביתירותא באתותא רורבתא, הי דמסננא דספאם זבנין סגיאן מתבעין עליה.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>למלתא דשליחותא אית %count רושמא דתהרא; יתיר מן %limit זבנין סגיאן מעירין למסננא דספאם.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>לנוסחא דHTML אית צורתא אלא בלחוד %count אתותא דכתבא (מתפקדין לפחות %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>חקלא "%field" ד"%object" עדכיל אית בה כתבא דהונא עבידא דאנש לא בחרה.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>בוחרנא דכתבא</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>שפיר</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>בוחרנא דכתבא מדם לא אשכח.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>משכחתא זהירותא אנין ולא כליין לשודרא, אלא אן מדברנא עבד בוחרנא חד כליא. שודרא דנסיונא לעלם לא מתכלא.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>משכחתא</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>פורמאט דפולטא</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>איכא</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>כלא לשודרא</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>רושמא</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>זהירותא</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>מפקתא</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>הונא עבידא — בחר</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>אשתמש</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>משתאלא תשמשתא דהונא עבידא …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>כתיבותא</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>גרמטיקי</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>קלא</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>מסננא דספאם</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>לא פציחא</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>מתיותא דמלתא דשליחותא</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>תשמשתא דהונא עבידא מתיא מלא דשליחותא לנסיונא A/B מן מדם דמפקתא. אשתמש סאם מתיותא בחלופא קדמיא סריקא דמלתא דשליחותא; מדם דכתבתון לא משתחלף. בחרו כל מתיותא קדם דמשדרין אנתון.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>אתא מלא דשליחותא</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>כל חלופא דמלתא דשליחותא אית בה כתבא: סרוקו חד דתשתמשון במתיותא.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>בוחרנא דהונא עבידא</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>תשמשתא דהונא עבידא בחרא לכתבא על כתיבותא, גרמטיקי, קלא ומלא דמסננא דספאם לא רחמין. משכחתא רמזא אנין; מדם לא משתחלף במפקתא.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>לשנא</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>בחר לכתבא</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>בלחוד מדם דילה דמפקתא משתדר לתשמשתא דהונא עבידא, עם דוכיתא דלא שרין; לית מלא דמשתמעניא.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>מתיותא דהונא עבידא</translation>
     </message>
 </context>
 </TS>

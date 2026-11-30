@@ -990,6 +990,14 @@
         <source>Abort</source>
         <translation>Afbryd</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Sendes</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ukendt resultat</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2113,6 +2121,10 @@ For at redigere dine indstillinger for nyhedsbrevet skal du besøge følgende li
         <source>No newsletters available.</source>
         <translation>Ingen nyhedsbreve tilgængelige.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Jeg accepterer.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2254,6 +2266,34 @@ For at redigere dine indstillinger for nyhedsbrevet skal du besøge følgende li
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-mailadressen bruges allerede af en anden nyhedsbrevsbruger.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samtykke</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Listen %list kan ikke abonneres på her.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Listen %list tilbyder ikke outputformatet %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>De valgte lister tilbyder ikke interessen %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Samtykkets version er ikke den aktuelle: den aktuelle version er %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Samtykketeksten er ændret. Læs den venligst igen.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Du skal acceptere samtykketeksten.</translation>
     </message>
 </context>
 <context>
@@ -2767,6 +2807,10 @@ For at redigere dine indstillinger for nyhedsbrevet skal du besøge følgende li
     <message>
         <source>Remove subscription</source>
         <translation>Fjern abonnement</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samtykke</translation>
     </message>
     <message>
         <source>Remove subscription by admin</source>
@@ -8576,6 +8620,394 @@ Hvis du ikke har sendt denne anmodning, kan du se bort fra denne mail: intet æn
     <message>
         <source>Taken off the newsletter blacklist</source>
         <translation>Fjernet fra nyhedsbrevets blokeringsliste</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Levering</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Leveret af cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Jobkø: endnu intet job</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Jobkø: leveringsjobbet mislykkedes</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Jobkø: sender</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Jobkø: prøver igen</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Jobkø: færdig</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Jobkø: venter</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Jobstatus</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Næste kørsel</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Forsøg</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Seneste fejl</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Leveringsjobbet for denne udsendelse mislykkedes ved hvert forsøg. Intet sendes, før det prøves igen i jobkøen.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>venter</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>sendes</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>sendt</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>venter på nyt forsøg</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>lukket</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ukendt resultat</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Mailene til %count modtagere er måske sendt, måske ikke: processen, der sendte dem, stoppede, før den registrerede resultatet. De sendes ikke igen, medmindre du vælger det.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Send igen</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Luk</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Levering via køen</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Udsendelser går gennem jobkøen</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Slået til, men ikke tilgængelig</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Udvidelsen expqueue er ikke aktiv i denne siteaccess: cronjob-delene sender nyhedsbrevene.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Jobkøens tabeller mangler: cronjob-delene sender nyhedsbrevene.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count elementer med ukendt resultat sendes igen.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count elementer med ukendt resultat lukkes.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ja, jeg vil gerne modtage nyhedsbrevet via e-mail. Min e-mailadresse og de oplysninger, jeg indtaster, bruges kun til at sende nyhedsbrevet. Jeg kan til enhver tid trække mit samtykke tilbage via afmeldingslinket i hvert nyhedsbrev.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Du må ikke bruge nyhedsbrevsfunktionen %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>For mange nyhedsbrevsforespørgsler: højst %limit. Prøv igen om %reset sekunder.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Dette link er ikke (længere) gyldigt.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI-tjenesten er ikke tilgængelig.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Du må ikke bruge AI-tjenesten.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Du må ikke bruge AI-tjenestens model.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI-tjenesten er ikke konfigureret korrekt.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>AI-tjenesten må ikke bruges til denne udgave: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI-tjenesten gav intet svar.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI-tjenesten gav ingen brugbare forslag. Prøv igen.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI-tjenestens svar kunne ikke læses.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Forespørgslen til AI-tjenesten mislykkedes.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI-gennemgangen fandt intet.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Udgaven er længere end gennemgangsgrænsen: kun de første %count tegn blev gennemgået.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Udgaven blev ikke fundet.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Udgaven kunne ikke gengives.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Dette er ikke en nyhedsbrevsudgave.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Kun POST-forespørgsler accepteres.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ukendt kommando.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Du må ikke sende nyhedsbreve.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Tekstkontrol: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ukendt</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Emnet har %length tegn; mere end %limit afkortes ofte på telefoner.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Preheaderen (klasse %class) har %length tegn; højst %limit anbefales.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Temaet har ingen preheader (et element med klassen %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Intet afmeldingslink.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Den påkrævede tekst "%text" mangler (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Et billede har ingen alternativ tekst.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Et link har intet mål.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Linkkontrollen fandt denne adresse ugyldig (sidst kontrolleret: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Linkkontrollen har endnu ikke kontrolleret denne adresse.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Emnet er mest med store bogstaver, hvilket spamfiltre ofte straffer.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Emnet har %count udråbstegn; mere end %limit udløser ofte spamfiltre.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-versionen har billeder, men kun %count tegn tekst (mindst %limit anbefales).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Feltet "%field" i "%object" indeholder stadig AI-tekst, som ingen har kontrolleret.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Tekstkontrol</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Tekstkontrollen fandt intet.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Fund er advarsler og stopper ikke udsendelsen, medmindre administratoren har gjort en kontrol blokerende. En testudsendelse stoppes aldrig.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Fund</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Outputformat</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hvor</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokerer udsendelsen</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>bemærkning</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>advarsel</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>udgaven</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kontrollér</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Brug</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Spørger AI-tjenesten …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>stavning</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatik</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tone</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamfilter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>uklart</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Emneforslag</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI-tjenesten foreslår emner til A/B-testen ud fra udgavens indhold. Brug sætter et forslag ind i den første tomme emnevariant; intet, du har skrevet, erstattes. Kontrollér hvert forslag, før du sender.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Foreslå emner</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Alle emnevarianter indeholder tekst: tøm én for at bruge et forslag.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI-gennemgang</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI-tjenesten gennemgår teksten for stavning, grammatik, tone og formuleringer, som spamfiltre ikke kan lide. Fundene er tips; intet i udgaven ændres.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Sprog</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Gennemgå teksten</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Kun udgavens eget indhold sendes til AI-tjenesten, med pladsholderne uopløste; ingen abonnentdata.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI-forslag</translation>
     </message>
 </context>
 </TS>

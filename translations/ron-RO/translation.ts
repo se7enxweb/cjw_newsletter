@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Oprire</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Se trimite</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Rezultat necunoscut</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Pentru a vă edita setările buletinului informativ, vizitați următorul link:
         <source>No newsletters available.</source>
         <translation>Nu există buletine informative disponibile.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Sunt de acord.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Pentru a vă edita setările buletinului informativ, vizitați următorul link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Adresa de e-mail este deja folosită de un alt utilizator de buletin informativ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consimțământ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>La lista %list nu vă puteți abona aici.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lista %list nu oferă formatul de ieșire %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Listele alese nu oferă interesul %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versiunea consimțământului nu este cea actuală: versiunea actuală este %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Textul consimțământului s-a schimbat. Vă rugăm să îl citiți din nou.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Trebuie să fiți de acord cu textul consimțământului.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Pentru a vă edita setările buletinului informativ, vizitați următorul link:
     <message>
         <source>Remove subscription</source>
         <translation>Eliminare abonament</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consimțământ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Dacă nu ați trimis această solicitare, ignorați acest e-mail: nu se schimbă
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name”, trimis %date: %sent din %items e-mailuri</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Livrare</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Livrat prin cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Coada de joburi: încă niciun job</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Coada de joburi: jobul de trimitere a eșuat</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Coada de joburi: se trimite</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Coada de joburi: se reîncearcă</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Coada de joburi: finalizat</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Coada de joburi: în așteptare</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Starea jobului</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Următoarea rulare</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Încercări</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ultima eroare</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Jobul de livrare al acestei trimiteri a eșuat la fiecare încercare. Nu se trimite nimic până când nu este reîncercat în coada de joburi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>în așteptare</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>în curs de trimitere</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>trimis</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>în așteptarea unei reîncercări</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>închis</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>rezultat necunoscut</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-mailurile a %count destinatari este posibil să fi plecat sau nu: procesul care le trimitea s-a oprit înainte de a înregistra rezultatul. Nu sunt trimise din nou decât dacă alegeți acest lucru.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Trimite din nou</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Închide</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Livrare prin coadă</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Trimiterile trec prin coada de joburi</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activat, dar indisponibil</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Extensia expqueue nu este activă în acest acces la site: părțile cronjob trimit buletinele informative.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabelele cozii de joburi lipsesc: părțile cronjob trimit buletinele informative.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count elemente cu rezultat necunoscut sunt trimise din nou.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count elemente cu rezultat necunoscut sunt închise.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Da, doresc să primesc buletinul informativ prin e-mail. Adresa mea de e-mail și datele pe care le introduc sunt folosite doar pentru trimiterea buletinului informativ. Îmi pot retrage consimțământul în orice moment prin linkul de dezabonare din fiecare buletin informativ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nu aveți voie să folosiți funcția de buletin informativ %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Prea multe cereri de buletin informativ: cel mult %limit. Încercați din nou peste %reset secunde.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Acest link nu este (mai) valid.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Serviciul AI nu este disponibil.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Nu aveți voie să folosiți serviciul AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Nu aveți voie să folosiți modelul serviciului AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Serviciul AI nu este configurat corect.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Serviciul AI nu poate fi folosit pentru această ediție: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Serviciul AI nu a dat niciun răspuns.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Serviciul AI nu a dat propuneri utilizabile. Încercați din nou.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Răspunsul serviciului AI nu a putut fi citit.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Cererea către serviciul AI a eșuat.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Verificarea AI nu a găsit nimic.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ediția depășește limita de verificare: au fost verificate doar primele %count caractere.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Ediția nu a fost găsită.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Ediția nu a putut fi generată.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Aceasta nu este o ediție de buletin informativ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Sunt acceptate doar cereri POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Comandă necunoscută.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Nu aveți voie să trimiteți buletine informative.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Verificarea textului: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>necunoscut</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Subiectul are %length caractere; peste %limit este adesea tăiat pe telefoane.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Preheaderul (clasa %class) are %length caractere; se recomandă cel mult %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Tema nu are preheader (un element cu clasa %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Niciun link de dezabonare.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Textul obligatoriu „%text” lipsește (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>O imagine nu are text alternativ.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Un link nu are destinație.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Verificarea linkurilor a găsit această adresă nevalidă (ultima verificare: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Verificarea linkurilor nu a verificat încă această adresă.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Subiectul este în mare parte cu majuscule, ceea ce filtrele de spam penalizează adesea.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Subiectul are %count semne de exclamare; peste %limit declanșează adesea filtrele de spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Versiunea HTML are imagini, dar doar %count caractere de text (se recomandă cel puțin %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Câmpul „%field” din „%object” conține încă text AI pe care nu l-a verificat nimeni.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Verificarea textului</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Verificarea textului nu a găsit nimic.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Constatările sunt avertismente și nu opresc trimiterea, cu excepția cazului în care administratorul a făcut o verificare blocantă. O trimitere de test nu este oprită niciodată.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Constatare</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format de ieșire</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Unde</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blochează trimiterea</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>notă</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>avertisment</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ediția</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — verifică</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Folosește</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Se interoghează serviciul AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ortografie</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatică</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtru de spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>neclar</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Propuneri de subiect</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Serviciul AI propune subiecte pentru testul A/B pe baza conținutului ediției. Folosește pune o propunere în prima variantă de subiect goală; nimic din ce ați scris nu este înlocuit. Verificați fiecare propunere înainte de trimitere.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Propune subiecte</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Fiecare variantă de subiect conține text: goliți una pentru a folosi o propunere.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Verificare AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Serviciul AI verifică textul pentru ortografie, gramatică, ton și formulări care nu plac filtrelor de spam. Constatările sunt sugestii; nimic nu se modifică în ediție.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Limbă</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Verifică textul</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Doar conținutul propriu al ediției este trimis serviciului AI, cu substituenții nerezolvați; nicio dată a abonaților.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Propunere AI</translation>
     </message>
 </context>
 </TS>

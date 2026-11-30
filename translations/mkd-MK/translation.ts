@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Откажи</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Се испраќа</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Непознат исход</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Нема достапни билтени.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Се согласувам.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Оваа е-пошта веќе ја користи друг корисник на билтенот.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Согласност</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>На листата %list не може да се претплатите овде.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Листата %list не го нуди излезниот формат %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Избраните листи не го нудат интересот %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Верзијата на согласноста не е тековната: тековната верзија е %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Текстот на согласноста е променет. Ве молиме, прочитајте го повторно.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Мора да се согласите со текстот на согласноста.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Отстрани ја претплатата</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Согласност</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, испратено %date: %sent од %items пораки</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Испорака</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Испорачано од cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Редица на задачи: сè уште нема задача</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Редица на задачи: задачата за испорака не успеа</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Редица на задачи: се испраќа</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Редица на задачи: нов обид</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Редица на задачи: готово</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Редица на задачи: чека</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Состојба на задачата</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Следно извршување</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Обиди</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Последна грешка</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Задачата за испорака на ова испраќање не успеа при секој обид. Ништо не се испраќа додека не се повтори во редицата на задачи.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>чека</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>се испраќа</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>испратено</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>чека нов обид</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>затворено</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>непознат исход</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Пораките до %count примачи можеби заминаа, а можеби и не: процесот што ги испраќаше запре пред да го запише исходот. Не се испраќаат повторно, освен ако не го изберете тоа.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Испрати повторно</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Затвори</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Испорака преку редицата</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Испраќањата одат преку редицата на задачи</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Вклучено, но недостапно</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Проширувањето expqueue не е активно во овој пристап до сајтот: билтените ги испраќаат деловите на cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Табелите на редицата на задачи недостасуваат: билтените ги испраќаат деловите на cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ставките со непознат исход (%count) се испраќаат повторно.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ставките со непознат исход (%count) се затвораат.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Да, сакам да го добивам билтенот по е-пошта. Мојата адреса за е-пошта и податоците што ги внесувам се користат само за испраќање на билтенот. Можам во секое време да ја повлечам мојата согласност преку врската за одјавување во секој билтен.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Не смеете да ја користите функцијата на билтенот %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Премногу барања за билтенот: најмногу %limit. Обидете се повторно за %reset секунди.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Оваа врска не е (повеќе) важечка.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Услугата за ВИ не е достапна.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Не смеете да ја користите услугата за ВИ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Не смеете да го користите моделот на услугата за ВИ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Услугата за ВИ не е правилно поставена.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Услугата за ВИ не смее да се користи за ова издание: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Услугата за ВИ не даде одговор.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Услугата за ВИ не даде употребливи предлози. Обидете се повторно.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Одговорот на услугата за ВИ не можеше да се прочита.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Барањето до услугата за ВИ не успеа.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Прегледот со ВИ не најде ништо.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Изданието е подолго од ограничувањето за преглед: прегледани се само првите %count знаци.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Изданието не е пронајдено.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Изданието не можеше да се прикаже.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ова не е издание на билтен.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Се прифаќаат само барања POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Непозната команда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Не смеете да испраќате билтени.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Проверка на текстот: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>непознато</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Темата има %length знаци; повеќе од %limit често се отсекуваат на телефоните.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Претзаглавието (класа %class) има %length знаци; се препорачуваат најмногу %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Изгледот нема претзаглавие (елемент со класата %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Нема врска за одјавување.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Недостасува задолжителниот текст „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Слика нема алтернативен текст.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Врска нема цел.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Проверката на врските ја оцени оваа адреса како неважечка (последна проверка: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Проверката на врските сè уште не ја провери оваа адреса.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Темата е главно со големи букви, што спам-филтрите често го казнуваат.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Темата има %count извичници; повеќе од %limit често активираат спам-филтри.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-верзијата има слики, но само %count знаци текст (се препорачуваат најмалку %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Полето „%field“ на „%object“ сè уште содржи текст од ВИ што никој не го проверил.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Проверка на текстот</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Во ред</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Проверката на текстот не најде ништо.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Наодите се предупредувања и не го запираат испраќањето, освен ако администраторот направил некоја проверка блокирачка. Тест-испраќање никогаш не се запира.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Наод</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Излезен формат</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Каде</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>го блокира испраќањето</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>забелешка</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>предупредување</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>изданието</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ВИ — провери</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Користи</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Се прашува услугата за ВИ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>правопис</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам-филтер</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>нејасно</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Предлози за тема</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Услугата за ВИ предлага теми за A/B-тестот врз основа на содржината на изданието. „Користи“ става предлог во првата празна варијанта на темата; ништо што сте внеле не се заменува. Проверете го секој предлог пред да испратите.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Предложи теми</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Секоја варијанта на темата содржи текст: испразнете една за да користите предлог.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Преглед со ВИ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Услугата за ВИ го прегледува текстот за правопис, граматика, тон и формулации што спам-филтрите не ги сакаат. Наодите се совети; во изданието ништо не се менува.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Јазик</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Прегледај го текстот</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>До услугата за ВИ се испраќа само сопствената содржина на изданието, со неразрешени резервирани места; никакви податоци за претплатници.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Предлог од ВИ</translation>
     </message>
 </context>
 </TS>

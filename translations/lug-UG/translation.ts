@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Sazaamu</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Kiweerezebwa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ekyavuddemu tekimanyiddwa</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Okulongoosa entegeka z&apos;ebbaluwa yo y&apos;amawulire, genda ku nkolagana eno
         <source>No newsletters available.</source>
         <translation>Tewali bbaluwa z&apos;amawulire eziriwo.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nzikiriza.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Okulongoosa entegeka z&apos;ebbaluwa yo y&apos;amawulire, genda ku nkolagana eno
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeeyilo eno ekozesebwa dda omukozesa omulala ow&apos;ebbaluwa y&apos;amawulire.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Olukusa</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Enkalala %list teyinza kwewandiisaamu wano.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Enkalala %list tewa ngeri ya kufulumya %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Enkalala ezalondeddwa tezaawa ebyo by'oyagala %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Enkyusa y'olukusa si ye ey'kati: enkyusa ey'kati ye %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ebiwandiiko by'olukusa bikyuse. Mwegayiridde mubisome nate.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Olina okukkiriza ebiwandiiko by'olukusa.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Okulongoosa entegeka z&apos;ebbaluwa yo y&apos;amawulire, genda ku nkolagana eno
     <message>
         <source>Remove subscription</source>
         <translation>Ggyamu okwewandiisa</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Olukusa</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Bw&apos;obadde totuweerezza kusaba kuno, tossaayo mwoyo ku bubaka buno: tewali k
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, kyaweerezeddwa %date: %sent ku bubaka %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Okutuusa</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Byatuusiddwa cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Olunyiriri lw'emirimu: tewannabaawo mulimu</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Olunyiriri lw'emirimu: omulimu gw'okutuusa gulemye</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Olunyiriri lw'emirimu: kiweerezebwa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Olunyiriri lw'emirimu: kigezesebwa nate</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Olunyiriri lw'emirimu: kiwedde</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Olunyiriri lw'emirimu: kirindiridde</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Embeera y'omulimu</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Okudduka okuddako</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Okugezaako</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ensobi esembayo</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Omulimu gw'okutuusa ogw'okuweereza kuno gulemye mu buli kugezaako. Tewali kiweerezebwa okutuusa nga kigezeseddwa nate mu lunyiriri lw'emirimu.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>kirindiridde</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>kiweerezebwa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>kiweerezeddwa</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>kirindiridde okugezaako okulala</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>kiggaddwa</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ekyavuddemu tekimanyiddwa</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Obubaka bw'abafuna %count buyinza okuba nga bwafulumye oba tebwafulumye: enkola eyali ebuweereza yayimirira nga tennawandiika kyavuddemu. Tebujja kuweerezebwa nate okuggyako nga ggwe obisazeewo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Weereza nate</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ggalawo</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Okutuusa nga kuyita mu lunyiriri</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Okuweereza kuyita mu lunyiriri lw'emirimu</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Kikoleddwa, naye tekifunika</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ekyongerwako expqueue tekikola mu kuyingira kw'omukutu kuno: ebitundu bya cronjob bye biweereza ebbaluwa z'amawulire.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Emmeeza z'olunyiriri lw'emirimu teziriiwo: ebitundu bya cronjob bye biweereza ebbaluwa z'amawulire.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ebintu %count ebitamanyiddwa kyavuddemu biweerezebwa nate.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ebintu %count ebitamanyiddwa kyavuddemu biggalwawo.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Yee, njagala okufuna ebbaluwa y'amawulire ku email. Endagiriro yange eya email n'ebikwata ku nze bye nnyingiza bikozesebwa okuweereza ebbaluwa y'amawulire kyokka. Nsobola okuggyayo olukusa lwange essaawa yonna nga nkozesa enkolagana ey'okweggyamu eri mu buli bbaluwa y'amawulire.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Tokkirizibwa kukozesa mulimu gwa bbaluwa y'amawulire %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Okusaba kw'ebbaluwa y'amawulire kungi nnyo: tekusukka %limit. Gezaako nate oluvannyuma lw'obutikitiki %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Enkolagana eno tekyakola.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Empeereza ya AI tefunika.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Tokkirizibwa kukozesa mpeereza ya AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Tokkirizibwa kukozesa ngeri ya mpeereza ya AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Empeereza ya AI tetegekeddwa bulungi.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Empeereza ya AI teyinza kukozesebwa ku kifulumizibwa kino: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Empeereza ya AI teyazzeemu.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Empeereza ya AI teyawadde birowoozo bikozesebwa. Gezaako nate.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Okuddamu kw'empeereza ya AI tekwasobodde kusomebwa.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Okusaba eri empeereza ya AI kulemye.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Okwekenneenya kwa AI tekwazudde kintu.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ekifulumizibwa kiwanvuye okusinga ekkomo ly'okwekenneenya: ennukuta %count ezisooka zokka ze zeekenneenyezeddwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Ekifulumizibwa tekizuuliddwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Ekifulumizibwa tekyasobodde kulagibwa.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Kino si kifulumizibwa kya bbaluwa ya mawulire.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Okusaba kwa POST kwokka kwe kukkirizibwa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ekiragiro ekitamanyiddwa.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Tokkirizibwa kuweereza bbaluwa za mawulire.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Okukebera ebiwandiiko: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>tekimanyiddwa</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Omutwe gulina ennukuta %length; ezisukka %limit zitera okusalibwako ku masimu.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Omutwe ogusooka (kiraasi %class) gulina ennukuta %length; kiweebwa amagezi obutasukka %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Endabika terina mutwe gusooka (ekitundu ekirina kiraasi %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Tewali nkolagana ya kweggyamu.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Ebiwandiiko ebyetaagisa "%text" tebiriiwo (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Ekifaananyi kimu tekirina biwandiiko bikifaanana.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Enkolagana emu terina gy'egenda.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Okukebera enkolagana kuzudde nti endagiriro eno tekola (okukebera okusembayo: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Okukebera enkolagana tekunnakebera ndagiriro eno.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Omutwe guwandiikiddwa nnyo mu nnukuta ennene, ekintu ebisengejja bya spam kye bitera okubonereza.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Omutwe gulina obubonero bw'okwewuunya %count; obusukka %limit butera okuzuukusa ebisengejja bya spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Enkyusa ya HTML erina ebifaananyi naye ennukuta %count zokka ez'ebiwandiiko (kiweebwa amagezi waakiri %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Ekifo "%field" eky'"%object" kikyalimu ebiwandiiko bya AI ebitannakeberwa muntu.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Okukebera ebiwandiiko</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Kale</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Okukebera ebiwandiiko tekwazudde kintu.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Ebizuuliddwa kulabula era tebiyimiriza kuweereza, okuggyako nga omuddukanya akoze okukebera okumu okuziyiza. Okuweereza okw'okugezesa tekuyimirizibwa n'akatono.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Ekizuuliddwa</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Engeri ya kufulumya</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wa</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>kiziyiza okuweereza</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ekijjukizo</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>okulabula</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ekifulumizibwa</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kebera</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Kozesa</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Tubuuza empeereza ya AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>empandiika</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ensengeka y'olulimi</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>eddoboozi</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ekisengejja kya spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>tekitegeerekeka</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Ebirowoozo by'omutwe</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Empeereza ya AI eteesa emitwe egy'okugezesa A/B okuva mu bikirimu by'ekifulumizibwa. Kozesa eteeka ekirowoozo mu ngeri y'omutwe esooka etaliiko kintu; tewali kye wawandiise kikyusibwa. Kebera buli kirowoozo nga tonnaweereza.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Teesa emitwe</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Buli ngeri y'omutwe erimu ebiwandiiko: ggyamu emu okukozesa ekirowoozo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Okwekenneenya kwa AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Empeereza ya AI yeekenneenya ebiwandiiko ku mpandiika, ensengeka y'olulimi, eddoboozi n'ebigambo ebisengejja bya spam bye bitaagala. Ebizuuliddwa magezi bugezi; tewali kikyusibwa mu kifulumizibwa.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Olulimi</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Ekenneenya ebiwandiiko</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ebiri mu kifulumizibwa kyokka bye biweerezebwa eri empeereza ya AI, n'ebifo ebikuumiddwa nga tebinnagonjoolwa; tewali bikwata ku bewandiisa.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Ekirowoozo kya AI</translation>
     </message>
 </context>
 </TS>

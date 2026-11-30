@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Kwụsị</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>A na-ezipụ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Amaghị nsonaazụ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Iji dezie ntọala akwụkwọ ozi gị, biko leta njikọ a:
         <source>No newsletters available.</source>
         <translation>Enweghị akwụkwọ ozi dị.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ekwenyere m.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Iji dezie ntọala akwụkwọ ozi gị, biko leta njikọ a:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Onye ọrụ akwụkwọ ozi ọzọ na-eji email a.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Nkwenye</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Enweghị ike idebanye aha na ndepụta %list ebe a.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Ndepụta %list anaghị enye usoro mmepụta %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Ndepụta ndị a họọrọ anaghị enye mmasị %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ụdị nkwenye abụghị nke ugbu a: ụdị nke ugbu a bụ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ederede nkwenye agbanweela. Biko gụọ ya ọzọ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Ị ga-ekwenye na ederede nkwenye.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Iji dezie ntọala akwụkwọ ozi gị, biko leta njikọ a:
     <message>
         <source>Remove subscription</source>
         <translation>Wepụ ndebanye aha</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Nkwenye</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ anyị natara arịrịọ site na email ka e wepụ adreesị a na akwụkwọ 
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, ezigara %date: %sent n&apos;ime ozi %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Nnyefe</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron nyefere ya</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ahịrị ọrụ: enweghị ọrụ ọ bụla ka</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ahịrị ọrụ: ọrụ nnyefe dara</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ahịrị ọrụ: a na-ezipụ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ahịrị ọrụ: a na-anwa ọzọ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ahịrị ọrụ: emechaala</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ahịrị ọrụ: na-eche</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ọnọdụ ọrụ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Ọgbaghara na-esote</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Mgbalị</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Njehie ikpeazụ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Ọrụ nnyefe nke izipu a dara na mgbalị ọ bụla. Ọ dịghị ihe a ga-ezipụ ruo mgbe a nwalere ya ọzọ n'ahịrị ọrụ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>na-eche</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>a na-ezipụ ya</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ezipụla</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>na-eche mgbalị ọzọ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>emechiela</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>amaghị nsonaazụ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Ozi ndị nnata %count nwere ike ịpụọla ma ọ bụ na ha apụbeghị: usoro na-ezipụ ha kwụsịrị tupu o dekọọ nsonaazụ. A gaghị ezipụ ha ọzọ belụsọ ma ị họrọ ya.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Zipụ ọzọ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mechie</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Nnyefe site n'ahịrị</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Izipu na-esite n'ahịrị ọrụ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Agbanyela ya, mana ọ dịghị</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ndọtị expqueue anaghị arụ ọrụ na ntinye saịtị a: akụkụ cronjob na-ezipụ akwụkwọ ozi.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tebụl ahịrị ọrụ adịghị: akụkụ cronjob na-ezipụ akwụkwọ ozi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>A na-ezipụ ọzọ ihe %count amaghị nsonaazụ ha.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>A na-emechi ihe %count amaghị nsonaazụ ha.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ee, achọrọ m ịnata akwụkwọ ozi site na email. A ga-eji adreesị email m na nkọwa m tinyere naanị iji zipụ akwụkwọ ozi. Enwere m ike ịwepụ nkwenye m n'oge ọ bụla site na njikọ kwụsị ndebanye aha dị n'akwụkwọ ozi ọ bụla.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>A kwadoghị gị iji ọrụ akwụkwọ ozi %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Arịrịọ akwụkwọ ozi karịrị akarị: kacha %limit. Nwaa ọzọ mgbe sekọnd %reset gasịrị.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Njikọ a adịghị mma (ọzọ).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Ọrụ AI adịghị.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>A kwadoghị gị iji ọrụ AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>A kwadoghị gị iji ụdị ọrụ AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Ahazighị ọrụ AI nke ọma.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Enweghị ike iji ọrụ AI maka mbipụta a: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Ọrụ AI enyeghị azịza.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Ọrụ AI enyeghị atụmatụ e nwere ike iji. Nwaa ọzọ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Enweghị ike ịgụ azịza ọrụ AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Arịrịọ e zigara ọrụ AI dara.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Nlebanya AI ahụghị ihe ọ bụla.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Mbipụta ahụ karịrị oke nlebanya: ọ bụ naanị mkpụrụedemede %count mbụ ka e lere anya.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Ahụghị mbipụta ahụ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Enweghị ike igosi mbipụta ahụ.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Nke a abụghị mbipụta akwụkwọ ozi.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ọ bụ naanị arịrịọ POST ka a na-anabata.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Iwu amaghị ama.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>A kwadoghị gị iziga akwụkwọ ozi.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Nlele ederede: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>amaghị</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Isiokwu nwere mkpụrụedemede %length; ndị karịrị %limit na-ebipụkarị na ekwentị.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Isiokwu mbido (klas %class) nwere mkpụrụedemede %length; a na-akwado ka ọ ghara ịkarị %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Akpụkpọ enweghị isiokwu mbido (ihe nwere klas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Enweghị njikọ kwụsị ndebanye aha.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Ederede achọrọ "%text" adịghị (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Otu onyonyo enweghị ederede nnọchi.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Otu njikọ enweghị ebe ọ na-aga.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Nlele njikọ chọpụtara na adreesị a adịghị mma (nlele ikpeazụ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Nlele njikọ elebeghị adreesị a anya.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Isiokwu na-abụkarị mkpụrụedemede ukwu, nke ihe nzacha spam na-ata ahụhụ ọtụtụ mgbe.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Isiokwu nwere akara mkpu %count; ndị karịrị %limit na-akpalitekarị ihe nzacha spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Ụdị HTML nwere onyonyo mana naanị mkpụrụedemede ederede %count (a na-akwado opekata mpe %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Ogige "%field" nke "%object" ka nwere ederede AI onye ọ bụla na-elebabeghị anya.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Nlele ederede</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ọ dị mma</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Nlele ederede ahụghị ihe ọ bụla.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Ihe achọpụtara bụ ịdọ aka ná ntị ma ha anaghị akwụsị izipu, belụsọ ma onye nchịkwa mere nlele ụfọdụ ka ọ gbochie. A naghị akwụsị izipu ule ma ọlị.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Ihe achọpụtara</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Usoro mmepụta</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ebee</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>na-egbochi izipu</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ndetu</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ịdọ aka ná ntị</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>mbipụta ahụ</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — lelee</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Jiri</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>A na-ajụ ọrụ AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>nsụpe</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ụtọasụsụ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ụda</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ihe nzacha spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>edoghị anya</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Atụmatụ isiokwu</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Ọrụ AI na-atụ aro isiokwu maka ule A/B site na ọdịnaya mbipụta ahụ. Jiri na-etinye atụmatụ n'ụdị isiokwu mbụ tọgbọrọ chakoo; ọ dịghị ihe ị pịrị a ga-edochi. Lelee atụmatụ ọ bụla tupu i zipụ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Tụọ aro isiokwu</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Ụdị isiokwu ọ bụla nwere ederede: hichapụ otu iji jiri atụmatụ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Nlebanya AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Ọrụ AI na-enyocha ederede maka nsụpe, ụtọasụsụ, ụda na okwu ihe nzacha spam anaghị amasị. Ihe achọpụtara bụ ndụmọdụ; ọ dịghị ihe a gbanwere na mbipụta ahụ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Asụsụ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Nyochaa ederede</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ọ bụ naanị ọdịnaya mbipụta ahụ n'onwe ya ka a na-ezigara ọrụ AI, ya na ebe nchekwa a na-edozibeghị; enweghị data ndị debanyere aha.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Atụmatụ AI</translation>
     </message>
 </context>
 </TS>

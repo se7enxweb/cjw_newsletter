@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Utzi</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Bidaltzen</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Emaitza ezezaguna</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Zure buletinaren ezarpenak editatzeko, bisitatu hurrengo esteka:
         <source>No newsletters available.</source>
         <translation>Ez dago buletinik erabilgarri.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ados nago.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Zure buletinaren ezarpenak editatzeko, bisitatu hurrengo esteka:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Buletinaren beste erabiltzaile batek jada erabiltzen du posta elektroniko hau.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Baimena</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ezin da hemen %list zerrendara harpidetu.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list zerrendak ez du %format irteera-formatua eskaintzen.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Aukeratutako zerrendek ez dute %interest interesa eskaintzen.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Baimenaren bertsioa ez da unekoa: uneko bertsioa %version da.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Baimenaren testua aldatu egin da. Irakurri berriro, mesedez.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Baimenaren testua onartu behar duzu.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Zure buletinaren ezarpenak editatzeko, bisitatu hurrengo esteka:
     <message>
         <source>Remove subscription</source>
         <translation>Kendu harpidetza</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Baimena</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Eskaera hau zuk bidali ez baduzu, ez egin kasurik mezu honi: ez da ezer aldatuko
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date datan bidalia: %items mezutik %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Entrega</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron-ek entregatua</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Lan-ilara: oraindik lanik ez</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Lan-ilara: entrega-lanak huts egin du</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Lan-ilara: bidaltzen</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Lan-ilara: berriro saiatzen</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Lan-ilara: eginda</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Lan-ilara: zain</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Lanaren egoera</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Hurrengo exekuzioa</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Saiakerak</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Azken errorea</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bidalketa honen entrega-lanak huts egin du saiakera guztietan. Ez da ezer bidaltzen lan-ilaran berriro saiatu arte.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>zain</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>bidaltzen</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>bidalita</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>beste saiakera baten zain</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>itxita</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>emaitza ezezaguna</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count hartzaileren mezuak agian irten dira, agian ez: bidaltzen zituen prozesua gelditu egin zen emaitza erregistratu aurretik. Ez dira berriro bidaltzen, zuk hala aukeratzen ez baduzu.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Bidali berriro</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Itxi</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Entrega ilararen bidez</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Bidalketak lan-ilaratik igarotzen dira</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Aktibatuta, baina ez dago erabilgarri</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue hedapena ez dago aktibo gune-sarbide honetan: cronjob-aren zatiek bidaltzen dituzte buletinak.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Lan-ilararen taulak falta dira: cronjob-aren zatiek bidaltzen dituzte buletinak.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Emaitza ezezaguneko elementuak (%count) berriro bidaltzen dira.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Emaitza ezezaguneko elementuak (%count) ixten dira.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Bai, buletina posta elektronikoz jaso nahi dut. Nire helbide elektronikoa eta sartzen ditudan datuak buletina bidaltzeko soilik erabiltzen dira. Nire baimena edozein unetan ken dezaket buletin bakoitzean dagoen harpidetza uzteko estekarekin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ezin duzu %function buletin-funtzioa erabili.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Buletin-eskaera gehiegi: gehienez %limit. Saiatu berriro %reset segundo barru.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Esteka hau ez da baliozkoa (jada).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AA zerbitzua ez dago erabilgarri.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ezin duzu AA zerbitzua erabili.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ezin duzu AA zerbitzuaren eredua erabili.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AA zerbitzua ez dago behar bezala konfiguratuta.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ezin da AA zerbitzua erabili edizio honetarako: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AA zerbitzuak ez du erantzunik eman.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AA zerbitzuak ez du proposamen erabilgarririk eman. Saiatu berriro.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Ezin izan da AA zerbitzuaren erantzuna irakurri.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AA zerbitzuari egindako eskaerak huts egin du.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AA berrikuspenak ez du ezer aurkitu.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Edizioa berrikuspen-muga baino luzeagoa da: lehen %count karaktereak soilik berrikusi dira.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Ezin izan da edizioa aurkitu.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Ezin izan da edizioa errendatu.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Hau ez da buletin-edizio bat.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST eskaerak soilik onartzen dira.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Komando ezezaguna.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ezin duzu buletinik bidali.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Testu-egiaztapena: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ezezaguna</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Gaiak %length karaktere ditu; %limit baino gehiago telefonoetan moztu ohi dira.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Aurre-goiburuak (%class klasea) %length karaktere ditu; gehienez %limit gomendatzen dira.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Itxurak ez du aurre-goibururik (%class klasea duen elementurik).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ez dago harpidetza uzteko estekarik.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Derrigorrezko "%text" testua falta da (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Irudi batek ez du testu alternatiborik.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Esteka batek ez du helbururik.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Esteken egiaztapenak helbide hau baliogabetzat jo du (azken egiaztapena: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Esteken egiaztapenak ez du helbide hau oraindik egiaztatu.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Gaia letra larriz dago gehienbat, eta spam-iragazkiek maiz zigortzen dute hori.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Gaiak %count harridura-marka ditu; %limit baino gehiagok spam-iragazkiak aktibatu ohi dituzte.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML bertsioak irudiak ditu, baina %count testu-karaktere baino ez (gutxienez %limit gomendatzen dira).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" objektuaren "%field" eremuak oraindik inork egiaztatu ez duen AA testua du.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Testu-egiaztapena</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ados</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Testu-egiaztapenak ez du ezer aurkitu.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Aurkikuntzak abisuak dira eta ez dute bidalketa geldiarazten, administratzaileak egiaztapenen bat blokeatzaile bihurtu ez badu. Proba-bidalketa bat ez da inoiz geldiarazten.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Aurkikuntza</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Irteera-formatua</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Non</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bidalketa blokeatzen du</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>oharra</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>abisua</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>edizioa</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AA — egiaztatu</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Erabili</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AA zerbitzuari galdetzen …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ortografia</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tonua</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam-iragazkia</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>argitu gabea</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Gai-proposamenak</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AA zerbitzuak A/B probarako gaiak proposatzen ditu edizioaren edukitik abiatuta. Erabili botoiak proposamen bat jartzen du gai-aldaera huts lehenengoan; zuk idatzitako ezer ez da ordezten. Egiaztatu proposamen bakoitza bidali aurretik.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Proposatu gaiak</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Gai-aldaera guztiek testua dute: hustu bat proposamen bat erabiltzeko.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AA berrikuspena</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AA zerbitzuak testua berrikusten du ortografia, gramatika, tonua eta spam-iragazkiei gustatzen ez zaizkien esamoldeak kontuan hartuta. Aurkikuntzak iradokizunak dira; edizioan ez da ezer aldatzen.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Hizkuntza</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Berrikusi testua</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Edizioaren beraren edukia soilik bidaltzen zaio AA zerbitzuari, leku-markak ebatzi gabe; harpidedunen daturik ez.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AA proposamena</translation>
     </message>
 </context>
 </TS>

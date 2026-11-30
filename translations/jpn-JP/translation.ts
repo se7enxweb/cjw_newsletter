@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>中止</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>送信中</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>結果不明</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>利用できるニュースレターはありません。</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>同意します。</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>このメールアドレスは既に別のニュースレターユーザーが使用しています。</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>同意</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ここではリスト %list を購読できません。</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>リスト %list は出力形式 %format を提供していません。</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>選択したリストは関心分野 %interest を提供していません。</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>同意のバージョンが最新ではありません。最新のバージョンは %version です。</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>同意文が変更されました。もう一度お読みください。</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>同意文に同意する必要があります。</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>購読の削除</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>同意</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>「%name」、%date に送信: %items 件中 %sent 件のメール</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>配信</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron による配信</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ジョブキュー：ジョブはまだありません</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ジョブキュー：配信ジョブが失敗しました</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ジョブキュー：送信中</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ジョブキュー：再試行中</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ジョブキュー：完了</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ジョブキュー：待機中</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ジョブの状態</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>次回実行</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>試行回数</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>最後のエラー</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>この送信の配信ジョブはすべての試行で失敗しました。ジョブキューで再試行されるまで何も送信されません。</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>待機中</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>送信中</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>送信済み</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>再試行待ち</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>クローズ済み</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>結果不明</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count 人の受信者へのメールは送信されたかどうか不明です。送信していたプロセスが結果を記録する前に停止しました。選択しない限り、再送信はされません。</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>再送信</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>クローズ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>キューによる配信</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>送信はジョブキューを経由します</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>オンですが、利用できません</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>拡張機能 expqueue はこのサイトアクセスで有効になっていません。ニュースレターは cronjob パーツが送信します。</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ジョブキューのテーブルがありません。ニュースレターは cronjob パーツが送信します。</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>結果不明の %count 件を再送信します。</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>結果不明の %count 件をクローズします。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>はい、ニュースレターをメールで受け取ります。私のメールアドレスと入力した情報は、ニュースレターの送信にのみ使用されます。各ニュースレターにある配信停止リンクから、いつでも同意を撤回できます。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ニュースレター機能 %function を使用する権限がありません。</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ニュースレターのリクエストが多すぎます。上限は %limit です。%reset 秒後に再試行してください。</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>このリンクは無効です（または有効期限切れです）。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI サービスを利用できません。</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI サービスを使用する権限がありません。</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI サービスのモデルを使用する権限がありません。</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI サービスが正しく設定されていません。</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>このニュースレター号では AI サービスを使用できません：%reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI サービスから回答がありませんでした。</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI サービスから使用できる提案がありませんでした。もう一度お試しください。</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI サービスの回答を読み取れませんでした。</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI サービスへのリクエストが失敗しました。</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI レビューでは何も見つかりませんでした。</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ニュースレター号がレビューの上限より長いため、最初の %count 文字だけをレビューしました。</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ニュースレター号が見つかりませんでした。</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ニュースレター号をレンダリングできませんでした。</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>これはニュースレター号ではありません。</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST リクエストのみ受け付けます。</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>不明なコマンドです。</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ニュースレターを送信する権限がありません。</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>テキストチェック：%finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>不明</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>件名は %length 文字です。%limit 文字を超えるとスマートフォンで切れることがよくあります。</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>プリヘッダー（クラス %class）は %length 文字です。%limit 文字以内を推奨します。</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>スキンにプリヘッダー（クラス %class の要素）がありません。</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>配信停止リンクがありません。</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>必須テキスト「%text」がありません（%part）。</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>代替テキストのない画像があります。</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>リンク先のないリンクがあります。</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>リンクチェックでこのアドレスは無効と判定されました（最終チェック：%checked）。</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>リンクチェックはこのアドレスをまだ確認していません。</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>件名の大部分が大文字です。スパムフィルターはこれを減点することがよくあります。</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>件名に感嘆符が %count 個あります。%limit 個を超えるとスパムフィルターに引っかかることがよくあります。</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML 版には画像がありますが、テキストは %count 文字だけです（%limit 文字以上を推奨）。</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>「%object」のフィールド「%field」に、誰も確認していない AI のテキストが残っています。</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>テキストチェック</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>テキストチェックでは何も見つかりませんでした。</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>指摘は警告であり、管理者がチェックをブロック対象にしていない限り送信を止めません。テスト送信が止められることはありません。</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>指摘</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>出力形式</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>場所</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>送信をブロック</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>注記</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ニュースレター号</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — チェック</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>使用</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI サービスに問い合わせ中…</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>綴り</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>文法</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>トーン</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>スパムフィルター</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>不明瞭</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>件名の提案</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI サービスがニュースレター号の内容から A/B テスト用の件名を提案します。「使用」は提案を最初の空の件名バリエーションに入れます。入力済みの内容は置き換えられません。送信前にすべての提案を確認してください。</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>件名を提案</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>すべての件名バリエーションに入力があります。提案を使用するには、どれか一つを空にしてください。</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI レビュー</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI サービスは、綴り、文法、トーン、スパムフィルターが嫌う表現についてテキストをレビューします。指摘はヒントであり、ニュースレター号は変更されません。</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>言語</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>テキストをレビュー</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI サービスに送信されるのはニュースレター号自体の内容のみで、プレースホルダーは未解決のままです。購読者のデータは送信されません。</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI の提案</translation>
     </message>
 </context>
 </TS>

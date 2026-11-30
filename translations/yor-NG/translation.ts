@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Dá dúró</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ó ń fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>A kò mọ àbájáde</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Láti ṣàtúnṣe àwọn ètò ìwé ìròyìn rẹ, jọ̀wọ́ ṣàbẹ̀
         <source>No newsletters available.</source>
         <translation>Kò sí ìwé ìròyìn kankan.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Mo gbà.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Láti ṣàtúnṣe àwọn ètò ìwé ìròyìn rẹ, jọ̀wọ́ ṣàbẹ̀
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Olùlò ìwé ìròyìn mìíràn ti lo ímeèlì yìí tẹ́lẹ̀.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ìfọwọ́sí</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>A kò lè forúkọsílẹ̀ fún àtòjọ %list níbí.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Àtòjọ %list kò pèsè ọ̀nà kíkọ ìjáde %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Àwọn àtòjọ tí a yàn kò pèsè ohun ìfẹ́ %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ẹ̀yà ìfọwọ́sí kì í ṣe ti lọ́wọ́lọ́wọ́: ẹ̀yà lọ́wọ́lọ́wọ́ ni %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ọ̀rọ̀ ìfọwọ́sí ti yí padà. Ẹ jọ̀wọ́ ka á lẹ́ẹ̀kan sí i.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Ẹ gbọ́dọ̀ gbà sí ọ̀rọ̀ ìfọwọ́sí.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Láti ṣàtúnṣe àwọn ètò ìwé ìròyìn rẹ, jọ̀wọ́ ṣàbẹ̀
     <message>
         <source>Remove subscription</source>
         <translation>Yọ ìforúkọsílẹ̀ gbà kúrò</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ìfọwọ́sí</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Tí o kò bá fi ìbéèrè yìí ránṣẹ́, má ṣe fiyè sí ímeèlì yì
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, a fi ránṣẹ́ %date: %sent nínú ímeèlì %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Ìfijíṣẹ́</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ni ó fi jíṣẹ́</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ìlà iṣẹ́: kò sí iṣẹ́ kankan síbẹ̀</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ìlà iṣẹ́: iṣẹ́ ìfijíṣẹ́ kùnà</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ìlà iṣẹ́: ó ń fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ìlà iṣẹ́: ó ń gbìyànjú lẹ́ẹ̀kan sí i</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ìlà iṣẹ́: ó ti parí</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ìlà iṣẹ́: ó ń dúró</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ipò iṣẹ́</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Ìṣiṣẹ́ tó kàn</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Àwọn ìgbìyànjú</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Àṣìṣe tó kẹ́yìn</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Iṣẹ́ ìfijíṣẹ́ ìfiránṣẹ́ yìí kùnà ní gbogbo ìgbìyànjú. A kò ní fi nǹkan kan ránṣẹ́ títí a ó fi tún un gbìyànjú nínú ìlà iṣẹ́.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ó ń dúró</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>à ń fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>a ti fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ó ń dúró de ìgbìyànjú mìíràn</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>a ti tì í</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>a kò mọ àbájáde</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Àwọn lẹ́tà sí olùgbà %count lè ti jáde tàbí kò jáde: ìlànà tí ó ń fi wọ́n ránṣẹ́ dúró kí ó tó kọ àbájáde sílẹ̀. A kò ní tún fi wọ́n ránṣẹ́ àyàfi tí ẹ bá yàn bẹ́ẹ̀.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tún fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tì í</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Ìfijíṣẹ́ nípasẹ̀ ìlà</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Àwọn ìfiránṣẹ́ ń gba ìlà iṣẹ́ kọjá</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>A ti tàn án, ṣùgbọ́n kò sí</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Àfikún expqueue kò ṣiṣẹ́ nínú ìwọlé ojú-òpó yìí: àwọn apá cronjob ni ó ń fi ìwé ìròyìn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Àwọn tábìlì ìlà iṣẹ́ kò sí: àwọn apá cronjob ni ó ń fi ìwé ìròyìn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>A ń tún fi àwọn nǹkan %count tí a kò mọ àbájáde wọn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>A ń ti àwọn nǹkan %count tí a kò mọ àbájáde wọn.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Bẹ́ẹ̀ni, mo fẹ́ máa gba ìwé ìròyìn nípasẹ̀ í-meèlì. Àdírẹ́sì í-meèlì mi àti àwọn àlàyé tí mo tẹ̀ sí i ni a ó lò fún fífi ìwé ìròyìn ránṣẹ́ nìkan. Mo lè fa ìfọwọ́sí mi sẹ́yìn nígbàkigbà pẹ̀lú ìjápọ̀ yíyọ orúkọ kúrò tó wà nínú gbogbo ìwé ìròyìn.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>A kò gbà yín láàyè láti lo iṣẹ́ ìwé ìròyìn %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Àwọn ìbéèrè ìwé ìròyìn ti pọ̀ jù: ó pọ̀ jù %limit. Ẹ gbìyànjú lẹ́ẹ̀kan sí i lẹ́yìn ìṣẹ́jú-àáyá %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ìjápọ̀ yìí kò wúlò (mọ́).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Iṣẹ́ AI kò sí.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>A kò gbà yín láàyè láti lo iṣẹ́ AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>A kò gbà yín láàyè láti lo àwòṣe iṣẹ́ AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>A kò ṣètò iṣẹ́ AI dáadáa.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>A kò lè lo iṣẹ́ AI fún ẹ̀dà yìí: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Iṣẹ́ AI kò fún ni ní ìdáhùn.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Iṣẹ́ AI kò fún ni ní àbá tí a lè lò. Ẹ gbìyànjú lẹ́ẹ̀kan sí i.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>A kò lè ka ìdáhùn iṣẹ́ AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ìbéèrè sí iṣẹ́ AI kùnà.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Àyẹ̀wò AI kò rí nǹkan kan.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ẹ̀dà náà gùn ju ààlà àyẹ̀wò lọ: àwọn lẹ́tà %count àkọ́kọ́ nìkan ni a yẹ̀ wò.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>A kò rí ẹ̀dà náà.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>A kò lè ṣàfihàn ẹ̀dà náà.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Èyí kì í ṣe ẹ̀dà ìwé ìròyìn.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Àwọn ìbéèrè POST nìkan ni a gbà.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Àṣẹ tí a kò mọ̀.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>A kò gbà yín láàyè láti fi ìwé ìròyìn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Àyẹ̀wò ọ̀rọ̀: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>a kò mọ̀</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Kókó ọ̀rọ̀ ní lẹ́tà %length; èyí tí ó ju %limit lọ ni a máa ń gé lórí fóònù.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Àkọlé ìṣáájú (kíláàsì %class) ní lẹ́tà %length; a gbà níyànjú pé kò ju %limit lọ.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Àwọ̀ kò ní àkọlé ìṣáájú (èròjà tí ó ní kíláàsì %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Kò sí ìjápọ̀ yíyọ orúkọ kúrò.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Ọ̀rọ̀ tí a nílò "%text" kò sí (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Àwòrán kan kò ní ọ̀rọ̀ àfidípò.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Ìjápọ̀ kan kò ní ibi tí ó ń lọ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Àyẹ̀wò ìjápọ̀ rí i pé àdírẹ́sì yìí kò wúlò (àyẹ̀wò tó kẹ́yìn: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Àyẹ̀wò ìjápọ̀ kò tíì yẹ àdírẹ́sì yìí wò.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Kókó ọ̀rọ̀ jẹ́ lẹ́tà ńlá ní pàtàkì, èyí tí àwọn àlẹ̀mọ́ spam máa ń fìyà jẹ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Kókó ọ̀rọ̀ ní àmì ìyanu %count; èyí tí ó ju %limit lọ máa ń ta àwọn àlẹ̀mọ́ spam jí.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Ẹ̀yà HTML ní àwọn àwòrán ṣùgbọ́n lẹ́tà ọ̀rọ̀ %count nìkan (a gbà níyànjú ó kéré tán %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Pápá "%field" ti "%object" ṣì ní ọ̀rọ̀ AI tí ẹnikẹ́ni kò tíì yẹ̀ wò.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Àyẹ̀wò ọ̀rọ̀</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ó dáa</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Àyẹ̀wò ọ̀rọ̀ kò rí nǹkan kan.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Àwọn àwárí jẹ́ ìkìlọ̀, wọn kò sì dá ìfiránṣẹ́ dúró, àyàfi tí alábòójútó bá sọ àyẹ̀wò kan di dídènà. A kò ní dá ìfiránṣẹ́ ìdánwò dúró láé.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Àwárí</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Ọ̀nà kíkọ ìjáde</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Níbo</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ó dí ìfiránṣẹ́</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>àkíyèsí</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ìkìlọ̀</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ẹ̀dà náà</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ṣàyẹ̀wò</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Lò ó</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>À ń béèrè lọ́wọ́ iṣẹ́ AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>akọtọ́</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gírámà</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ohùn</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>àlẹ̀mọ́ spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>kò ṣe kedere</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Àwọn àbá kókó ọ̀rọ̀</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Iṣẹ́ AI ń dá àwọn kókó ọ̀rọ̀ lábàá fún ìdánwò A/B láti inú àkóónú ẹ̀dà náà. Lò ó ń fi àbá sínú ẹ̀yà kókó ọ̀rọ̀ òfìfo àkọ́kọ́; a kò ní rọ́pò ohunkóhun tí ẹ ti tẹ̀. Ẹ yẹ gbogbo àbá wò kí ẹ tó fi ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Dá kókó ọ̀rọ̀ lábàá</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Gbogbo ẹ̀yà kókó ọ̀rọ̀ ló ní ọ̀rọ̀: ẹ sọ ọ̀kan di òfìfo láti lo àbá.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Àyẹ̀wò AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Iṣẹ́ AI ń yẹ ọ̀rọ̀ wò fún akọtọ́, gírámà, ohùn àti àwọn ọ̀rọ̀ tí àwọn àlẹ̀mọ́ spam kò fẹ́ràn. Àwọn àwárí jẹ́ àmọ̀ràn; a kò yí nǹkan kan padà nínú ẹ̀dà náà.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Èdè</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Ṣàyẹ̀wò ọ̀rọ̀</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Àkóónú ẹ̀dà náà fúnra rẹ̀ nìkan ni a ń fi ránṣẹ́ sí iṣẹ́ AI, pẹ̀lú àwọn ààyè ìdádúró tí a kò yanjú; kò sí dátà àwọn olùforúkọsílẹ̀.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Àbá AI</translation>
     </message>
 </context>
 </TS>

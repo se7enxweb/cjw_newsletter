@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Taxawal</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Mu ngi koy yónnee</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Njeexital xamuñu ko</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Ngir soppi sa tànneefu lëttu xibaar, ubbil lëkkalekaay bii:
         <source>No newsletters available.</source>
         <translation>Amul lëttu xibaar.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nangu naa.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Ngir soppi sa tànneefu lëttu xibaar, ubbil lëkkalekaay bii:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Jëfandikukat bu yeneen bu lëttu xibaar jëfandikoo na imeel bi ba noppi.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Nangu</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Mënuñoo abone ci lim %list fii.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lim %list joxul foormay génn %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Lim yi ñu tànn joxuñu bëgg-bëgg %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Wersioŋu nangu gi du bi fi nekk: wersioŋ bi fi nekk mooy %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Mbindum nangu gi soppiku na. Jàngaatal ko, bu la neexee.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>War nga nangu mbindum nangu gi.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Ngir soppi sa tànneefu lëttu xibaar, ubbil lëkkalekaay bii:
     <message>
         <source>Remove subscription</source>
         <translation>Dindi abonmaa bi</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Nangu</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Su ngeen yónneewul ñaan bii, bàyyil imeel bii: dara du soppiku.</translation>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», yónne nañu ko %date: %sent ci %items imeel</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Yónnent</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron moo ko yónne</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Toggu liggéey: amagul benn liggéey</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Toggu liggéey: liggéeyu yónnent bi antuwul</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Toggu liggéey: mu ngi koy yónnee</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Toggu liggéey: dañu koy jéemaat</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Toggu liggéey: jeex na</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Toggu liggéey: mu ngi xaar</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Anam liggéey bi</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Doxal bi ci topp</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Jéem yi</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Njuumte mu mujj</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Liggéeyu yónnent bu yónnent bii antuwul ci jéem bu nekk. Dara du yónnewu ba ñu jéemaat ko ci toggu liggéey bi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>mu ngi xaar</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>mu ngi koy yónnee</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>yónne nañu ko</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>mu ngi xaar jéemaat</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>tëj nañu ko</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>njeexital xamuñu ko</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Bataaxali %count yi koy jot mën nañoo génn walla déet: liggéey bi leen doon yónne taxaw na bala muy bind njeexital li. Duñu leen yónneewaat su dul yaa ko tànn.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Yónneewaat</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tëj</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Yónnent ci toggu</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Yónnent yi ñu ngi jaar ci toggu liggéey</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Taal nañu ko, waaye amul</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Yokk expqueue doxul ci dugg bii ci sit bi: pàcci cronjob yi ñoo yónnee lëttu xibaar yi.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Taabalu toggu liggéey yi amuñu: pàcci cronjob yi ñoo yónnee lëttu xibaar yi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count lu ñu xamul njeexitalam ñu ngi koy yónneewaat.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count lu ñu xamul njeexitalam ñu ngi koy tëj.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Waaw, bëgg naa jot lëttu xibaar bi ci imeel. Adrees imeel bu ma ak xibaar yi ma bind, ñu ngi leen di jëfandikoo rekk ngir yónnee lëttu xibaar bi. Mën naa dindi sama nangu saa su ma neexee ak lëkkalekaay bu fey abonmaa bi nekk ci lëttu xibaar bu nekk.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Joxuñu la sañ-sañ jëfandikoo liggéeyu lëttu xibaar %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Laaj yu lëttu xibaar bari na lool: lu ëpp ci %limit. Jéemaatal ginnaaw %reset saa.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Lëkkalekaay bii baaxul (ba tey).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Liggéeyu AI bi amul.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Joxuñu la sañ-sañ jëfandikoo liggéeyu AI bi.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Joxuñu la sañ-sañ jëfandikoo modelu liggéeyu AI bi.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Liggéeyu AI bi defaruñu ko bu baax.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Mënuñoo jëfandikoo liggéeyu AI bi ci ëdisioŋ bii: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Liggéeyu AI bi tontuwul.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Liggéeyu AI bi joxul ay xalaat yu ñu mën a jëfandikoo. Jéemaatal.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Mënuñoo jàng tontu liggéeyu AI bi.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Laaj bi ñu yónne liggéeyu AI bi antuwul.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Seetlu AI bi gisul dara.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ëdisioŋ bi gudd na ëpp dayob seetlu bi: %count araf yu jëkk rekk lañu seetlu.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Gisuñu ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Mënuñoo wone ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Lii du ëdisioŋu lëttu xibaar.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Laaj yu POST rekk lañuy nangu.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ndigal bu ñu xamul.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Joxuñu la sañ-sañ yónnee lëttu xibaar.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Seetlu mbind: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>xamuñu ko</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mbir mi am na %length araf; lu ëpp %limit dañu koy faral di dagg ci telefon yi.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Bopp bu jëkk bi (klaas %class) am na %length araf; dañuy digle mu bañ a ëpp %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Melokaan bi amul bopp bu jëkk (benn elemaa bu am klaas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Amul lëkkalekaay bu fey abonmaa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Mbind mu war a nekk "%text" nekkul (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Benn nataal amul mbind mu koy wuutu.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Benn lëkkalekaay amul fu muy jëm.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Seetlu lëkkalekaay yi gis na ne adrees bii baaxul (seetlu bu mujj: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Seetlu lëkkalekaay yi seetluwagul adrees bii.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mbir mi ci araf yu mag la ëpp, te ndax lu ko melni sees spam yi dañuy faral di mbugal.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mbir mi am na %count màndarga waaru; lu ëpp %limit dafay faral di yee sees spam yi.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Wersioŋu HTML bi am na ay nataal waaye %count araf mbind rekk (dañuy digle lu tollu ci %limit lu néew).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Wàll "%field" bu "%object" am na ba tey mbindu AI bu kenn seetluwul.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Seetlu mbind</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Baax na</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Seetlu mbind gisul dara.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Li ñu gis ay artu lañu te taxawalul yónnent bi, su dul ne njiit li def na benn seetlu bu tëj. Yónnent bu jéem duñu ko mukk taxawal.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Li ñu gis</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Foormay génn</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Fan</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>dafay tëj yónnent bi</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>njàngale</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>artu</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ëdisioŋ bi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — seetlu</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Jëfandikoo</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ñu ngi laaj liggéeyu AI bi …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>bind araf</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>yoonu kàllaama</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>baat</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>seesu spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>leerul</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Xalaati mbir</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Liggéeyu AI bi dafay jox ay mbir ngir jéemu A/B bi jóge ci li nekk ci ëdisioŋ bi. Jëfandikoo dafay def xalaat bi ci melokaanu mbir mu jëkk mi neen; dara ci li nga bind du ko wuutu. Seetlul xalaat bu nekk bala ngay yónnee.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Joxe ay mbir</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Melokaanu mbir bu nekk am na mbind: neenal benn ngir jëfandikoo xalaat.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Seetlu AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Liggéeyu AI bi dafay seetlu mbind mi ci bind araf, yoonu kàllaama, baat ak baat yu sees spam yi bëggul. Li ñu gis ay xelal rekk lañu; dara soppikuwul ci ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Làkk</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Seetlu mbind mi</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Li nekk ci ëdisioŋ bi rekk lañuy yónne liggéeyu AI bi, ak barab yi ñu bàyyi te defaruñu leen; amul benn xibaar ci ñi abone.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Xalaatu AI</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ακύρωση</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Αποστέλλεται</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Άγνωστο αποτέλεσμα</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Δεν υπάρχουν διαθέσιμα ενημερωτικά δελτία.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Συμφωνώ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Το e-mail χρησιμοποιείται ήδη από άλλον χρήστη ενημερωτικού δελτίου.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Συγκατάθεση</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Δεν είναι δυνατή η εγγραφή στη λίστα %list εδώ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Η λίστα %list δεν προσφέρει τη μορφή εξόδου %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Οι επιλεγμένες λίστες δεν προσφέρουν το ενδιαφέρον %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Η έκδοση της συγκατάθεσης δεν είναι η τρέχουσα: η τρέχουσα έκδοση είναι %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Το κείμενο της συγκατάθεσης έχει αλλάξει. Διαβάστε το ξανά.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Πρέπει να αποδεχτείτε το κείμενο της συγκατάθεσης.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Αφαίρεση συνδρομής</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Συγκατάθεση</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, στάλθηκε %date: %sent από %items μηνύματα</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Παράδοση</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Παραδόθηκε μέσω cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ουρά εργασιών: καμία εργασία ακόμη</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ουρά εργασιών: η εργασία αποστολής απέτυχε</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ουρά εργασιών: αποστέλλεται</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ουρά εργασιών: νέα προσπάθεια</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ουρά εργασιών: ολοκληρώθηκε</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ουρά εργασιών: σε αναμονή</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Κατάσταση εργασίας</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Επόμενη εκτέλεση</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Προσπάθειες</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Τελευταίο σφάλμα</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Η εργασία παράδοσης αυτής της αποστολής απέτυχε σε κάθε προσπάθεια. Τίποτα δεν αποστέλλεται μέχρι να επαναληφθεί στην ουρά εργασιών.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>σε αναμονή</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>αποστέλλεται</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>εστάλη</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>αναμένει νέα προσπάθεια</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>κλειστό</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>άγνωστο αποτέλεσμα</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Τα μηνύματα προς %count παραλήπτες μπορεί να έχουν φύγει ή όχι: η διεργασία που τα έστελνε σταμάτησε πριν καταγράψει το αποτέλεσμα. Δεν αποστέλλονται ξανά, εκτός αν το επιλέξετε.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Αποστολή ξανά</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Κλείσιμο</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Παράδοση μέσω ουράς</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Οι αποστολές περνούν από την ουρά εργασιών</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Ενεργοποιημένο, αλλά μη διαθέσιμο</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Η επέκταση expqueue δεν είναι ενεργή σε αυτή την πρόσβαση ιστότοπου: τα ενημερωτικά δελτία τα στέλνουν τα τμήματα του cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Λείπουν οι πίνακες της ουράς εργασιών: τα ενημερωτικά δελτία τα στέλνουν τα τμήματα του cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Τα στοιχεία με άγνωστο αποτέλεσμα (%count) αποστέλλονται ξανά.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Τα στοιχεία με άγνωστο αποτέλεσμα (%count) κλείνουν.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ναι, θέλω να λαμβάνω το ενημερωτικό δελτίο μέσω e-mail. Η διεύθυνση e-mail μου και τα στοιχεία που εισάγω χρησιμοποιούνται μόνο για την αποστολή του ενημερωτικού δελτίου. Μπορώ να ανακαλέσω τη συγκατάθεσή μου ανά πάσα στιγμή με τον σύνδεσμο κατάργησης εγγραφής σε κάθε ενημερωτικό δελτίο.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Δεν επιτρέπεται να χρησιμοποιήσετε τη λειτουργία ενημερωτικού δελτίου %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Πάρα πολλά αιτήματα ενημερωτικού δελτίου: το πολύ %limit. Δοκιμάστε ξανά σε %reset δευτερόλεπτα.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Αυτός ο σύνδεσμος δεν είναι (πλέον) έγκυρος.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Η υπηρεσία ΤΝ δεν είναι διαθέσιμη.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Δεν επιτρέπεται να χρησιμοποιήσετε την υπηρεσία ΤΝ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Δεν επιτρέπεται να χρησιμοποιήσετε το μοντέλο της υπηρεσίας ΤΝ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Η υπηρεσία ΤΝ δεν έχει ρυθμιστεί σωστά.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Η υπηρεσία ΤΝ δεν επιτρέπεται να χρησιμοποιηθεί για αυτό το τεύχος: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Η υπηρεσία ΤΝ δεν έδωσε απάντηση.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Η υπηρεσία ΤΝ δεν έδωσε αξιοποιήσιμες προτάσεις. Δοκιμάστε ξανά.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Δεν ήταν δυνατή η ανάγνωση της απάντησης της υπηρεσίας ΤΝ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Το αίτημα προς την υπηρεσία ΤΝ απέτυχε.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ο έλεγχος ΤΝ δεν βρήκε τίποτα.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Το τεύχος είναι μεγαλύτερο από το όριο ελέγχου: ελέγχθηκαν μόνο οι πρώτοι %count χαρακτήρες.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Το τεύχος δεν βρέθηκε.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Δεν ήταν δυνατή η απόδοση του τεύχους.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Αυτό δεν είναι τεύχος ενημερωτικού δελτίου.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Γίνονται δεκτά μόνο αιτήματα POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Άγνωστη εντολή.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Δεν επιτρέπεται να στέλνετε ενημερωτικά δελτία.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Έλεγχος κειμένου: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>άγνωστο</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Το θέμα έχει %length χαρακτήρες· πάνω από %limit συχνά κόβονται στα τηλέφωνα.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Η προκεφαλίδα (κλάση %class) έχει %length χαρακτήρες· συνιστώνται το πολύ %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Το θέμα εμφάνισης δεν έχει προκεφαλίδα (στοιχείο με την κλάση %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Δεν υπάρχει σύνδεσμος κατάργησης εγγραφής.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Λείπει το υποχρεωτικό κείμενο «%text» (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Μια εικόνα δεν έχει εναλλακτικό κείμενο.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Ένας σύνδεσμος δεν έχει προορισμό.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Ο έλεγχος συνδέσμων βρήκε αυτή τη διεύθυνση μη έγκυρη (τελευταίος έλεγχος: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Ο έλεγχος συνδέσμων δεν έχει ελέγξει ακόμη αυτή τη διεύθυνση.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Το θέμα είναι κυρίως με κεφαλαία, κάτι που τα φίλτρα ανεπιθύμητης αλληλογραφίας συχνά τιμωρούν.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Το θέμα έχει %count θαυμαστικά· περισσότερα από %limit συχνά ενεργοποιούν τα φίλτρα ανεπιθύμητης αλληλογραφίας.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Η έκδοση HTML έχει εικόνες αλλά μόνο %count χαρακτήρες κειμένου (συνιστώνται τουλάχιστον %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Το πεδίο «%field» του «%object» περιέχει ακόμη κείμενο ΤΝ που δεν έχει ελέγξει κανείς.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Έλεγχος κειμένου</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ο έλεγχος κειμένου δεν βρήκε τίποτα.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Τα ευρήματα είναι προειδοποιήσεις και δεν σταματούν την αποστολή, εκτός αν ο διαχειριστής έχει κάνει κάποιον έλεγχο αποκλειστικό. Μια δοκιμαστική αποστολή δεν σταματά ποτέ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Εύρημα</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Μορφή εξόδου</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Πού</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>εμποδίζει την αποστολή</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>σημείωση</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>προειδοποίηση</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>το τεύχος</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ΤΝ — έλεγχος</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Χρήση</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ερώτηση στην υπηρεσία ΤΝ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ορθογραφία</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>γραμματική</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ύφος</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>φίλτρο ανεπιθύμητης αλληλογραφίας</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ασαφές</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Προτάσεις θέματος</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Η υπηρεσία ΤΝ προτείνει θέματα για το τεστ A/B από το περιεχόμενο του τεύχους. Η Χρήση βάζει μια πρόταση στην πρώτη κενή παραλλαγή θέματος· τίποτα από όσα πληκτρολογήσατε δεν αντικαθίσταται. Ελέγξτε κάθε πρόταση πριν από την αποστολή.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Πρόταση θεμάτων</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Κάθε παραλλαγή θέματος περιέχει κείμενο: αδειάστε μία για να χρησιμοποιήσετε μια πρόταση.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Έλεγχος ΤΝ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Η υπηρεσία ΤΝ ελέγχει το κείμενο για ορθογραφία, γραμματική, ύφος και διατυπώσεις που δεν αρέσουν στα φίλτρα ανεπιθύμητης αλληλογραφίας. Τα ευρήματα είναι υποδείξεις· τίποτα δεν αλλάζει στο τεύχος.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Γλώσσα</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Έλεγχος του κειμένου</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Στην υπηρεσία ΤΝ αποστέλλεται μόνο το ίδιο το περιεχόμενο του τεύχους, με τα σύμβολα κράτησης θέσης ανεπίλυτα· κανένα δεδομένο συνδρομητών.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Πρόταση ΤΝ</translation>
     </message>
 </context>
 </TS>

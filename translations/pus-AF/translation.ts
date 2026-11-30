@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ودرول</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>د لېږلو په حال کې</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نامعلومه پایله</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>هېڅ خبرپاڼه شتون نه لري.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>زه موافق یم.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>دغه برېښنالیک لا دمخه د بل خبرپاڼې کارن لخوا کارول شوی دی.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>دلته د %list لېست ګډون نشي کېدای.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>د %list لېست د وتلو بڼه %format نه وړاندې کوي.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ټاکل شوي لېستونه د %interest علاقه نه وړاندې کوي.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>د رضایت نسخه اوسنۍ نه ده: اوسنۍ نسخه %version ده.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>د رضایت متن بدل شوی دی. مهرباني وکړئ بیا یې ولولئ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>تاسو باید د رضایت له متن سره موافقه وکړئ.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ګډون لرې کول</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، %date لېږل شوی: %sent له %items برېښنالیکونو</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>رسول</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>د cron له لارې رسول شوی</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>د دندو کتار: لا تر اوسه دنده نشته</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>د دندو کتار: د رسولو دنده ناکامه شوه</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>د دندو کتار: د لېږلو په حال کې</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>د دندو کتار: بیا هڅه</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>د دندو کتار: بشپړ شو</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>د دندو کتار: په تمه</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>د دندې حالت</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>بل چلول</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>هڅې</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>وروستۍ تېروتنه</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>د دې لېږلو د رسولو دنده په هره هڅه کې ناکامه شوه. تر هغو چې د دندو په کتار کې بیا هڅه ونشي، هېڅ نه لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>په تمه</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>د لېږلو په حال کې</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ولېږل شو</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>د بیا هڅې په تمه</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>تړل شوی</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نامعلومه پایله</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>کېدای شي د %count ترلاسه کوونکو برېښنالیکونه وتلي وي یا نه: هغه بهیر چې هغه یې لېږل د پایلې له ثبتولو مخکې ودرېد. بیا نه لېږل کېږي، مګر دا چې تاسو یې وټاکئ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>بیا یې ولېږئ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>تړل</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>د کتار له لارې رسول</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>لېږنې د دندو له کتار څخه تېرېږي</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>فعال دی، خو شتون نه لري</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>د expqueue غځونه په دې د سایټ لاسرسي کې فعاله نه ده: د cronjob برخې خبرپاڼې لېږي.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>د دندو د کتار جدولونه نشته: د cronjob برخې خبرپاڼې لېږي.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>د نامعلومې پایلې توکي (%count) بیا لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>د نامعلومې پایلې توکي (%count) تړل کېږي.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>هو، زه غواړم خبرپاڼه په برېښنالیک ترلاسه کړم. زما د برېښنالیک پته او هغه معلومات چې زه یې دننه کوم یوازې د خبرپاڼې د لېږلو لپاره کارول کېږي. زه کولای شم هر وخت خپل رضایت د ګډون لغوه کولو د هغې لینک له لارې بېرته واخلم چې په هره خبرپاڼه کې شته.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>تاسو اجازه نه لرئ چې د خبرپاڼې دنده %function وکاروئ.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>د خبرپاڼې ډېرې غوښتنې: تر ټولو ډېر %limit. له %reset ثانیو وروسته بیا هڅه وکړئ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>دا لینک (نور) سم نه دی.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت شتون نه لري.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>تاسو اجازه نه لرئ چې د مصنوعي ځیرکتیا خدمت وکاروئ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>تاسو اجازه نه لرئ چې د مصنوعي ځیرکتیا د خدمت ماډل وکاروئ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت سم نه دی تنظیم شوی.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>د مصنوعي ځیرکتیا خدمت د دې ګڼې لپاره نشي کارېدای: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت هېڅ ځواب ورنکړ.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت د کارولو وړ وړاندیزونه ورنکړل. بیا هڅه وکړئ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>د مصنوعي ځیرکتیا د خدمت ځواب ونه لوستل شو.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت ته غوښتنه ناکامه شوه.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>د مصنوعي ځیرکتیا کتنې هېڅ ونه موندل.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ګڼه د کتنې له حد څخه اوږده ده: یوازې لومړني %count توري وکتل شول.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ګڼه ونه موندل شوه.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ګڼه ښودل نشوه.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>دا د خبرپاڼې ګڼه نه ده.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>یوازې د POST غوښتنې منل کېږي.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>نامعلومه کمانډ.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>تاسو اجازه نه لرئ چې خبرپاڼې ولېږئ.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>د متن کتنه: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>نامعلوم</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>موضوع %length توري لري؛ له %limit څخه زیات اکثره په ګرځنده تلیفونونو کې پرې کېږي.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>مخکېنی سرلیک (ټولګی %class) %length توري لري؛ تر ټولو ډېر %limit سپارښتنه کېږي.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>سکین مخکېنی سرلیک نه لري (هغه عنصر چې ټولګی یې %class وي).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>د ګډون لغوه کولو لینک نشته.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>اړین متن "%text" نشته (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>یو انځور بدیل متن نه لري.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>یو لینک موخه نه لري.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>د لینکونو کتنې دا پته ناسمه وموندله (وروستۍ کتنه: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>د لینکونو کتنې لا دا پته نه ده کتلې.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>موضوع اکثره په لویو تورو ده، چې د سپام فلټرونه یې اکثره سزا ورکوي.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>موضوع %count د حیرانتیا نښې لري؛ له %limit څخه زیاتې اکثره د سپام فلټرونه فعالوي.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>د HTML نسخه انځورونه لري خو یوازې %count توري متن (لږ تر لږه %limit سپارښتنه کېږي).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>د "%object" ساحه "%field" لا هم د مصنوعي ځیرکتیا متن لري چې هېچا نه دی کتلی.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>د متن کتنه</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>سمه ده</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>د متن کتنې هېڅ ونه موندل.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>موندنې خبرتیاوې دي او لېږل نه دروي، مګر دا چې مدیر یوه کتنه بندوونکې کړې وي. ازمېښتي لېږل هېڅکله نه درول کېږي.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>موندنه</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>د وتلو بڼه</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>چېرته</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>لېږل بندوي</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>یادونه</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>خبرتیا</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ګڼه</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>مصنوعي ځیرکتیا — کتنه</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>کارول</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>له مصنوعي ځیرکتیا خدمت څخه پوښتنه کېږي …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>املا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ګرامر</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>لهجه</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>د سپام فلټر</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ناڅرګند</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>د موضوع وړاندیزونه</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت د ګڼې له منځپانګې د A/B ازموینې لپاره موضوعګانې وړاندې کوي. کارول یو وړاندیز د موضوع په لومړي خالي ډول کې ږدي؛ هېڅ هغه څه چې تاسو لیکلي بدل نه کېږي. له لېږلو مخکې هر وړاندیز وګورئ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>موضوعګانې وړاندې کړئ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>د موضوع هر ډول متن لري: یو یې خالي کړئ ترڅو وړاندیز وکاروئ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>د مصنوعي ځیرکتیا کتنه</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت متن د املا، ګرامر، لهجې او هغو جملو لپاره ګوري چې د سپام فلټرونه یې نه خوښوي. موندنې لارښوونې دي؛ په ګڼه کې هېڅ نه بدلېږي.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ژبه</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>متن وګورئ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>د مصنوعي ځیرکتیا خدمت ته یوازې د ګڼې خپله منځپانګه، د ناحل شویو ځای نیونکو سره، لېږل کېږي؛ د ګډون کوونکو هېڅ معلومات نه لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>د مصنوعي ځیرکتیا وړاندیز</translation>
     </message>
 </context>
 </TS>

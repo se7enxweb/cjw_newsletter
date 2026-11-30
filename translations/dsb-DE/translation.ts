@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Pśetergnjony</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Sćelo se</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Wuslědk njeznaty</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Aby nastajenja Wašogo powěsćowego lista wobźěłali, woglědajśo se pšosym
         <source>No newsletters available.</source>
         <translation>Žedne powěsćowe listy k dispoziciji.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Som wobjadny.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Aby nastajenja Wašogo powěsćowego lista wobźěłali, woglědajśo se pšosym
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-mailowa adresa se južo wót drugego wužywarja powěsćowego lista wužywa.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pśizwólenje</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Lisćinu %list njejo how móžno abonowaś.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lisćina %list wudawański format %format njepórucujo.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Wubrane lisćiny zajm %interest njepórucuju.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Wersija pśizwólenja njejo aktualna: aktualna wersija jo %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Tekst pśizwólenja jo se změnił. Pšosym cytajśo jen hyšći raz.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Musyśo tekstoju pśizwólenja pśizwóliś.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Aby nastajenja Wašogo powěsćowego lista wobźěłali, woglědajśo se pšosym
     <message>
         <source>Remove subscription</source>
         <translation>Abonement wótpóraś</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pśizwólenje</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Jolic njejsćo toś tu pšosbu pósłali, ignorěrujśo toś ten e-mail: nic se 
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, pósłane %date: %sent z %items (e-maile)</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Rozpósłanje</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Pśez cron rozpósłane</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Rěd nadawkow: hyšći žeden nadawk</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Rěd nadawkow: nadawk rozpósłanja njejo se raźił</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Rěd nadawkow: sćelo se</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Rěd nadawkow: nowy wopyt</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Rěd nadawkow: dokóńcone</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Rěd nadawkow: caka</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Status nadawka</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Pśiducy běh</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Wopyty</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Slědna zmólka</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Nadawk rozpósłanja togo pósłanja njejo se pśi žednem wopyśe raźił. Nic se njesćelo, daniž se w rěźe nadawkow znowego njewopytajo.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>caka</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>sćelo se</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>pósłane</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>caka na nowy wopyt</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>zacynjone</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>wuslědk njeznaty</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-mailki na %count dostawarjow su snaź wótešli abo nic: proces, kenž jo je pósłał, jo se zastajił, pjerwjej až jo wuslědk zapisał. Wóni se znowego njesćelu, chyba až to wuzwólijośo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Znowego pósłaś</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zacyniś</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Rozpósłanje pśez rěd</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Pósłanja źěju pśez rěd nadawkow</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Zašaltowane, ale njestoj k dispoziciji</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Rozšyrjenje expqueue njejo w toś tom pśistupje k sedłu aktiwne: źěle cronjob sćelu powěsćowe listy.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabele rěda nadawkow feluju: źěle cronjob sćelu powěsćowe listy.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Zapiski z njeznatym wuslědkom (%count) se znowego sćelu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Zapiski z njeznatym wuslědkom (%count) se zacynjaju.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Jo, cu powěsćowy list pśez e-mail dostaś. Mója e-mailowa adresa a daty, kótarež zapódam, se jano wužywaju, aby se powěsćowy list pósłał. Swójo pśizwólenje móžom kuždy cas z wótskazowym wótkazom w kuždem powěsćowem lisće slědk śěgnuś.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Njesmějośo funkciju powěsćowego lista %function wužywaś.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Pśewjele napšašowanjow powěsćowego lista: nanejwjace %limit. Wopytajśo hyšći raz za %reset sekundow.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Toś ten wótkaz njejo (wěcej) płaśiwy.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Słužba KI njestoj k dispoziciji.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Njesmějośo słužbu KI wužywaś.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Njesmějośo model słužby KI wužywaś.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Słužba KI njejo pšawje konfigurěrowana.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Słužba KI njesmějo se za toś to wudaśe wužywaś: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Słužba KI njejo žednu wótegronu dała.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Słužba KI njejo žedne wužywajobne naraźenja dała. Wopytajśo hyšći raz.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Wótegrona słužby KI njedajo se cytaś.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Napšašowanje na słužbu KI njejo se raźiło.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Pśeglědanje KI njejo nic namakało.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Wudaśe jo dlejše ako granica pśeglědanja: jano prědne %count znamuškow jo se pśeglědało.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Wudaśe njejo se namakało.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Wudaśe njedajo se zwobrazniś.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>To njejo wudaśe powěsćowego lista.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Jano napšašowanja POST se akceptěruju.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Njeznaty pśikaz.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Njesmějośo powěsćowe listy słaś.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontrola teksta: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>njeznaty</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tema ma %length znamuškow; wěcej ako %limit se na telefonach cesto wótrězujo.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Pśedgłowa (klasa %class) ma %length znamuškow; dopórucone jo nanejwjace %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Drastwa njama pśedgłowu (element z klasu %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Žeden wótskazowy wótkaz.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Trěbny tekst „%text“ felujo (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Wobraz njama alternatiwny tekst.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Wótkaz njama cel.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kontrola wótkazow jo toś tu adresu ako njepłaśiwu namakała (slědna kontrola: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kontrola wótkazow toś tu adresu hyšći njejo pśekontrolěrowała.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tema jo wětšyny z wjelikimi pismikami, což spamowe filtry cesto chłostaju.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tema ma %count wołaćadłow; wěcej ako %limit cesto spamowe filtry zbuźijo.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-wersija ma wobraze, ale jano %count znamuškow teksta (dopórucone nanejmjenjej %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Pólo „%field“ wót „%object“ hyšći wopśimujo tekst KI, kótaryž nichten njejo pśekontrolěrował.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontrola teksta</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>W pórěźe</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kontrola teksta njejo nic namakała.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Namakanki su warnowanja a njezajźuju pósłanje, chyba až administrator jo kontrolu blokěrujucu cynił. Testowe pósłanje se nigda njezajźujo.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Namakanka</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Wudawański format</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Źo</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokěrujo pósłanje</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>pokazka</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>warnowanje</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>wudaśe</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>KI — kontrolěrowaś</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Wužywaś</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Słužba KI se pšašajo …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>pšawopis</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tonina</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamowy filter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>njejasne</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Naraźenja za temu</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Słužba KI naraźujo temy za A/B-test z wopśimjeśa wudaśa. Wužywaś staja naraźenje do prědneje prozneje warianty temy; nic, což sćo zapisał, se njewuměnijo. Pśekontrolěrujśo kužde naraźenje, pjerwjej až sćelośo.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Temy naraźiś</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Kužda warianta temy wopśimujo tekst: wuprozniśo jadnu, aby naraźenje wužywał.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Pśeglědanje KI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Słužba KI pśeglědujo tekst na pšawopis, gramatiku, toninu a formulěrowanja, kótarež spamowe filtry njelubuju. Namakanki su pokazki; we wudaśu se nic njezměnijo.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Rěc</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Tekst pśeglědaś</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Jano swójske wopśimjeśe wudaśa se na słužbu KI sćelo, z njerozpušćonymi zastupujucymi znamuškami; žedne daty abonentow.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Naraźenje KI</translation>
     </message>
 </context>
 </TS>

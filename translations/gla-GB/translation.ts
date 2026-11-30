@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Sguir dheth</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ga chur</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Toradh neo-aithnichte</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Gus roghainnean ur cuairt-litir a dheasachadh, tadhlaibh air an ceangal seo:
         <source>No newsletters available.</source>
         <translation>Chan eil cuairt-litir sam bith ri fhaighinn.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Tha mi ag aontachadh.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Gus roghainnean ur cuairt-litir a dheasachadh, tadhlaibh air an ceangal seo:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Tha an post-d ga chleachdadh mu thràth le cleachdaiche cuairt-litir eile.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Cead</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Chan urrainn dhuibh fo-sgrìobhadh dhan liosta %list an-seo.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Chan eil an liosta %list a' tairgsinn fòrmat an toraidh %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Chan eil na liostaichean a thagh sibh a' tairgsinn na h-ùidhe %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Chan e tionndadh a' chead an tionndadh làithreach: 's e %version an tionndadh làithreach.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Tha teacsa a' chead air atharrachadh. Leughaibh a-rithist e, mas e ur toil e.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Feumaidh sibh aontachadh ri teacsa a' chead.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Gus roghainnean ur cuairt-litir a dheasachadh, tadhlaibh air an ceangal seo:
     <message>
         <source>Remove subscription</source>
         <translation>Thoir air falbh am fo-sgrìobhadh</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Cead</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ mur do chuir sibh an iarrtas seo, na gabhaibh dragh mun phost seo: chan atharrai
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, air a chur %date: %sent à %items post</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Lìbhrigeadh</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Air a lìbhrigeadh leis a' cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ciutha nan obraichean: chan eil obair ann fhathast</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ciutha nan obraichean: dh'fhàillig obair an lìbhrigidh</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ciutha nan obraichean: ga chur</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ciutha nan obraichean: a' feuchainn a-rithist</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ciutha nan obraichean: deiseil</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ciutha nan obraichean: a' feitheamh</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Staid na h-obrach</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>An ath ruith</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Oidhirpean</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>A' mhearachd mu dheireadh</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Dh'fhàillig obair lìbhrigidh a' chuir seo anns gach oidhirp. Cha tèid càil a chur gus am feuchar a-rithist i ann an ciutha nan obraichean.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>a' feitheamh</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ga chur</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>air a chur</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>a' feitheamh ri oidhirp eile</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>dùinte</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>toradh neo-aithnichte</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Dh'fhaodadh gun deach na puist aig %count faightear a-mach no nach deach: stad am pròiseas a bha gan cur mus do chlàraich e an toradh. Cha tèid an cur a-rithist mura tagh sibh sin.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Cuir a-rithist</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dùin</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Lìbhrigeadh tron chiutha</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Thèid cur tro chiutha nan obraichean</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Air a chur air, ach chan eil e ri fhaighinn</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Chan eil an leudachan expqueue gnìomhach san inntrigeadh làraich seo: 's e pàirtean a' cronjob a chuireas na cuairt-litrichean.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tha clàran ciutha nan obraichean a dhìth: 's e pàirtean a' cronjob a chuireas na cuairt-litrichean.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Thèid %count nithean le toradh neo-aithnichte a chur a-rithist.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Thèid %count nithean le toradh neo-aithnichte a dhùnadh.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Tha, bu toigh leam an cuairt-litir fhaighinn air post-d. Cha chleachdar mo sheòladh puist-d agus am fiosrachadh a chuireas mi a-steach ach airson an cuairt-litir a chur. 'S urrainn dhomh mo chead a tharraing air ais uair sam bith leis a' cheangal airson crìoch a chur air an fho-sgrìobhadh anns gach cuairt-litir.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Chan fhaod sibh gleus na cuairt-litreach %function a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Cus iarrtasan cuairt-litreach: %limit air a' char as motha. Feuchaibh a-rithist an ceann %reset diogan.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Chan eil an ceangal seo dligheach (tuilleadh).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Chan eil an t-seirbheis AI ri fhaighinn.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Chan fhaod sibh an t-seirbheis AI a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Chan fhaod sibh modail na seirbheis AI a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Chan eil an t-seirbheis AI air a rèiteachadh mar bu chòir.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Chan fhaodar an t-seirbheis AI a chleachdadh airson an deasachaidh seo: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Cha tug an t-seirbheis AI freagairt.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Cha tug an t-seirbheis AI molaidhean a ghabhas cleachdadh. Feuchaibh a-rithist.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Cha b' urrainn dhuinn freagairt na seirbheis AI a leughadh.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Dh'fhàillig an t-iarrtas dhan t-seirbheis AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Cha do lorg lèirmheas AI càil.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Tha an deasachadh nas fhaide na crìoch an lèirmheis: cha deach ach a' chiad %count caractar a sgrùdadh.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Cha deach an deasachadh a lorg.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Cha b' urrainn dhuinn an deasachadh a reandaradh.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Chan e deasachadh cuairt-litreach a tha seo.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Cha ghabhar ach ri iarrtasan POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Àithne neo-aithnichte.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Chan fhaod sibh cuairt-litrichean a chur.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Sgrùdadh an teacsa: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>neo-aithnichte</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tha %length caractar sa chuspair; thèid còrr is %limit a ghearradh gu tric air fònaichean.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Tha %length caractar sa ro-cheann-sgrìobhadh (clas %class); thathar a' moladh %limit air a' char as motha.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Chan eil ro-cheann-sgrìobhadh aig a' chraiceann (eileamaid leis a' chlas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Chan eil ceangal ann airson crìoch a chur air an fho-sgrìobhadh.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Tha an teacsa riatanach "%text" a dhìth (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Chan eil teacsa eile aig dealbh.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Chan eil targaid aig ceangal.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Lorg sgrùdadh nan ceanglaichean nach eil an seòladh seo dligheach (sgrùdadh mu dheireadh: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Cha do sgrùd sgrùdadh nan ceanglaichean an seòladh seo fhathast.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tha a' mhòr-chuid dhen chuspair ann an litrichean mòra, rud a bhios criathragan spama a' peanasachadh gu tric.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tha %count clisgean sa chuspair; bidh còrr is %limit a' brosnachadh criathragan spama gu tric.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Tha dealbhan san tionndadh HTML ach chan eil ach %count caractar de theacsa ann (thathar a' moladh %limit air a' char as lugha).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Tha teacsa AI nach do sgrùd duine fhathast san raon "%field" aig "%object".</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Sgrùdadh an teacsa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ceart ma-thà</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Cha do lorg sgrùdadh an teacsa càil.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>'S e rabhaidhean a th' anns na co-dhùnaidhean agus cha chuir iad stad air a' chur, ach ma rinn an rianaire sgrùdadh bacach. Cha tèid stad a chur air cur deuchainne idir.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Co-dhùnadh</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Fòrmat an toraidh</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Càite</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>a' bacadh a' chuir</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nòta</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rabhadh</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>an deasachadh</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — sgrùd</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Cleachd</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>A' faighneachd dhen t-seirbheis AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>litreachadh</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gràmar</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>gleus</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>criathrag spama</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>neo-shoilleir</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Molaidhean cuspair</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Molaidh an t-seirbheis AI cuspairean airson na deuchainn A/B o shusbaint an deasachaidh. Cuiridh Cleachd moladh sa chiad tionndadh cuspair falamh; cha tèid càil a sgrìobh sibh a chur na àite. Sgrùdaibh gach moladh mus cuir sibh e.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mol cuspairean</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Tha teacsa anns gach tionndadh cuspair: falamhaichibh fear airson moladh a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Lèirmheas AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Nì an t-seirbheis AI lèirmheas air an teacsa a thaobh litreachaidh, gràmair, gleus agus briathrachais nach toigh le criathragan spama. 'S e molaidhean a th' anns na co-dhùnaidhean; cha tèid càil atharrachadh san deasachadh.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Cànan</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Dèan lèirmheas air an teacsa</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Cha tèid ach susbaint an deasachaidh fhèin a chur dhan t-seirbheis AI, le na h-àitichean-gleidhidh gun fhuasgladh; gun dàta fo-sgrìobhaichean.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Moladh AI</translation>
     </message>
 </context>
 </TS>

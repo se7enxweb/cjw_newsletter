@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Katse</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ana aikawa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ba a san sakamako ba</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Don gyara saitunan wasiƙar labaranku da fatan za a ziyarci hanyar haɗi mai zuw
         <source>No newsletters available.</source>
         <translation>Babu wasiƙun labarai da ake da su.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Na yarda.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Don gyara saitunan wasiƙar labaranku da fatan za a ziyarci hanyar haɗi mai zuw
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Wani mai amfani da wasiƙar labarai ya riga ya yi amfani da imel ɗin.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Izini</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ba za a iya yin rajista a jerin %list a nan ba.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Jerin %list ba ya bayar da tsarin fitarwa %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Jerorin da aka zaɓa ba sa bayar da abin sha'awa %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Sigar izinin ba ta yanzu ba ce: sigar yanzu ita ce %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Rubutun izini ya canza. Don Allah a sake karanta shi.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Dole ne ku yarda da rubutun izini.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Don gyara saitunan wasiƙar labaranku da fatan za a ziyarci hanyar haɗi mai zuw
     <message>
         <source>Remove subscription</source>
         <translation>Cire rajista</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Izini</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Idan ba ku ne kuka aika wannan buƙatar ba, ku yi watsi da wannan saƙo: babu ab
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, an aika %date: saƙonni %sent daga cikin %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Isarwa</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron ne ya isar</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Layin ayyuka: babu aiki tukuna</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Layin ayyuka: aikin isarwa ya gaza</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Layin ayyuka: ana aikawa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Layin ayyuka: ana sake gwadawa</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Layin ayyuka: an gama</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Layin ayyuka: ana jira</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Matsayin aiki</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Gudu na gaba</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Ƙoƙari</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kuskure na ƙarshe</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Aikin isarwa na wannan aikawa ya gaza a kowane ƙoƙari. Ba za a aika komai ba sai an sake gwada shi a layin ayyuka.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ana jira</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ana aikawa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>an aika</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ana jiran sake gwadawa</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>an rufe</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ba a san sakamako ba</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Wasiƙun masu karɓa %count wataƙila sun fita ko ba su fita ba: tsarin da ke aika su ya tsaya kafin ya rubuta sakamakon. Ba za a sake aika su ba sai idan kun zaɓa.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Sake aikawa</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Isarwa ta layi</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Aikawa na bi ta layin ayyuka</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>An kunna, amma ba a samu ba</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ƙarin expqueue ba ya aiki a wannan hanyar shiga shafin: sassan cronjob ne ke aika wasiƙun labarai.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Teburorin layin ayyuka ba sa nan: sassan cronjob ne ke aika wasiƙun labarai.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ana sake aika abubuwa %count da ba a san sakamakonsu ba.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ana rufe abubuwa %count da ba a san sakamakonsu ba.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Eh, ina so in karɓi wasiƙar labarai ta imel. Ana amfani da adireshin imel ɗina da bayanan da na shigar kawai don aika wasiƙar labarai. Zan iya janye izinina a kowane lokaci ta mahaɗin cire rajista da ke cikin kowace wasiƙar labarai.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ba a ba ku izinin amfani da aikin wasiƙar labarai %function ba.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Buƙatun wasiƙar labarai sun yi yawa: aƙalla %limit. Sake gwadawa bayan daƙiƙa %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Wannan mahaɗin ba ya aiki (yanzu).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Sabis na AI ba ya samuwa.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ba a ba ku izinin amfani da sabis na AI ba.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ba a ba ku izinin amfani da samfurin sabis na AI ba.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Ba a saita sabis na AI daidai ba.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ba za a iya amfani da sabis na AI don wannan fitowa ba: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Sabis na AI bai ba da amsa ba.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Sabis na AI bai ba da shawarwarin da za a iya amfani da su ba. Sake gwadawa.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Ba a iya karanta amsar sabis na AI ba.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Buƙata zuwa sabis na AI ta gaza.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Bitar AI ba ta sami komai ba.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Fitowar ta fi iyakar bita tsayi: haruffa %count na farko kawai aka duba.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Ba a sami fitowar ba.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Ba a iya nuna fitowar ba.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Wannan ba fitowar wasiƙar labarai ba ce.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Buƙatun POST kawai ake karɓa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Umarni da ba a sani ba.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ba a ba ku izinin aika wasiƙun labarai ba.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Duba rubutu: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ba a sani ba</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Maudu'in yana da haruffa %length; fiye da %limit galibi ana yanke su a wayoyi.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Kanun farko (aji %class) yana da haruffa %length; ana ba da shawarar kada ya wuce %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Fata ba ta da kanun farko (abu mai aji %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Babu mahaɗin cire rajista.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Rubutun da ake buƙata "%text" ba ya nan (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Wani hoto ba shi da madadin rubutu.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Wani mahaɗi ba shi da inda zai je.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Duba mahaɗi ya gano wannan adireshin ba ya aiki (duba na ƙarshe: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Duba mahaɗi bai duba wannan adireshin ba tukuna.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Maudu'in galibi da manyan haruffa ne, abin da matatun spam ke yawan hukuntawa.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Maudu'in yana da alamomin motsin rai %count; fiye da %limit galibi suna tayar da matatun spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Sigar HTML tana da hotuna amma haruffan rubutu %count kawai (ana ba da shawarar aƙalla %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Filin "%field" na "%object" har yanzu yana ɗauke da rubutun AI da babu wanda ya duba.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Duba rubutu</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>To</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Duba rubutu bai sami komai ba.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Abubuwan da aka gano gargaɗi ne kuma ba sa dakatar da aikawa, sai dai idan mai gudanarwa ya mai da wani bincike mai hanawa. Ba a taɓa dakatar da aikawar gwaji ba.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Abin da aka gano</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Tsarin fitarwa</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ina</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>yana hana aikawa</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>bayani</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>gargaɗi</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>fitowar</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — duba</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Yi amfani</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ana tambayar sabis na AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>rubutun kalmomi</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>nahawu</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>salon magana</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>matatar spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ba a fahimta ba</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Shawarwarin maudu'i</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Sabis na AI yana ba da shawarar maudu'ai don gwajin A/B daga abin da ke cikin fitowar. Yi amfani yana sanya shawara a farkon nau'in maudu'i mara komai; ba a maye gurbin komai da kuka rubuta ba. Duba kowace shawara kafin ku aika.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Ba da shawarar maudu'ai</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Kowane nau'in maudu'i yana da rubutu: share ɗaya don amfani da shawara.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Bitar AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Sabis na AI yana bitar rubutu kan rubutun kalmomi, nahawu, salon magana da kalmomin da matatun spam ba sa so. Abubuwan da aka gano alamu ne kawai; ba a canza komai a fitowar ba.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Harshe</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Bitar rubutu</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Abin da ke cikin fitowar kanta kawai ake aikawa zuwa sabis na AI, tare da wuraren riƙewa da ba a warware ba; babu bayanan masu rajista.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Shawarar AI</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Canslo</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Wrthi'n anfon</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Canlyniad anhysbys</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ I olygu gosodiadau eich cylchlythyr, ewch i&apos;r ddolen ganlynol:
         <source>No newsletters available.</source>
         <translation>Nid oes cylchlythyrau ar gael.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Rwy'n cytuno.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ I olygu gosodiadau eich cylchlythyr, ewch i&apos;r ddolen ganlynol:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Mae defnyddiwr cylchlythyr arall eisoes yn defnyddio&apos;r e-bost hwn.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Caniatâd</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Nid oes modd tanysgrifio i'r rhestr %list yma.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Nid yw'r rhestr %list yn cynnig y fformat allbwn %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Nid yw'r rhestrau a ddewiswyd yn cynnig y diddordeb %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Nid fersiwn y caniatâd yw'r un gyfredol: y fersiwn gyfredol yw %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Mae testun y caniatâd wedi newid. Darllenwch ef eto, os gwelwch yn dda.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Rhaid i chi gytuno i destun y caniatâd.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ I olygu gosodiadau eich cylchlythyr, ewch i&apos;r ddolen ganlynol:
     <message>
         <source>Remove subscription</source>
         <translation>Tynnu&apos;r tanysgrifiad</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Caniatâd</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Os na wnaethoch anfon y cais hwn, anwybyddwch yr e-bost hwn: ni fydd dim yn newi
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, anfonwyd %date: %sent o %items neges</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Danfon</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Wedi'i ddanfon gan y cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ciw tasgau: dim tasg eto</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ciw tasgau: methodd y dasg danfon</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ciw tasgau: wrthi'n anfon</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ciw tasgau: rhoi cynnig arall</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ciw tasgau: wedi'i gwblhau</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ciw tasgau: yn aros</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Cyflwr y dasg</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Rhediad nesaf</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Ymdrechion</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Gwall olaf</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Methodd tasg danfon yr anfoniad hwn ym mhob ymdrech. Ni chaiff dim ei anfon nes rhoi cynnig arall arni yn y ciw tasgau.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>yn aros</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>wrthi'n cael ei anfon</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>wedi'i anfon</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>yn aros am gynnig arall</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>wedi'i gau</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>canlyniad anhysbys</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Efallai fod negeseuon %count derbynnydd wedi mynd allan, efallai ddim: stopiodd y broses a oedd yn eu hanfon cyn cofnodi'r canlyniad. Ni chânt eu hanfon eto oni bai eich bod yn dewis hynny.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Anfon eto</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Cau</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Danfon drwy'r ciw</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Mae anfoniadau'n mynd drwy'r ciw tasgau</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Wedi'i droi ymlaen, ond ddim ar gael</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Nid yw'r estyniad expqueue yn weithredol yn y mynediad i'r wefan hwn: rhannau'r cronjob sy'n anfon y cylchlythyrau.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Mae tablau'r ciw tasgau ar goll: rhannau'r cronjob sy'n anfon y cylchlythyrau.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Mae %count eitem â chanlyniad anhysbys yn cael eu hanfon eto.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Mae %count eitem â chanlyniad anhysbys yn cael eu cau.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ydw, hoffwn dderbyn y cylchlythyr drwy e-bost. Defnyddir fy nghyfeiriad e-bost a'r manylion rwy'n eu rhoi i anfon y cylchlythyr yn unig. Gallaf dynnu fy nghaniatâd yn ôl unrhyw bryd gyda'r ddolen dad-danysgrifio ym mhob cylchlythyr.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ni chewch ddefnyddio swyddogaeth cylchlythyr %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Gormod o geisiadau cylchlythyr: %limit ar y mwyaf. Rhowch gynnig arall ymhen %reset eiliad.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Nid yw'r ddolen hon yn ddilys (mwyach).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Nid yw'r gwasanaeth AI ar gael.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ni chewch ddefnyddio'r gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ni chewch ddefnyddio model y gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Nid yw'r gwasanaeth AI wedi'i ffurfweddu'n gywir.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ni chaniateir defnyddio'r gwasanaeth AI ar gyfer y rhifyn hwn: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Ni roddodd y gwasanaeth AI ateb.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Ni roddodd y gwasanaeth AI unrhyw gynigion defnyddiadwy. Rhowch gynnig arall.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Nid oedd modd darllen ateb y gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Methodd y cais i'r gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ni chanfu'r adolygiad AI ddim.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Mae'r rhifyn yn hirach na therfyn yr adolygiad: dim ond y %count nod cyntaf a adolygwyd.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Nid oedd modd dod o hyd i'r rhifyn.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Nid oedd modd rendro'r rhifyn.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Nid rhifyn cylchlythyr yw hwn.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Dim ond ceisiadau POST a dderbynnir.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Gorchymyn anhysbys.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ni chewch anfon cylchlythyrau.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Gwirio'r testun: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>anhysbys</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mae gan y pwnc %length nod; mae mwy na %limit yn aml yn cael ei dorri ar ffonau.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Mae gan y rhagbennawd (dosbarth %class) %length nod; argymhellir %limit ar y mwyaf.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Nid oes gan y croen ragbennawd (elfen gyda'r dosbarth %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Dim dolen dad-danysgrifio.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Mae'r testun gofynnol "%text" ar goll (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Nid oes gan ddelwedd destun amgen.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Nid oes gan ddolen darged.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Canfu'r gwiriad dolenni fod y cyfeiriad hwn yn annilys (gwiriwyd ddiwethaf: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Nid yw'r gwiriad dolenni wedi gwirio'r cyfeiriad hwn eto.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mae'r pwnc mewn priflythrennau gan mwyaf, rhywbeth y mae hidlwyr sbam yn aml yn ei gosbi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mae gan y pwnc %count ebychnod; mae mwy na %limit yn aml yn sbarduno hidlwyr sbam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Mae gan y fersiwn HTML ddelweddau ond dim ond %count nod o destun (argymhellir o leiaf %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Mae'r maes "%field" yn "%object" yn dal i gynnwys testun AI nad oes neb wedi'i wirio.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Gwirio'r testun</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Iawn</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ni chanfu'r gwiriad testun ddim.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Rhybuddion yw'r canfyddiadau ac nid ydynt yn atal yr anfon, oni bai bod y gweinyddwr wedi gwneud gwiriad yn un sy'n rhwystro. Ni chaiff anfoniad prawf byth ei atal.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Canfyddiad</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Fformat allbwn</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ble</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>yn rhwystro'r anfon</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nodyn</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rhybudd</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>y rhifyn</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — gwirio</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Defnyddio</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Yn holi'r gwasanaeth AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>sillafu</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramadeg</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tôn</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>hidlydd sbam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>aneglur</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Cynigion pwnc</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Mae'r gwasanaeth AI yn cynnig pynciau ar gyfer y prawf A/B o gynnwys y rhifyn. Mae Defnyddio yn rhoi cynnig yn yr amrywiad pwnc gwag cyntaf; ni chaiff dim a deipiwyd gennych ei ddisodli. Gwiriwch bob cynnig cyn anfon.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Cynnig pynciau</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Mae testun ym mhob amrywiad pwnc: gwagiwch un i ddefnyddio cynnig.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Adolygiad AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Mae'r gwasanaeth AI yn adolygu'r testun am sillafu, gramadeg, tôn a geiriad nad yw hidlwyr sbam yn ei hoffi. Awgrymiadau yw'r canfyddiadau; ni chaiff dim ei newid yn y rhifyn.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Iaith</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Adolygu'r testun</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Dim ond cynnwys y rhifyn ei hun a anfonir i'r gwasanaeth AI, gyda'i ddalfannau heb eu datrys; dim data tanysgrifwyr.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Cynnig AI</translation>
     </message>
 </context>
 </TS>

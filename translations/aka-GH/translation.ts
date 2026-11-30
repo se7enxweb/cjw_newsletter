@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Gyae</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ɛresoma</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Nea efii mu nni hɔ a wonnim</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Sɛ wopɛ sɛ wosesa wo nsɛm krataa nhyehyɛeɛ a, mesrɛ wo kɔ link a edi so 
         <source>No newsletters available.</source>
         <translation>Nsɛm krataa biara nni hɔ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Mepene so.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Sɛ wopɛ sɛ wosesa wo nsɛm krataa nhyehyɛeɛ a, mesrɛ wo kɔ link a edi so 
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Nsɛm krataa ɔdefoɔ foforɔ de email yi di dwuma dada.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Mpene</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Wontumi nkyerɛw wo din wɔ din nkrataa %list mu wɔ ha.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Din nkrataa %list mfa format %format mma.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Din nkrataa a wopaw no mfa deɛ wɔpɛ %interest mma.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Mpene no version nyɛ deɛ ɛwɔ hɔ seesei: version a ɛwɔ hɔ seesei ne %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Mpene nsɛm no asesa. Yɛsrɛ wo, kenkan bio.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Ɛsɛ sɛ wopene mpene nsɛm no so.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Sɛ wopɛ sɛ wosesa wo nsɛm krataa nhyehyɛeɛ a, mesrɛ wo kɔ link a edi so 
     <message>
         <source>Remove subscription</source>
         <translation>Yi nkyerɛwdin fi mu</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Mpene</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,394 @@ Sɛ wonsomaa abisadeɛ yi a, gyae email yi ho: hwee nnsesa.</translation>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, wɔasoma %date: email %sent wɔ %items mu</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Ɔde kɔma</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron na ɛde kɔmaeɛ</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Adwuma santen: adwuma biara nni hɔ ɛmmaa</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Adwuma santen: adwuma a ɛde kɔma no anyɛ yie</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Adwuma santen: ɛresoma</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Adwuma santen: ɛresɔ bio</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Adwuma santen: awie</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Adwuma santen: ɛretwɛn</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Adwuma no tebea</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Adeyɛ a ɛdi hɔ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Nsɔhwɛ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Mfomsoɔ a ɛtwa toɔ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Adwuma a ɛde soma yi kɔma no anyɛ yie wɔ nsɔhwɛ biara mu. Wɔremfa hwee nsoma kɔsi sɛ wɔbɛsɔ ahwɛ bio wɔ adwuma santen no mu.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ɛretwɛn</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ɛresoma</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>wɔasoma</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ɛretwɛn nsɔhwɛ foforɔ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>wɔato mu</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>nea efii mu nni hɔ a wonnim</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Nkrataa a ɛkɔ nnipa %count a wɔgye no ebia afiri hɔ anaa ebia ɛmfirii: adeyɛ a na ɛresoma no gyinaeɛ ansa na ɛrekyerɛw nea efii mu ba. Wɔrensoma bio gye sɛ wo ara wopaw saa.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Soma bio</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>To mu</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Ɔde kɔma denam santen so</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Nsoma fa adwuma santen no mu</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Wɔasɔ, nanso ennya</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ntɔsoɔ expqueue nyɛ adwuma wɔ site kwan yi so: cronjob afa na ɛsoma nsɛm nkrataa no.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Adwuma santen no pon nni hɔ: cronjob afa na ɛsoma nsɛm nkrataa no.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Nneɛma %count a wonnim nea efii mu ba no, wɔresoma bio.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Nneɛma %count a wonnim nea efii mu ba no, wɔreto mu.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Aane, mepɛ sɛ menya nsɛm krataa no wɔ e-mail so. Me e-mail address ne nsɛm a mede hyɛ mu no, wɔde bɛsoma nsɛm krataa no nko ara. Metumi atwe me mpene no akyi bere biara wɔ link a ɛma wofi mu a ɛwɔ nsɛm krataa biara mu no so.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Wɔmma wo kwan sɛ wode nsɛm krataa dwumadie %function bɛdi dwuma.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Nsɛm krataa abisadeɛ dɔɔso dodo: ɛntra %limit. Sɔ hwɛ bio wɔ sekan %reset akyi.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Link yi nni mu (bio).</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI som adwuma nni hɔ.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Wɔmma wo kwan sɛ wode AI som adwuma bɛdi dwuma.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Wɔmma wo kwan sɛ wode AI som adwuma no model bɛdi dwuma.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Wɔnhyehyɛɛ AI som adwuma no yie.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Wontumi mfa AI som adwuma no nni dwuma wɔ nsɛmhyɛ yi ho: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI som adwuma no amma mmuaeɛ biara.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI som adwuma no amma nyansahyɛ a wobɛtumi de adi dwuma. Sɔ hwɛ bio.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Wontumi nkenkan AI som adwuma no mmuaeɛ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Abisadeɛ a wɔde kɔmaa AI som adwuma no anyɛ yie.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI nhwehwɛmu no anhu hwee.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Nsɛmhyɛ no ware sen nhwehwɛmu anohyeto: nkyerɛwdeɛ %count a edi kan nko ara na wɔhwehwɛɛ mu.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Wɔanhu nsɛmhyɛ no.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Wɔantumi ankyerɛ nsɛmhyɛ no.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Yei nyɛ nsɛm krataa nsɛmhyɛ.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST abisadeɛ nko ara na wɔgye.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ahyɛdeɛ a wonnim.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Wɔmma wo kwan sɛ wosoma nsɛm nkrataa.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Nsɛm nhwehwɛmu: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>wonnim</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Asɛmti no wɔ nkyerɛwdeɛ %length; deɛ ɛboro %limit no, wɔtaa twa wɔ fon so.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Atifi kanfoɔ (class %class) wɔ nkyerɛwdeɛ %length; wɔkamfo kyerɛ sɛ ɛntra %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Ahosuo no nni atifi kanfoɔ (adeɛ a ɛwɔ class %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Link a ɛma wofi mu nni hɔ.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Nsɛm a ɛho hia "%text" nni hɔ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Mfonini baako nni nsɛm a ɛsi ananmu.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Link baako nni baabi a ɛkɔ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Link nhwehwɛmu ahu sɛ address yi nni mu (nhwehwɛmu a ɛtwa toɔ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Link nhwehwɛmu nnya nhwehwɛɛ address yi mu.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Asɛmti no fa kɛseɛ yɛ nkyerɛwdeɛ akɛseɛ, na spam nsɛnsɛnee taa twe aso wɔ ho.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Asɛmti no wɔ nwonwa agyiraeɛ %count; deɛ ɛboro %limit no taa kanyan spam nsɛnsɛnee.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML version no wɔ mfonini nanso nkyerɛwdeɛ %count nko ara (wɔkamfo kyerɛ sɛ ɛbɛyɛ %limit kakraa).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Beaeɛ "%field" a ɛwɔ "%object" mu da so kura AI nsɛm a obiara nhwehwɛɛ mu.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Nsɛm nhwehwɛmu</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Yoo</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Nsɛm nhwehwɛmu no anhu hwee.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Nneɛma a wɔhunuu yɛ kɔkɔbɔ na ɛmmfa nsoma no nnyina, gye sɛ ɔhwɛfoɔ no ayɛ nhwehwɛmu bi sɛ ɛsiw ano. Wɔmmfa nsɔhwɛ nsoma nnyina da.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Deɛ wɔhunuu</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format a ɛfiri adi</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ɛhe</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ɛsiw nsoma ano</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nkaeɛ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>kɔkɔbɔ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>nsɛmhyɛ no</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — hwehwɛ mu</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Fa di dwuma</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ɛrebisa AI som adwuma no …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>nsɛmfua akyerɛw</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>kasa mmara</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>nne</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam nsɛnsɛnee</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ɛmmda adi</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Asɛmti nyansahyɛ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI som adwuma no hyɛ asɛmti nyansa ma A/B nsɔhwɛ firi nsɛmhyɛ no mu nsɛm mu. Fa di dwuma de nyansahyɛ hyɛ asɛmti ahorow a ɛda mpan a edi kan no mu; wɔnsesa biribiara a wokyerɛwee. Hwehwɛ nyansahyɛ biara mu ansa na woasoma.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Hyɛ asɛmti nyansa</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Asɛmti ahorow biara wɔ nsɛm: yi baako mu fi hɔ na wode nyansahyɛ adi dwuma.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI nhwehwɛmu</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI som adwuma no hwehwɛ nsɛm no mu fa nsɛmfua akyerɛw, kasa mmara, nne ne nsɛmfua a spam nsɛnsɛnee mpɛ ho. Deɛ wɔhunuu yɛ akwankyerɛ; wɔnsesa biribiara wɔ nsɛmhyɛ no mu.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Kasa</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Hwehwɛ nsɛm no mu</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Nsɛmhyɛ no ankasa mu nsɛm nko ara na wɔde kɔ AI som adwuma no, a beaeɛ a wɔde sie no nnya nsesaeɛ; nnipa a wɔakyerɛw wɔn din no ho nsɛm biara nni mu.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI nyansahyɛ</translation>
     </message>
 </context>
 </TS>

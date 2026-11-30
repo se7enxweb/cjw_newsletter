@@ -990,6 +990,14 @@
         <source>Abort</source>
         <translation>Přerušit</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Odesílá se</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Neznámý výsledek</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2113,6 +2121,10 @@ Chcete-li upravit nastavení zpravodaje, navštivte prosím následující odkaz
         <source>No newsletters available.</source>
         <translation>Nejsou k dispozici žádné zpravodaje.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Souhlasím.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2254,6 +2266,34 @@ Chcete-li upravit nastavení zpravodaje, navštivte prosím následující odkaz
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Tento e-mail již používá jiný uživatel zpravodaje.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Souhlas</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Seznam %list zde nelze odebírat.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Seznam %list nenabízí výstupní formát %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Zvolené seznamy nenabízejí zájem %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Verze souhlasu není aktuální: aktuální verze je %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Text souhlasu se změnil. Přečtěte si jej prosím znovu.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Musíte souhlasit s textem souhlasu.</translation>
     </message>
 </context>
 <context>
@@ -2767,6 +2807,10 @@ Chcete-li upravit nastavení zpravodaje, navštivte prosím následující odkaz
     <message>
         <source>Remove subscription</source>
         <translation>Odstranit odběr</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Souhlas</translation>
     </message>
     <message>
         <source>Remove subscription by admin</source>
@@ -8576,6 +8620,394 @@ Pokud jste tuto žádost neodeslali, tuto zprávu ignorujte: nic se nezmění.</
     <message>
         <source>Taken off the newsletter blacklist</source>
         <translation>Odebráno z černé listiny zpravodaje</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Doručení</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Doručeno cronem</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Fronta úloh: zatím žádná úloha</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Fronta úloh: úloha doručení selhala</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Fronta úloh: odesílá se</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Fronta úloh: nový pokus</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Fronta úloh: hotovo</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Fronta úloh: čeká</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Stav úlohy</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Další spuštění</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Pokusy</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Poslední chyba</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Úloha doručení tohoto odeslání selhala při každém pokusu. Nic se neodešle, dokud nebude ve frontě úloh zopakována.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>čeká</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>odesílá se</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>odesláno</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>čeká na nový pokus</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>uzavřeno</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>neznámý výsledek</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-maily pro %count příjemců mohly, ale nemusely odejít: proces, který je odesílal, se zastavil dříve, než zaznamenal výsledek. Znovu se neodešlou, pokud to nezvolíte.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Odeslat znovu</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uzavřít</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Doručení přes frontu</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Odeslání procházejí frontou úloh</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Zapnuto, ale nedostupné</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Rozšíření expqueue není v tomto přístupu k webu aktivní: zpravodaje odesílají části cronjobu.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Chybí tabulky fronty úloh: zpravodaje odesílají části cronjobu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Položky s neznámým výsledkem (%count) se odešlou znovu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Položky s neznámým výsledkem (%count) se uzavřou.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ano, chci dostávat zpravodaj e-mailem. Moje e-mailová adresa a údaje, které zadám, se používají pouze k odesílání zpravodaje. Svůj souhlas mohu kdykoli odvolat pomocí odkazu pro odhlášení odběru v každém zpravodaji.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Funkci zpravodaje %function nesmíte používat.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Příliš mnoho požadavků na zpravodaj: nejvýše %limit. Zkuste to znovu za %reset s.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Tento odkaz není (již) platný.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Služba AI není dostupná.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Službu AI nesmíte používat.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Model služby AI nesmíte používat.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Služba AI není správně nastavena.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Službu AI nelze pro toto vydání použít: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Služba AI nedala žádnou odpověď.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Služba AI nedala žádné použitelné návrhy. Zkuste to znovu.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Odpověď služby AI nebylo možné přečíst.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Požadavek na službu AI selhal.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Kontrola AI nic nenašla.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Vydání je delší než limit kontroly: zkontrolováno bylo jen prvních %count znaků.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Vydání nebylo nalezeno.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Vydání nebylo možné vykreslit.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Toto není vydání zpravodaje.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Přijímají se pouze požadavky POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Neznámý příkaz.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Nesmíte odesílat zpravodaje.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontrola textu: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>neznámé</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Předmět má %length znaků; víc než %limit se na telefonech často ořízne.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Preheader (třída %class) má %length znaků; doporučuje se nejvýše %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Motiv nemá preheader (prvek s třídou %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Chybí odkaz pro odhlášení odběru.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Chybí povinný text „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Obrázek nemá alternativní text.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Odkaz nemá cíl.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kontrola odkazů shledala tuto adresu neplatnou (naposledy kontrolováno: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kontrola odkazů tuto adresu ještě nezkontrolovala.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Předmět je převážně velkými písmeny, což spamové filtry často trestají.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Předmět má %count vykřičníků; víc než %limit často spouští spamové filtry.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Verze HTML má obrázky, ale jen %count znaků textu (doporučeno alespoň %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Pole „%field“ objektu „%object“ stále obsahuje text AI, který nikdo nezkontroloval.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontrola textu</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kontrola textu nic nenašla.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Zjištění jsou varování a odeslání nezastaví, pokud správce neudělal některou kontrolu blokující. Testovací odeslání se nikdy nezastaví.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Zjištění</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Výstupní formát</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kde</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokuje odeslání</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>poznámka</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>varování</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>vydání</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — zkontrolovat</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Použít</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Dotaz na službu AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>pravopis</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tón</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamový filtr</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>nejasné</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Návrhy předmětu</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Služba AI navrhuje předměty pro A/B test z obsahu vydání. Použít vloží návrh do první prázdné varianty předmětu; nic, co jste napsali, se nenahradí. Před odesláním každý návrh zkontrolujte.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Navrhnout předměty</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Každá varianta předmětu obsahuje text: vyprázdněte jednu, abyste mohli použít návrh.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Kontrola AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Služba AI kontroluje text z hlediska pravopisu, gramatiky, tónu a formulací, které spamové filtry nemají rády. Zjištění jsou tipy; ve vydání se nic nemění.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Jazyk</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Zkontrolovat text</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Službě AI se posílá jen vlastní obsah vydání s nerozvinutými zástupnými symboly; žádné údaje odběratelů.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Návrh AI</translation>
     </message>
 </context>
 </TS>
