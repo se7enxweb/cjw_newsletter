@@ -372,7 +372,8 @@ class CjwNewsletterAbTester
                 'open_rate' => $sent > 0 ? round( 100 * (int)$v->attribute( 'open_count' ) / $sent, 1 ) : 0,
                 'click_rate' => $sent > 0 ? round( 100 * (int)$v->attribute( 'click_count' ) / $sent, 1 ) : 0,
                 'rate' => round( 100 * $rates[(int)$v->attribute( 'id' )], 1 ),
-                'winner' => (int)$v->attribute( 'id' ) === (int)$test->attribute( 'winner_variant_id' ) );
+                'winner' => (int)$v->attribute( 'id' ) === (int)$test->attribute( 'winner_variant_id' ),
+                'origin' => (string)$v->attribute( 'origin' ) === 'ai' ? 'ai' : 'person' );
         }
         $due = (int)$test->attribute( 'samples_sent' ) > 0 ? (int)$test->attribute( 'samples_sent' ) + (int)$test->attribute( 'wait_seconds' ) : 0;
         return array( 'id' => (int)$test->attribute( 'id' ), 'edition_send_id' => (int)$test->attribute( 'edition_send_id' ),

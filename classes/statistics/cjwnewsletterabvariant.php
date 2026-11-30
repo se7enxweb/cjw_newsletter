@@ -31,6 +31,8 @@ class CjwNewsletterAbVariant extends eZPersistentObject
                 'open_count' => array( 'name' => 'OpenCount', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
                 'click_count' => array( 'name' => 'ClickCount', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
                 'created' => array( 'name' => 'Created', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
+                // 5.1.0: person, or ai for an AI proposal used unchanged
+                'origin' => array( 'name' => 'Origin', 'datatype' => 'string', 'default' => 'person', 'required' => false ),
             ),
             'keys' => array( 'id' ),
             'increment_key' => 'id',

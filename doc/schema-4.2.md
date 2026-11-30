@@ -421,6 +421,7 @@ Area N4 Statistics, class `CjwNewsletterAbVariant` (`classes/statistics/cjwnewsl
 | `open_count` | int, default `0` | Opens (unique). |
 | `click_count` | int, default `0` | Clicks (unique). |
 | `created` | int, default `0` | When the row was made (Unix time). |
+| `origin` | varchar(10), default `person` | Since 5.1.0 (AI assist, [ai-assist.md](ai-assist.md)): `ai` when the subject is an AI proposal the editor used unchanged, else `person`. |
 
 Indexes: `cjwnl_ab_variant_test` (unique, ab_test_id, variant_key).
 
