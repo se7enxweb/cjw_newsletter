@@ -114,6 +114,71 @@ class CjwNewsletterLayoutEditions
     }
 
     /**
+     * Gives the copy of a template edition (recurring sends, "new articles") a layout of its own: a copy of the
+     * published state of the template's layout, published, with the copy's identifier. Nothing for a classic
+     * template, or a template whose layout was never published.
+     *
+     * @param int $templateObjectId
+     * @param eZContentObject $copy
+     * @return CjwNewsletterEditionLayout|null the row of the copy
+     */
+    static function copyLayout( $templateObjectId, eZContentObject $copy )
+    {
+        $template = CjwNewsletterLayoutOutput::layoutOf( (int)$templateObjectId );
+        $published = $template ? $template->publishedLayout() : false;
+        if ( !$published || !class_exists( 'expLayoutsCoreLayoutService' ) )
+            return null;
+        $copyId = (int)$copy->attribute( 'id' );
+        $service = new expLayoutsCoreLayoutService();
+        $db = eZDB::instance();
+        $db->begin();
+        // the core copy keeps container blocks with their children
+        $draft = $service->copy( (int)$published->attribute( 'id' ) );
+        if ( !$draft )
+        {
+            $db->rollback();
+            return null;
+        }
+        $service->update( (int)$draft->attribute( 'id' ), array( 'identifier' => CjwNewsletterEditionLayout::identifierFor( $copyId ),
+                                                                 'name' => (string)$copy->attribute( 'name' ) ) );
+        $layout = $service->publish( (int)$draft->attribute( 'id' ) );
+        if ( !$layout )
+        {
+            $db->rollback();
+            return null;
+        }
+        CjwNewsletterEditionLayout::removeByEdition( $copyId );
+        $row = CjwNewsletterEditionLayout::create( $copyId, (int)$layout->attribute( 'id' ), (int)eZUser::currentUserID() );
+        $db->commit();
+        return $row;
+    }
+
+    /**
+     * Removes the row of an edition and its layout (draft and published state); called when the edition object is
+     * removed.
+     *
+     * @param int $objectId
+     */
+    static function removeForEdition( $objectId )
+    {
+        $row = CjwNewsletterEditionLayout::fetchByEdition( (int)$objectId );
+        if ( !$row )
+            return;
+        if ( class_exists( 'expLayoutsCoreLayoutService' ) && class_exists( 'expLayoutsLayout' ) )
+        {
+            $identifier = $row->layoutIdentifier();
+            $service = new expLayoutsCoreLayoutService();
+            foreach ( array( CjwNewsletterEditionLayout::STATUS_DRAFT, CjwNewsletterEditionLayout::STATUS_PUBLISHED ) as $status )
+            {
+                $layout = expLayoutsLayout::fetchByIdentifier( $identifier, $status );
+                if ( $layout )
+                    $service->delete( (int)$layout->attribute( 'id' ) );
+            }
+        }
+        CjwNewsletterEditionLayout::removeByEdition( (int)$objectId );
+    }
+
+    /**
      * The address of the layout editor on the edition's layout, for the mail group, returning to $returnPath.
      *
      * @param int $layoutId
