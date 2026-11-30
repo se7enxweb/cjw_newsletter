@@ -176,18 +176,25 @@ $schema = array (
         'not_null' => '1',
         'default' => 0,
       ),
+      'origin' =>
+      array (
+        'length' => 10,
+        'type' => 'varchar',
+        'not_null' => '1',
+        'default' => 'person',
+      ),
     ),
-    'indexes' => 
+    'indexes' =>
     array (
-      'PRIMARY' => 
+      'PRIMARY' =>
       array (
         'type' => 'primary',
-        'fields' => 
+        'fields' =>
         array (
           0 => 'id',
         ),
       ),
-      'cjwnl_ab_variant_test' => 
+      'cjwnl_ab_variant_test' =>
       array (
         'type' => 'unique',
         'fields' => 

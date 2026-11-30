@@ -12,7 +12,7 @@
     {foreach $test.variants as $v}
     <tr class="nl-stat-variant{if $v.winner} is-winner cjwnl-a4-winner{/if}">
         <td>{$v.key|wash}{if $v.winner} <span class="a4-badge is-ok">{'winner'|i18n( $cjwnl_ab_i18n )}</span>{/if}</td>
-        <td>{$v.subject|wash}{if $v.own_subject} <span class="a4-meta">({"the edition's subject"|i18n( $cjwnl_ab_i18n )})</span>{/if}</td>
+        <td>{$v.subject|wash}{if $v.own_subject} <span class="a4-meta">({"the edition's subject"|i18n( $cjwnl_ab_i18n )})</span>{/if}{if eq( $v.origin, 'ai' )} <span class="a4-badge is-accent">{'AI proposal'|i18n( 'cjw_newsletter/aiassist' )}</span>{/if}</td>
         <td class="a4-num">{$v.sent}</td>
         <td class="a4-num">{$v.opens}</td>
         <td class="a4-num">{$v.clicks}</td>

@@ -717,7 +717,8 @@ CREATE TABLE IF NOT EXISTS cjwnl_ab_variant (
   item_count integer DEFAULT 0 NOT NULL,
   open_count integer DEFAULT 0 NOT NULL,
   click_count integer DEFAULT 0 NOT NULL,
-  created integer DEFAULT 0 NOT NULL
+  created integer DEFAULT 0 NOT NULL,
+  origin character varying(10) DEFAULT 'person'::character varying NOT NULL
 );
 CREATE UNIQUE INDEX cjwnl_ab_variant_test ON cjwnl_ab_variant USING btree ( ab_test_id, variant_key );
 ALTER TABLE ONLY cjwnl_ab_variant ADD CONSTRAINT cjwnl_ab_variant_pkey PRIMARY KEY ( id );

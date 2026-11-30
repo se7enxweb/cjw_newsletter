@@ -543,6 +543,7 @@ CREATE TABLE cjwnl_ab_variant (
   open_count int(11) NOT NULL DEFAULT '0',
   click_count int(11) NOT NULL DEFAULT '0',
   created int(11) NOT NULL DEFAULT '0',
+  origin varchar(10) NOT NULL DEFAULT 'person',
   PRIMARY KEY ( id ),
   UNIQUE KEY cjwnl_ab_variant_test ( ab_test_id, variant_key )
 ) ENGINE=InnoDB;

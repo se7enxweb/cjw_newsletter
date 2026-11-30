@@ -503,6 +503,17 @@ $ViewList['migration_log'] = array(
 
 // ---- end N6 views
 
+// ---- 5.1.0 AI assist: views
+
+// the AI requests of the send page as JSON (POST Command=subjects|review, NodeID, Language)
+$ViewList['ai_assist'] = array(
+    'script' => 'ai_assist.php',
+    'functions' => array( 'send' ),
+    'default_navigation_part' => 'eznewsletternavigationpart',
+    'params' => array() );
+
+// ---- end AI assist views
+
 $FunctionList['subscribe'] = array();
 $FunctionList['configure'] = array();
 $FunctionList['unsubscribe'] = array();

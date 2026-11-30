@@ -9084,4 +9084,252 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
         <translation>Dieser Link ist nicht (mehr) gültig.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <!-- cjw_newsletter 5.1.0, AI assist: its strings only, appended here -->
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Der KI-Dienst ist nicht verfügbar.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Sie dürfen den KI-Dienst nicht verwenden.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Sie dürfen das Modell des KI-Dienstes nicht verwenden.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Der KI-Dienst ist nicht richtig eingerichtet.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Der KI-Dienst darf für diese Ausgabe nicht verwendet werden: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Der KI-Dienst hat keine Antwort gegeben.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Der KI-Dienst hat keine brauchbaren Vorschläge gemacht. Versuchen Sie es noch einmal.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Die Antwort des KI-Dienstes konnte nicht gelesen werden.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Die Anfrage an den KI-Dienst ist fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Die KI-Prüfung hat nichts gefunden.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Die Ausgabe ist länger als die Prüfgrenze: Nur die ersten %count Zeichen wurden geprüft.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Die Ausgabe wurde nicht gefunden.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Die Ausgabe konnte nicht erzeugt werden.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Dies ist keine Newsletter-Ausgabe.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Nur POST-Anfragen werden angenommen.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Unbekannter Befehl.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Sie dürfen keine Newsletter versenden.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Textprüfung: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>unbekannt</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Der Betreff hat %length Zeichen; mehr als %limit werden auf Smartphones oft abgeschnitten.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Der Vorschautext (Klasse %class) hat %length Zeichen; empfohlen sind höchstens %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Der Skin hat keinen Vorschautext (ein Element mit der Klasse %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Kein Abmeldelink.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Der Pflichttext &quot;%text&quot; fehlt (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Ein Bild hat keinen Alternativtext.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Ein Link hat kein Ziel.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Die Linkprüfung hat diese Adresse als ungültig erkannt (zuletzt geprüft: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Die Linkprüfung hat diese Adresse noch nicht geprüft.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Der Betreff ist überwiegend in Großbuchstaben geschrieben, was Spamfilter oft abstrafen.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Der Betreff hat %count Ausrufezeichen; mehr als %limit lösen oft Spamfilter aus.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Die HTML-Version hat Bilder, aber nur %count Zeichen Text (empfohlen sind mindestens %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Das Feld &quot;%field&quot; von &quot;%object&quot; enthält noch KI-Text, den niemand geprüft hat.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Textprüfung</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Die Textprüfung hat nichts gefunden.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Befunde sind Warnungen und halten den Versand nicht auf, außer der Administrator hat eine Prüfung als blockierend eingestellt. Ein Testversand wird nie aufgehalten.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Befund</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Ausgabeformat</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Stelle</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blockiert den Versand</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>Hinweis</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>die Ausgabe</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>KI — prüfen</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Übernehmen</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Der KI-Dienst wird gefragt …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>Rechtschreibung</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>Grammatik</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>Ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>Spamfilter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>unklar</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Betreffvorschläge</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Der KI-Dienst schlägt aus dem Inhalt der Ausgabe Betreffzeilen für den A/B-Test vor. „Übernehmen“ setzt einen Vorschlag in die erste leere Betreffvariante; nichts, was Sie eingegeben haben, wird ersetzt. Prüfen Sie jeden Vorschlag vor dem Versand.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Betreffzeilen vorschlagen</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Jede Betreffvariante enthält Text: Leeren Sie eine, um einen Vorschlag zu übernehmen.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>KI-Prüfung</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Der KI-Dienst prüft den Text auf Rechtschreibung, Grammatik, Ton und Formulierungen, die Spamfilter nicht mögen. Die Befunde sind Hinweise; an der Ausgabe wird nichts geändert.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Sprache</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Text prüfen</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>An den KI-Dienst geht nur der eigene Inhalt der Ausgabe, mit unaufgelösten Platzhaltern; keine Abonnentendaten.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>KI-Vorschlag</translation>
+    </message>
+</context>
 </TS>
