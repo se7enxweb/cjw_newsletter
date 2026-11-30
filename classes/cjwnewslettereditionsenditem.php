@@ -21,7 +21,16 @@ class CjwNewsletterEditionSendItem extends eZPersistentObject
 {
     const STATUS_NEW = 0;
     const STATUS_SEND = 1;
+    /** claimed by a batch that is sending it (only with queue delivery switched on); batch_id names the batch */
+    const STATUS_SENDING = 2;
+    /** claimed, but its batch never recorded a result: never sent again without an administrator's decision */
+    const STATUS_UNKNOWN = 3;
     const STATUS_ABORT = 9;
+
+    /** @var int a batch id: the next store() writes only while the row is still claimed by this batch */
+    public $ClaimBatchId = 0;
+    /** @var bool the guarded write found the row claimed by another batch: nothing of this item is written any more */
+    public $ClaimLost = false;
 
     /**
      *
@@ -186,6 +195,41 @@ class CjwNewsletterEditionSendItem extends eZPersistentObject
         }
     }
 
+    /**
+     * Stores the item. While ClaimBatchId is set (a claimed item being handled by its batch) the write is guarded:
+     * it changes the row only while the row is still claimed by that batch (CjwNewsletterDeliverability::guardedStore());
+     * when another batch holds it, nothing is written, now or later.
+     */
+    function store( $fieldFilters = null )
+    {
+        if ( $this->ClaimLost )
+            return;
+        if ( (int)$this->ClaimBatchId > 0 )
+        {
+            $batchId = (int)$this->ClaimBatchId;
+            if ( !CjwNewsletterDeliverability::guardedStore( $this, $batchId ) )
+            {
+                $this->ClaimLost = true;
+                $this->ClaimBatchId = 0;
+            }
+            // once the result is written the item is no longer claimed: later writes are ordinary
+            elseif ( (int)$this->attribute( 'status' ) !== self::STATUS_SENDING )
+                $this->ClaimBatchId = 0;
+            return;
+        }
+        return eZPersistentObject::store( $fieldFilters );
+    }
+
+    /**
+     * @param int $id
+     * @return CjwNewsletterEditionSendItem|null
+     */
+    static function fetch( $id )
+    {
+        $object = eZPersistentObject::fetchObject( self::definition(), null, array( 'id' => (int)$id ), true );
+        return $object ? $object : null;
+    }
+
         /**
      * get a translated string for the status code
      * @return unknown_type
@@ -203,6 +247,12 @@ class CjwNewsletterEditionSendItem extends eZPersistentObject
                 break;
             case self::STATUS_ABORT:
                 $statusString = ezpI18n::tr( 'cjw_newsletter/editionsenditem/status', 'Abort' );
+                break;
+            case self::STATUS_SENDING:
+                $statusString = ezpI18n::tr( 'cjw_newsletter/editionsenditem/status', 'Sending' );
+                break;
+            case self::STATUS_UNKNOWN:
+                $statusString = ezpI18n::tr( 'cjw_newsletter/editionsenditem/status', 'Unknown outcome' );
                 break;
         }
 

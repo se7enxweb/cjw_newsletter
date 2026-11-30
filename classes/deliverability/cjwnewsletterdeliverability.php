@@ -75,14 +75,20 @@ class CjwNewsletterDeliverability
     /**
      * The queue runner starts the work on a send: with batches, the batch of this run.
      *
+     * With $always (the claims of the queue delivery need the id of a batch) a batch is made with Throttle disabled
+     * as well, of at most BatchSize items; the rate limits and the pause between batches still apply only with
+     * Throttle enabled, a paused transport always. A batch that was stopped is closed instead of resumed: each run
+     * claims its own items.
+     *
      * @param CjwNewsletterEditionSend $sendObject
      * @param object $cli the output of the run
+     * @param bool $always make a batch whatever Throttle says
      * @return CjwNewsletterSendBatch|null|false the batch; null: no batches (Throttle disabled, or nothing due);
      *         false: the send waits for a later run (rate limit, pause between batches)
      */
-    static function startBatch( $sendObject, $cli = null )
+    static function startBatch( $sendObject, $cli = null, $always = false )
     {
-        if ( !CjwNewsletterThrottle::enabled() || !is_object( $sendObject ) )
+        if ( ( !$always && !CjwNewsletterThrottle::enabled() ) || !is_object( $sendObject ) )
             return null;
         $sendId = (int)$sendObject->attribute( 'id' );
         unset( self::$batches[$sendId], self::$counts[$sendId] );
@@ -93,7 +99,7 @@ class CjwNewsletterDeliverability
         $pause = CjwNewsletterThrottle::pauseBetweenBatches();
         $batches = CjwNewsletterSendBatch::fetchList( array( 'edition_send_id' => $sendId, 'channel' => 'email' ), 1, 0, array( 'batch_number' => 'desc' ) );
         $last = $batches ? $batches[0] : null;
-        if ( $last && $pause > 0 && (int)$last->attribute( 'status' ) === self::BATCH_DONE && (int)$last->attribute( 'finished' ) + $pause > $now )
+        if ( $last && $pause > 0 && CjwNewsletterThrottle::enabled() && (int)$last->attribute( 'status' ) === self::BATCH_DONE && (int)$last->attribute( 'finished' ) + $pause > $now )
         {
             self::output( $cli, 'Send ' . $sendId . ': next batch not before ' . date( 'Y-m-d H:i:s', (int)$last->attribute( 'finished' ) + $pause ) . '.' );
             return false;
@@ -110,8 +116,14 @@ class CjwNewsletterDeliverability
             }
             return false;
         }
-        // a batch that was stopped goes on; else a new one
-        if ( $last && in_array( (int)$last->attribute( 'status' ), array( self::BATCH_PAUSED, self::BATCH_RUNNING, self::BATCH_NEW ), true ) )
+        // a batch that was stopped goes on; else a new one (with $always it is closed: a run claims for its own batch)
+        if ( $always && $last && in_array( (int)$last->attribute( 'status' ), array( self::BATCH_PAUSED, self::BATCH_RUNNING, self::BATCH_NEW ), true ) )
+        {
+            $last->setAttribute( 'status', self::BATCH_DONE );
+            $last->store();
+            $batch = null;
+        }
+        else if ( $last && in_array( (int)$last->attribute( 'status' ), array( self::BATCH_PAUSED, self::BATCH_RUNNING, self::BATCH_NEW ), true ) )
         {
             $batch = $last;
             $left = max( 0, (int)$batch->attribute( 'item_count' ) - (int)$batch->attribute( 'sent_count' ) - (int)$batch->attribute( 'failed_count' ) );
@@ -171,8 +183,13 @@ class CjwNewsletterDeliverability
         $ok = is_array( $result ) && isset( $result['send_result'] ) && $result['send_result'] === true;
         self::$counts[$sendId]['taken']++;
         self::$counts[$sendId][$ok ? 'sent' : 'failed']++;
-        $db = eZDB::instance();
-        $db->query( 'UPDATE cjwnl_edition_send_item SET batch_id = ' . (int)self::$batches[$sendId]->attribute( 'id' ) . ' WHERE id = ' . (int)$sendItem->attribute( 'id' ) );
+        // a claimed item already carries its batch (and one another batch took over must not be touched)
+        $batchId = (int)self::$batches[$sendId]->attribute( 'id' );
+        if ( (int)$sendItem->attribute( 'batch_id' ) !== $batchId && !$sendItem->ClaimLost )
+        {
+            $db = eZDB::instance();
+            $db->query( 'UPDATE cjwnl_edition_send_item SET batch_id = ' . $batchId . ' WHERE id = ' . (int)$sendItem->attribute( 'id' ) );
+        }
         $batch = self::$batches[$sendId];
         $batch->setAttribute( 'last_item_id', (int)$sendItem->attribute( 'id' ) );
     }
@@ -202,6 +219,209 @@ class CjwNewsletterDeliverability
         $batch->store();
         CjwNewsletterThrottle::record( self::transportOf( $sendObject ), $counts['taken'] );
         return $counts;
+    }
+
+    // ------------------------------------------------------------------ claims (queue delivery)
+
+    /**
+     * Claims due items of a send for a batch: one UPDATE that takes only items still new and due, then the items
+     * that carry the batch are read back. The batch id is unique, so what is read back is this batch's alone; two
+     * batches that claim at the same time get disjoint items. Plain SQL for every engine (no LIMIT in the UPDATE, no
+     * RETURNING): the candidates are chosen first, the UPDATE re-checks them.
+     *
+     * @param int $sendId
+     * @param int $batchId
+     * @param int $limit
+     * @return CjwNewsletterEditionSendItem[] the claimed items (status sending, ClaimBatchId set), oldest first
+     */
+    static function claimItems( $sendId, $batchId, $limit )
+    {
+        $sendId = (int)$sendId;
+        $batchId = (int)$batchId;
+        if ( $sendId < 1 || $batchId < 1 || (int)$limit < 1 )
+            return array();
+        $now = CjwNewsletterThrottle::now();
+        $ids = array();
+        foreach ( self::dueItems( $sendId, (int)$limit ) as $item )
+            $ids[] = (int)$item->attribute( 'id' );
+        if ( !$ids )
+            return array();
+        $db = eZDB::instance();
+        $db->query( 'UPDATE cjwnl_edition_send_item SET status = ' . CjwNewsletterEditionSendItem::STATUS_SENDING . ', batch_id = ' . $batchId
+                    . ', processed = ' . (int)$now . ' WHERE edition_send_id = ' . $sendId . ' AND status = ' . CjwNewsletterEditionSendItem::STATUS_NEW
+                    . ' AND next_retry <= ' . (int)$now . ' AND id IN ( ' . implode( ', ', $ids ) . ' )' );
+        $list = eZPersistentObject::fetchObjectList( CjwNewsletterEditionSendItem::definition(), null,
+            array( 'edition_send_id' => $sendId, 'batch_id' => $batchId, 'status' => CjwNewsletterEditionSendItem::STATUS_SENDING,
+                   'id' => array( $ids ) ),
+            array( 'id' => 'asc' ), null, true );
+        $list = is_array( $list ) ? $list : array();
+        foreach ( $list as $item )
+            $item->ClaimBatchId = $batchId;
+        return $list;
+    }
+
+    /**
+     * Writes a claimed item only while it is still claimed by the batch: UPDATE ... WHERE status = sending AND
+     * batch_id = <batch>, then the row is read back.
+     *
+     * @param CjwNewsletterEditionSendItem $item with the values to write
+     * @param int $batchId
+     * @return bool the row carries the batch and the item's status (the write was this batch's), false when another
+     *         batch holds it or it is no longer claimed
+     */
+    static function guardedStore( $item, $batchId )
+    {
+        $db = eZDB::instance();
+        $definition = CjwNewsletterEditionSendItem::definition();
+        $id = (int)$item->attribute( 'id' );
+        $set = array();
+        foreach ( $definition['fields'] as $name => $field )
+        {
+            if ( $name === 'id' )
+                continue;
+            $value = $name === 'batch_id' ? (int)$batchId : $item->attribute( $name );
+            $set[] = $name . ' = ' . ( $field['datatype'] === 'integer' ? (string)(int)$value : "'" . $db->escapeString( (string)$value ) . "'" );
+        }
+        $db->query( 'UPDATE cjwnl_edition_send_item SET ' . implode( ', ', $set ) . ' WHERE id = ' . $id
+                    . ' AND status = ' . CjwNewsletterEditionSendItem::STATUS_SENDING . ' AND batch_id = ' . (int)$batchId );
+        $rows = $db->arrayQuery( 'SELECT status, batch_id FROM cjwnl_edition_send_item WHERE id = ' . $id );
+        if ( !is_array( $rows ) || !isset( $rows[0] ) )
+            return false;
+        $row = array_change_key_case( $rows[0], CASE_LOWER );
+        return (int)$row['batch_id'] === (int)$batchId && (int)$row['status'] === (int)$item->attribute( 'status' );
+    }
+
+    /**
+     * Records the result of a claimed item for its batch.
+     *
+     * @param CjwNewsletterEditionSendItem $item
+     * @param int $batchId
+     * @param int $status CjwNewsletterEditionSendItem::STATUS_*
+     * @return bool false when the row was not this batch's (nothing was written)
+     */
+    static function finishItem( $item, $batchId, $status )
+    {
+        if ( !is_object( $item ) || $item->ClaimLost )
+            return false;
+        $item->ClaimBatchId = (int)$batchId;
+        $item->setAttribute( 'status', (int)$status );
+        $item->store();
+        return !$item->ClaimLost;
+    }
+
+    /**
+     * Gives claimed items the batch did not handle back (new, due as before).
+     *
+     * @param int $sendId
+     * @param int $batchId
+     * @param int[] $ids
+     */
+    static function releaseItems( $sendId, $batchId, array $ids )
+    {
+        $ids = array_values( array_filter( array_map( 'intval', $ids ) ) );
+        if ( !$ids )
+            return;
+        eZDB::instance()->query( 'UPDATE cjwnl_edition_send_item SET status = ' . CjwNewsletterEditionSendItem::STATUS_NEW . ' WHERE edition_send_id = ' . (int)$sendId
+                                 . ' AND batch_id = ' . (int)$batchId . ' AND status = ' . CjwNewsletterEditionSendItem::STATUS_SENDING
+                                 . ' AND id IN ( ' . implode( ', ', $ids ) . ' )' );
+    }
+
+    /**
+     * Claims older than the timeout become "unknown outcome": their batch never recorded a result, so the mail may
+     * or may not have gone out. They are never claimed again by themselves.
+     *
+     * @param int $sendId
+     * @param int $now
+     * @param int $timeout seconds
+     * @return int the number of items
+     */
+    static function markStaleClaims( $sendId, $now, $timeout )
+    {
+        $db = eZDB::instance();
+        $where = ' WHERE edition_send_id = ' . (int)$sendId . ' AND status = ' . CjwNewsletterEditionSendItem::STATUS_SENDING
+               . ' AND processed < ' . ( (int)$now - (int)$timeout );
+        $rows = $db->arrayQuery( 'SELECT id FROM cjwnl_edition_send_item' . $where );
+        $ids = array();
+        foreach ( is_array( $rows ) ? $rows : array() as $row )
+            $ids[] = (int)$row['id'];
+        if ( !$ids )
+            return 0;
+        $db->query( 'UPDATE cjwnl_edition_send_item SET status = ' . CjwNewsletterEditionSendItem::STATUS_UNKNOWN . $where
+                    . ' AND id IN ( ' . implode( ', ', $ids ) . ' )' );
+        CjwNewsletterLog::writeError( count( $ids ) . ' items of send ' . (int)$sendId . ' are of unknown outcome (claimed longer than ' . (int)$timeout . ' seconds)',
+                                      'CjwNewsletterDeliverability', 'queue' );
+        return count( $ids );
+    }
+
+    /**
+     * An administrator's decision on the items of unknown outcome of a send: resend (new, due at once; a finished
+     * send is opened again) or close (aborted). Recorded in the audit log (send, count, action; no addresses).
+     *
+     * @param int $sendId
+     * @param string $action resend or close
+     * @return int the number of items
+     * @throws InvalidArgumentException for another action
+     */
+    static function resolveUnknown( $sendId, $action )
+    {
+        if ( !in_array( $action, array( 'resend', 'close' ), true ) )
+            throw new InvalidArgumentException( 'the action is resend or close' );
+        $sendId = (int)$sendId;
+        $db = eZDB::instance();
+        $where = ' WHERE edition_send_id = ' . $sendId . ' AND status = ' . CjwNewsletterEditionSendItem::STATUS_UNKNOWN;
+        $rows = $db->arrayQuery( 'SELECT COUNT(*) AS c FROM cjwnl_edition_send_item' . $where );
+        $count = isset( $rows[0]['c'] ) ? (int)$rows[0]['c'] : 0;
+        if ( $count === 0 )
+            return 0;
+        if ( $action === 'resend' )
+            $db->query( 'UPDATE cjwnl_edition_send_item SET status = ' . CjwNewsletterEditionSendItem::STATUS_NEW . ', next_retry = 0' . $where );
+        else
+            $db->query( 'UPDATE cjwnl_edition_send_item SET status = ' . CjwNewsletterEditionSendItem::STATUS_ABORT . ', processed = ' . time() . $where );
+
+        $send = CjwNewsletterEditionSend::fetch( $sendId );
+        if ( is_object( $send ) )
+        {
+            $status = (int)$send->attribute( 'status' );
+            if ( $action === 'resend' && $status === CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED )
+            {
+                $send->setAttribute( 'status', CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_STARTED );
+                $send->store();
+            }
+            elseif ( $action === 'close' && in_array( $status, array( CjwNewsletterEditionSend::STATUS_MAILQUEUE_CREATED, CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_STARTED ), true )
+                     && $send->isComplete() )
+            {
+                $send->setAttribute( 'status', CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED );
+                $send->store();
+            }
+            if ( $action === 'resend' && class_exists( 'CjwNewsletterQueueDelivery' ) )
+                CjwNewsletterQueueDelivery::ensureDelivery( CjwNewsletterEditionSend::fetch( $sendId ) );
+        }
+        if ( class_exists( 'expAudit' ) )
+            expAudit::event( 'system.cjw_newsletter.unknown_items', array( 'object' => 'cjw_newsletter:send:' . $sendId,
+                'after' => array( 'send_id' => $sendId, 'count' => $count, 'action' => $action ) ) );
+        return $count;
+    }
+
+    /**
+     * @return array[] the sends with items of unknown outcome: hash( send_id, count ), oldest send first
+     */
+    static function unknownSends()
+    {
+        // counted here: the MongoDB adapter has no GROUP BY
+        $rows = eZDB::instance()->arrayQuery( 'SELECT edition_send_id FROM cjwnl_edition_send_item WHERE status = '
+            . CjwNewsletterEditionSendItem::STATUS_UNKNOWN );
+        $counts = array();
+        foreach ( is_array( $rows ) ? $rows : array() as $row )
+        {
+            $row = array_change_key_case( $row, CASE_LOWER );
+            $id = (int)$row['edition_send_id'];
+            $counts[$id] = ( isset( $counts[$id] ) ? $counts[$id] : 0 ) + 1;
+        }
+        ksort( $counts );
+        $out = array();
+        foreach ( $counts as $id => $count )
+            $out[] = array( 'send_id' => $id, 'count' => $count );
+        return $out;
     }
 
     /**

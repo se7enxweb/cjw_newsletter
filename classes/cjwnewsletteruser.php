@@ -595,9 +595,10 @@ class CjwNewsletterUser extends eZPersistentObject
      * This function is only a helpfunction
      *
      * @param $mailTemplate
+     * @param bool $retry hand a temporary failure to the job queue (queue delivery); false for the job's own send
      * @return unknown_type
      */
-    function sendSubcriptionMail( $mailTemplate )
+    function sendSubcriptionMail( $mailTemplate, $retry = true )
     {
         $tplResource = eZTemplateDesignResource::instance();
         $ini = eZINI::instance( 'site.ini' );
@@ -646,6 +647,13 @@ class CjwNewsletterUser extends eZPersistentObject
                                           'utf-8',
                                           $emailReplyTo,
                                           $emailReturnPath );
+        // with queue delivery a temporary failure is not lost: a job sends the mail again (ids only in the job)
+        if ( $retry && is_array( $sendResult ) && class_exists( 'CjwNewsletterQueueDelivery' ) )
+        {
+            $mail = CjwNewsletterQueueDelivery::mailOfTemplate( $mailTemplate );
+            if ( $mail !== null )
+                CjwNewsletterQueueDelivery::retrySubscriptionMail( (int)$this->attribute( 'id' ), $mail, $sendResult );
+        }
         return $sendResult;
     }
 

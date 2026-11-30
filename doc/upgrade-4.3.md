@@ -50,3 +50,15 @@ The [schema page](schema-4.2.md) lists the columns. A new installation takes `sq
 2. Regenerate the autoloads (new class files under `classes/segments/` and `classes/series/`): `php bin/php/ezpgenerateautoloads.php -e`.
 3. Clear the caches: `php bin/php/ezcache.php --clear-all`.
 4. Reload PHP-FPM. Under Velocity, deploy (`exp:velocity deploy`) so the workers load the new classes.
+
+## Queue delivery (unreleased)
+
+The next release can deliver the sends through the job queue expqueue ([queue-delivery.md](queue-delivery.md)). It
+needs no database update: no table or column is added. Two new values of `cjwnl_edition_send_item.status` are used
+while it is switched on: `2` (being sent: claimed by a batch) and `3` (unknown outcome). Nothing changes until
+`[QueueDeliverySettings] QueueDelivery=enabled`; regenerate the autoloads (new classes under `classes/queue/`) and
+clear the caches as for every release.
+
+Before downgrading to a release without queue delivery, resolve the items of unknown outcome
+(`./console ext:cjw_newsletter:queue --resolve-unknown=<send id> --action=resend|close`) and wait until no item is in
+status 2: older code does not know these values.

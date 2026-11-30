@@ -61,5 +61,6 @@
         </ul>
     </div>
 </section>
+{include uri='design:newsletter/queue/send_state.tpl' edition_send_object=$current_edition_send_object}
 {/if}
 {undef $current_edition_send_object}
