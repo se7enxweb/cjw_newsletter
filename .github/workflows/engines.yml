@@ -21,7 +21,7 @@ name: Engines
 
 on:
   push:
-    branches: [ master, main ]
+    branches: [ master, main, 'feature/engines' ]
   pull_request:
   workflow_dispatch:
 
