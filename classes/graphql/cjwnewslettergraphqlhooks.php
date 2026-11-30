@@ -9,7 +9,7 @@
  * Two forms, chosen per event:
  *
  *  - an event of the package's own kind, newsletter.subscription.confirmed or newsletter.unsubscribed, with the
- *    fields listId and status (CjwNewsletterGraphQLExtension::eventKinds()), on a kernel with event kinds of packages
+ *    fields listId and status (CjwNewsletterGraphQLEventKinds::eventKinds()), on a kernel with event kinds of packages
  *    (expGraphQLEventListener::packageEvent()) where the kind is registered in the siteaccess (the extension is
  *    available there: a list is public);
  *  - else the kernel's event "mutation" with the name newsletterSubscriptionConfirmed or newsletterUnsubscribed.
@@ -78,7 +78,7 @@ class CjwNewsletterGraphQLHooks
     }
 
     /**
-     * The kinds the newsletter declares (CjwNewsletterGraphQLExtension::eventKinds()): bound to the list's content
+     * The kinds the newsletter declares (CjwNewsletterGraphQLEventKinds::eventKinds()): bound to the list's content
      * object, so only who may read the list hears them; ids and states only, never the person.
      *
      * @return array kind => definition

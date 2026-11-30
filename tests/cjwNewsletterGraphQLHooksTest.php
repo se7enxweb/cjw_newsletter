@@ -51,7 +51,7 @@ class cjwNewsletterGraphQLHooksTest extends TestCase
     {
         if ( !interface_exists( 'expGraphQLEventExtension' ) || !method_exists( 'expGraphQLEventListener', 'packageEvent' ) )
             $this->markTestSkipped( 'the kernel has no event kinds of packages' );
-        $kinds = expGraphQLEventKinds::fromExtensions( array( new CjwNewsletterGraphQLExtension( null, array( 347 ) ) ) );
+        $kinds = expGraphQLEventKinds::fromExtensions( array( new CjwNewsletterGraphQLEventKinds( array( 347 ) ) ) );
         $this->assertSame( array(), $kinds->refused() );
         expGraphQLEventKinds::setCurrent( $kinds );
         return $kinds;
@@ -146,11 +146,33 @@ class cjwNewsletterGraphQLHooksTest extends TestCase
         $this->assertSame( array(), expGraphQLEventListener::pending() );
     }
 
+    public function testTheClassesLoadOnEveryKernelWithTheGraphQLApi()
+    {
+        if ( !interface_exists( 'expGraphQLSchemaExtension' ) )
+            $this->markTestSkipped( 'the kernel has no GraphQL API' );
+        $this->assertTrue( class_exists( 'CjwNewsletterGraphQLExtension' ) );
+        $this->assertTrue( class_exists( 'CjwNewsletterGraphQLEventKinds' ) );
+        $extension = new CjwNewsletterGraphQLExtension( null, array( 347 ) );
+        $kinds = new CjwNewsletterGraphQLEventKinds( array( 347 ) );
+        $this->assertInstanceOf( 'expGraphQLSchemaExtension', $kinds );
+        if ( interface_exists( 'expGraphQLEventExtension' ) )
+        {
+            $this->assertNotInstanceOf( 'expGraphQLEventExtension', $extension, 'the main extension does not need the newer interface' );
+            $this->assertInstanceOf( 'expGraphQLEventExtension', $kinds );
+        }
+        else
+            $this->assertSame( 'CjwNewsletterGraphQLEventKindsBase', get_class( $kinds ), 'an alias of the base without the interface' );
+        $this->assertTrue( $kinds->isAvailable() );
+        $this->assertFalse( ( new CjwNewsletterGraphQLEventKinds( array() ) )->isAvailable(), 'available only with a public list' );
+        $this->assertSame( array(), $kinds->queryFields( new expGraphQLTypes( function () { return null; } ) ), 'it adds nothing to the schema' );
+        $this->assertMatchesRegularExpression( '/^SchemaExtensionList\[\]=CjwNewsletterGraphQLEventKinds$/m', file_get_contents( dirname( __DIR__ ) . '/settings/graphql.ini.append.php' ) );
+    }
+
     public function testTheExtensionDeclaresBothKinds()
     {
         if ( !interface_exists( 'expGraphQLEventExtension' ) )
             $this->markTestSkipped( 'the kernel has no event kinds of packages' );
-        $extension = new CjwNewsletterGraphQLExtension( null, array( 347 ) );
+        $extension = new CjwNewsletterGraphQLEventKinds( array( 347 ) );
         $this->assertInstanceOf( 'expGraphQLEventExtension', $extension );
         $declared = $extension->eventKinds();
         $this->assertSame( array( 'newsletter.subscription.confirmed', 'newsletter.unsubscribed' ), array_keys( $declared ) );
@@ -161,7 +183,7 @@ class cjwNewsletterGraphQLHooksTest extends TestCase
             $this->assertSame( array( 'listId' => 'int', 'status' => 'string' ), $definition['fields'], "$kind: ids and states, nothing of the person" );
         }
         $this->assertSame( array( 'newsletter.subscription.confirmed', 'newsletter.unsubscribed' ), array_keys( $this->registerKinds()->known() ) );
-        $none = expGraphQLEventKinds::fromExtensions( array( new CjwNewsletterGraphQLExtension( null, array() ) ) );
+        $none = expGraphQLEventKinds::fromExtensions( array( new CjwNewsletterGraphQLEventKinds( array() ) ) );
         $this->assertSame( array(), $none->known(), 'no public list: the extension is not available, its kinds are unknown' );
     }
 

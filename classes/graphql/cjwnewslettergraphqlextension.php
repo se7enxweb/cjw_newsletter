@@ -14,8 +14,8 @@
  * limited per caller and per address (CjwNewsletterSignupLimits), and a sign-up answers the same for every address
  * (CjwNewsletterSignup, the code of the HTML form too).
  *
- * It also declares the newsletter's event kinds for the event journal (eventKinds(): newsletter.subscription.confirmed,
- * newsletter.unsubscribed), which CjwNewsletterGraphQLHooks notes; they are known where the extension is available.
+ * The newsletter's event kinds are declared by a schema extension of their own (CjwNewsletterGraphQLEventKinds),
+ * which loads on kernels without event kinds of packages too.
  *
  * @copyright Copyright CJW Network and Exponential Foundation. All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
@@ -28,7 +28,7 @@ use GraphQL\Type\Definition\InputObjectType;
 use GraphQL\Type\Definition\ObjectType;
 use GraphQL\Type\Definition\Type;
 
-class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGraphQLMutationExtension, expGraphQLEventExtension
+class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGraphQLMutationExtension
 {
     const CONFIRMED = 'CONFIRMED';
     const UNSUBSCRIBED = 'UNSUBSCRIBED';
@@ -66,17 +66,6 @@ class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGra
     public function name()
     {
         return 'cjw_newsletter/1';
-    }
-
-    /**
-     * The newsletter's event kinds (expGraphQLEventExtension): bound to the list's content object, fields listId and
-     * status, never anything of the person.
-     *
-     * @return array
-     */
-    public function eventKinds()
-    {
-        return CjwNewsletterGraphQLHooks::eventKinds();
     }
 
     public function datatypes()

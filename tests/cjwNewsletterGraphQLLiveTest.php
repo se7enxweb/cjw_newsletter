@@ -582,7 +582,9 @@ class cjwNewsletterGraphQLLiveTest extends cjwNewsletterSignupLiveCase
     public function testSubscriptionEnumNamesTheKinds()
     {
         $this->registerKindsFromTheSettings();
-        $schema = $this->builder( $this->extension() )->schema();
+        // the schema of the settings: both schema extensions of the package
+        $schema = ( new expGraphQLSchemaBuilder( expGraphQLClassCatalogue::filtered( array(), array() ), new expGraphQLNaming( 'identifier' ),
+                                                 expGraphQLSchemaExtensions::instances( array( 'CjwNewsletterGraphQLExtension', 'CjwNewsletterGraphQLEventKinds' ) ) ) )->schema();
         $enum = $schema->getType( 'ContentEventKind' );
         $this->assertNotNull( $enum );
         $values = array();
