@@ -1,0 +1,1095 @@
+{
+    "database": "cjw_newsletter",
+    "comment": "cjw_newsletter on MongoDB: the collections and indexes the kernel's MongoDB schema handler (expMongoSchema) creates from share/db_schema.dba. Generated from share/db_schema.dba by bin/php/dbschema.php --write-files.",
+    "collections": [
+        {
+            "name": "cjwnl_ab_test",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_ab_test_send",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "status": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_ab_test_status"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_ab_variant",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "ab_test_id": 1,
+                        "variant_key": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_ab_variant_test",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_approval",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_contentobject_id": 1,
+                        "edition_contentobject_version": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_approval_edition"
+                    }
+                },
+                {
+                    "keys": {
+                        "collaboration_item_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_approval_collaboration"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_article_pool",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_article_pool_list"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_blacklist_item",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnewsletter_user_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_edition",
+            "indexes": [
+                {
+                    "keys": {
+                        "contentobject_attribute_id": 1,
+                        "contentobject_attribute_version": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_attribute_id": 1
+                    },
+                    "options": {
+                        "name": "contentobject_attribute_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_attribute_version": 1
+                    },
+                    "options": {
+                        "name": "contentobject_attribute_version"
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "contentobject_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_edition_article",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_contentobject_id": 1,
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_edition_article_edition",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_edition_article_object"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_edition_send",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "edition_contentobject_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_contentobject_version": 1
+                    },
+                    "options": {
+                        "name": "edition_contentobject_version"
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "list_contentobject_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_edition_send_item",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1
+                    },
+                    "options": {
+                        "name": "edition_send_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1
+                    },
+                    "options": {
+                        "name": "newsletter_user_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "subscription_id": 1
+                    },
+                    "options": {
+                        "name": "subscription_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_edition_send_output",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1,
+                        "language": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_edition_send_output_lang",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_import",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_import_mapping",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_import_mapping_list"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_interest",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1,
+                        "identifier": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_interest_identifier",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_link",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1,
+                        "url_hash": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_link_send_url",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_link_object"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_link_click",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "link_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_link_click_link"
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_item_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_link_click_item"
+                    }
+                },
+                {
+                    "keys": {
+                        "created": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_link_click_created"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_list",
+            "indexes": [
+                {
+                    "keys": {
+                        "contentobject_attribute_id": 1,
+                        "contentobject_attribute_version": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_attribute_id": 1
+                    },
+                    "options": {
+                        "name": "contentobject_attribute_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_attribute_version": 1
+                    },
+                    "options": {
+                        "name": "contentobject_attribute_version"
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "contentobject_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_mailbox",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_mailbox_item",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1
+                    },
+                    "options": {
+                        "name": "edition_send_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "mailbox_id": 1
+                    },
+                    "options": {
+                        "name": "mailbox_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1
+                    },
+                    "options": {
+                        "name": "newsletter_user_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_mailin_address",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "email": 1,
+                        "plus_tag": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_mailin_address_email",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_mailin_address_list"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_mailin_message",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "message_identifier": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_mailin_message_ident"
+                    }
+                },
+                {
+                    "keys": {
+                        "status": 1,
+                        "created": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_mailin_message_status"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_migration_log",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "run_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_migration_log_run"
+                    }
+                },
+                {
+                    "keys": {
+                        "source_table": 1,
+                        "source_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_migration_log_source"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_open",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_open_send"
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_item_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_open_item"
+                    }
+                },
+                {
+                    "keys": {
+                        "created": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_open_created"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_schedule",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "status": 1,
+                        "next_run": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_schedule_due"
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_schedule_list"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_schedule_log",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "schedule_id": 1,
+                        "run_at": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_schedule_log_schedule"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_segment",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_segment_list"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_send_batch",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1,
+                        "status": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_send_batch_send"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_series",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_series_list",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_series_member",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "series_id": 1,
+                        "subscription_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_series_member_sub",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "pending_send_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_series_member_pending"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_series_step",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "series_id": 1,
+                        "position": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_series_step_pos",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_sms_code",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1,
+                        "purpose": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_sms_code_user"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_sms_inbound",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "phone_number": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_sms_inbound_phone"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_sms_message",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1,
+                        "status": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_sms_message_send"
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_sms_message_user"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_stat_total",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1,
+                        "link_id": 1,
+                        "stat_type": 1,
+                        "stat_day": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_stat_total_key",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "stat_type": 1,
+                        "stat_day": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_stat_total_day"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_subscription",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "import_id": 1
+                    },
+                    "options": {
+                        "name": "import_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "list_contentobject_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1
+                    },
+                    "options": {
+                        "name": "newsletter_user_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_test_group",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "list_contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_test_group_list"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_throttle_state",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "transport": 1,
+                        "window_type": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_throttle_state_window",
+                        "unique": true
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_user",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "ez_user_id": 1
+                    },
+                    "options": {
+                        "name": "ez_user_id"
+                    }
+                },
+                {
+                    "keys": {
+                        "import_id": 1
+                    },
+                    "options": {
+                        "name": "import_id"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "cjwnl_user_interest",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "newsletter_user_id": 1,
+                        "interest_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_user_interest_pair",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "interest_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_user_interest_interest"
+                    }
+                }
+            ]
+        }
+    ]
+}
