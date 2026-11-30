@@ -14,6 +14,9 @@
  * limited per caller and per address (CjwNewsletterSignupLimits), and a sign-up answers the same for every address
  * (CjwNewsletterSignup, the code of the HTML form too).
  *
+ * The newsletter's event kinds are declared by a schema extension of their own (CjwNewsletterGraphQLEventKinds),
+ * which loads on kernels without event kinds of packages too.
+ *
  * @copyright Copyright CJW Network and Exponential Foundation. All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package cjw_newsletter

@@ -43,6 +43,9 @@ abstract class cjwNewsletterSignupLiveCase extends cjwNewsletterTestCase
         // a known state: the shipped consent off unless a test sets one, no confirmation address, no public list
         $this->consent( '', '' );
         $this->setIni( 'cjw_newsletter.ini', 'GraphQLSettings', 'ConfirmUrl', '' );
+        // no package event kinds unless a test registers them (the registry is kept per request, and a test run is one)
+        if ( class_exists( 'expGraphQLEventKinds' ) )
+            expGraphQLEventKinds::setCurrent( expGraphQLEventKinds::fromExtensions( array() ) );
     }
 
     public function tearDown(): void
@@ -57,6 +60,8 @@ abstract class cjwNewsletterSignupLiveCase extends cjwNewsletterTestCase
             expGraphQLEventListener::$forceActive = null;
             expGraphQLEventListener::$journal = null;
         }
+        if ( class_exists( 'expGraphQLEventKinds' ) )
+            expGraphQLEventKinds::setCurrent( null );
         while ( class_exists( 'CjwNewsletterExtensionPoints' ) && CjwNewsletterExtensionPoints::inBulk() )
             CjwNewsletterExtensionPoints::endBulk();
         if ( $this->rateDir !== null && is_dir( $this->rateDir ) )
