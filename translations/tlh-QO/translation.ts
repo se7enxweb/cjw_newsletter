@@ -933,6 +933,14 @@
         <source>Abort</source>
         <translation>yImev</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ngeHlu'taH</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ghIq qaSpu'bogh Sovbe'lu'</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1888,6 +1896,10 @@ QIn nav DuHmeylIj DachoHmeH rarwI&apos;vam yIlo&apos;:
         <source>No newsletters available.</source>
         <translation>QIn navmey lo&apos;laH tu&apos;lu&apos;be&apos;.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>jIQoch be'.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2029,6 +2041,34 @@ QIn nav DuHmeylIj DachoHmeH rarwI&apos;vam yIlo&apos;:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>De&apos;wI&apos; QIn Daqvam lo&apos;taH QIn nav lo&apos;wI&apos; latlh.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>chaw' nob</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>naDev tetlh %list DajeSlaHbe'.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>tetlh %list 'aghmeH Segh %format nobbe'.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>tetlhmey wIvlu'ta'bogh neHghach %interest nobbe'.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>chaw' nob mI' DaHbogh ghaHbe': DaHbogh mI' %version ghaH.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>chaw' nob ghItlh choHlu'pu'. yIlaDqa' 'ej yIyaj.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>chaw' nob ghItlh DaQochbe'nIS.</translation>
     </message>
 </context>
 <context>
@@ -2522,6 +2562,10 @@ QIn nav DuHmeylIj DachoHmeH rarwI&apos;vam yIlo&apos;:
     <message>
         <source>Remove subscription</source>
         <translation>jeSghach yIteq</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>chaw' nob</translation>
     </message>
 </context>
 <context>
@@ -7588,6 +7632,147 @@ tlhobghachvam DangeHbe&apos;chugh, De&apos;wI&apos; QInvam yIbuSHa&apos;: pagh c
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date ngeHlu&apos;ta&apos;: %sent / %items De&apos;wI&apos; QIn</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ngeHghach</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ngeHta'</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Qu' ghom: Qu' tu'lu'be' 'ach</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Qu' ghom: ngeHmeH Qu' Qapbe'pu'</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Qu' ghom: ngeHlu'taH</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Qu' ghom: nIDqa'lu'taH</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Qu' ghom: rInpu'</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Qu' ghom: loStaH</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Qu' Dotlh</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ruch veb</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>nIDmey</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Qagh Qav</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ngeHghachvam ngeHmeH Qu' Qapbe'pu' nID Hoch. Qu' ghomDaq nIDqa'lu'pa' pagh ngeHlu'be'.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>loStaH</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ngeHlu'taH</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ngeHlu'ta'</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>nIDqa'ghach loStaH</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>SoQmoHlu'ta'</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ghIq qaSpu'bogh Sovbe'lu'</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>HevwI'pu' %count QIn ngeHlu'pu' 'e' Sovbe'lu' — ngeHlu'pu'be' 'e' Sovbe'lu' je: QInmey ngeHbogh mIw mevpu' ghIq qaSpu'bogh qonpa'. DaH DawIvbe'chugh, QInmey ngeHqa'lu'be'.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>yIngeHqa'</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>yISoQmoH</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Qu' ghom lo'meH ngeHghach</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Qu' ghomvo' ngeHghachmey jaH</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>chu'lu'ta', 'ach lo'laHbe'lu'</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>yoS lojmItvamDaq expqueue chelwI' Qapbe': QIn navmey ngeH cronjob 'ay'mey.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Qu' ghom SuStelmey tu'lu'be': QIn navmey ngeH cronjob 'ay'mey.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Dochmey %count — ghIq qaSpu'bogh Sovbe'lu'bogh — ngeHqa'lu'.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Dochmey %count — ghIq qaSpu'bogh Sovbe'lu'bogh — SoQmoHlu'.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>HIja', De'wI' QIn Daq vIlo'taHvIS QIn nav vIHev vIneH. QIn nav vIngeHmeH neH De'wI' QIn Daqwij De'mey vIghItlhbogh je lo'lu'. QIn nav Hoch jeSghach yImev rarwI'Hom vIlo'DI' reH chaw' nobwIj vItlhapqa'laH.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>QIn nav QapmeH mIw %function Dalo'meH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>QIn nav tlhobmey law' law'qu': %limit tlhobmey neH chaw'lu'. lup %reset pIHtaHvIS yInIDqa'.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>rarwI'Homvam lo'laHbe'lu' (DaH).</translation>
     </message>
 </context>
 </TS>

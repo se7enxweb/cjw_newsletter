@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>མཚམས་འཇོག</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>བསྐུར་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས།</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>སྤྱོད་རུང་བའི་གསར་འཕྲིན་ཡིག་ཐོ་མེད།</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ངས་ཁས་ལེན་བྱེད།</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>གློག་འཕྲིན་འདི་གསར་འཕྲིན་སྤྱོད་མཁན་གཞན་གྱིས་སྔར་ནས་བེད་སྤྱད་ཟིན།</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>མོས་མཐུན།</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ཐོ་གཞུང་ %list འདིར་མངགས་འདེབས་བྱེད་མི་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ཐོ་གཞུང་ %list གིས་ཐོན་རྣམ་ %format མཁོ་སྤྲོད་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>འདེམས་པའི་ཐོ་གཞུང་རྣམས་ཀྱིས་དོ་སྣང་ %interest མཁོ་སྤྲོད་མི་བྱེད།</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>མོས་མཐུན་གྱི་པར་གཞི་ད་ལྟའི་པར་གཞི་མིན། ད་ལྟའི་པར་གཞི་ནི་ %version ཡིན།</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>མོས་མཐུན་གྱི་ཡི་གེ་བསྒྱུར་ཟིན། ཡང་བསྐྱར་ཀློག་རོགས།</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ཁྱེད་ཀྱིས་མོས་མཐུན་གྱི་ཡི་གེ་ལ་ཁས་ལེན་དགོས།</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>མངགས་ཐོ་ཕྱིར་འདོན།</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>མོས་མཐུན།</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;། %date ལ་བསྐུར། གློག་འཕྲིན་ %items ལས་ %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>སྐྱེལ་འདྲེན།</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron བརྒྱུད་སྐྱེལ་ཟིན།</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། ད་དུང་ལས་ཀ་མེད།</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། སྐྱེལ་འདྲེན་ལས་ཀ་ཕམ་སོང་།</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། བསྐུར་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། ཡང་བསྐྱར་ཚོད་ལྟ།</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། ལེགས་གྲུབ།</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ། སྒུག་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ལས་ཀའི་གནས་སྟངས།</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>རྗེས་མའི་འཁོར་སྐྱོད།</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ཚོད་ལྟ།</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>མཐའ་མའི་ནོར་འཁྲུལ།</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>བསྐུར་བ་འདིའི་སྐྱེལ་འདྲེན་ལས་ཀ་ཚོད་ལྟ་རེ་རེར་ཕམ་སོང་། ལས་ཀའི་གྲལ་རིམ་ནང་ཡང་བསྐྱར་ཚོད་ལྟ་མ་བྱས་བར་ཅི་ཡང་བསྐུར་མི་འགྱུར།</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>སྒུག་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>བསྐུར་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>བསྐུར་ཟིན།</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ཡང་བསྐྱར་ཚོད་ལྟར་སྒུག་བཞིན་པ།</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>སྒོ་བརྒྱབ་ཟིན།</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས།</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ལེན་མཁན་ %count ཡི་གློག་འཕྲིན་བསྐུར་ཟིན་ཡོད་སྲིད་ལ་མེད་ཀྱང་སྲིད། དེ་དག་བསྐུར་བཞིན་པའི་བརྒྱུད་རིམ་དེ་མཇུག་འབྲས་ཐོ་འགོད་མ་བྱས་གོང་ལ་མཚམས་ཆད་སོང་། ཁྱེད་ཀྱིས་དེ་ལྟར་མ་བདམས་ན་ཡང་བསྐྱར་བསྐུར་མི་འགྱུར།</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ཡང་བསྐྱར་བསྐུར།</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>སྒོ་རྒྱག</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>གྲལ་རིམ་བརྒྱུད་སྐྱེལ་འདྲེན།</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>བསྐུར་བ་རྣམས་ལས་ཀའི་གྲལ་རིམ་བརྒྱུད་འགྲོ།</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ཁ་ཕྱེ་ཡོད། འོན་ཀྱང་སྤྱོད་མི་ཐུབ།</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>རྒྱ་སྐྱེད་ expqueue དྲ་ཚིགས་ནང་འཛུལ་འདིར་སྤྱོད་ལམ་དུ་མེད། cronjob ཡི་ཆ་ཤས་ཀྱིས་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་གྱི་ཡོད།</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ལས་ཀའི་གྲལ་རིམ་གྱི་རེའུ་མིག་མེད། cronjob ཡི་ཆ་ཤས་ཀྱིས་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་གྱི་ཡོད།</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས་པའི་རྣམ་གྲངས་ %count ཡང་བསྐྱར་བསྐུར་གྱི་ཡོད།</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>མཇུག་འབྲས་མི་ཤེས་པའི་རྣམ་གྲངས་ %count སྒོ་རྒྱག་གི་ཡོད།</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ལགས་ཡིན། ངས་གསར་འགྱུར་འཕྲིན་ཡིག་གློག་འཕྲིན་བརྒྱུད་ལེན་འདོད། ངའི་གློག་འཕྲིན་ཁ་བྱང་དང་ངས་འཇུག་པའི་ཞིབ་ཕྲ་རྣམས་གསར་འགྱུར་འཕྲིན་ཡིག་བསྐུར་བར་ཁོ་ན་བེད་སྤྱོད་བྱེད། གསར་འགྱུར་འཕྲིན་ཡིག་རེ་རེའི་ནང་གི་མིང་ཕྱིར་འདོན་གྱི་སྦྲེལ་ཐག་བརྒྱུད་ངས་དུས་ནམ་ཡིན་ཡང་ངའི་མོས་མཐུན་ཕྱིར་འཐེན་བྱེད་ཐུབ།</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ཁྱེད་ལ་གསར་འགྱུར་འཕྲིན་ཡིག་གི་ནུས་པ་ %function བེད་སྤྱོད་བྱེད་པའི་ཆོག་མཆན་མེད།</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>གསར་འགྱུར་འཕྲིན་ཡིག་གི་རེ་ཞུ་མང་དྲགས་འདུག མང་མཐའ་ %limit སྐར་ཆ་ %reset རྗེས་ཡང་བསྐྱར་ཚོད་ལྟ་གྱིས།</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>སྦྲེལ་ཐག་འདི་ནུས་ལྡན་མིན། (ད་ནས་བཟུང་།)</translation>
     </message>
 </context>
 </TS>

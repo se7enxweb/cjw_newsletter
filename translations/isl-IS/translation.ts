@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Stöðva</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Í sendingu</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Óþekkt niðurstaða</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Opnaðu eftirfarandi tengil til að breyta stillingum fréttabréfsins:
         <source>No newsletters available.</source>
         <translation>Engin fréttabréf í boði.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ég samþykki.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Opnaðu eftirfarandi tengil til að breyta stillingum fréttabréfsins:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Netfangið er þegar notað af öðrum fréttabréfsnotanda.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samþykki</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ekki er hægt að gerast áskrifandi að listanum %list hér.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Listinn %list býður ekki upp á úttakssniðið %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Völdu listarnir bjóða ekki upp á áhugasviðið %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Útgáfa samþykkisins er ekki sú gildandi: gildandi útgáfa er %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Samþykkistextinn hefur breyst. Vinsamlegast lestu hann aftur.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Þú verður að samþykkja samþykkistextann.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Opnaðu eftirfarandi tengil til að breyta stillingum fréttabréfsins:
     <message>
         <source>Remove subscription</source>
         <translation>Fjarlægja áskrift</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samþykki</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Ef þú sendir ekki þessa beiðni skaltu hunsa þennan póst: ekkert breytist.<
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, sent %date: %sent af %items póstum</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Afhending</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Afhent af cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Verkröð: ekkert verk enn</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Verkröð: sendingarverkið mistókst</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Verkröð: í sendingu</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Verkröð: reynt aftur</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Verkröð: lokið</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Verkröð: bíður</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Staða verks</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Næsta keyrsla</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Tilraunir</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Síðasta villa</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Afhendingarverk þessarar sendingar mistókst í hverri tilraun. Ekkert er sent fyrr en það er reynt aftur í verkröðinni.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>bíður</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>í sendingu</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>sent</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>bíður eftir nýrri tilraun</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>lokað</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>óþekkt niðurstaða</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Póstarnir til %count viðtakenda kunna að hafa farið út eða ekki: ferlið sem sendi þá stöðvaðist áður en það skráði niðurstöðuna. Þeir eru ekki sendir aftur nema þú veljir það.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Senda aftur</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Loka</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Afhending um verkröð</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Sendingar fara í gegnum verkröðina</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Kveikt, en ekki tiltækt</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Viðbótin expqueue er ekki virk í þessum vefaðgangi: cronjob-hlutarnir senda fréttabréfin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Töflur verkraðarinnar vantar: cronjob-hlutarnir senda fréttabréfin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count atriði með óþekkta niðurstöðu eru send aftur.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count atriðum með óþekkta niðurstöðu er lokað.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Já, ég vil fá fréttabréfið í tölvupósti. Netfangið mitt og upplýsingarnar sem ég slæ inn eru eingöngu notaðar til að senda fréttabréfið. Ég get dregið samþykki mitt til baka hvenær sem er með afskráningartenglinum í hverju fréttabréfi.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Þú mátt ekki nota fréttabréfsaðgerðina %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Of margar fréttabréfsbeiðnir: í mesta lagi %limit. Reyndu aftur eftir %reset sekúndur.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Þessi tengill er ekki (lengur) gildur.</translation>
     </message>
 </context>
 </TS>

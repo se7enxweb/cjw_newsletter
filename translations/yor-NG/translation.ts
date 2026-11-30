@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Dá dúró</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ó ń fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>A kò mọ àbájáde</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Láti ṣàtúnṣe àwọn ètò ìwé ìròyìn rẹ, jọ̀wọ́ ṣàbẹ̀
         <source>No newsletters available.</source>
         <translation>Kò sí ìwé ìròyìn kankan.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Mo gbà.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Láti ṣàtúnṣe àwọn ètò ìwé ìròyìn rẹ, jọ̀wọ́ ṣàbẹ̀
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Olùlò ìwé ìròyìn mìíràn ti lo ímeèlì yìí tẹ́lẹ̀.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ìfọwọ́sí</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>A kò lè forúkọsílẹ̀ fún àtòjọ %list níbí.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Àtòjọ %list kò pèsè ọ̀nà kíkọ ìjáde %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Àwọn àtòjọ tí a yàn kò pèsè ohun ìfẹ́ %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ẹ̀yà ìfọwọ́sí kì í ṣe ti lọ́wọ́lọ́wọ́: ẹ̀yà lọ́wọ́lọ́wọ́ ni %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ọ̀rọ̀ ìfọwọ́sí ti yí padà. Ẹ jọ̀wọ́ ka á lẹ́ẹ̀kan sí i.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Ẹ gbọ́dọ̀ gbà sí ọ̀rọ̀ ìfọwọ́sí.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Láti ṣàtúnṣe àwọn ètò ìwé ìròyìn rẹ, jọ̀wọ́ ṣàbẹ̀
     <message>
         <source>Remove subscription</source>
         <translation>Yọ ìforúkọsílẹ̀ gbà kúrò</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ìfọwọ́sí</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Tí o kò bá fi ìbéèrè yìí ránṣẹ́, má ṣe fiyè sí ímeèlì yì
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, a fi ránṣẹ́ %date: %sent nínú ímeèlì %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Ìfijíṣẹ́</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ni ó fi jíṣẹ́</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ìlà iṣẹ́: kò sí iṣẹ́ kankan síbẹ̀</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ìlà iṣẹ́: iṣẹ́ ìfijíṣẹ́ kùnà</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ìlà iṣẹ́: ó ń fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ìlà iṣẹ́: ó ń gbìyànjú lẹ́ẹ̀kan sí i</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ìlà iṣẹ́: ó ti parí</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ìlà iṣẹ́: ó ń dúró</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ipò iṣẹ́</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Ìṣiṣẹ́ tó kàn</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Àwọn ìgbìyànjú</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Àṣìṣe tó kẹ́yìn</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Iṣẹ́ ìfijíṣẹ́ ìfiránṣẹ́ yìí kùnà ní gbogbo ìgbìyànjú. A kò ní fi nǹkan kan ránṣẹ́ títí a ó fi tún un gbìyànjú nínú ìlà iṣẹ́.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ó ń dúró</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>à ń fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>a ti fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ó ń dúró de ìgbìyànjú mìíràn</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>a ti tì í</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>a kò mọ àbájáde</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Àwọn lẹ́tà sí olùgbà %count lè ti jáde tàbí kò jáde: ìlànà tí ó ń fi wọ́n ránṣẹ́ dúró kí ó tó kọ àbájáde sílẹ̀. A kò ní tún fi wọ́n ránṣẹ́ àyàfi tí ẹ bá yàn bẹ́ẹ̀.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tún fi ránṣẹ́</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tì í</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Ìfijíṣẹ́ nípasẹ̀ ìlà</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Àwọn ìfiránṣẹ́ ń gba ìlà iṣẹ́ kọjá</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>A ti tàn án, ṣùgbọ́n kò sí</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Àfikún expqueue kò ṣiṣẹ́ nínú ìwọlé ojú-òpó yìí: àwọn apá cronjob ni ó ń fi ìwé ìròyìn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Àwọn tábìlì ìlà iṣẹ́ kò sí: àwọn apá cronjob ni ó ń fi ìwé ìròyìn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>A ń tún fi àwọn nǹkan %count tí a kò mọ àbájáde wọn ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>A ń ti àwọn nǹkan %count tí a kò mọ àbájáde wọn.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Bẹ́ẹ̀ni, mo fẹ́ máa gba ìwé ìròyìn nípasẹ̀ í-meèlì. Àdírẹ́sì í-meèlì mi àti àwọn àlàyé tí mo tẹ̀ sí i ni a ó lò fún fífi ìwé ìròyìn ránṣẹ́ nìkan. Mo lè fa ìfọwọ́sí mi sẹ́yìn nígbàkigbà pẹ̀lú ìjápọ̀ yíyọ orúkọ kúrò tó wà nínú gbogbo ìwé ìròyìn.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>A kò gbà yín láàyè láti lo iṣẹ́ ìwé ìròyìn %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Àwọn ìbéèrè ìwé ìròyìn ti pọ̀ jù: ó pọ̀ jù %limit. Ẹ gbìyànjú lẹ́ẹ̀kan sí i lẹ́yìn ìṣẹ́jú-àáyá %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ìjápọ̀ yìí kò wúlò (mọ́).</translation>
     </message>
 </context>
 </TS>

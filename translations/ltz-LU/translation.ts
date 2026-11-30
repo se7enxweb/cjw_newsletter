@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ofbriechen</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Gëtt geschéckt</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Resultat onbekannt</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Fir d&apos;Astellunge vun Ärem Newsletter z&apos;änneren, besicht de folgenden
         <source>No newsletters available.</source>
         <translation>Et sinn keng Newsletteren disponibel.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ech sinn averstanen.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Fir d&apos;Astellunge vun Ärem Newsletter z&apos;änneren, besicht de folgenden
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Dës E-Mail gëtt scho vun engem aneren Newsletter-Benotzer benotzt.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Averständnis</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>D'Lëscht %list kann hei net abonnéiert ginn.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>D'Lëscht %list bitt d'Ausgabformat %format net un.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Déi gewielte Lëschte bidden den Interessi %interest net un.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>D'Versioun vum Averständnis ass net déi aktuell: déi aktuell Versioun ass %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Den Text vum Averständnis huet geännert. Liest en w.e.g. nach eng Kéier.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Dir musst dem Text vum Averständnis zoustëmmen.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Fir d&apos;Astellunge vun Ärem Newsletter z&apos;änneren, besicht de folgenden
     <message>
         <source>Remove subscription</source>
         <translation>Abonnement ewechhuelen</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Averständnis</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Wann Dir dës Ufro net geschéckt hutt, ignoréiert dës E-Mail: et ännert sech
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, geschéckt de %date: %sent vu(n) %items Mailen</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Versand</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Duerch de Cron verschéckt</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Job-Schlaang: nach keen Job</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Job-Schlaang: de Versand-Job ass feelgeschloen</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Job-Schlaang: gëtt geschéckt</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Job-Schlaang: neie Versuch</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Job-Schlaang: fäerdeg</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Job-Schlaang: waart</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Job-Zoustand</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Nächste Laf</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Versich</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Leschte Feeler</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>De Versand-Job vun dësem Versand ass bei all Versuch feelgeschloen. Et gëtt näischt geschéckt, bis en an der Job-Schlaang nach eng Kéier probéiert gëtt.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>waart</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>gëtt geschéckt</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>geschéckt</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>waart op en neie Versuch</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ofgeschloss</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>Resultat onbekannt</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>D'Mailen u %count Empfänger sinn eventuell erausgaang oder net: de Prozess, deen se geschéckt huet, ass gestoppt, ier en d'Resultat festgehalen huet. Si ginn net nach eng Kéier geschéckt, ausser Dir wielt dat.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Nach eng Kéier schécken</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ofschléissen</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Versand iwwer d'Schlaang</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Versänn ginn iwwer d'Job-Schlaang</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Ageschalt, awer net disponibel</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>D'Extensioun expqueue ass an dësem Site-Zougang net aktiv: d'Cronjob-Deeler schécken d'Newsletteren.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>D'Tabelle vun der Job-Schlaang feelen: d'Cronjob-Deeler schécken d'Newsletteren.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count Elementer mat onbekanntem Resultat ginn nach eng Kéier geschéckt.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count Elementer mat onbekanntem Resultat ginn ofgeschloss.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Jo, ech wëll den Newsletter per E-Mail kréien. Meng E-Mail-Adress an d'Donnéeën, déi ech aginn, ginn nëmme benotzt, fir den Newsletter ze schécken. Ech ka mäin Averständnis zu all Moment mam Ofmellungslink an all Newsletter zréckzéien.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Dir däerft d'Newsletter-Funktioun %function net benotzen.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Ze vill Newsletter-Ufroen: héchstens %limit. Probéiert et an %reset Sekonnen nach eng Kéier.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Dëse Link ass net (méi) gëlteg.</translation>
     </message>
 </context>
 </TS>

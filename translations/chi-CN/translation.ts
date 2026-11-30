@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>中止</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>结果未知</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>没有可用的新闻通讯。</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>我同意。</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>该电子邮件已被其他新闻通讯用户使用。</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>同意</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>无法在此订阅列表 %list。</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>列表 %list 不提供输出格式 %format。</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>所选列表不提供兴趣 %interest。</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>同意书的版本不是当前版本：当前版本为 %version。</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>同意书文本已更改。请重新阅读。</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>您必须同意同意书文本。</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>移除订阅</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>同意</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”，发送于 %date：%sent / %items 封邮件</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>投递</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>由 cron 投递</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>任务队列：尚无任务</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>任务队列：投递任务失败</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>任务队列：正在发送</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>任务队列：正在重试</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>任务队列：已完成</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>任务队列：等待中</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>任务状态</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>下次运行</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>尝试次数</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>最后错误</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>此次发送的投递任务每次尝试都失败了。在任务队列中重试之前，不会发送任何内容。</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>等待中</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>等待重试</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>结果未知</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count 位收件人的邮件可能已发出，也可能未发出：发送这些邮件的进程在记录结果之前停止了。除非您选择，否则不会再次发送。</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>再次发送</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>通过队列投递</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>发送通过任务队列进行</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>已开启，但不可用</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>扩展 expqueue 在此站点访问中未激活：由 cronjob 部分发送新闻通讯。</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>任务队列的数据表缺失：由 cronjob 部分发送新闻通讯。</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count 个结果未知的项目将被再次发送。</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count 个结果未知的项目将被关闭。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>是的，我希望通过电子邮件接收新闻通讯。我的电子邮件地址和我填写的信息仅用于发送新闻通讯。我可以随时通过每期新闻通讯中的退订链接撤回我的同意。</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>您无权使用新闻通讯功能 %function。</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>新闻通讯请求过多：最多 %limit 次。请在 %reset 秒后重试。</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>此链接无效（或已失效）。</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>நிறுத்து</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>அனுப்பப்படுகிறது</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>முடிவு தெரியவில்லை</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>செய்திமடல்கள் எதுவும் இல்லை.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>நான் ஒப்புக்கொள்கிறேன்.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>இந்த மின்னஞ்சலை மற்றொரு செய்திமடல் பயனர் ஏற்கெனவே பயன்படுத்துகிறார்.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ஒப்புதல்</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list பட்டியலுக்கு இங்கே சந்தா பெற முடியாது.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list பட்டியல் %format வெளியீட்டு வடிவத்தை வழங்குவதில்லை.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>தேர்ந்தெடுத்த பட்டியல்கள் %interest ஆர்வத்தை வழங்குவதில்லை.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ஒப்புதலின் பதிப்பு தற்போதையது அல்ல: தற்போதைய பதிப்பு %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ஒப்புதல் உரை மாறியுள்ளது. தயவுசெய்து அதை மீண்டும் படிக்கவும்.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>நீங்கள் ஒப்புதல் உரைக்கு ஒப்புக்கொள்ள வேண்டும்.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>சந்தாவை அகற்று</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ஒப்புதல்</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date அன்று அனுப்பப்பட்டது: %items மின்னஞ்சல்களில் %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>விநியோகம்</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron மூலம் விநியோகிக்கப்பட்டது</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>பணி வரிசை: இன்னும் பணி இல்லை</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>பணி வரிசை: விநியோகப் பணி தோல்வியடைந்தது</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>பணி வரிசை: அனுப்பப்படுகிறது</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>பணி வரிசை: மீண்டும் முயற்சி</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>பணி வரிசை: முடிந்தது</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>பணி வரிசை: காத்திருக்கிறது</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>பணியின் நிலை</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>அடுத்த இயக்கம்</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>முயற்சிகள்</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>கடைசி பிழை</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>இந்த அனுப்புதலின் விநியோகப் பணி ஒவ்வொரு முயற்சியிலும் தோல்வியடைந்தது. பணி வரிசையில் மீண்டும் முயற்சிக்கப்படும் வரை எதுவும் அனுப்பப்படாது.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>காத்திருக்கிறது</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>அனுப்பப்படுகிறது</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>அனுப்பப்பட்டது</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>மீண்டும் முயற்சிக்காக காத்திருக்கிறது</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>மூடப்பட்டது</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>முடிவு தெரியவில்லை</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count பெறுநர்களின் மின்னஞ்சல்கள் சென்றிருக்கலாம், செல்லாமலும் இருக்கலாம்: அவற்றை அனுப்பிய செயல்முறை முடிவைப் பதிவு செய்வதற்கு முன் நின்றுவிட்டது. நீங்கள் தேர்ந்தெடுக்காவிட்டால் அவை மீண்டும் அனுப்பப்படாது.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>மீண்டும் அனுப்பு</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>மூடு</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>வரிசை வழியாக விநியோகம்</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>அனுப்புதல்கள் பணி வரிசை வழியாகச் செல்கின்றன</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>இயக்கப்பட்டுள்ளது, ஆனால் கிடைக்கவில்லை</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue நீட்டிப்பு இந்தத் தள அணுகலில் செயலில் இல்லை: cronjob பகுதிகள் செய்திமடல்களை அனுப்புகின்றன.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>பணி வரிசையின் அட்டவணைகள் இல்லை: cronjob பகுதிகள் செய்திமடல்களை அனுப்புகின்றன.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>முடிவு தெரியாத %count உருப்படிகள் மீண்டும் அனுப்பப்படுகின்றன.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>முடிவு தெரியாத %count உருப்படிகள் மூடப்படுகின்றன.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ஆம், செய்திமடலை மின்னஞ்சல் மூலம் பெற விரும்புகிறேன். எனது மின்னஞ்சல் முகவரியும் நான் உள்ளிடும் விவரங்களும் செய்திமடலை அனுப்ப மட்டுமே பயன்படுத்தப்படும். ஒவ்வொரு செய்திமடலிலும் உள்ள சந்தாவிலிருந்து விலகும் இணைப்பின் மூலம் எப்போது வேண்டுமானாலும் எனது ஒப்புதலைத் திரும்பப் பெறலாம்.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>செய்திமடல் செயல்பாடு %function-ஐப் பயன்படுத்த உங்களுக்கு அனுமதி இல்லை.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>அதிகமான செய்திமடல் கோரிக்கைகள்: அதிகபட்சம் %limit. %reset வினாடிகளில் மீண்டும் முயற்சிக்கவும்.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>இந்த இணைப்பு செல்லுபடியாகாது (இனி).</translation>
     </message>
 </context>
 </TS>

@@ -932,6 +932,14 @@
         <source>Abort</source>
         <translation>ביטול</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>בשליחה</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>תוצאה לא ידועה</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1887,6 +1895,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>אין ידיעונים זמינים.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>אני מסכים/ה.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2028,6 +2040,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>כתובת הדוא&quot;ל כבר נמצאת בשימוש של משתמש ידיעון אחר.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>הסכמה</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>לא ניתן להירשם כאן לרשימה %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>הרשימה %list אינה מציעה את פורמט הפלט %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>הרשימות שנבחרו אינן מציעות את תחום העניין %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>גרסת ההסכמה אינה הגרסה הנוכחית: הגרסה הנוכחית היא %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>נוסח ההסכמה השתנה. נא לקרוא אותו שוב.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>עליך להסכים לנוסח ההסכמה.</translation>
     </message>
 </context>
 <context>
@@ -2521,6 +2561,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>הסרת המינוי</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>הסכמה</translation>
     </message>
 </context>
 <context>
@@ -7587,6 +7631,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, נשלח ב־%date: %sent מתוך %items הודעות</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>מסירה</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>נמסר באמצעות cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>תור משימות: עדיין אין משימה</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>תור משימות: משימת המסירה נכשלה</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>תור משימות: בשליחה</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>תור משימות: ניסיון חוזר</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>תור משימות: הושלם</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>תור משימות: ממתין</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>מצב המשימה</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ההרצה הבאה</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ניסיונות</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>שגיאה אחרונה</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>משימת המסירה של שליחה זו נכשלה בכל ניסיון. דבר לא יישלח עד שתנוסה שוב בתור המשימות.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ממתין</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>בשליחה</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>נשלח</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ממתין לניסיון חוזר</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>תוצאה לא ידועה</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ייתכן שהדואר אל %count נמענים יצא וייתכן שלא: התהליך ששלח אותו נעצר לפני שרשם את התוצאה. הוא לא יישלח שוב אלא אם תבחר/י בכך.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>שליחה חוזרת</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>סגירה</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>מסירה דרך התור</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>השליחות עוברות דרך תור המשימות</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>מופעל, אך אינו זמין</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>התוסף expqueue אינו פעיל בגישת אתר זו: חלקי ה-cronjob שולחים את הידיעונים.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>טבלאות תור המשימות חסרות: חלקי ה-cronjob שולחים את הידיעונים.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>פריטים עם תוצאה לא ידועה (%count) נשלחים שוב.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>פריטים עם תוצאה לא ידועה (%count) נסגרים.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>כן, אני רוצה לקבל את הידיעון בדואר אלקטרוני. כתובת הדואר האלקטרוני שלי והפרטים שאני מזין/ה משמשים רק לשליחת הידיעון. אני יכול/ה לבטל את הסכמתי בכל עת באמצעות קישור ביטול המינוי שבכל ידיעון.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>אין לך הרשאה להשתמש בפונקציית הידיעון %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>יותר מדי בקשות ידיעון: לכל היותר %limit. נא לנסות שוב בעוד %reset שניות.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>קישור זה אינו תקף (עוד).</translation>
     </message>
 </context>
 </TS>

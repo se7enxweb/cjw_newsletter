@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ရပ်ဆိုင်းရန်</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ပို့နေသည်</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ရလဒ် မသိ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>သတင်းလွှာ မရှိပါ။</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>သဘောတူပါသည်။</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ထိုအီးမေးလ်ကို အခြားသတင်းလွှာ အသုံးပြုသူ တစ်ဦးက သုံးပြီးဖြစ်သည်။</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>သဘောတူညီချက်</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>စာရင်း %list ကို ဤနေရာတွင် စာရင်းသွင်း၍ မရပါ။</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>စာရင်း %list သည် ထုတ်ပေးမည့်ပုံစံ %format ကို မပေးပါ။</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ရွေးထားသော စာရင်းများသည် စိတ်ဝင်စားမှု %interest ကို မပေးပါ။</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>သဘောတူညီချက်၏ ဗားရှင်းသည် လက်ရှိဗားရှင်း မဟုတ်ပါ- လက်ရှိဗားရှင်းမှာ %version ဖြစ်သည်။</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>သဘောတူညီချက် စာသား ပြောင်းလဲသွားပါပြီ။ ကျေးဇူးပြု၍ ထပ်မံဖတ်ပါ။</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>သဘောတူညီချက် စာသားကို သဘောတူရပါမည်။</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>စာရင်းသွင်းမှု ဖယ်ရှားရန်</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>သဘောတူညီချက်</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot; - %date တွင် ပို့ခဲ့သည်: မေးလ် %items စောင်အနက် %sent စောင်</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ပေးပို့ခြင်း</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ဖြင့် ပေးပို့ပြီး</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>အလုပ်တန်း- အလုပ် မရှိသေးပါ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>အလုပ်တန်း- ပေးပို့ခြင်း အလုပ် မအောင်မြင်ပါ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>အလုပ်တန်း- ပို့နေသည်</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>အလုပ်တန်း- ထပ်မံကြိုးစားနေသည်</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>အလုပ်တန်း- ပြီးဆုံးပြီ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>အလုပ်တန်း- စောင့်ဆိုင်းနေသည်</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>အလုပ်အခြေအနေ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>နောက်တစ်ကြိမ် လုပ်ဆောင်ချိန်</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ကြိုးစားမှုများ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>နောက်ဆုံး အမှား</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ဤပို့ခြင်း၏ ပေးပို့ခြင်းအလုပ်သည် ကြိုးစားတိုင်း မအောင်မြင်ပါ။ အလုပ်တန်းတွင် ထပ်မံမကြိုးစားမချင်း မည်သည့်အရာကိုမျှ မပို့ပါ။</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>စောင့်ဆိုင်းနေသည်</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ပို့နေဆဲ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ပို့ပြီး</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ထပ်မံကြိုးစားရန် စောင့်နေသည်</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ပိတ်ပြီး</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ရလဒ် မသိ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>လက်ခံသူ %count ဦး၏ မေးလ်များ ထွက်သွားနိုင်သလို မထွက်သွားနိုင်လည်း ရှိသည်- ၎င်းတို့ကို ပို့နေသော လုပ်ငန်းစဉ်သည် ရလဒ်ကို မမှတ်တမ်းတင်မီ ရပ်သွားသည်။ သင် ရွေးချယ်မှသာ ထပ်မံပို့ပါမည်။</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ထပ်ပို့ရန်</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ပိတ်ရန်</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>တန်းစီ၍ ပေးပို့ခြင်း</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ပို့ခြင်းများသည် အလုပ်တန်းမှတစ်ဆင့် သွားသည်</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ဖွင့်ထားသည်၊ သို့သော် အသုံးမပြုနိုင်ပါ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>extension expqueue သည် ဤဆိုက်ဝင်ရောက်မှုတွင် အသက်မဝင်ပါ- cronjob အပိုင်းများက သတင်းလွှာများကို ပို့သည်။</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>အလုပ်တန်း၏ ဇယားများ မရှိပါ- cronjob အပိုင်းများက သတင်းလွှာများကို ပို့သည်။</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ရလဒ်မသိသော အရာ %count ခုကို ထပ်ပို့နေသည်။</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ရလဒ်မသိသော အရာ %count ခုကို ပိတ်နေသည်။</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ဟုတ်ကဲ့၊ သတင်းလွှာကို အီးမေးလ်ဖြင့် လက်ခံလိုပါသည်။ ကျွန်ုပ်၏ အီးမေးလ်လိပ်စာနှင့် ကျွန်ုပ်ထည့်သွင်းသော အချက်အလက်များကို သတင်းလွှာပို့ရန်အတွက်သာ အသုံးပြုသည်။ သတင်းလွှာတိုင်းတွင်ပါသော စာရင်းမှထွက်ရန် လင့်ခ်ဖြင့် ကျွန်ုပ်၏ သဘောတူညီချက်ကို အချိန်မရွေး ရုပ်သိမ်းနိုင်ပါသည်။</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>သတင်းလွှာ လုပ်ဆောင်ချက် %function ကို အသုံးပြုခွင့် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>သတင်းလွှာ တောင်းဆိုမှုများ များလွန်းသည်- အများဆုံး %limit။ %reset စက္ကန့်အကြာတွင် ထပ်ကြိုးစားပါ။</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ဤလင့်ခ်သည် မမှန်ကန်ပါ (တော့ပါ)။</translation>
     </message>
 </context>
 </TS>

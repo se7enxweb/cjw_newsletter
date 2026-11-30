@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ተቋርጧል</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>በመላክ ላይ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ውጤቱ አይታወቅም</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ምንም ጋዜጣዎች የሉም።</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>እስማማለሁ።</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ኢሜይሉ አስቀድሞ በሌላ የጋዜጣ ተጠቃሚ ጥቅም ላይ ውሏል።</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ፈቃድ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ዝርዝሩ %list እዚህ ሊመዘገብበት አይችልም።</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ዝርዝሩ %list የውጤት ቅርጸት %format አያቀርብም።</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>የተመረጡት ዝርዝሮች ፍላጎት %interest አያቀርቡም።</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>የፈቃዱ ስሪት የአሁኑ አይደለም፦ የአሁኑ ስሪት %version ነው።</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>የፈቃዱ ጽሑፍ ተቀይሯል። እባክዎ እንደገና ያንብቡት።</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>በፈቃዱ ጽሑፍ መስማማት አለብዎት።</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ምዝገባውን አስወግድ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ፈቃድ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name»፣ በ%date የተላከ: ከ%items ኢሜይሎች %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ማድረስ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>በ cron የደረሰ</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>የሥራ ወረፋ፦ እስካሁን ሥራ የለም</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>የሥራ ወረፋ፦ የማድረሻ ሥራው አልተሳካም</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>የሥራ ወረፋ፦ በመላክ ላይ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>የሥራ ወረፋ፦ እንደገና በመሞከር ላይ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>የሥራ ወረፋ፦ ተጠናቋል</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>የሥራ ወረፋ፦ በመጠባበቅ ላይ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>የሥራ ሁኔታ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ቀጣይ ሩጫ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ሙከራዎች</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>የመጨረሻ ስህተት</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>የዚህ መላክ የማድረሻ ሥራ በእያንዳንዱ ሙከራ አልተሳካም። በሥራ ወረፋው ውስጥ እንደገና እስኪሞከር ድረስ ምንም አይላክም።</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>በመጠባበቅ ላይ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>በመላክ ላይ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ተልኳል</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ዳግም ሙከራን በመጠባበቅ ላይ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ተዘግቷል</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ውጤቱ አይታወቅም</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>የ%count ተቀባዮች ኢሜይሎች ወጥተው ሊሆን ይችላል ወይም ላይሆን ይችላል፦ የላካቸው ሂደት ውጤቱን ከመመዝገቡ በፊት ቆሟል። እርስዎ ካልመረጡ በቀር እንደገና አይላኩም።</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>እንደገና ላክ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ዝጋ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>በወረፋ በኩል ማድረስ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>መላኮች በሥራ ወረፋው በኩል ያልፋሉ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>በርቷል፣ ግን አይገኝም</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ቅጥያው expqueue በዚህ የጣቢያ መዳረሻ ውስጥ ንቁ አይደለም፦ ጋዜጣዎቹን የሚልኩት የ cronjob ክፍሎች ናቸው።</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>የሥራ ወረፋው ሠንጠረዦች የሉም፦ ጋዜጣዎቹን የሚልኩት የ cronjob ክፍሎች ናቸው።</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ውጤታቸው ያልታወቀ %count ንጥሎች እንደገና ይላካሉ።</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ውጤታቸው ያልታወቀ %count ንጥሎች ይዘጋሉ።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>አዎ፣ ጋዜጣውን በኢሜይል መቀበል እፈልጋለሁ። የኢሜይል አድራሻዬ እና የማስገባቸው ዝርዝሮች ጋዜጣውን ለመላክ ብቻ ያገለግላሉ። በእያንዳንዱ ጋዜጣ ውስጥ ባለው የምዝገባ መሰረዣ አገናኝ በማንኛውም ጊዜ ፈቃዴን መሰረዝ እችላለሁ።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>የጋዜጣውን ተግባር %function መጠቀም አይፈቀድልዎትም።</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>በጣም ብዙ የጋዜጣ ጥያቄዎች፦ ቢበዛ %limit። ከ%reset ሰከንድ በኋላ እንደገና ይሞክሩ።</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ይህ አገናኝ (ከእንግዲህ) ትክክለኛ አይደለም።</translation>
     </message>
 </context>
 </TS>

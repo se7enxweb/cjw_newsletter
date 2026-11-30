@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Prerušiť</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Odosiela sa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Neznámy výsledok</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Nastavenia bulletinu upravíte na nasledujúcom odkaze:
         <source>No newsletters available.</source>
         <translation>Nie sú k dispozícii žiadne bulletiny.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Súhlasím.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Nastavenia bulletinu upravíte na nasledujúcom odkaze:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-mail už používa iný používateľ bulletinu.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Súhlas</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Zoznam %list tu nie je možné odoberať.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Zoznam %list neponúka výstupný formát %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Zvolené zoznamy neponúkajú záujem %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Verzia súhlasu nie je aktuálna: aktuálna verzia je %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Text súhlasu sa zmenil. Prečítajte si ho, prosím, znova.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Musíte súhlasiť s textom súhlasu.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Nastavenia bulletinu upravíte na nasledujúcom odkaze:
     <message>
         <source>Remove subscription</source>
         <translation>Odstrániť odber</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Súhlas</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Ak ste túto žiadosť neposlali, ignorujte tento e-mail: nič sa nezmení.</tra
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, odoslané %date: odoslané správy %sent z %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Doručenie</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Doručené cronom</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Front úloh: zatiaľ žiadna úloha</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Front úloh: úloha doručenia zlyhala</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Front úloh: odosiela sa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Front úloh: nový pokus</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Front úloh: hotovo</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Front úloh: čaká</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Stav úlohy</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Ďalšie spustenie</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Pokusy</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Posledná chyba</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Úloha doručenia tohto odoslania zlyhala pri každom pokuse. Nič sa neodošle, kým sa vo fronte úloh nezopakuje.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>čaká</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>odosiela sa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>odoslané</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>čaká na nový pokus</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>uzavreté</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>neznámy výsledok</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-maily pre %count príjemcov mohli, ale nemuseli odísť: proces, ktorý ich odosielal, sa zastavil skôr, ako zaznamenal výsledok. Znova sa neodošlú, pokiaľ to nezvolíte.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Odoslať znova</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uzavrieť</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Doručenie cez front</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Odoslania prechádzajú frontom úloh</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Zapnuté, ale nedostupné</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Rozšírenie expqueue nie je v tomto prístupe k lokalite aktívne: bulletiny odosielajú časti cronjobu.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Chýbajú tabuľky frontu úloh: bulletiny odosielajú časti cronjobu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Položky s neznámym výsledkom (%count) sa odošlú znova.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Položky s neznámym výsledkom (%count) sa uzavrú.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Áno, chcem dostávať bulletin e-mailom. Moja e-mailová adresa a údaje, ktoré zadám, sa používajú iba na odosielanie bulletinu. Svoj súhlas môžem kedykoľvek odvolať pomocou odkazu na odhlásenie z odberu v každom bulletine.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Funkciu bulletinu %function nesmiete používať.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Príliš veľa požiadaviek na bulletin: najviac %limit. Skúste to znova o %reset s.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Tento odkaz nie je (už) platný.</translation>
     </message>
 </context>
 </TS>

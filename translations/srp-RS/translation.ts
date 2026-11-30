@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Прекини</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Шаље се</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Непознат исход</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Нема доступних билтена.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Слажем се.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Адресу е-поште већ користи други корисник билтена.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Сагласност</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>На листу %list овде није могуће претплатити се.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Листа %list не нуди излазни формат %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Изабране листе не нуде интересовање %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Верзија сагласности није тренутна: тренутна верзија је %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Текст сагласности се променио. Молимо прочитајте га поново.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Морате прихватити текст сагласности.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Уклони претплату</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Сагласност</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, послато %date: порука %sent од %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Испорука</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Испоручио cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ред послова: још нема посла</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ред послова: посао испоруке није успео</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ред послова: шаље се</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ред послова: нови покушај</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ред послова: завршено</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ред послова: чека</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Стање посла</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Следеће покретање</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Покушаји</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Последња грешка</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Посао испоруке овог слања није успео ни у једном покушају. Ништа се не шаље док се поново не покрене у реду послова.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>чека</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>шаље се</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>послато</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>чека нови покушај</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>затворено</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>непознат исход</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Поруке за %count прималаца су можда отишле, а можда и нису: процес који их је слао зауставио се пре него што је забележио исход. Не шаљу се поново осим ако то изаберете.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Пошаљи поново</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Затвори</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Испорука преко реда</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Слања иду кроз ред послова</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Укључено, али није доступно</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Проширење expqueue није активно у овом приступу сајту: билтене шаљу делови cronjob-а.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Недостају табеле реда послова: билтене шаљу делови cronjob-а.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ставке са непознатим исходом (%count) шаљу се поново.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ставке са непознатим исходом (%count) се затварају.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Да, желим да примам билтен путем е-поште. Моја адреса е-поште и подаци које унесем користе се само за слање билтена. Сагласност могу у било ком тренутку да повучем путем линка за одјаву у сваком билтену.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Не смете да користите функцију билтена %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Превише захтева за билтен: највише %limit. Покушајте поново за %reset с.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Овај линк није (више) важећи.</translation>
     </message>
 </context>
 </TS>

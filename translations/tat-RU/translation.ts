@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Баш тарту</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Җибәрелә</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Нәтиҗә билгесез</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Мөмкин булган хәбәрнамәләр юк.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ризамын.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Бу электрон почтаны хәбәрнамәнең башка кулланучысы инде куллана.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ризалык</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list исемлегенә монда язылып булмый.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list исемлеге %format чыгару форматын тәкъдим итми.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Сайланган исемлекләр %interest кызыксынуын тәкъдим итми.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ризалык версиясе хәзерге түгел: хәзерге версия — %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ризалык тексты үзгәрде. Зинһар, аны кабат укыгыз.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Сез ризалык тексты белән килешергә тиеш.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Язылуны алып ташлау</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Ризалык</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», %date көнне җибәрелгән: %items хаттан %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Җиткерү</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron аша җиткерелде</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Биремнәр чираты: әлегә бирем юк</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Биремнәр чираты: җиткерү биреме уңышсыз булды</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Биремнәр чираты: җибәрелә</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Биремнәр чираты: кабат омтылыш</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Биремнәр чираты: тәмам</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Биремнәр чираты: көтә</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Бирем халәте</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Киләсе җибәреп җибәрү</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Омтылышлар</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Соңгы хата</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Бу җибәрүнең җиткерү биреме һәр омтылышта уңышсыз булды. Биремнәр чиратында кабат омтылыш ясалмыйча, бернәрсә дә җибәрелми.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>көтә</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>җибәрелә</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>җибәрелде</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>кабат омтылышны көтә</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ябылды</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>нәтиҗә билгесез</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count алучының хатлары киткән дә булырга мөмкин, китмәгән дә: аларны җибәргән процесс нәтиҗәне язып куйганчы туктады. Сез сайламасагыз, алар кабат җибәрелми.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Кабат җибәрү</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ябу</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Чират аша җиткерү</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Җибәрүләр биремнәр чираты аша уза</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Кабызылган, ләкин мөмкин түгел</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue киңәйтүе бу сайтка керү ноктасында актив түгел: хәбәрнамәләрне cronjob өлешләре җибәрә.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Биремнәр чираты таблицалары юк: хәбәрнамәләрне cronjob өлешләре җибәрә.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Нәтиҗәсе билгесез %count элемент кабат җибәрелә.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Нәтиҗәсе билгесез %count элемент ябыла.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Әйе, мин хәбәрнамәне электрон почта аша аласым килә. Минем электрон почта адресым һәм мин керткән мәгълүматлар хәбәрнамә җибәрү өчен генә кулланыла. Ризалыгымны теләсә кайсы вакытта һәр хәбәрнамәдәге язылудан баш тарту сылтамасы аша кире ала алам.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Сезгә %function хәбәрнамә функциясен кулланырга рөхсәт юк.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Хәбәрнамә сораулары артык күп: иң күбе %limit. %reset секундтан соң кабат тырышып карагыз.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Бу сылтама дөрес түгел (инде дөрес түгел).</translation>
     </message>
 </context>
 </TS>

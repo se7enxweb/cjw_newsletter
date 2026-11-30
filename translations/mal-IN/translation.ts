@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>നിർത്തലാക്കുക</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>അയയ്ക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ഫലം അജ്ഞാതം</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>വാർത്താക്കുറിപ്പുകളൊന്നും ലഭ്യമല്ല.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ഞാൻ സമ്മതിക്കുന്നു.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ഈ ഇമെയിൽ ഇതിനകം മറ്റൊരു വാർത്താക്കുറിപ്പ് ഉപയോക്താവ് ഉപയോഗിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>സമ്മതം</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ലിസ്റ്റ് %list ഇവിടെ സബ്‌സ്ക്രൈബ് ചെയ്യാൻ കഴിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ലിസ്റ്റ് %list ഔട്ട്പുട്ട് ഫോർമാറ്റ് %format നൽകുന്നില്ല.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>തിരഞ്ഞെടുത്ത ലിസ്റ്റുകൾ താൽപ്പര്യം %interest നൽകുന്നില്ല.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>സമ്മതത്തിന്റെ പതിപ്പ് നിലവിലുള്ളതല്ല: നിലവിലെ പതിപ്പ് %version ആണ്.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>സമ്മതത്തിന്റെ വാചകം മാറിയിരിക്കുന്നു. ദയവായി അത് വീണ്ടും വായിക്കുക.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>നിങ്ങൾ സമ്മതത്തിന്റെ വാചകത്തോട് യോജിക്കണം.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>സബ്സ്ക്രിപ്ഷൻ നീക്കം ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>സമ്മതം</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, %date ന് അയച്ചു: %items മെയിലുകളിൽ %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>വിതരണം</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron വഴി വിതരണം ചെയ്തു</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ജോബ് ക്യൂ: ഇതുവരെ ജോബ് ഇല്ല</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ജോബ് ക്യൂ: വിതരണ ജോബ് പരാജയപ്പെട്ടു</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ജോബ് ക്യൂ: അയയ്ക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ജോബ് ക്യൂ: വീണ്ടും ശ്രമിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ജോബ് ക്യൂ: പൂർത്തിയായി</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ജോബ് ക്യൂ: കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ജോബിന്റെ നില</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>അടുത്ത റൺ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ശ്രമങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>അവസാന പിശക്</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ഈ അയയ്ക്കലിന്റെ വിതരണ ജോബ് എല്ലാ ശ്രമങ്ങളിലും പരാജയപ്പെട്ടു. ജോബ് ക്യൂവിൽ വീണ്ടും ശ്രമിക്കുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>അയച്ചുകൊണ്ടിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>അയച്ചു</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>വീണ്ടും ശ്രമത്തിനായി കാത്തിരിക്കുന്നു</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>അടച്ചു</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ഫലം അജ്ഞാതം</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count സ്വീകർത്താക്കളുടെ മെയിലുകൾ പോയിരിക്കാം, പോയില്ലെന്നും വരാം: അവ അയച്ചുകൊണ്ടിരുന്ന പ്രക്രിയ ഫലം രേഖപ്പെടുത്തുന്നതിന് മുമ്പ് നിന്നുപോയി. നിങ്ങൾ തിരഞ്ഞെടുക്കാത്തപക്ഷം അവ വീണ്ടും അയയ്ക്കില്ല.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>വീണ്ടും അയയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>അടയ്ക്കുക</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ക്യൂ വഴിയുള്ള വിതരണം</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>അയയ്ക്കലുകൾ ജോബ് ക്യൂവിലൂടെ പോകുന്നു</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ഓണാണ്, പക്ഷേ ലഭ്യമല്ല</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue എക്സ്റ്റൻഷൻ ഈ സൈറ്റ് ആക്സസിൽ സജീവമല്ല: cronjob ഭാഗങ്ങളാണ് വാർത്താക്കുറിപ്പുകൾ അയയ്ക്കുന്നത്.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ജോബ് ക്യൂവിന്റെ പട്ടികകൾ ഇല്ല: cronjob ഭാഗങ്ങളാണ് വാർത്താക്കുറിപ്പുകൾ അയയ്ക്കുന്നത്.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ഫലം അജ്ഞാതമായ %count ഇനങ്ങൾ വീണ്ടും അയയ്ക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ഫലം അജ്ഞാതമായ %count ഇനങ്ങൾ അടയ്ക്കുന്നു.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>അതെ, വാർത്താക്കുറിപ്പ് ഇമെയിൽ വഴി ലഭിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു. എന്റെ ഇമെയിൽ വിലാസവും ഞാൻ നൽകുന്ന വിവരങ്ങളും വാർത്താക്കുറിപ്പ് അയയ്ക്കാൻ മാത്രമാണ് ഉപയോഗിക്കുന്നത്. ഓരോ വാർത്താക്കുറിപ്പിലുമുള്ള അൺസബ്സ്ക്രൈബ് ലിങ്ക് വഴി എപ്പോൾ വേണമെങ്കിലും എനിക്ക് സമ്മതം പിൻവലിക്കാം.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>വാർത്താക്കുറിപ്പ് ഫംഗ്ഷൻ %function ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>വളരെയധികം വാർത്താക്കുറിപ്പ് അഭ്യർത്ഥനകൾ: പരമാവധി %limit. %reset സെക്കൻഡിനുശേഷം വീണ്ടും ശ്രമിക്കുക.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ഈ ലിങ്ക് സാധുവല്ല (ഇനി).</translation>
     </message>
 </context>
 </TS>

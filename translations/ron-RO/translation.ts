@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Oprire</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Se trimite</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Rezultat necunoscut</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Pentru a vă edita setările buletinului informativ, vizitați următorul link:
         <source>No newsletters available.</source>
         <translation>Nu există buletine informative disponibile.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Sunt de acord.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Pentru a vă edita setările buletinului informativ, vizitați următorul link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Adresa de e-mail este deja folosită de un alt utilizator de buletin informativ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consimțământ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>La lista %list nu vă puteți abona aici.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lista %list nu oferă formatul de ieșire %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Listele alese nu oferă interesul %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versiunea consimțământului nu este cea actuală: versiunea actuală este %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Textul consimțământului s-a schimbat. Vă rugăm să îl citiți din nou.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Trebuie să fiți de acord cu textul consimțământului.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Pentru a vă edita setările buletinului informativ, vizitați următorul link:
     <message>
         <source>Remove subscription</source>
         <translation>Eliminare abonament</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consimțământ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Dacă nu ați trimis această solicitare, ignorați acest e-mail: nu se schimbă
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name”, trimis %date: %sent din %items e-mailuri</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Livrare</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Livrat prin cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Coada de joburi: încă niciun job</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Coada de joburi: jobul de trimitere a eșuat</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Coada de joburi: se trimite</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Coada de joburi: se reîncearcă</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Coada de joburi: finalizat</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Coada de joburi: în așteptare</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Starea jobului</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Următoarea rulare</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Încercări</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ultima eroare</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Jobul de livrare al acestei trimiteri a eșuat la fiecare încercare. Nu se trimite nimic până când nu este reîncercat în coada de joburi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>în așteptare</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>în curs de trimitere</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>trimis</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>în așteptarea unei reîncercări</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>închis</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>rezultat necunoscut</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-mailurile a %count destinatari este posibil să fi plecat sau nu: procesul care le trimitea s-a oprit înainte de a înregistra rezultatul. Nu sunt trimise din nou decât dacă alegeți acest lucru.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Trimite din nou</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Închide</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Livrare prin coadă</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Trimiterile trec prin coada de joburi</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activat, dar indisponibil</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Extensia expqueue nu este activă în acest acces la site: părțile cronjob trimit buletinele informative.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabelele cozii de joburi lipsesc: părțile cronjob trimit buletinele informative.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count elemente cu rezultat necunoscut sunt trimise din nou.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count elemente cu rezultat necunoscut sunt închise.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Da, doresc să primesc buletinul informativ prin e-mail. Adresa mea de e-mail și datele pe care le introduc sunt folosite doar pentru trimiterea buletinului informativ. Îmi pot retrage consimțământul în orice moment prin linkul de dezabonare din fiecare buletin informativ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nu aveți voie să folosiți funcția de buletin informativ %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Prea multe cereri de buletin informativ: cel mult %limit. Încercați din nou peste %reset secunde.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Acest link nu este (mai) valid.</translation>
     </message>
 </context>
 </TS>

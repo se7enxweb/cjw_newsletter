@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Hủy bỏ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Đang gửi</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Không rõ kết quả</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Cảm ơn bạn đã sử dụng bản tin của chúng tôi.
         <source>No newsletters available.</source>
         <translation>Không có bản tin nào.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Tôi đồng ý.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Cảm ơn bạn đã sử dụng bản tin của chúng tôi.
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email đã được người dùng bản tin khác sử dụng.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sự đồng ý</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Không thể đăng ký theo dõi danh sách %list tại đây.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Danh sách %list không cung cấp định dạng đầu ra %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Các danh sách đã chọn không cung cấp sở thích %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Phiên bản đồng ý không phải là phiên bản hiện tại: phiên bản hiện tại là %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Nội dung đồng ý đã thay đổi. Vui lòng đọc lại.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Bạn phải đồng ý với nội dung đồng ý.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Cảm ơn bạn đã sử dụng bản tin của chúng tôi.
     <message>
         <source>Remove subscription</source>
         <translation>Xóa đăng ký</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sự đồng ý</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Nếu bạn không gửi yêu cầu này, hãy bỏ qua thư này: không có g�
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, đã gửi %date: %sent trên %items thư</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Phân phối</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Được phân phối bởi cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Hàng đợi công việc: chưa có công việc</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Hàng đợi công việc: công việc phân phối thất bại</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Hàng đợi công việc: đang gửi</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Hàng đợi công việc: đang thử lại</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Hàng đợi công việc: hoàn tất</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Hàng đợi công việc: đang chờ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Trạng thái công việc</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Lần chạy tiếp theo</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Số lần thử</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Lỗi gần nhất</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Công việc phân phối của lần gửi này đã thất bại ở mọi lần thử. Không có gì được gửi cho đến khi nó được thử lại trong hàng đợi công việc.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>đang chờ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>đang được gửi</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>đã gửi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>đang chờ thử lại</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>đã đóng</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>không rõ kết quả</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Thư của %count người nhận có thể đã đi hoặc chưa: tiến trình gửi chúng đã dừng trước khi ghi lại kết quả. Chúng sẽ không được gửi lại trừ khi bạn chọn như vậy.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Gửi lại</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Phân phối qua hàng đợi</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Các lần gửi đi qua hàng đợi công việc</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Đã bật, nhưng không khả dụng</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Tiện ích mở rộng expqueue không hoạt động trong truy cập trang này: các phần cronjob gửi bản tin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Thiếu các bảng của hàng đợi công việc: các phần cronjob gửi bản tin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count mục không rõ kết quả sẽ được gửi lại.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count mục không rõ kết quả sẽ được đóng.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Có, tôi muốn nhận bản tin qua email. Địa chỉ email của tôi và thông tin tôi nhập chỉ được dùng để gửi bản tin. Tôi có thể rút lại sự đồng ý bất cứ lúc nào bằng liên kết hủy đăng ký trong mỗi bản tin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Bạn không được phép sử dụng chức năng bản tin %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Quá nhiều yêu cầu bản tin: tối đa %limit. Hãy thử lại sau %reset giây.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Liên kết này không (còn) hợp lệ.</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Nutraukti</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Siunčiama</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Nežinomas rezultatas</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Norėdami redaguoti savo naujienlaiškio nustatymus, apsilankykite šia nuoroda:
         <source>No newsletters available.</source>
         <translation>Naujienlaiškių nėra.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Sutinku.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Norėdami redaguoti savo naujienlaiškio nustatymus, apsilankykite šia nuoroda:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Šį el. pašto adresą jau naudoja kitas naujienlaiškio naudotojas.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sutikimas</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Sąrašo %list čia prenumeruoti negalima.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Sąrašas %list nesiūlo išvesties formato %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Pasirinkti sąrašai nesiūlo pomėgio %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Sutikimo versija nėra dabartinė: dabartinė versija yra %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Sutikimo tekstas pasikeitė. Perskaitykite jį dar kartą.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Turite sutikti su sutikimo tekstu.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Norėdami redaguoti savo naujienlaiškio nustatymus, apsilankykite šia nuoroda:
     <message>
         <source>Remove subscription</source>
         <translation>Pašalinti prenumeratą</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Sutikimas</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Jei šio prašymo nesiuntėte, nekreipkite dėmesio į šį laišką: niekas nep
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, išsiųsta %date: %sent iš %items laiškų</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Pristatymas</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Pristatyta per cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Užduočių eilė: dar nėra užduoties</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Užduočių eilė: pristatymo užduotis nepavyko</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Užduočių eilė: siunčiama</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Užduočių eilė: bandoma iš naujo</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Užduočių eilė: atlikta</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Užduočių eilė: laukia</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Užduoties būsena</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Kitas paleidimas</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Bandymai</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Paskutinė klaida</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Šio siuntimo pristatymo užduotis nepavyko nė vieno bandymo metu. Niekas nesiunčiama, kol ji nebus pakartota užduočių eilėje.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>laukia</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>siunčiama</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>išsiųsta</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>laukia pakartotinio bandymo</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>uždaryta</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>nežinomas rezultatas</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Laiškai %count gavėjams galėjo būti išsiųsti, o galėjo ir ne: juos siuntęs procesas sustojo prieš užregistruodamas rezultatą. Jie nesiunčiami iš naujo, nebent jūs taip pasirinksite.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Siųsti dar kartą</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uždaryti</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Pristatymas per eilę</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Siuntimai eina per užduočių eilę</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Įjungta, bet nepasiekiama</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Plėtinys expqueue šioje prieigoje prie svetainės neaktyvus: naujienlaiškius siunčia cronjob dalys.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Trūksta užduočių eilės lentelių: naujienlaiškius siunčia cronjob dalys.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Elementai su nežinomu rezultatu (%count) siunčiami dar kartą.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Elementai su nežinomu rezultatu (%count) uždaromi.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Taip, noriu gauti naujienlaiškį el. paštu. Mano el. pašto adresas ir mano įvesti duomenys naudojami tik naujienlaiškiui siųsti. Savo sutikimą galiu bet kada atšaukti per prenumeratos atsisakymo nuorodą, esančią kiekviename naujienlaiškyje.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Jums neleidžiama naudoti naujienlaiškio funkcijos %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Per daug naujienlaiškio užklausų: daugiausia %limit. Bandykite dar kartą po %reset s.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ši nuoroda negalioja (nebegalioja).</translation>
     </message>
 </context>
 </TS>

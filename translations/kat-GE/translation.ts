@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>შეწყვეტა</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>იგზავნება</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>უცნობი შედეგი</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>საინფორმაციო ბიულეტენები არ არის ხელმისაწვდომი.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ვეთანხმები.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ეს ელფოსტა უკვე გამოიყენება საინფორმაციო ბიულეტენის სხვა მომხმარებლის მიერ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>თანხმობა</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>სიის %list გამოწერა აქ შეუძლებელია.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>სია %list არ გთავაზობთ გამოსავალ ფორმატს %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>არჩეული სიები არ გთავაზობთ ინტერესს %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>თანხმობის ვერსია არ არის მიმდინარე: მიმდინარე ვერსიაა %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>თანხმობის ტექსტი შეიცვალა. გთხოვთ, ხელახლა წაიკითხოთ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>უნდა დაეთანხმოთ თანხმობის ტექსტს.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>გამოწერის მოცილება</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>თანხმობა</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, გაგზავნილია %date: წერილები - გაგზავნილი %sent, სულ %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>მიწოდება</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>მიწოდებულია cron-ით</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>დავალებების რიგი: დავალება ჯერ არ არის</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>დავალებების რიგი: მიწოდების დავალება ვერ შესრულდა</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>დავალებების რიგი: იგზავნება</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>დავალებების რიგი: ხელახალი ცდა</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>დავალებების რიგი: დასრულდა</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>დავალებების რიგი: ელოდება</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>დავალების მდგომარეობა</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>შემდეგი გაშვება</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ცდები</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ბოლო შეცდომა</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ამ გაგზავნის მიწოდების დავალება ყველა ცდაზე ვერ შესრულდა. არაფერი იგზავნება, სანამ ის დავალებების რიგში ხელახლა არ სცდიან.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ელოდება</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>იგზავნება</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>გაგზავნილია</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ელოდება ხელახალ ცდას</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>დახურულია</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>უცნობი შედეგი</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count მიმღების წერილები შესაძლოა გაიგზავნა, შესაძლოა არა: პროცესი, რომელიც მათ აგზავნიდა, გაჩერდა შედეგის ჩაწერამდე. ისინი ხელახლა არ იგზავნება, თუ თქვენ ასე არ აირჩევთ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ხელახლა გაგზავნა</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>დახურვა</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>მიწოდება რიგის მეშვეობით</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>გაგზავნები დავალებების რიგით ხდება</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ჩართულია, მაგრამ ხელმისაწვდომი არ არის</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>გაფართოება expqueue არ არის აქტიური საიტზე ამ წვდომაში: საინფორმაციო ბიულეტენებს cronjob-ის ნაწილები აგზავნის.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>დავალებების რიგის ცხრილები აკლია: საინფორმაციო ბიულეტენებს cronjob-ის ნაწილები აგზავნის.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>უცნობი შედეგის მქონე %count ელემენტი ხელახლა იგზავნება.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>უცნობი შედეგის მქონე %count ელემენტი იხურება.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>დიახ, მსურს საინფორმაციო ბიულეტენის ელფოსტით მიღება. ჩემი ელფოსტის მისამართი და ჩემ მიერ შეყვანილი მონაცემები გამოიყენება მხოლოდ საინფორმაციო ბიულეტენის გასაგზავნად. ჩემი თანხმობის გაუქმება ნებისმიერ დროს შემიძლია გამოწერის გაუქმების ბმულით, რომელიც ყველა საინფორმაციო ბიულეტენშია.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>თქვენ არ შეგიძლიათ საინფორმაციო ბიულეტენის ფუნქციის %function გამოყენება.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>საინფორმაციო ბიულეტენის ზედმეტად ბევრი მოთხოვნა: მაქსიმუმ %limit. სცადეთ ხელახლა %reset წამში.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ეს ბმული არ არის (აღარ არის) მოქმედი.</translation>
     </message>
 </context>
 </TS>

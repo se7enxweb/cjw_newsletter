@@ -990,6 +990,14 @@
         <source>Abort</source>
         <translation>İptal et</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Gönderiliyor</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Sonuç bilinmiyor</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2113,6 +2121,10 @@ Bülten ayarlarınızı düzenlemek için lütfen aşağıdaki bağlantıyı ziy
         <source>No newsletters available.</source>
         <translation>Kullanılabilir bülten yok.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Kabul ediyorum.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2254,6 +2266,34 @@ Bülten ayarlarınızı düzenlemek için lütfen aşağıdaki bağlantıyı ziy
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Bu e-posta adresi zaten başka bir bülten kullanıcısı tarafından kullanılıyor.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Onay</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list listesine buradan abone olunamaz.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list listesi %format çıktı biçimini sunmuyor.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Seçilen listeler %interest ilgi alanını sunmuyor.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Onay sürümü güncel değil: güncel sürüm %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Onay metni değişti. Lütfen yeniden okuyun.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Onay metnini kabul etmelisiniz.</translation>
     </message>
 </context>
 <context>
@@ -2767,6 +2807,10 @@ Bülten ayarlarınızı düzenlemek için lütfen aşağıdaki bağlantıyı ziy
     <message>
         <source>Remove subscription</source>
         <translation>Aboneliği kaldır</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Onay</translation>
     </message>
     <message>
         <source>Remove subscription by admin</source>
@@ -8576,6 +8620,147 @@ Bu talebi siz göndermediyseniz bu e-postayı dikkate almayın: hiçbir şey de�
     <message>
         <source>Taken off the newsletter blacklist</source>
         <translation>Bülten kara listesinden çıkarıldı</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Teslimat</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron ile teslim edildi</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>İş kuyruğu: henüz iş yok</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>İş kuyruğu: teslimat işi başarısız oldu</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>İş kuyruğu: gönderiliyor</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>İş kuyruğu: yeniden deneniyor</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>İş kuyruğu: tamamlandı</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>İş kuyruğu: bekliyor</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>İş durumu</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Sonraki çalıştırma</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Denemeler</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Son hata</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bu gönderimin teslimat işi her denemede başarısız oldu. İş kuyruğunda yeniden denenene kadar hiçbir şey gönderilmez.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>bekliyor</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>gönderiliyor</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>gönderildi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>yeniden deneme bekliyor</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>kapatıldı</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>sonuç bilinmiyor</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count alıcının e-postaları gitmiş de olabilir, gitmemiş de: onları gönderen işlem, sonucu kaydetmeden önce durdu. Siz seçmedikçe yeniden gönderilmezler.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Yeniden gönder</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Kapat</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Kuyruk üzerinden teslimat</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Gönderimler iş kuyruğundan geçer</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Açık, ancak kullanılamıyor</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue eklentisi bu site erişiminde etkin değil: bültenleri cronjob bölümleri gönderir.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>İş kuyruğunun tabloları eksik: bültenleri cronjob bölümleri gönderir.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Sonucu bilinmeyen %count öge yeniden gönderiliyor.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Sonucu bilinmeyen %count öge kapatılıyor.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Evet, bülteni e-posta ile almak istiyorum. E-posta adresim ve girdiğim bilgiler yalnızca bültenin gönderilmesi için kullanılır. Onayımı her bültendeki abonelikten çıkma bağlantısıyla istediğim zaman geri çekebilirim.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>%function bülten işlevini kullanamazsınız.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Çok fazla bülten isteği: en fazla %limit. %reset saniye sonra yeniden deneyin.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Bu bağlantı geçerli değil (artık).</translation>
     </message>
 </context>
 </TS>

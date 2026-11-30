@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Сацо</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ДӀайохьуьйту</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ЖамӀ ца хаьа</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Рассылкаш бац.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Реза ву/ю.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Электронан пошт кхечу рассылкин декъашхочо лелош ю.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Резахилар</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list могӀаме кхузахь тӀеяздала йиш яц.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list могӀамо %format арахецаран формат ца луш ю.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Харжинчу могӀамаша %interest интерес ца луш ю.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Резахиларан верси карара яц: карара верси %version ю.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Резахиларан текст хийцаделла. Дехар до, иза юха а ешийша.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Шу резахиларан текстаца реза хила деза.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ДӀаязъяр дӀадаккха</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Резахилар</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, дахьийтина %date: %items кехатех %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ДӀакхачор</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron-с дӀакхачийна</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ГӀуллакхийн рогӀ: хӀинца а гӀуллакх дац</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ГӀуллакхийн рогӀ: дӀакхачоран гӀуллакх ца кхиъна</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ГӀуллакхийн рогӀ: дӀайохьуьйту</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ГӀуллакхийн рогӀ: юха хьажар</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ГӀуллакхийн рогӀ: кхочушдина</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ГӀуллакхийн рогӀ: хьоьжу</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ГӀуллакхан хьал</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>РогӀера дӀадоладар</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Хьажарш</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ТӀаьххьара гӀалат</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ХӀокху дахьийтаран дӀакхачоран гӀуллакх хӀора хьажарехь ца кхиъна. ГӀуллакхийн рогӀехь юха хьажа а ца хьаьжча, цхьа а хӀума ца дохьуьйту.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>хьоьжу</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>дӀайохьуьйту</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>дахьийтина</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>юха хьажаре хьоьжу</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>дӀакъовлина</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>жамӀ ца хаьа</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count тӀеэцархочун кехаташ дӀадахна хила а мега, ца дахна хила а мега: уьш дохьуьйтуш хилла процесс жамӀ дӀаяздале сецна. Аша ца харжахь, уьш юха ца дохьуьйту.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Юха дахьийта</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ДӀакъовла</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>РогӀ чухула дӀакхачор</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Дахьийтарш гӀуллакхийн рогӀ чухула доьлху</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Латийна, амма тӀекхача йиш яц</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue шордар сайте хӀокху тӀекхачарехь жигара дац: рассылкаш cronjob-ан дакъоша дохьуьйту.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ГӀуллакхийн рогӀан таблицаш яц: рассылкаш cronjob-ан дакъоша дохьуьйту.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ЖамӀ ца хаьа %count элемент юха дохьуьйту.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ЖамӀ ца хаьа %count элемент дӀакъовлу.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ХӀаъ, суна хаамийн рассылка электронни поштехула схьаэца лаьа. Сан электронни поштан адрес а, ас язйо хаамаш а рассылка дахьийта бен ца лелайо. Сан резахилар ас муьлхха а хенахь юхаэца мега хӀора рассылкехь йолчу дӀаяздар сацоран хьажоргашца.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Шуна рассылкан %function функци лело бакъо яц.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Рассылкан дехарш дукха ду: уггар дукха %limit. %reset секунд яьлча юха хьажа.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ХӀара хьажорг нийса яц (кхин нийса яц).</translation>
     </message>
 </context>
 </TS>

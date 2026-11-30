@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Utzi</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Bidaltzen</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Emaitza ezezaguna</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Zure buletinaren ezarpenak editatzeko, bisitatu hurrengo esteka:
         <source>No newsletters available.</source>
         <translation>Ez dago buletinik erabilgarri.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ados nago.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Zure buletinaren ezarpenak editatzeko, bisitatu hurrengo esteka:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Buletinaren beste erabiltzaile batek jada erabiltzen du posta elektroniko hau.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Baimena</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ezin da hemen %list zerrendara harpidetu.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list zerrendak ez du %format irteera-formatua eskaintzen.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Aukeratutako zerrendek ez dute %interest interesa eskaintzen.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Baimenaren bertsioa ez da unekoa: uneko bertsioa %version da.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Baimenaren testua aldatu egin da. Irakurri berriro, mesedez.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Baimenaren testua onartu behar duzu.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Zure buletinaren ezarpenak editatzeko, bisitatu hurrengo esteka:
     <message>
         <source>Remove subscription</source>
         <translation>Kendu harpidetza</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Baimena</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Eskaera hau zuk bidali ez baduzu, ez egin kasurik mezu honi: ez da ezer aldatuko
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date datan bidalia: %items mezutik %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Entrega</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron-ek entregatua</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Lan-ilara: oraindik lanik ez</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Lan-ilara: entrega-lanak huts egin du</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Lan-ilara: bidaltzen</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Lan-ilara: berriro saiatzen</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Lan-ilara: eginda</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Lan-ilara: zain</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Lanaren egoera</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Hurrengo exekuzioa</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Saiakerak</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Azken errorea</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bidalketa honen entrega-lanak huts egin du saiakera guztietan. Ez da ezer bidaltzen lan-ilaran berriro saiatu arte.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>zain</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>bidaltzen</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>bidalita</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>beste saiakera baten zain</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>itxita</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>emaitza ezezaguna</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count hartzaileren mezuak agian irten dira, agian ez: bidaltzen zituen prozesua gelditu egin zen emaitza erregistratu aurretik. Ez dira berriro bidaltzen, zuk hala aukeratzen ez baduzu.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Bidali berriro</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Itxi</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Entrega ilararen bidez</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Bidalketak lan-ilaratik igarotzen dira</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Aktibatuta, baina ez dago erabilgarri</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue hedapena ez dago aktibo gune-sarbide honetan: cronjob-aren zatiek bidaltzen dituzte buletinak.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Lan-ilararen taulak falta dira: cronjob-aren zatiek bidaltzen dituzte buletinak.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Emaitza ezezaguneko elementuak (%count) berriro bidaltzen dira.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Emaitza ezezaguneko elementuak (%count) ixten dira.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Bai, buletina posta elektronikoz jaso nahi dut. Nire helbide elektronikoa eta sartzen ditudan datuak buletina bidaltzeko soilik erabiltzen dira. Nire baimena edozein unetan ken dezaket buletin bakoitzean dagoen harpidetza uzteko estekarekin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ezin duzu %function buletin-funtzioa erabili.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Buletin-eskaera gehiegi: gehienez %limit. Saiatu berriro %reset segundo barru.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Esteka hau ez da baliozkoa (jada).</translation>
     </message>
 </context>
 </TS>

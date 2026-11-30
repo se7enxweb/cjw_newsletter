@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ಸ್ಥಗಿತಗೊಳಿಸು</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿದಿಲ್ಲ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ಯಾವುದೇ ಸುದ್ದಿಪತ್ರಗಳು ಲಭ್ಯವಿಲ್ಲ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ನಾನು ಒಪ್ಪುತ್ತೇನೆ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ಈ ಇಮೇಲ್ ಅನ್ನು ಈಗಾಗಲೇ ಇನ್ನೊಬ್ಬ ಸುದ್ದಿಪತ್ರ ಬಳಕೆದಾರರು ಬಳಸುತ್ತಿದ್ದಾರೆ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ಸಮ್ಮತಿ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ಪಟ್ಟಿ %list ಗೆ ಇಲ್ಲಿ ಚಂದಾದಾರರಾಗಲು ಸಾಧ್ಯವಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ಪಟ್ಟಿ %list ಔಟ್‌ಪುಟ್ ಸ್ವರೂಪ %format ಅನ್ನು ನೀಡುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ಆಯ್ದ ಪಟ್ಟಿಗಳು ಆಸಕ್ತಿ %interest ಅನ್ನು ನೀಡುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ಸಮ್ಮತಿಯ ಆವೃತ್ತಿ ಪ್ರಸ್ತುತದ್ದಲ್ಲ: ಪ್ರಸ್ತುತ ಆವೃತ್ತಿ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ಸಮ್ಮತಿಯ ಪಠ್ಯ ಬದಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮತ್ತೆ ಓದಿ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ನೀವು ಸಮ್ಮತಿಯ ಪಠ್ಯಕ್ಕೆ ಒಪ್ಪಬೇಕು.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ಚಂದಾದಾರಿಕೆಯನ್ನು ತೆಗೆದುಹಾಕು</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ಸಮ್ಮತಿ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date ರಂದು ಕಳುಹಿಸಲಾಗಿದೆ: %items ಮೇಲ್‌ಗಳಲ್ಲಿ %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ವಿತರಣೆ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ಮೂಲಕ ವಿತರಿಸಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಇನ್ನೂ ಯಾವುದೇ ಕೆಲಸವಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ವಿತರಣಾ ಕೆಲಸ ವಿಫಲವಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಮರುಪ್ರಯತ್ನ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಮುಗಿದಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ಕೆಲಸದ ಸರತಿ: ಕಾಯುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ಕೆಲಸದ ಸ್ಥಿತಿ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ಮುಂದಿನ ರನ್</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ಪ್ರಯತ್ನಗಳು</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ಕೊನೆಯ ದೋಷ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ಈ ಕಳುಹಿಸುವಿಕೆಯ ವಿತರಣಾ ಕೆಲಸ ಪ್ರತಿ ಪ್ರಯತ್ನದಲ್ಲೂ ವಿಫಲವಾಗಿದೆ. ಕೆಲಸದ ಸರತಿಯಲ್ಲಿ ಮರುಪ್ರಯತ್ನಿಸುವವರೆಗೆ ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ಕಾಯುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ಕಳುಹಿಸಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ಮರುಪ್ರಯತ್ನಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದೆ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ಮುಚ್ಚಲಾಗಿದೆ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿದಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count ಸ್ವೀಕರಿಸುವವರ ಮೇಲ್‌ಗಳು ಹೋಗಿರಬಹುದು ಅಥವಾ ಹೋಗದಿರಬಹುದು: ಅವುಗಳನ್ನು ಕಳುಹಿಸುತ್ತಿದ್ದ ಪ್ರಕ್ರಿಯೆ ಫಲಿತಾಂಶವನ್ನು ದಾಖಲಿಸುವ ಮೊದಲೇ ನಿಂತುಹೋಯಿತು. ನೀವು ಆಯ್ಕೆ ಮಾಡದ ಹೊರತು ಅವುಗಳನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ಮತ್ತೆ ಕಳುಹಿಸು</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ಮುಚ್ಚು</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ಸರತಿಯ ಮೂಲಕ ವಿತರಣೆ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ಕಳುಹಿಸುವಿಕೆಗಳು ಕೆಲಸದ ಸರತಿಯ ಮೂಲಕ ಹೋಗುತ್ತವೆ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ಆನ್ ಆಗಿದೆ, ಆದರೆ ಲಭ್ಯವಿಲ್ಲ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue ವಿಸ್ತರಣೆ ಈ ಸೈಟ್ ಪ್ರವೇಶದಲ್ಲಿ ಸಕ್ರಿಯವಾಗಿಲ್ಲ: cronjob ಭಾಗಗಳು ಸುದ್ದಿಪತ್ರಗಳನ್ನು ಕಳುಹಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ಕೆಲಸದ ಸರತಿಯ ಕೋಷ್ಟಕಗಳು ಇಲ್ಲ: cronjob ಭಾಗಗಳು ಸುದ್ದಿಪತ್ರಗಳನ್ನು ಕಳುಹಿಸುತ್ತವೆ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿಯದ %count ಐಟಂಗಳನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ಫಲಿತಾಂಶ ತಿಳಿಯದ %count ಐಟಂಗಳನ್ನು ಮುಚ್ಚಲಾಗುತ್ತಿದೆ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ಹೌದು, ನಾನು ಸುದ್ದಿಪತ್ರವನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಪಡೆಯಲು ಬಯಸುತ್ತೇನೆ. ನನ್ನ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು ನಾನು ನಮೂದಿಸುವ ವಿವರಗಳನ್ನು ಸುದ್ದಿಪತ್ರ ಕಳುಹಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. ಪ್ರತಿ ಸುದ್ದಿಪತ್ರದಲ್ಲಿರುವ ಅನ್‌ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಲಿಂಕ್ ಮೂಲಕ ನಾನು ಯಾವಾಗ ಬೇಕಾದರೂ ನನ್ನ ಸಮ್ಮತಿಯನ್ನು ಹಿಂಪಡೆಯಬಹುದು.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ಸುದ್ದಿಪತ್ರ ಕಾರ್ಯ %function ಅನ್ನು ಬಳಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ಹೆಚ್ಚು ಸುದ್ದಿಪತ್ರ ವಿನಂತಿಗಳು: ಗರಿಷ್ಠ %limit. %reset ಸೆಕೆಂಡುಗಳ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ಈ ಲಿಂಕ್ ಮಾನ್ಯವಾಗಿಲ್ಲ (ಇನ್ನು ಮುಂದೆ).</translation>
     </message>
 </context>
 </TS>

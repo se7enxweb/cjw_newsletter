@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Цуцлах</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Илгээж байна</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Үр дүн тодорхойгүй</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Боломжтой товхимол алга.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Би зөвшөөрч байна.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Энэ имэйлийг товхимлын өөр хэрэглэгч аль хэдийн ашиглаж байна.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Зөвшөөрөл</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list жагсаалтад эндээс захиалах боломжгүй.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list жагсаалт %format гаралтын форматыг санал болгодоггүй.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Сонгосон жагсаалтууд %interest сонирхлыг санал болгодоггүй.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Зөвшөөрлийн хувилбар одоогийнх биш: одоогийн хувилбар нь %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Зөвшөөрлийн текст өөрчлөгдсөн. Дахин уншина уу.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Та зөвшөөрлийн текстийг зөвшөөрөх ёстой.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Захиалгыг хасах</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Зөвшөөрөл</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», %date-нд илгээсэн: %items имэйлээс %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Хүргэлт</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron-оор хүргэсэн</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ажлын дараалал: одоогоор ажил алга</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ажлын дараалал: хүргэлтийн ажил амжилтгүй боллоо</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ажлын дараалал: илгээж байна</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ажлын дараалал: дахин оролдож байна</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ажлын дараалал: дууссан</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ажлын дараалал: хүлээж байна</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ажлын төлөв</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Дараагийн ажиллагаа</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Оролдлогууд</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Сүүлийн алдаа</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Энэ илгээлтийн хүргэлтийн ажил оролдлого бүрт амжилтгүй боллоо. Ажлын дараалалд дахин оролдох хүртэл юу ч илгээгдэхгүй.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>хүлээж байна</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>илгээгдэж байна</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>илгээсэн</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>дахин оролдлогыг хүлээж байна</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>хаагдсан</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>үр дүн тодорхойгүй</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count хүлээн авагчийн захидал явсан ч байж магадгүй, яваагүй ч байж магадгүй: тэдгээрийг илгээж байсан процесс үр дүнг бүртгэхээс өмнө зогссон. Та сонгохгүй бол дахин илгээгдэхгүй.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Дахин илгээх</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Хаах</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Дарааллаар хүргэх</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Илгээлтүүд ажлын дарааллаар дамжина</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Асаалттай, гэхдээ ашиглах боломжгүй</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue өргөтгөл энэ сайтын хандалтад идэвхгүй байна: мэдээллийн товхимлуудыг cronjob-ийн хэсгүүд илгээдэг.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Ажлын дарааллын хүснэгтүүд байхгүй: мэдээллийн товхимлуудыг cronjob-ийн хэсгүүд илгээдэг.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Үр дүн тодорхойгүй %count зүйлийг дахин илгээж байна.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Үр дүн тодорхойгүй %count зүйлийг хааж байна.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Тийм, би мэдээллийн товхимлыг имэйлээр авахыг хүсэж байна. Миний имэйл хаяг болон миний оруулсан мэдээллийг зөвхөн мэдээллийн товхимол илгээхэд ашиглана. Би зөвшөөрлөө хүссэн үедээ товхимол бүрт байгаа бүртгэлээ цуцлах холбоосоор цуцалж болно.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Та мэдээллийн товхимлын %function функцийг ашиглах эрхгүй.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Мэдээллийн товхимлын хүсэлт хэт олон байна: хамгийн ихдээ %limit. %reset секундын дараа дахин оролдоно уу.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Энэ холбоос хүчингүй (цаашид хүчингүй).</translation>
     </message>
 </context>
 </TS>

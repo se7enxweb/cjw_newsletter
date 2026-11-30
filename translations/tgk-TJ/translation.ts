@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Қатъ кардан</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Фиристода мешавад</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Натиҷа номаълум</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Хабарнома мавҷуд нест.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Розӣ ҳастам.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Почтаи электронӣ аллакай аз ҷониби корбари дигари хабарнома истифода мешавад.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Розигӣ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ба рӯйхати %list дар ин ҷо обуна шудан мумкин нест.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Рӯйхати %list формати баровардии %format-ро пешниҳод намекунад.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Рӯйхатҳои интихобшуда дилчаспии %interest-ро пешниҳод намекунанд.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Версияи розигӣ ҷорӣ нест: версияи ҷорӣ %version аст.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Матни розигӣ тағйир ёфт. Лутфан онро дубора хонед.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Шумо бояд бо матни розигӣ розӣ шавед.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Обунаро хориҷ кардан</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Розигӣ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, фиристода шуд %date: %sent аз %items нома</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Расонидан</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Тавассути cron расонида шуд</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Навбати корҳо: ҳоло кор нест</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Навбати корҳо: кори расонидан ноком шуд</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Навбати корҳо: фиристода мешавад</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Навбати корҳо: кӯшиши такрорӣ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Навбати корҳо: анҷом ёфт</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Навбати корҳо: интизор аст</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ҳолати кор</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Иҷрои навбатӣ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Кӯшишҳо</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Хатои охирин</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Кори расонидани ин фиристодан дар ҳар кӯшиш ноком шуд. То он даме ки дар навбати корҳо дубора кӯшиш карда нашавад, ҳеҷ чиз фиристода намешавад.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>интизор аст</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>фиристода мешавад</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>фиристода шуд</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>интизори кӯшиши такрорӣ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>баста шуд</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>натиҷа номаълум</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Мактубҳои %count гиранда шояд рафта бошанд, шояд не: раванде, ки онҳоро мефиристод, пеш аз сабт кардани натиҷа қатъ шуд. Агар шумо интихоб накунед, онҳо дубора фиристода намешаванд.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Дубора фиристодан</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Бастан</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Расонидан тавассути навбат</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Фиристодаҳо аз навбати корҳо мегузаранд</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Фаъол аст, вале дастрас нест</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Васеъшавии expqueue дар ин дастрасии сомона фаъол нест: хабарномаҳоро қисмҳои cronjob мефиристанд.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Ҷадвалҳои навбати корҳо мавҷуд нестанд: хабарномаҳоро қисмҳои cronjob мефиристанд.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count унсури натиҷаашон номаълум дубора фиристода мешаванд.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count унсури натиҷаашон номаълум баста мешаванд.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Бале, ман мехоҳам хабарномаро тавассути почтаи электронӣ гирам. Суроғаи почтаи электронии ман ва маълумоте, ки ворид мекунам, танҳо барои фиристодани хабарнома истифода мешаванд. Ман метавонам розигии худро дар ҳар вақт бо пайванди бекор кардани обуна дар ҳар хабарнома бозпас гирам.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ба шумо истифодаи функсияи хабарномаи %function иҷозат нест.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Дархостҳои хабарнома хеле зиёданд: на бештар аз %limit. Пас аз %reset сония дубора кӯшиш кунед.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ин пайванд эътибор надорад (дигар).</translation>
     </message>
 </context>
 </TS>
