@@ -116,13 +116,22 @@ class cjwNewsletterGraphQLLiveTest extends cjwNewsletterSignupLiveCase
         $this->assertSame( array( 'FORBIDDEN' ), self::codes( $create ) );
     }
 
-    public function testKernelEndPointRefusesAnonymousMutationOperations()
+    public function testKernelEndPointAndAnonymousMutationOperations()
     {
         // The kernel's end point checks every mutation operation with expGraphQLMutations::refusal() before any
-        // resolver runs; an anonymous one passes only with AnonymousMutations=enabled. This test goes red when the
-        // kernel lets an extension open its own mutations (anonymousMutationFields()).
+        // resolver runs. A kernel that lets an extension name mutations open to anonymous callers
+        // (anonymousMutationFields()) lets the newsletter's through and still refuses createContent; an older one
+        // lets an anonymous operation pass only with AnonymousMutations=enabled.
         $email = $this->newEmail( 'endpoint' );
         $answer = $this->graphql( self::subscribeQuery(), self::subscribeVariables( $email ), null, null, true );
+        if ( method_exists( 'expGraphQLTypes', 'anonymousMutationFieldNames' ) )
+        {
+            $this->assertSame( array( 'newsletterSubscribe' => array( 'status' => 'ACCEPTED' ) ), $answer['data'], json_encode( $answer ) );
+            $this->assertSame( 1, $this->userCount( $email ) );
+            $create = $this->graphql( 'mutation { createContent(parentId: 2, classIdentifier: "folder", fields: []) { status } }', null, null, null, true );
+            $this->assertSame( array( 'FORBIDDEN' ), self::codes( $create ), 'an anonymous content mutation stays refused' );
+            return;
+        }
         $this->assertSame( array( 'FORBIDDEN' ), self::codes( $answer ) );
         $this->assertSame( 0, $this->userCount( $email ) );
         $this->setIni( 'graphql.ini', 'GraphQLSettings', 'AnonymousMutations', 'enabled' );
@@ -506,5 +515,80 @@ class cjwNewsletterGraphQLLiveTest extends cjwNewsletterSignupLiveCase
         $person->confirmAll();
         CjwNewsletterExtensionPoints::endBulk();
         $this->assertSame( array(), $this->events(), 'an import notes nothing' );
+    }
+
+    /** The kinds as the site registers them: the extension of the settings, with the test list public. */
+    protected function registerKindsFromTheSettings()
+    {
+        if ( !interface_exists( 'expGraphQLEventExtension' ) || !method_exists( 'expGraphQLEventListener', 'packageEvent' ) )
+            $this->markTestSkipped( 'the kernel has no event kinds of packages' );
+        $this->setIni( 'cjw_newsletter.ini', 'GraphQLSettings', 'PublicListList', array( (string)self::listObjectId() ) );
+        expGraphQLEventKinds::setCurrent( null );
+        $known = array_keys( expGraphQLEventKinds::forSiteAccess()->known() );
+        $this->assertContains( 'newsletter.subscription.confirmed', $known );
+        $this->assertContains( 'newsletter.unsubscribed', $known );
+    }
+
+    /** @return array[] the package events of the newsletter noted so far */
+    protected function packageEvents()
+    {
+        $out = array();
+        foreach ( expGraphQLEventListener::pending() as $event )
+            if ( strpos( (string)$event['event'], 'newsletter.' ) === 0 )
+                $out[] = $event;
+        return $out;
+    }
+
+    public function testConfirmThroughApiIsAPackageEvent()
+    {
+        $person = $this->pendingPerson( 'kind-api' );
+        $this->registerKindsFromTheSettings();
+        $this->listen();
+        $this->graphql( self::confirmQuery(), array( 'hash' => $person->attribute( 'hash' ) ) );
+        $events = $this->packageEvents();
+        $this->assertCount( 1, $events );
+        $this->assertSame( 'newsletter.subscription.confirmed', $events[0]['event'] );
+        $this->assertSame( (int)self::listObjectId(), $events[0]['objectId'] );
+        $this->assertSame( (int)self::listObjectId(), $events[0]['data']['listId'] );
+        $this->assertContains( $events[0]['data']['status'], array( 'confirmed', 'approved' ) );
+        $this->assertSame( array(), $this->events(), 'no mutation event besides it' );
+        $this->assertStringNotContainsString( 'example.invalid', json_encode( $events ) );
+    }
+
+    public function testConfirmThroughThePageIsAPackageEvent()
+    {
+        $person = $this->pendingPerson( 'kind-page' );
+        $this->registerKindsFromTheSettings();
+        $this->listen();
+        $this->loginAnonymous();
+        $this->assertViewOk( $this->runView( 'configure', array( $person->attribute( 'hash' ) ) ) );
+        $events = $this->packageEvents();
+        $this->assertCount( 1, $events );
+        $this->assertSame( 'newsletter.subscription.confirmed', $events[0]['event'] );
+    }
+
+    public function testUnsubscribeIsAPackageEvent()
+    {
+        $person = $this->newSubscriber( 'kind-unsub' );
+        $this->registerKindsFromTheSettings();
+        $this->listen();
+        $this->graphql( self::unsubscribeQuery(), array( 'hash' => $this->subscriptionOf( $person )->attribute( 'hash' ) ) );
+        $events = $this->packageEvents();
+        $this->assertCount( 1, $events );
+        $this->assertSame( 'newsletter.unsubscribed', $events[0]['event'] );
+        $this->assertSame( array( 'listId' => (int)self::listObjectId(), 'status' => 'removed_self' ), $events[0]['data'] );
+    }
+
+    public function testSubscriptionEnumNamesTheKinds()
+    {
+        $this->registerKindsFromTheSettings();
+        $schema = $this->builder( $this->extension() )->schema();
+        $enum = $schema->getType( 'ContentEventKind' );
+        $this->assertNotNull( $enum );
+        $values = array();
+        foreach ( $enum->getValues() as $value )
+            $values[] = $value->name;
+        $this->assertContains( 'newsletter_subscription_confirmed', $values );
+        $this->assertContains( 'newsletter_unsubscribed', $values );
     }
 }

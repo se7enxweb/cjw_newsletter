@@ -40,6 +40,21 @@ class cjwNewsletterGraphQLHooksTest extends TestCase
             expGraphQLEventListener::reset();
             expGraphQLEventListener::$forceActive = true;
         }
+        // no package kinds unless a test registers them: the events are the kernel's "mutation"
+        if ( class_exists( 'expGraphQLEventKinds' ) )
+            expGraphQLEventKinds::setCurrent( expGraphQLEventKinds::fromExtensions( array() ) );
+        CjwNewsletterGraphQLHooks::$packageEvents = null;
+    }
+
+    /** Registers the kinds of the newsletter's schema extension, with the test list public. */
+    protected function registerKinds()
+    {
+        if ( !interface_exists( 'expGraphQLEventExtension' ) || !method_exists( 'expGraphQLEventListener', 'packageEvent' ) )
+            $this->markTestSkipped( 'the kernel has no event kinds of packages' );
+        $kinds = expGraphQLEventKinds::fromExtensions( array( new CjwNewsletterGraphQLExtension( null, array( 347 ) ) ) );
+        $this->assertSame( array(), $kinds->refused() );
+        expGraphQLEventKinds::setCurrent( $kinds );
+        return $kinds;
     }
 
     protected function tearDown(): void
@@ -57,6 +72,10 @@ class cjwNewsletterGraphQLHooksTest extends TestCase
             expGraphQLEventListener::reset();
             expGraphQLEventListener::$forceActive = null;
         }
+        if ( class_exists( 'expGraphQLEventKinds' ) )
+            expGraphQLEventKinds::setCurrent( null );
+        if ( class_exists( 'CjwNewsletterGraphQLHooks' ) )
+            CjwNewsletterGraphQLHooks::$packageEvents = null;
     }
 
     protected static function subscription( $status )
@@ -125,6 +144,78 @@ class cjwNewsletterGraphQLHooksTest extends TestCase
         expGraphQLEventListener::$forceActive = false;
         CjwNewsletterGraphQLHooks::subscriptionStatusChanged( self::subscription( CjwNewsletterSubscription::STATUS_CONFIRMED ), CjwNewsletterSubscription::STATUS_PENDING, false );
         $this->assertSame( array(), expGraphQLEventListener::pending() );
+    }
+
+    public function testTheExtensionDeclaresBothKinds()
+    {
+        if ( !interface_exists( 'expGraphQLEventExtension' ) )
+            $this->markTestSkipped( 'the kernel has no event kinds of packages' );
+        $extension = new CjwNewsletterGraphQLExtension( null, array( 347 ) );
+        $this->assertInstanceOf( 'expGraphQLEventExtension', $extension );
+        $declared = $extension->eventKinds();
+        $this->assertSame( array( 'newsletter.subscription.confirmed', 'newsletter.unsubscribed' ), array_keys( $declared ) );
+        foreach ( $declared as $kind => $definition )
+        {
+            $this->assertSame( '', expGraphQLEventKinds::problem( $kind, $definition ), $kind );
+            $this->assertTrue( $definition['object'], "$kind: bound to the list, so only who may read it hears it" );
+            $this->assertSame( array( 'listId' => 'int', 'status' => 'string' ), $definition['fields'], "$kind: ids and states, nothing of the person" );
+        }
+        $this->assertSame( array( 'newsletter.subscription.confirmed', 'newsletter.unsubscribed' ), array_keys( $this->registerKinds()->known() ) );
+        $none = expGraphQLEventKinds::fromExtensions( array( new CjwNewsletterGraphQLExtension( null, array() ) ) );
+        $this->assertSame( array(), $none->known(), 'no public list: the extension is not available, its kinds are unknown' );
+    }
+
+    public function testConfirmedIsAPackageEventWithTheListAndItsStatus()
+    {
+        $this->registerKinds();
+        CjwNewsletterGraphQLHooks::subscriptionStatusChanged( self::subscription( CjwNewsletterSubscription::STATUS_APPROVED ), CjwNewsletterSubscription::STATUS_PENDING, false );
+        $pending = expGraphQLEventListener::pending();
+        $this->assertCount( 1, $pending );
+        $this->assertSame( 'newsletter.subscription.confirmed', $pending[0]['event'] );
+        $this->assertSame( 347, $pending[0]['objectId'] );
+        $this->assertSame( array( 'listId' => 347, 'status' => 'approved' ), $pending[0]['data'] );
+        $this->assertArrayNotHasKey( 'mutation', $pending[0], 'not also a mutation event' );
+        $json = json_encode( $pending );
+        $this->assertStringNotContainsString( 'example.org', $json );
+        $this->assertStringNotContainsString( 'secret-hash', $json );
+    }
+
+    public function testUnsubscribedIsAPackageEvent()
+    {
+        $this->registerKinds();
+        CjwNewsletterGraphQLHooks::subscriptionStatusChanged( self::subscription( CjwNewsletterSubscription::STATUS_REMOVED_ADMIN ), CjwNewsletterSubscription::STATUS_CONFIRMED, false );
+        $pending = expGraphQLEventListener::pending();
+        $this->assertCount( 1, $pending );
+        $this->assertSame( 'newsletter.unsubscribed', $pending[0]['event'] );
+        $this->assertSame( array( 'listId' => 347, 'status' => 'removed_admin' ), $pending[0]['data'] );
+    }
+
+    public function testImportNotesNoPackageEvent()
+    {
+        $this->registerKinds();
+        CjwNewsletterGraphQLHooks::subscriptionStatusChanged( self::subscription( CjwNewsletterSubscription::STATUS_CONFIRMED ), CjwNewsletterSubscription::STATUS_PENDING, true );
+        $this->assertSame( array(), expGraphQLEventListener::pending() );
+    }
+
+    public function testFallbackToTheMutationEventWhenTheKindIsNotRegistered()
+    {
+        if ( !class_exists( 'expGraphQLEventListener' ) )
+            $this->markTestSkipped( 'the kernel has no GraphQL event journal' );
+        // setUp leaves no kind registered (no public list, or a kernel without package kinds)
+        CjwNewsletterGraphQLHooks::subscriptionStatusChanged( self::subscription( CjwNewsletterSubscription::STATUS_CONFIRMED ), CjwNewsletterSubscription::STATUS_PENDING, false );
+        $pending = expGraphQLEventListener::pending();
+        $this->assertCount( 1, $pending );
+        $this->assertSame( array( 'mutation', 'newsletterSubscriptionConfirmed' ), array( $pending[0]['event'], $pending[0]['mutation'] ) );
+    }
+
+    public function testFallbackToTheMutationEventWhenSwitchedOff()
+    {
+        $this->registerKinds();
+        CjwNewsletterGraphQLHooks::$packageEvents = false;
+        CjwNewsletterGraphQLHooks::subscriptionStatusChanged( self::subscription( CjwNewsletterSubscription::STATUS_REMOVED_SELF ), CjwNewsletterSubscription::STATUS_CONFIRMED, false );
+        $pending = expGraphQLEventListener::pending();
+        $this->assertCount( 1, $pending );
+        $this->assertSame( array( 'mutation', 'newsletterUnsubscribed' ), array( $pending[0]['event'], $pending[0]['mutation'] ) );
     }
 
     public function testRegisteredAsAHandler()
