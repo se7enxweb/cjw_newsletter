@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Скасаваць</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Адпраўляецца</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Вынік невядомы</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Няма даступных рассылак.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Я згодны(ая).</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Гэты адрас электроннай пошты ўжо выкарыстоўвае іншы карыстальнік рассылкі.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Згода</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>На спіс %list тут падпісацца нельга.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Спіс %list не прапануе фармат вываду %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Выбраныя спісы не прапануюць інтарэс %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Версія згоды не бягучая: бягучая версія — %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Тэкст згоды змяніўся. Калі ласка, прачытайце яго яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Вы павінны пагадзіцца з тэкстам згоды.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Прыбраць падпіску</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Згода</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, адпраўлена %date: %sent з %items лістоў</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Дастаўка</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Дастаўлена праз cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Чарга заданняў: заданняў пакуль няма</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Чарга заданняў: заданне адпраўкі не выканана</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Чарга заданняў: адпраўляецца</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Чарга заданняў: паўторная спроба</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Чарга заданняў: выканана</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Чарга заданняў: чакае</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Стан задання</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Наступны запуск</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Спробы</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Апошняя памылка</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Заданне дастаўкі гэтай адпраўкі не выканалася ні ў адной спробе. Нічога не адпраўляецца, пакуль яго не паўтораць у чарзе заданняў.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>чакае</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>адпраўляецца</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>адпраўлена</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>чакае паўторнай спробы</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>закрыта</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>вынік невядомы</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Лісты %count атрымальнікам, магчыма, пайшлі, а магчыма, і не: працэс, які іх адпраўляў, спыніўся раней, чым запісаў вынік. Яны не адпраўляюцца паўторна, калі вы гэтага не выберце.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Адправіць яшчэ раз</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Закрыць</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Дастаўка праз чаргу</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Адпраўкі ідуць праз чаргу заданняў</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Уключана, але недаступна</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Пашырэнне expqueue не актыўнае ў гэтым доступе да сайта: рассылкі адпраўляюць часткі cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Табліцы чаргі заданняў адсутнічаюць: рассылкі адпраўляюць часткі cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Элементы з невядомым вынікам (%count) адпраўляюцца яшчэ раз.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Элементы з невядомым вынікам (%count) закрываюцца.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Так, я хачу атрымліваць рассылку па электроннай пошце. Мой адрас электроннай пошты і даныя, якія я ўводжу, выкарыстоўваюцца толькі для адпраўкі рассылкі. Я магу ў любы час адклікаць сваю згоду па спасылцы для адпіскі, якая ёсць у кожнай рассылцы.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Вам нельга выкарыстоўваць функцыю рассылкі %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Занадта шмат запытаў рассылкі: не больш за %limit. Паспрабуйце яшчэ раз праз %reset с.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Гэтая спасылка несапраўдная (ужо несапраўдная).</translation>
     </message>
 </context>
 </TS>

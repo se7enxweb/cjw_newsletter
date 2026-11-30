@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Katse</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ana aikawa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ba a san sakamako ba</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Don gyara saitunan wasiƙar labaranku da fatan za a ziyarci hanyar haɗi mai zuw
         <source>No newsletters available.</source>
         <translation>Babu wasiƙun labarai da ake da su.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Na yarda.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Don gyara saitunan wasiƙar labaranku da fatan za a ziyarci hanyar haɗi mai zuw
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Wani mai amfani da wasiƙar labarai ya riga ya yi amfani da imel ɗin.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Izini</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ba za a iya yin rajista a jerin %list a nan ba.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Jerin %list ba ya bayar da tsarin fitarwa %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Jerorin da aka zaɓa ba sa bayar da abin sha'awa %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Sigar izinin ba ta yanzu ba ce: sigar yanzu ita ce %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Rubutun izini ya canza. Don Allah a sake karanta shi.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Dole ne ku yarda da rubutun izini.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Don gyara saitunan wasiƙar labaranku da fatan za a ziyarci hanyar haɗi mai zuw
     <message>
         <source>Remove subscription</source>
         <translation>Cire rajista</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Izini</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Idan ba ku ne kuka aika wannan buƙatar ba, ku yi watsi da wannan saƙo: babu ab
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, an aika %date: saƙonni %sent daga cikin %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Isarwa</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron ne ya isar</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Layin ayyuka: babu aiki tukuna</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Layin ayyuka: aikin isarwa ya gaza</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Layin ayyuka: ana aikawa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Layin ayyuka: ana sake gwadawa</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Layin ayyuka: an gama</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Layin ayyuka: ana jira</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Matsayin aiki</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Gudu na gaba</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Ƙoƙari</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kuskure na ƙarshe</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Aikin isarwa na wannan aikawa ya gaza a kowane ƙoƙari. Ba za a aika komai ba sai an sake gwada shi a layin ayyuka.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ana jira</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ana aikawa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>an aika</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ana jiran sake gwadawa</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>an rufe</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ba a san sakamako ba</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Wasiƙun masu karɓa %count wataƙila sun fita ko ba su fita ba: tsarin da ke aika su ya tsaya kafin ya rubuta sakamakon. Ba za a sake aika su ba sai idan kun zaɓa.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Sake aikawa</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Rufe</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Isarwa ta layi</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Aikawa na bi ta layin ayyuka</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>An kunna, amma ba a samu ba</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ƙarin expqueue ba ya aiki a wannan hanyar shiga shafin: sassan cronjob ne ke aika wasiƙun labarai.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Teburorin layin ayyuka ba sa nan: sassan cronjob ne ke aika wasiƙun labarai.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ana sake aika abubuwa %count da ba a san sakamakonsu ba.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ana rufe abubuwa %count da ba a san sakamakonsu ba.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Eh, ina so in karɓi wasiƙar labarai ta imel. Ana amfani da adireshin imel ɗina da bayanan da na shigar kawai don aika wasiƙar labarai. Zan iya janye izinina a kowane lokaci ta mahaɗin cire rajista da ke cikin kowace wasiƙar labarai.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ba a ba ku izinin amfani da aikin wasiƙar labarai %function ba.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Buƙatun wasiƙar labarai sun yi yawa: aƙalla %limit. Sake gwadawa bayan daƙiƙa %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Wannan mahaɗin ba ya aiki (yanzu).</translation>
     </message>
 </context>
 </TS>

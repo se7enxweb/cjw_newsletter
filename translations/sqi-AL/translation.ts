@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ndërprit</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Po dërgohet</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Rezultat i panjohur</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Për të redaktuar cilësimet e buletinit tuaj, vizitoni lidhjen e mëposhtme:
         <source>No newsletters available.</source>
         <translation>Nuk ka buletine të disponueshme.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Pajtohem.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Për të redaktuar cilësimet e buletinit tuaj, vizitoni lidhjen e mëposhtme:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email-i përdoret tashmë nga një përdorues tjetër i buletinit.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pëlqim</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Në listën %list nuk mund të abonoheni këtu.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lista %list nuk ofron formatin dalës %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Listat e zgjedhura nuk ofrojnë interesin %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versioni i pëlqimit nuk është ai aktual: versioni aktual është %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Teksti i pëlqimit ka ndryshuar. Ju lutemi lexojeni sërish.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Duhet të pajtoheni me tekstin e pëlqimit.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Për të redaktuar cilësimet e buletinit tuaj, vizitoni lidhjen e mëposhtme:
     <message>
         <source>Remove subscription</source>
         <translation>Hiq abonimin</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pëlqim</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Nëse nuk e keni dërguar ju këtë kërkesë, shpërfilleni këtë email: nuk n
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, dërguar më %date: %sent nga %items email-e</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Dorëzimi</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dorëzuar nga cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Radha e punëve: ende asnjë punë</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Radha e punëve: puna e dorëzimit dështoi</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Radha e punëve: po dërgohet</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Radha e punëve: provë e re</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Radha e punëve: përfunduar</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Radha e punëve: në pritje</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Gjendja e punës</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Ekzekutimi i radhës</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Përpjekje</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Gabimi i fundit</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Puna e dorëzimit të kësaj dërgese dështoi në çdo përpjekje. Asgjë nuk dërgohet derisa të provohet sërish në radhën e punëve.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>në pritje</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>po dërgohet</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>dërguar</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>në pritje të një prove të re</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>mbyllur</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>rezultat i panjohur</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Mesazhet për %count marrës mund të kenë dalë ose jo: procesi që i dërgonte u ndal para se të regjistronte rezultatin. Nuk dërgohen sërish, përveç nëse e zgjidhni ju.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Dërgo sërish</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Mbyll</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Dorëzim përmes radhës</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Dërgesat kalojnë përmes radhës së punëve</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>I aktivizuar, por jo i disponueshëm</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Shtesa expqueue nuk është aktive në këtë qasje në sajt: buletinet i dërgojnë pjesët e cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Mungojnë tabelat e radhës së punëve: buletinet i dërgojnë pjesët e cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Elementet me rezultat të panjohur (%count) dërgohen sërish.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Elementet me rezultat të panjohur (%count) mbyllen.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Po, dëshiroj ta marr buletinin me e-mail. Adresa ime e e-mailit dhe të dhënat që fus përdoren vetëm për dërgimin e buletinit. Mund ta tërheq pëlqimin tim në çdo kohë me lidhjen e çabonimit në çdo buletin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nuk ju lejohet të përdorni funksionin e buletinit %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Shumë kërkesa për buletinin: më së shumti %limit. Provoni sërish pas %reset sekondash.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Kjo lidhje nuk është (më) e vlefshme.</translation>
     </message>
 </context>
 </TS>

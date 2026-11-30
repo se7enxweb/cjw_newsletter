@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Kāpae</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ke hoʻouna ʻia nei</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ʻAʻole ʻike ʻia ka hopena</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ E hoʻoponopono i kāu mau hoʻonohonoho nūhou leka, e ʻoluʻolu, e kipa i kē
         <source>No newsletters available.</source>
         <translation>ʻAʻohe nūhou leka i loaʻa.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ua ʻae au.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ E hoʻoponopono i kāu mau hoʻonohonoho nūhou leka, e ʻoluʻolu, e kipa i kē
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Ua hoʻohana ʻia ka leka uila e kekahi mea hoʻohana nūhou leka ʻē aʻe.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ʻAe ʻana</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ʻAʻole hiki ke kākau inoa i ka papa helu %list ma ʻaneʻi.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ʻAʻole hāʻawi ka papa helu %list i ke ʻano hoʻopuka %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ʻAʻole hāʻawi nā papa helu i koho ʻia i ka hoihoi %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ʻAʻole ʻo ka mana o ka ʻae ʻana ka mana o kēia manawa: ʻo %version ka mana o kēia manawa.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ua loli ka palapala o ka ʻae ʻana. E ʻoluʻolu, e heluhelu hou.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Pono ʻoe e ʻae i ka palapala o ka ʻae ʻana.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ E hoʻoponopono i kāu mau hoʻonohonoho nūhou leka, e ʻoluʻolu, e kipa i kē
     <message>
         <source>Remove subscription</source>
         <translation>Wehe i ke kākau inoa</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ʻAe ʻana</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Inā ʻaʻole ʻoe i hoʻouna i kēia noi, mai nānā i kēia leka: ʻaʻohe mea
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, hoʻouna ʻia %date: %sent o nā leka he %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Hāʻawi ʻana</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Hāʻawi ʻia e ka cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Laina hana: ʻaʻohe hana i kēia manawa</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Laina hana: ua hāʻule ka hana hāʻawi</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Laina hana: ke hoʻouna ʻia nei</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Laina hana: ke hoʻāʻo hou ʻia nei</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Laina hana: ua pau</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Laina hana: ke kali nei</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Kūlana hana</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Holo aʻe</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Nā hoʻāʻo</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Hewa hope loa</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Ua hāʻule ka hana hāʻawi o kēia hoʻouna ʻana i kēlā me kēia hoʻāʻo. ʻAʻohe mea e hoʻouna ʻia a hiki i ka hoʻāʻo hou ʻana ma ka laina hana.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ke kali nei</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ke hoʻouna ʻia nei</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ua hoʻouna ʻia</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ke kali nei i hoʻāʻo hou</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ua pani ʻia</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ʻaʻole ʻike ʻia ka hopena</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Ua hala paha nā leka uila i nā mea loaʻa %count, ʻaʻole paha: ua kū ke kaʻina hana e hoʻouna ana iā lākou ma mua o ke kākau ʻana i ka hopena. ʻAʻole lākou e hoʻouna hou ʻia ke ʻole ʻoe e koho pēlā.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Hoʻouna hou</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Pani</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Hāʻawi ma ka laina</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Hele nā hoʻouna ʻana ma ka laina hana</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Ua hoʻā ʻia, akā ʻaʻole loaʻa</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ʻAʻole hana ka hoʻonui expqueue ma kēia komo pūnaewele: na nā ʻāpana cronjob e hoʻouna i nā nūhou leka.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Nalo nā papa o ka laina hana: na nā ʻāpana cronjob e hoʻouna i nā nūhou leka.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Hoʻouna hou ʻia nā mea %count ʻaʻole i ʻike ʻia ka hopena.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Pani ʻia nā mea %count ʻaʻole i ʻike ʻia ka hopena.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ʻAe, makemake au e loaʻa ka nūhou leka ma ka leka uila. Hoʻohana ʻia koʻu wahi leka uila a me nā kikoʻī aʻu e hoʻokomo ai no ka hoʻouna ʻana i ka nūhou leka wale nō. Hiki iaʻu ke hoʻihoʻi i koʻu ʻae ʻana i kēlā me kēia manawa me ka loulou kāpae kākau inoa i loko o kēlā me kēia nūhou leka.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ʻAʻole ʻae ʻia ʻoe e hoʻohana i ka hana nūhou leka %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Nui loa nā noi nūhou leka: %limit ka nui loa. E hoʻāʻo hou ma hope o %reset kekona.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ʻAʻole kūpono (hou) kēia loulou.</translation>
     </message>
 </context>
 </TS>

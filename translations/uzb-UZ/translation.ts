@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Bekor qilish</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Yuborilmoqda</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Natija nomaʼlum</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Axborotnoma sozlamalaringizni tahrirlash uchun iltimos, quyidagi havolaga oʻtin
         <source>No newsletters available.</source>
         <translation>Axborotnomalar mavjud emas.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Roziman.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Axborotnoma sozlamalaringizni tahrirlash uchun iltimos, quyidagi havolaga oʻtin
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Elektron pochta boshqa axborotnoma foydalanuvchisi tomonidan ishlatilmoqda.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Rozilik</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list roʻyxatiga bu yerda obuna boʻlib boʻlmaydi.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list roʻyxati %format chiqish formatini taklif qilmaydi.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Tanlangan roʻyxatlar %interest qiziqishini taklif qilmaydi.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Rozilik versiyasi joriy emas: joriy versiya %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Rozilik matni oʻzgardi. Iltimos, uni qayta oʻqing.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Rozilik matniga rozi boʻlishingiz kerak.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Axborotnoma sozlamalaringizni tahrirlash uchun iltimos, quyidagi havolaga oʻtin
     <message>
         <source>Remove subscription</source>
         <translation>Obunani olib tashlash</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Rozilik</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Agar bu soʻrovni siz yubormagan boʻlsangiz, bu xatga eʼtibor bermang: hech na
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date da yuborilgan: %items ta xatdan %sent tasi</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Yetkazish</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron orqali yetkazildi</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Vazifalar navbati: hali vazifa yoʻq</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Vazifalar navbati: yetkazish vazifasi muvaffaqiyatsiz tugadi</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Vazifalar navbati: yuborilmoqda</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Vazifalar navbati: qayta urinish</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Vazifalar navbati: bajarildi</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Vazifalar navbati: kutmoqda</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Vazifa holati</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Keyingi ishga tushirish</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Urinishlar</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Oxirgi xato</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bu yuborishning yetkazish vazifasi har bir urinishda muvaffaqiyatsiz tugadi. Vazifalar navbatida qayta urinib koʻrilmaguncha hech narsa yuborilmaydi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>kutmoqda</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>yuborilmoqda</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>yuborildi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>qayta urinishni kutmoqda</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>yopilgan</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>natija nomaʼlum</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count ta qabul qiluvchining xatlari ketgan boʻlishi ham, ketmagan boʻlishi ham mumkin: ularni yuborgan jarayon natijani yozib olishdan oldin toʻxtadi. Siz tanlamasangiz, ular qayta yuborilmaydi.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Qayta yuborish</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Yopish</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Navbat orqali yetkazish</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Yuborishlar vazifalar navbati orqali oʻtadi</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Yoqilgan, lekin mavjud emas</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue kengaytmasi bu sayt kirish nuqtasida faol emas: axborot byulletenlarini cronjob qismlari yuboradi.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Vazifalar navbati jadvallari yoʻq: axborot byulletenlarini cronjob qismlari yuboradi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Natijasi nomaʼlum %count ta element qayta yuboriladi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Natijasi nomaʼlum %count ta element yopiladi.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ha, men axborot byulletenini elektron pochta orqali olishni xohlayman. Elektron pochta manzilim va men kiritgan maʼlumotlar faqat byulletenni yuborish uchun ishlatiladi. Roziligimni istalgan vaqtda har bir byulletendagi obunani bekor qilish havolasi orqali qaytarib olishim mumkin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Sizga %function byulleten funksiyasidan foydalanishga ruxsat yoʻq.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Byulleten soʻrovlari juda koʻp: koʻpi bilan %limit. %reset soniyadan keyin qayta urinib koʻring.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Bu havola yaroqsiz (endi yaroqsiz).</translation>
     </message>
 </context>
 </TS>

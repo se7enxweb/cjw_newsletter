@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>אָפּברעכן</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ווערט געשיקט</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>רעזולטאַט אומבאַקאַנט</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>עס זענען ניטאָ קיין נייַעס־בריוו.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>איך בין מסכים.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>די בליצפּאָסט ווערט שוין גענוצט פֿון אַן אַנדער נייַעס־בריוו־באַניצער.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>הסכמה</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>מען קען זיך דאָ ניט אַבאָנירן אויף דער רשימה %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>די רשימה %list גיט ניט דעם אויסגאַבע־פֿאָרמאַט %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>די אויסגעקליבענע רשימות גיבן ניט דעם אינטערעס %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>די ווערסיע פֿון דער הסכמה איז ניט די איצטיקע: די איצטיקע ווערסיע איז %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>דער טעקסט פֿון דער הסכמה האָט זיך געביטן. ביטע לייענט אים איבער.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>איר מוזט מסכים זײַן מיט דעם טעקסט פֿון דער הסכמה.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>אַוועקנעמען דעם אַבאָנעמענט</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>הסכמה</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name“, געשיקט %date: %sent פֿון %items בליצבריוו</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>צושטעלונג</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>צוגעשטעלט דורך דעם cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>אַרבעט־ריי: נאָך קיין אַרבעט ניט</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>אַרבעט־ריי: די שיק־אַרבעט איז דורכגעפֿאַלן</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>אַרבעט־ריי: ווערט געשיקט</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>אַרבעט־ריי: נאָך אַ פּרוּוו</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>אַרבעט־ריי: פֿאַרטיק</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>אַרבעט־ריי: וואַרט</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>צושטאַנד פֿון דער אַרבעט</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>נעקסטער לויף</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>פּרוּוון</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>לעצטער טעות</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>די צושטעל־אַרבעט פֿון דעם שיקן איז דורכגעפֿאַלן בײַ יעדן פּרוּוו. גאָרנישט ווערט געשיקט ביז מען פּרוּווט זי נאָך אַ מאָל אין דער אַרבעט־ריי.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>וואַרט</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ווערט געשיקט</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>געשיקט</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>וואַרט אויף נאָך אַ פּרוּוו</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>פֿאַרמאַכט</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>רעזולטאַט אומבאַקאַנט</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>די בריוו צו %count באַקומער זענען אפֿשר אַרויס און אפֿשר ניט: דער פּראָצעס וואָס האָט זיי געשיקט האָט זיך אָפּגעשטעלט איידער ער האָט פֿאַרשריבן דעם רעזולטאַט. זיי ווערן ניט ווידער געשיקט, סײַדן איר קלײַבט אַזוי.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>שיקן ווידער</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>פֿאַרמאַכן</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>צושטעלונג דורך דער ריי</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>שיקונגען גייען דורך דער אַרבעט־ריי</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>אָנגעצונדן, אָבער ניט פֿאַראַן</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>די פֿאַרלענגערונג expqueue איז ניט אַקטיוו אין דעם וועבזײַטל־צוטריט: די cronjob־טיילן שיקן די נײַעס־בריוו.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>די טאַבעלעס פֿון דער אַרבעט־ריי פֿעלן: די cronjob־טיילן שיקן די נײַעס־בריוו.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count זאַכן מיט אומבאַקאַנטן רעזולטאַט ווערן ווידער געשיקט.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count זאַכן מיט אומבאַקאַנטן רעזולטאַט ווערן פֿאַרמאַכט.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>יאָ, איך וויל באַקומען דעם נײַעס־בריוו דורך בליץ־פּאָסט. מײַן בליץ־פּאָסט־אַדרעס און די פּרטים וואָס איך גיב אַרײַן ווערן גענוצט נאָר צו שיקן דעם נײַעס־בריוו. איך קען צוריקנעמען מײַן הסכמה צו יעדער צײַט מיט דעם אָפּשרײַב־לינק אין יעדן נײַעס־בריוו.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>איר טאָרט ניט נוצן די נײַעס־בריוו־פֿונקציע %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>צו פֿיל נײַעס־בריוו־בקשות: ניט מער ווי %limit. פּרוּווט ווידער אין %reset סעקונדעס.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>דער לינק איז ניט (מער) גילטיק.</translation>
     </message>
 </context>
 </TS>

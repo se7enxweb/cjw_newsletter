@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Staak</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Word gestuur</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Uitslag onbekend</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Besoek asseblief die volgende skakel om u nuusbriefinstellings te wysig:
         <source>No newsletters available.</source>
         <translation>Geen nuusbriewe beskikbaar nie.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ek stem in.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Besoek asseblief die volgende skakel om u nuusbriefinstellings te wysig:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-posadres word reeds deur ’n ander nuusbriefgebruiker gebruik.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Toestemming</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>U kan nie hier op die lys %list inteken nie.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Die lys %list bied nie die uitvoerformaat %format aan nie.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Die gekose lyste bied nie die belangstelling %interest aan nie.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Die weergawe van die toestemming is nie die huidige een nie: die huidige weergawe is %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Die toestemmingsteks het verander. Lees dit asseblief weer.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>U moet tot die toestemmingsteks instem.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Besoek asseblief die volgende skakel om u nuusbriefinstellings te wysig:
     <message>
         <source>Remove subscription</source>
         <translation>Verwyder intekening</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Toestemming</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ As u nie hierdie versoek gestuur het nie, ignoreer hierdie e-pos: niks verander 
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, gestuur %date: %sent van %items e-posse</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Aflewering</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Deur die cron afgelewer</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Taakry: nog geen taak nie</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Taakry: die afleweringstaak het misluk</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Taakry: word gestuur</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Taakry: probeer weer</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Taakry: klaar</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Taakry: wag</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Taakstatus</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Volgende lopie</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Pogings</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Laaste fout</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Die afleweringstaak van hierdie versending het by elke poging misluk. Niks word gestuur voordat dit in die taakry weer probeer word nie.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>wag</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>word gestuur</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>gestuur</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>wag vir nog 'n poging</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>gesluit</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>uitslag onbekend</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Die e-posse van %count ontvangers is dalk uitgestuur of dalk nie: die proses wat hulle gestuur het, het gestop voordat dit die uitslag aangeteken het. Hulle word nie weer gestuur nie, tensy u so kies.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Stuur weer</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sluit</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Aflewering deur die ry</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Versendings gaan deur die taakry</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Aangeskakel, maar nie beskikbaar nie</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Die uitbreiding expqueue is nie aktief in hierdie werftoegang nie: die cronjob-dele stuur die nuusbriewe.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Die tabelle van die taakry ontbreek: die cronjob-dele stuur die nuusbriewe.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count items met onbekende uitslag word weer gestuur.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count items met onbekende uitslag word gesluit.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ja, ek wil graag die nuusbrief per e-pos ontvang. My e-posadres en die besonderhede wat ek invoer, word slegs gebruik om die nuusbrief te stuur. Ek kan my toestemming enige tyd terugtrek met die uitteken-skakel in elke nuusbrief.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>U mag nie die nuusbrieffunksie %function gebruik nie.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Te veel nuusbriefversoeke: hoogstens %limit. Probeer weer oor %reset sekondes.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Hierdie skakel is nie (meer) geldig nie.</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Rũgamia</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Nĩ kũratũmwo</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ũrĩa gwathirĩire ndũũĩkaine</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Gũcenjia mĩtaratara ya marũa maku ma ũhoro, ndagũthaitha ũhĩtũkĩre kĩg
         <source>No newsletters available.</source>
         <translation>Gũtirĩ marũa ma ũhoro marĩ gũkorũo.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nĩ ndetĩkĩra.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Gũcenjia mĩtaratara ya marũa maku ma ũhoro, ndagũthaitha ũhĩtũkĩre kĩg
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeili ĩyo nĩ ĩhũthĩrĩtwo nĩ mũhũthiri ũngĩ wa marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Wĩtĩkĩrio</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Mũhari %list ndũngĩĩandĩkithio haha.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Mũhari %list ndũheanaga mũhianĩre wa kũrutwo %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Mĩhari ĩrĩa ĩthuurĩtwo ndĩheanaga ũndũ wa ihoya %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Mũhianĩre wa wĩtĩkĩrio ti ũrĩa wa rĩu: mũhianĩre wa rĩu nĩ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Mwandĩko wa wĩtĩkĩrio nĩ wagarũrũkire. Ndagũthaitha ũthome rĩngĩ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>No mũhaka wĩtĩkĩre mwandĩko wa wĩtĩkĩrio.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Gũcenjia mĩtaratara ya marũa maku ma ũhoro, ndagũthaitha ũhĩtũkĩre kĩg
     <message>
         <source>Remove subscription</source>
         <translation>Ehereria kwĩandĩkithia</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Wĩtĩkĩrio</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Angĩkorwo ti wee watũmire ihoya rĩĩrĩ, tiga imeili ĩno: gũtirĩ ũndũ ũ
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, nĩ yatũmĩtwo %date: imeili %sent kuuma %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Gũkinyĩria</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Gwakinyĩrio nĩ cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Mũhari wa wĩra: gũtirĩ wĩra o na rĩu</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Mũhari wa wĩra: wĩra wa gũkinyĩria nĩ waremwo</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Mũhari wa wĩra: nĩ kũratũmwo</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Mũhari wa wĩra: nĩ kũrageragio rĩngĩ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Mũhari wa wĩra: nĩ kwarĩkĩtie</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Mũhari wa wĩra: nĩ kũraeterera</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ũrĩa wĩra ũrĩ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Kũhanyũka kũrĩa kũrũmĩrĩire</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Mageria</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ihĩtia rĩa mũthia</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Wĩra wa gũkinyĩria wa gũtũma gũkũ nĩ waremwo harĩ o kĩgeria. Gũtirĩ kĩndũ gĩgũtũmwo nginya kĩgerio rĩngĩ mũhari-inĩ wa wĩra.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>nĩ kũraeterera</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>nĩ kũratũmwo</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>nĩ gwatũmirwo</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>nĩ kũraeterera kĩgeria kĩngĩ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>nĩ kũhingĩtwo</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ũrĩa gwathirĩire ndũũĩkaine</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Marũa ma amũkĩri %count no makorwo maumĩte kana matiumĩte: wĩra ũrĩa warĩ ũkĩmatũma warũgamire o mbere ya kwandĩka ũrĩa gwathirĩire. Matigũcooka gũtũmwo tiga wathuura ũguo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tũma rĩngĩ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Hinga</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Gũkinyĩria na mũhari</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Gũtũma nĩ gũtuĩkagĩra mũhari-inĩ wa wĩra</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Nĩ kwakĩtio, no ndĩkũoneka</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Kĩongerero expqueue gĩtirarũta wĩra gũtoonya-inĩ gũkũ kwa website: icunjĩ cia cronjob nĩcio ituumaga marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Metha cia mũhari wa wĩra itirĩ ho: icunjĩ cia cronjob nĩcio ituumaga marũa ma ũhoro.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Indo %count iria ũrĩa ciathirĩire ũtooĩkaine nĩ irĩratũmwo rĩngĩ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Indo %count iria ũrĩa ciathirĩire ũtooĩkaine nĩ irĩrahingwo.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ĩĩ, nĩ ngwenda kwamũkagĩra marũa ma ũhoro na email. Email yakwa na ũhoro ũrĩa ndonyagia ũhũthagĩrwo o gũtũma marũa ma ũhoro. No njehererie wĩtĩkĩrio wakwa hĩndĩ o yothe na kahinda ka gũtiga kwĩyandĩkithia karĩa karĩ marũa-inĩ ma ũhoro o mamwe.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ndwĩtĩkĩrĩtio kũhũthĩra wĩra wa marũa ma ũhoro %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Mahooya ma marũa ma ũhoro nĩ maingĩ mũno: matikĩrĩrie %limit. Geria rĩngĩ thutha wa thekondi %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Kahinda gaka gatirĩ ka ma (rĩngĩ).</translation>
     </message>
 </context>
 </TS>

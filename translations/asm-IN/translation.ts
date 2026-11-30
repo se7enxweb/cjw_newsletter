@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>বাতিল কৰক</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>পঠিওৱা হৈছে</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ফলাফল অজ্ঞাত</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>কোনো নিউজলেটাৰ উপলব্ধ নাই।</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>মই সন্মত।</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ই-মেইলটো আন এজন নিউজলেটাৰ ব্যৱহাৰকাৰীয়ে ইতিমধ্যে ব্যৱহাৰ কৰিছে।</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>সন্মতি</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ইয়াত %list তালিকাৰ সদস্যতা ল'ব নোৱাৰি।</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list তালিকাই আউটপুট ফৰ্মেট %format আগবঢ়াই নাথাকে।</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>বাছনি কৰা তালিকাসমূহে আগ্ৰহ %interest আগবঢ়াই নাথাকে।</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>সন্মতিৰ সংস্কৰণ বৰ্তমানৰ নহয়: বৰ্তমান সংস্কৰণ %version।</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>সন্মতিৰ পাঠ সলনি হৈছে। অনুগ্ৰহ কৰি পুনৰ পঢ়ক।</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>আপুনি সন্মতিৰ পাঠত সন্মত হ'ব লাগিব।</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>সদস্যতা আঁতৰাওক</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>সন্মতি</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date ত পঠোৱা: %items টা মেইলৰ %sent টা</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>বিতৰণ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ৰ দ্বাৰা বিতৰণ কৰা হৈছে</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>জব শাৰী: এতিয়াও কোনো জব নাই</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>জব শাৰী: বিতৰণ জব বিফল হ'ল</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>জব শাৰী: পঠিওৱা হৈছে</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>জব শাৰী: পুনৰ চেষ্টা</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>জব শাৰী: সম্পূৰ্ণ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>জব শাৰী: অপেক্ষাৰত</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>জবৰ অৱস্থা</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>পৰৱৰ্তী ৰান</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>চেষ্টাসমূহ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>শেষ ত্ৰুটি</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>এই প্ৰেৰণৰ বিতৰণ জব প্ৰতিটো চেষ্টাত বিফল হ'ল। জব শাৰীত পুনৰ চেষ্টা নকৰালৈকে একো পঠিওৱা নহয়।</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>অপেক্ষাৰত</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>পঠিওৱা হৈ আছে</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>পঠিওৱা হ'ল</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>পুনৰ চেষ্টাৰ অপেক্ষাত</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>বন্ধ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ফলাফল অজ্ঞাত</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count প্ৰাপকৰ মেইল হয়তো গৈছে, হয়তো যোৱা নাই: সেইবোৰ পঠিওৱা প্ৰক্ৰিয়াটো ফলাফল লিখাৰ আগতেই ৰৈ গ'ল। আপুনি বাছনি নকৰালৈকে সেইবোৰ পুনৰ পঠিওৱা নহয়।</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>পুনৰ পঠিয়াওক</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>বন্ধ কৰক</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>শাৰীৰ জৰিয়তে বিতৰণ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>প্ৰেৰণসমূহ জব শাৰীৰ মাজেৰে যায়</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>অন কৰা আছে, কিন্তু উপলব্ধ নহয়</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>এক্সটেনশ্যন expqueue এই চাইট এক্সেছত সক্ৰিয় নহয়: cronjob ৰ অংশসমূহে নিউজলেটাৰ পঠিয়ায়।</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>জব শাৰীৰ টেবুলসমূহ নাই: cronjob ৰ অংশসমূহে নিউজলেটাৰ পঠিয়ায়।</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>অজ্ঞাত ফলাফলৰ %count টা বস্তু পুনৰ পঠিওৱা হৈছে।</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>অজ্ঞাত ফলাফলৰ %count টা বস্তু বন্ধ কৰা হৈছে।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>হয়, মই নিউজলেটাৰ ইমেইলৰ জৰিয়তে পাব বিচাৰো। মোৰ ইমেইল ঠিকনা আৰু মই দিয়া বিৱৰণ কেৱল নিউজলেটাৰ পঠিওৱাৰ বাবে ব্যৱহাৰ কৰা হয়। প্ৰতিখন নিউজলেটাৰত থকা গ্ৰাহকভুক্তি বাতিলৰ লিংকৰ জৰিয়তে মই যিকোনো সময়তে মোৰ সন্মতি উঠাই ল'ব পাৰো।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>আপোনাক নিউজলেটাৰ ফাংচন %function ব্যৱহাৰ কৰাৰ অনুমতি নাই।</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>অত্যধিক নিউজলেটাৰ অনুৰোধ: সৰ্বাধিক %limit। %reset ছেকেণ্ডৰ পিছত পুনৰ চেষ্টা কৰক।</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>এই লিংকটো বৈধ নহয় (আৰু)।</translation>
     </message>
 </context>
 </TS>

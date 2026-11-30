@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Hunonga</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Gipadala</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Wala mahibal-an ang resulta</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Aron usbon ang imong mga setting sa newsletter, palihug bisitaha ang mosunod nga
         <source>No newsletters available.</source>
         <translation>Walay magamit nga mga newsletter.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Mouyon ko.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Aron usbon ang imong mga setting sa newsletter, palihug bisitaha ang mosunod nga
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Gigamit na sa lain nga tiggamit sa newsletter ang e-mail.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pagtugot</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Dili makapag-subscribe dinhi sa lista nga %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Ang lista nga %list wala maghatag sa pormat sa output nga %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Ang mga napiling lista wala maghatag sa interes nga %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ang bersyon sa pagtugot dili ang karon: ang karon nga bersyon mao ang %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Nausab ang teksto sa pagtugot. Palihug basaha kini pag-usab.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Kinahanglan kang mouyon sa teksto sa pagtugot.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Aron usbon ang imong mga setting sa newsletter, palihug bisitaha ang mosunod nga
     <message>
         <source>Remove subscription</source>
         <translation>Kuhaa ang subscription</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Pagtugot</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Kon wala nimo gipadala kini nga hangyo, ayaw pagtagad niini nga mail: walay maus
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, gipadala %date: %sent sa %items ka mail</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Paghatod</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Gihatod sa cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Pila sa trabaho: wala pay trabaho</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Pila sa trabaho: napakyas ang trabaho sa paghatod</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Pila sa trabaho: gipadala</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Pila sa trabaho: gisulayan pag-usab</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Pila sa trabaho: nahuman</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Pila sa trabaho: naghulat</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Kahimtang sa trabaho</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Sunod nga dagan</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Mga pagsulay</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Katapusang sayop</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Ang trabaho sa paghatod niining padala napakyas sa matag pagsulay. Walay ipadala hangtod nga sulayan kini pag-usab sa pila sa trabaho.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>naghulat</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>gipadala</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>napadala na</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>naghulat sa laing pagsulay</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>sirado</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>wala mahibal-an ang resulta</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Ang mga mail sa %count ka makadawat tingali nakalakaw o wala: ang proseso nga nagpadala niini mihunong sa wala pa marekord ang resulta. Dili kini ipadala pag-usab gawas kon pilion nimo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Ipadala pag-usab</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Sirad-i</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Paghatod pinaagi sa pila</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Ang mga padala moagi sa pila sa trabaho</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Naka-on, apan dili magamit</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ang extension nga expqueue dili aktibo niining siteaccess: ang mga bahin sa cronjob ang nagpadala sa mga newsletter.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Wala ang mga table sa pila sa trabaho: ang mga bahin sa cronjob ang nagpadala sa mga newsletter.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ang %count ka butang nga wala mahibal-an ang resulta gipadala pag-usab.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ang %count ka butang nga wala mahibal-an ang resulta gisirado.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Oo, gusto kong madawat ang newsletter pinaagi sa e-mail. Ang akong e-mail address ug ang mga detalye nga akong isulod gamiton lamang aron ipadala ang newsletter. Mahimo nakong bawion ang akong pagtugot bisan kanus-a gamit ang unsubscribe link sa matag newsletter.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Dili ka tugotan nga mogamit sa function sa newsletter nga %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Daghan kaayo nga hangyo sa newsletter: hangtod sa %limit lamang. Sulayi pag-usab human sa %reset ka segundo.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Kini nga link dili (na) balido.</translation>
     </message>
 </context>
 </TS>

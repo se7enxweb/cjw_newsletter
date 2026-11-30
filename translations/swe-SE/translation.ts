@@ -990,6 +990,14 @@
         <source>Abort</source>
         <translation>Avbryt</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Skickas</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Okänt resultat</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2113,6 +2121,10 @@ För att redigera dina inställningar för nyhetsbrevet, besök följande länk:
         <source>No newsletters available.</source>
         <translation>Inga nyhetsbrev tillgängliga.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Jag godkänner.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2254,6 +2266,34 @@ För att redigera dina inställningar för nyhetsbrevet, besök följande länk:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-postadressen används redan av en annan nyhetsbrevsanvändare.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samtycke</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Listan %list går inte att prenumerera på här.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Listan %list erbjuder inte utdataformatet %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>De valda listorna erbjuder inte intresset %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Samtyckets version är inte den aktuella: aktuell version är %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Samtyckestexten har ändrats. Läs den igen.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Du måste godkänna samtyckestexten.</translation>
     </message>
 </context>
 <context>
@@ -2767,6 +2807,10 @@ För att redigera dina inställningar för nyhetsbrevet, besök följande länk:
     <message>
         <source>Remove subscription</source>
         <translation>Ta bort prenumeration</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samtycke</translation>
     </message>
     <message>
         <source>Remove subscription by admin</source>
@@ -8576,6 +8620,147 @@ Om du inte skickade denna begäran kan du bortse från detta meddelande: ingenti
     <message>
         <source>Taken off the newsletter blacklist</source>
         <translation>Borttagen från nyhetsbrevets svartlista</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Leverans</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Levererat av cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Jobbkö: inget jobb ännu</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Jobbkö: leveransjobbet misslyckades</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Jobbkö: skickar</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Jobbkö: försöker igen</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Jobbkö: klart</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Jobbkö: väntar</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Jobbstatus</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Nästa körning</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Försök</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Senaste fel</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Leveransjobbet för detta utskick misslyckades vid varje försök. Inget skickas förrän det försöks igen i jobbkön.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>väntar</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>skickas</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>skickat</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>väntar på nytt försök</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>stängt</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>okänt resultat</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-postmeddelandena till %count mottagare kan ha gått iväg eller inte: processen som skickade dem stoppade innan den registrerade resultatet. De skickas inte igen om du inte väljer det.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Skicka igen</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Stäng</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Leverans via kön</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Utskick går genom jobbkön</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Påslaget, men inte tillgängligt</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Tillägget expqueue är inte aktivt i denna webbplatsingång: cronjob-delarna skickar nyhetsbreven.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Jobbköns tabeller saknas: cronjob-delarna skickar nyhetsbreven.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count objekt med okänt resultat skickas igen.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count objekt med okänt resultat stängs.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ja, jag vill få nyhetsbrevet via e-post. Min e-postadress och de uppgifter jag anger används endast för att skicka nyhetsbrevet. Jag kan när som helst återkalla mitt samtycke med avregistreringslänken i varje nyhetsbrev.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Du får inte använda nyhetsbrevsfunktionen %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>För många nyhetsbrevsförfrågningar: högst %limit. Försök igen om %reset sekunder.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Denna länk är inte (längre) giltig.</translation>
     </message>
 </context>
 </TS>

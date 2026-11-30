@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>రద్దు చేయండి</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>పంపుతోంది</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ఫలితం తెలియదు</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>వార్తాలేఖలు అందుబాటులో లేవు.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>నేను అంగీకరిస్తున్నాను.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ఈ ఇమెయిల్‌ను మరొక వార్తాలేఖ వినియోగదారు ఇప్పటికే ఉపయోగిస్తున్నారు.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>సమ్మతి</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>జాబితా %list కు ఇక్కడ సబ్‌స్క్రైబ్ చేయలేరు.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>జాబితా %list అవుట్‌పుట్ ఫార్మాట్ %format ను అందించదు.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ఎంచుకున్న జాబితాలు ఆసక్తి %interest ను అందించవు.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>సమ్మతి వెర్షన్ ప్రస్తుతది కాదు: ప్రస్తుత వెర్షన్ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>సమ్మతి పాఠ్యం మారింది. దయచేసి దాన్ని మళ్లీ చదవండి.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>మీరు సమ్మతి పాఠ్యానికి అంగీకరించాలి.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>సభ్యత్వాన్ని తీసివేయండి</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>సమ్మతి</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date న పంపబడింది: %items మెయిల్‌లలో %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>డెలివరీ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ద్వారా డెలివరీ అయింది</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>జాబ్ క్యూ: ఇంకా జాబ్ లేదు</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>జాబ్ క్యూ: డెలివరీ జాబ్ విఫలమైంది</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>జాబ్ క్యూ: పంపుతోంది</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>జాబ్ క్యూ: మళ్లీ ప్రయత్నిస్తోంది</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>జాబ్ క్యూ: పూర్తయింది</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>జాబ్ క్యూ: వేచి ఉంది</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>జాబ్ స్థితి</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>తదుపరి రన్</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ప్రయత్నాలు</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>చివరి లోపం</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ఈ పంపకం యొక్క డెలివరీ జాబ్ ప్రతి ప్రయత్నంలో విఫలమైంది. జాబ్ క్యూలో మళ్లీ ప్రయత్నించే వరకు ఏదీ పంపబడదు.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>వేచి ఉంది</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>పంపబడుతోంది</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>పంపబడింది</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>మళ్లీ ప్రయత్నం కోసం వేచి ఉంది</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>మూసివేయబడింది</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ఫలితం తెలియదు</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count స్వీకర్తల మెయిల్‌లు వెళ్లి ఉండవచ్చు, వెళ్లకపోయి ఉండవచ్చు: వాటిని పంపుతున్న ప్రక్రియ ఫలితాన్ని నమోదు చేసే ముందే ఆగిపోయింది. మీరు ఎంచుకుంటే తప్ప అవి మళ్లీ పంపబడవు.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>మళ్లీ పంపండి</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>మూసివేయండి</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>క్యూ ద్వారా డెలివరీ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>పంపకాలు జాబ్ క్యూ ద్వారా వెళ్తాయి</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ఆన్ చేయబడింది, కానీ అందుబాటులో లేదు</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue ఎక్స్‌టెన్షన్ ఈ సైట్ యాక్సెస్‌లో సక్రియంగా లేదు: cronjob భాగాలు వార్తాలేఖలను పంపుతాయి.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>జాబ్ క్యూ పట్టికలు లేవు: cronjob భాగాలు వార్తాలేఖలను పంపుతాయి.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ఫలితం తెలియని %count అంశాలు మళ్లీ పంపబడుతున్నాయి.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ఫలితం తెలియని %count అంశాలు మూసివేయబడుతున్నాయి.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>అవును, నేను వార్తాలేఖను ఇమెయిల్ ద్వారా పొందాలనుకుంటున్నాను. నా ఇమెయిల్ చిరునామా మరియు నేను నమోదు చేసే వివరాలు వార్తాలేఖను పంపడానికి మాత్రమే ఉపయోగించబడతాయి. ప్రతి వార్తాలేఖలో ఉండే చందా రద్దు లింక్‌తో నేను ఎప్పుడైనా నా సమ్మతిని ఉపసంహరించుకోవచ్చు.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>వార్తాలేఖ ఫంక్షన్ %function ను ఉపయోగించడానికి మీకు అనుమతి లేదు.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>చాలా ఎక్కువ వార్తాలేఖ అభ్యర్థనలు: గరిష్ఠంగా %limit. %reset సెకన్లలో మళ్లీ ప్రయత్నించండి.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ఈ లింక్ చెల్లదు (ఇకపై).</translation>
     </message>
 </context>
 </TS>

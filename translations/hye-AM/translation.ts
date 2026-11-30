@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Դադարեցնել</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ուղարկվում է</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Անհայտ արդյունք</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Տեղեկագրեր հասանելի չեն։</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Համաձայն եմ։</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Էլփոստն արդեն օգտագործվում է տեղեկագրի մեկ այլ օգտատիրոջ կողմից։</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Համաձայնություն</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list ցուցակին այստեղ հնարավոր չէ բաժանորդագրվել։</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list ցուցակը չի առաջարկում %format ելքային ձևաչափը։</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Ընտրված ցուցակները չեն առաջարկում %interest հետաքրքրությունը։</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Համաձայնության տարբերակը ընթացիկը չէ: ընթացիկ տարբերակը %version է։</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Համաձայնության տեքստը փոխվել է։ Խնդրում ենք կրկին կարդալ այն։</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Դուք պետք է համաձայնեք համաձայնության տեքստին։</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Հեռացնել բաժանորդագրությունը</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Համաձայնություն</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», ուղարկված %date՝ %sent / %items նամակ</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Առաքում</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Առաքված cron-ի միջոցով</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Առաջադրանքների հերթ: դեռ առաջադրանք չկա</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Առաջադրանքների հերթ: առաքման առաջադրանքը ձախողվեց</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Առաջադրանքների հերթ: ուղարկվում է</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Առաջադրանքների հերթ: կրկնակի փորձ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Առաջադրանքների հերթ: ավարտված է</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Առաջադրանքների հերթ: սպասում է</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Առաջադրանքի վիճակ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Հաջորդ գործարկում</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Փորձեր</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Վերջին սխալ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Այս ուղարկման առաքման առաջադրանքը ձախողվեց բոլոր փորձերում։ Ոչինչ չի ուղարկվում, մինչև այն կրկին չփորձվի առաջադրանքների հերթում։</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>սպասում է</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ուղարկվում է</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ուղարկված</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>սպասում է կրկնակի փորձի</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>փակված</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>անհայտ արդյունք</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count ստացողների նամակները կարող է ուղարկված լինեն կամ ոչ: դրանք ուղարկող գործընթացը կանգ է առել նախքան արդյունքը գրանցելը։ Դրանք կրկին չեն ուղարկվում, եթե Դուք այդպես չընտրեք։</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Ուղարկել կրկին</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Փակել</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Առաքում հերթի միջոցով</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Ուղարկումներն անցնում են առաջադրանքների հերթով</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Միացված է, բայց հասանելի չէ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue ընդլայնումը ակտիվ չէ կայքի այս մուտքի կետում: տեղեկագրերը ուղարկում են cronjob-ի մասերը։</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Առաջադրանքների հերթի աղյուսակները բացակայում են: տեղեկագրերը ուղարկում են cronjob-ի մասերը։</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Անհայտ արդյունքով %count տարրերը կրկին ուղարկվում են։</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Անհայտ արդյունքով %count տարրերը փակվում են։</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Այո, ցանկանում եմ ստանալ տեղեկագիրը էլ. փոստով։ Իմ էլ. փոստի հասցեն և իմ մուտքագրած տվյալներն օգտագործվում են միայն տեղեկագիրն ուղարկելու համար։ Ես կարող եմ ցանկացած պահի հետ վերցնել իմ համաձայնությունը յուրաքանչյուր տեղեկագրում առկա ապաբաժանորդագրման հղումով։</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Դուք չեք կարող օգտագործել տեղեկագրի %function գործառույթը։</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Տեղեկագրի չափազանց շատ հարցումներ: առավելագույնը %limit։ Կրկին փորձեք %reset վայրկյանից։</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Այս հղումը վավեր չէ (այլևս)։</translation>
     </message>
 </context>
 </TS>

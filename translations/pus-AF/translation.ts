@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ودرول</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>د لېږلو په حال کې</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نامعلومه پایله</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>هېڅ خبرپاڼه شتون نه لري.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>زه موافق یم.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>دغه برېښنالیک لا دمخه د بل خبرپاڼې کارن لخوا کارول شوی دی.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>دلته د %list لېست ګډون نشي کېدای.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>د %list لېست د وتلو بڼه %format نه وړاندې کوي.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ټاکل شوي لېستونه د %interest علاقه نه وړاندې کوي.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>د رضایت نسخه اوسنۍ نه ده: اوسنۍ نسخه %version ده.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>د رضایت متن بدل شوی دی. مهرباني وکړئ بیا یې ولولئ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>تاسو باید د رضایت له متن سره موافقه وکړئ.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ګډون لرې کول</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، %date لېږل شوی: %sent له %items برېښنالیکونو</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>رسول</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>د cron له لارې رسول شوی</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>د دندو کتار: لا تر اوسه دنده نشته</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>د دندو کتار: د رسولو دنده ناکامه شوه</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>د دندو کتار: د لېږلو په حال کې</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>د دندو کتار: بیا هڅه</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>د دندو کتار: بشپړ شو</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>د دندو کتار: په تمه</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>د دندې حالت</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>بل چلول</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>هڅې</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>وروستۍ تېروتنه</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>د دې لېږلو د رسولو دنده په هره هڅه کې ناکامه شوه. تر هغو چې د دندو په کتار کې بیا هڅه ونشي، هېڅ نه لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>په تمه</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>د لېږلو په حال کې</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ولېږل شو</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>د بیا هڅې په تمه</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>تړل شوی</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نامعلومه پایله</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>کېدای شي د %count ترلاسه کوونکو برېښنالیکونه وتلي وي یا نه: هغه بهیر چې هغه یې لېږل د پایلې له ثبتولو مخکې ودرېد. بیا نه لېږل کېږي، مګر دا چې تاسو یې وټاکئ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>بیا یې ولېږئ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>تړل</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>د کتار له لارې رسول</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>لېږنې د دندو له کتار څخه تېرېږي</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>فعال دی، خو شتون نه لري</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>د expqueue غځونه په دې د سایټ لاسرسي کې فعاله نه ده: د cronjob برخې خبرپاڼې لېږي.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>د دندو د کتار جدولونه نشته: د cronjob برخې خبرپاڼې لېږي.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>د نامعلومې پایلې توکي (%count) بیا لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>د نامعلومې پایلې توکي (%count) تړل کېږي.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>هو، زه غواړم خبرپاڼه په برېښنالیک ترلاسه کړم. زما د برېښنالیک پته او هغه معلومات چې زه یې دننه کوم یوازې د خبرپاڼې د لېږلو لپاره کارول کېږي. زه کولای شم هر وخت خپل رضایت د ګډون لغوه کولو د هغې لینک له لارې بېرته واخلم چې په هره خبرپاڼه کې شته.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>تاسو اجازه نه لرئ چې د خبرپاڼې دنده %function وکاروئ.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>د خبرپاڼې ډېرې غوښتنې: تر ټولو ډېر %limit. له %reset ثانیو وروسته بیا هڅه وکړئ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>دا لینک (نور) سم نه دی.</translation>
     </message>
 </context>
 </TS>

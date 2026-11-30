@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>لغو</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>در حال ارسال</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نتیجه نامعلوم</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>هیچ خبرنامه‌ای در دسترس نیست.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>موافقم.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>این ایمیل قبلاً توسط کاربر دیگری از خبرنامه استفاده شده است.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>اشتراک فهرست %list در اینجا ممکن نیست.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>فهرست %list قالب خروجی %format را ارائه نمی‌دهد.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>فهرست‌های انتخاب‌شده علاقه‌مندی %interest را ارائه نمی‌دهند.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>نسخهٔ رضایت، نسخهٔ فعلی نیست: نسخهٔ فعلی %version است.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>متن رضایت تغییر کرده است. لطفاً دوباره آن را بخوانید.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>باید با متن رضایت موافقت کنید.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>برداشتن اشتراک</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>رضایت</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name»، ارسال‌شده در %date: %sent از %items ایمیل</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>تحویل</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>تحویل‌شده توسط cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>صف کارها: هنوز کاری نیست</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>صف کارها: کار تحویل ناموفق بود</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>صف کارها: در حال ارسال</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>صف کارها: تلاش دوباره</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>صف کارها: انجام شد</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>صف کارها: در انتظار</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>وضعیت کار</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>اجرای بعدی</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>تلاش‌ها</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>آخرین خطا</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>کار تحویل این ارسال در همهٔ تلاش‌ها ناموفق بود. تا زمانی که در صف کارها دوباره تلاش نشود، چیزی ارسال نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>در انتظار</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>در حال ارسال</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ارسال‌شده</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>در انتظار تلاش دوباره</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>بسته‌شده</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نتیجه نامعلوم</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ایمیل‌های %count گیرنده ممکن است رفته باشند یا نه: فرایندی که آن‌ها را ارسال می‌کرد پیش از ثبت نتیجه متوقف شد. آن‌ها دوباره ارسال نمی‌شوند مگر اینکه شما چنین انتخاب کنید.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ارسال دوباره</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>بستن</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>تحویل از طریق صف</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ارسال‌ها از صف کارها می‌گذرند</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>روشن، اما در دسترس نیست</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>افزونهٔ expqueue در این دسترسی سایت فعال نیست: بخش‌های cronjob خبرنامه‌ها را ارسال می‌کنند.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>جدول‌های صف کارها وجود ندارند: بخش‌های cronjob خبرنامه‌ها را ارسال می‌کنند.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>موارد با نتیجهٔ نامعلوم (%count) دوباره ارسال می‌شوند.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>موارد با نتیجهٔ نامعلوم (%count) بسته می‌شوند.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>بله، مایلم خبرنامه را از طریق ایمیل دریافت کنم. نشانی ایمیل من و اطلاعاتی که وارد می‌کنم فقط برای ارسال خبرنامه استفاده می‌شوند. می‌توانم هر زمان با پیوند لغو اشتراک در هر خبرنامه، رضایت خود را پس بگیرم.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>شما مجاز به استفاده از تابع خبرنامهٔ %function نیستید.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>درخواست‌های خبرنامه بیش از حد است: حداکثر %limit. %reset ثانیهٔ دیگر دوباره تلاش کنید.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>این پیوند (دیگر) معتبر نیست.</translation>
     </message>
 </context>
 </TS>

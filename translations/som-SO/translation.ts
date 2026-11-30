@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Jooji</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Waa la dirayaa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Natiijada lama yaqaan</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Si aad dejinta wargeys-gaabankaaga u tafatirto, fadlan booqo xiriirkan:
         <source>No newsletters available.</source>
         <translation>Ma jiraan wargeysyo-gaaban oo diyaar ah.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Waan ogolahay.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Si aad dejinta wargeys-gaabankaaga u tafatirto, fadlan booqo xiriirkan:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Iimeelkan waxaa hore u isticmaalay isticmaale kale oo wargeys-gaaban ah.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Oggolaansho</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Liiska %list halkan laguma diiwaangelin karo.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Liiska %list ma bixiyo qaabka wax-soo-saarka %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Liisaska la doortay ma bixiyaan xiisaha %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Nooca oggolaanshuhu ma aha kan hadda: nooca hadda waa %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Qoraalka oggolaanshuhu wuu isbeddelay. Fadlan mar kale akhri.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Waa inaad ogolaataa qoraalka oggolaanshaha.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Si aad dejinta wargeys-gaabankaaga u tafatirto, fadlan booqo xiriirkan:
     <message>
         <source>Remove subscription</source>
         <translation>Ka saar isdiwaangelinta</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Oggolaansho</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Haddii aadan codsigan dirin, iska dhaaf iimeelkan: waxba isma beddelayaan.</tran
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, la diray %date: %sent ee %items iimeel</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Gaarsiin</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Waxaa gaarsiiyay cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Safka shaqada: weli shaqo ma jirto</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Safka shaqada: shaqadii gaarsiinta way fashilantay</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Safka shaqada: waa la dirayaa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Safka shaqada: mar kale ayaa la isku dayayaa</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Safka shaqada: waa la dhammeeyay</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Safka shaqada: waa la sugayaa</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Xaaladda shaqada</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Orodka xiga</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Isku dayo</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Khaladkii ugu dambeeyay</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Shaqada gaarsiinta ee diritaankan way fashilantay isku day kasta. Waxba lama diro ilaa mar kale laga isku dayo safka shaqada.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>waa la sugayaa</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>waa la dirayaa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>waa la diray</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>waxay sugaysaa isku day kale</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>waa la xiray</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>natiijada lama yaqaan</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Fariimaha %count qaate waxaa laga yaabaa inay baxeen ama aysan bixin: hawshii diraysay way joogsatay ka hor intaysan diiwaangelin natiijada. Mar kale lama diro haddii aadan adigu dooran.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Mar kale dir</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Xir</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Gaarsiin safka ah</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Diritaannadu waxay maraan safka shaqada</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Waa shidan yahay, laakiin lama heli karo</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Kordhinta expqueue kuma shaqeyso galitaanka goobtan: qaybaha cronjob ayaa dira wargeysyada-gaaban.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Jadwalada safka shaqada ma jiraan: qaybaha cronjob ayaa dira wargeysyada-gaaban.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count shay oo natiijadoodu aan la aqoon mar kale ayaa la dirayaa.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count shay oo natiijadoodu aan la aqoon waa la xirayaa.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Haa, waxaan jeclahay inaan wargeyska-gaaban ku helo iimayl. Ciwaanka iimaylkayga iyo faahfaahinta aan geliyo waxaa loo isticmaalaa oo keliya dirista wargeyska-gaaban. Waxaan oggolaanshahayga kala noqon karaa wakhti kasta anigoo isticmaalaya xiriirka iska bixidda ee ku jira wargeys-gaaban kasta.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Looma oggola inaad isticmaasho shaqada wargeyska-gaaban %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Codsiyo wargeys-gaaban oo aad u badan: ugu badnaan %limit. Isku day mar kale %reset ilbiriqsi kadib.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Xiriirkan sax ma aha (mar dambe).</translation>
     </message>
 </context>
 </TS>

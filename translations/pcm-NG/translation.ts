@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Abort</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>E dey send</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>We no sabi wetin happen</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings, abeg visit dis link:
         <source>No newsletters available.</source>
         <translation>No newsletters dey available.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>I gree.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings, abeg visit dis link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Another newsletter user dey use dis email already.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Agreement</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>You no fit subscribe to di list %list for here.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Di list %list no get di output format %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Di lists wey you choose no get di interest %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Di agreement version no be di current one: di current version na %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Di agreement text don change. Abeg read am again.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>You must gree to di agreement text.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings, abeg visit dis link:
     <message>
         <source>Remove subscription</source>
         <translation>Comot subscription</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Agreement</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If na no you send dis request, ignore dis mail: nothing go change.</translation>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, sent %date: %sent of %items mails</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>How e dey reach</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Na cron dey deliver am</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Job queue: no job never dey</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Job queue: di delivery job no work</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Job queue: e dey send</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Job queue: e dey try again</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Job queue: e don finish</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Job queue: e dey wait</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>How di job dey</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Next time wey e go run</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Times wey e try</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Last wahala</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Di delivery job for dis send no work for any of di times wey e try. Nothing go comot until dem try am again for di job queue.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>e dey wait</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>e dey go</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>e don go</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>e dey wait to try again</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>e don close</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>we no sabi wetin happen</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Di mails for %count people wey suppose receive am fit don comot or e no comot: di process wey dey send dem stop before e write wetin happen. Dem no go send dem again unless you choose am.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Send am again</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Close am</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Delivery through di queue</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>All di sending dey pass through di job queue</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>E dey on, but e no dey available</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Di extension expqueue no dey active for dis siteaccess: na di cronjob parts dey send di newsletters.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Di tables for di job queue no dey: na di cronjob parts dey send di newsletters.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count items wey we no sabi wetin happen to dem, we dey send dem again.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count items wey we no sabi wetin happen to dem, we dey close dem.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Yes, I wan dey receive di newsletter for e-mail. Na only to send di newsletter dem go use my e-mail address and di details wey I put. I fit take my agreement back any time with di unsubscribe link wey dey inside every newsletter.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>You no get permission to use di newsletter function %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Too many newsletter requests: e no pass %limit. Try again after %reset seconds.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Dis link no good (again).</translation>
     </message>
 </context>
 </TS>

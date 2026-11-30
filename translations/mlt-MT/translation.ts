@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ieqaf</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Qed jintbagħat</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Riżultat mhux magħruf</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Biex teditja l-issettjar tal-bullettin tiegħek, żur il-link li ġej, jekk jog�
         <source>No newsletters available.</source>
         <translation>L-ebda bullettin disponibbli.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Naqbel.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Biex teditja l-issettjar tal-bullettin tiegħek, żur il-link li ġej, jekk jog�
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>L-email diġà qed tintuża minn utent ieħor tal-bullettin.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Kunsens</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Il-lista %list ma tistax tabbona fiha minn hawn.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Il-lista %list ma toffrix il-format tal-output %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Il-listi magħżula ma joffrux l-interess %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Il-verżjoni tal-kunsens mhix dik attwali: il-verżjoni attwali hija %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>It-test tal-kunsens inbidel. Jekk jogħġbok erġa' aqrah.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Trid taqbel mat-test tal-kunsens.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Biex teditja l-issettjar tal-bullettin tiegħek, żur il-link li ġej, jekk jog�
     <message>
         <source>Remove subscription</source>
         <translation>Neħħi l-abbonament</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Kunsens</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Jekk ma bgħatx din it-talba, injora din l-email: xejn ma jinbidel.</translation
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, mibgħuta %date: %sent minn %items emails</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Kunsinna</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Ikkunsinnat mis-cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Kju tax-xogħlijiet: għad m'hemm l-ebda xogħol</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Kju tax-xogħlijiet: ix-xogħol tal-kunsinna falla</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Kju tax-xogħlijiet: qed jintbagħat</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Kju tax-xogħlijiet: qed jerġa' jipprova</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Kju tax-xogħlijiet: lest</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Kju tax-xogħlijiet: qed jistenna</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Stat tax-xogħol</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>It-tħaddim li jmiss</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Tentattivi</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>L-aħħar żball</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Ix-xogħol tal-kunsinna ta' din il-bgħit falla f'kull tentattiv. Xejn ma jintbagħat sakemm ma jerġax jiġi ppruvat fil-kju tax-xogħlijiet.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>qed jistenna</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>qed jintbagħat</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>mibgħut</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>qed jistenna tentattiv ieħor</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>magħluq</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>riżultat mhux magħruf</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>L-imejls ta' %count riċevituri setgħu ħarġu jew le: il-proċess li kien qed jibgħathom waqaf qabel ma rreġistra r-riżultat. Ma jerġgħux jintbagħtu sakemm ma tagħżilx hekk.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Erġa' ibgħat</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Agħlaq</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Kunsinna permezz tal-kju</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Il-bgħit jgħaddi mill-kju tax-xogħlijiet</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Mixgħul, iżda mhux disponibbli</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>L-estensjoni expqueue mhix attiva f'dan l-aċċess għas-sit: il-partijiet tas-cronjob jibagħtu l-bullettini.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>It-tabelli tal-kju tax-xogħlijiet huma nieqsa: il-partijiet tas-cronjob jibagħtu l-bullettini.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>L-elementi b'riżultat mhux magħruf (%count) jerġgħu jintbagħtu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>L-elementi b'riżultat mhux magħruf (%count) jingħalqu.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Iva, nixtieq nirċievi l-bullettin bl-email. L-indirizz tal-email tiegħi u d-dettalji li ndaħħal jintużaw biss biex jintbagħat il-bullettin. Nista' nirtira l-kunsens tiegħi fi kwalunkwe ħin permezz tal-link biex nirtira l-abbonament li jinsab f'kull bullettin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>M'għandekx permess tuża l-funzjoni tal-bullettin %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Wisq talbiet għall-bullettin: l-aktar %limit. Erġa' pprova wara %reset sekondi.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Din il-link mhix (aktar) valida.</translation>
     </message>
 </context>
 </TS>

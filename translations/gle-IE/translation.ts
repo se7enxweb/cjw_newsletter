@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Tobscoir</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Á sheoladh</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Toradh anaithnid</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Chun socruithe do nuachtlitreach a chur in eagar, tabhair cuairt ar an nasc seo 
         <source>No newsletters available.</source>
         <translation>Níl aon nuachtlitreacha ar fáil.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Aontaím.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Chun socruithe do nuachtlitreach a chur in eagar, tabhair cuairt ar an nasc seo 
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Tá an seoladh ríomhphoist in úsáid ag úsáideoir nuachtlitreach eile cheana féin.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Toiliú</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Ní féidir liostáil anseo leis an liosta %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Ní thairgeann an liosta %list an fhormáid aschuir %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Ní thairgeann na liostaí roghnaithe an tsuim %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Ní hé leagan an toilithe an leagan reatha: is é %version an leagan reatha.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Tá téacs an toilithe athraithe. Léigh arís é, le do thoil.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Caithfidh tú aontú le téacs an toilithe.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Chun socruithe do nuachtlitreach a chur in eagar, tabhair cuairt ar an nasc seo 
     <message>
         <source>Remove subscription</source>
         <translation>Bain an síntiús</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Toiliú</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Mura tusa a sheol an t-iarratas seo, déan neamhaird den ríomhphost seo: ní at
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, seolta %date: %sent as %items ríomhphost</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Seachadadh</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Seachadta ag an cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Scuaine jabanna: níl aon jab ann fós</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Scuaine jabanna: theip ar an jab seachadta</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Scuaine jabanna: á sheoladh</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Scuaine jabanna: ag triail arís</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Scuaine jabanna: déanta</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Scuaine jabanna: ag fanacht</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Staid an jab</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>An chéad rith eile</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Iarrachtaí</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>An earráid dheireanach</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Theip ar jab seachadta an tseolta seo i ngach iarracht. Ní sheoltar faic go dtí go ndéanfar triail arís air sa scuaine jabanna.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ag fanacht</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>á sheoladh</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>seolta</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ag fanacht le hiarracht eile</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>dúnta</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>toradh anaithnid</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Seans go ndeachaigh ríomhphoist %count faighteoir amach, nó nach ndeachaigh: stop an próiseas a bhí á seoladh sular thaifead sé an toradh. Ní sheoltar arís iad mura roghnaíonn tú é sin.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Seol arís</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dún</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Seachadadh tríd an scuaine</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Téann seoltaí tríd an scuaine jabanna</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Casta air, ach níl sé ar fáil</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Níl an síneadh expqueue gníomhach sa rochtain suímh seo: seolann páirteanna an cronjob na nuachtlitreacha.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tá táblaí na scuaine jabanna ar iarraidh: seolann páirteanna an cronjob na nuachtlitreacha.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Seoltar %count mír a bhfuil toradh anaithnid acu arís.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Dúntar %count mír a bhfuil toradh anaithnid acu.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Is ea, ba mhaith liom an nuachtlitir a fháil trí ríomhphost. Ní úsáidtear mo sheoladh ríomhphoist ná na sonraí a chuirim isteach ach chun an nuachtlitir a sheoladh. Is féidir liom mo thoiliú a tharraingt siar am ar bith leis an nasc díliostála i ngach nuachtlitir.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Níl cead agat feidhm nuachtlitreach %function a úsáid.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>An iomarca iarratas nuachtlitreach: %limit ar a mhéad. Bain triail eile as i gceann %reset soicind.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Níl an nasc seo bailí (níos mó).</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Batalake</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Lagi dikirim</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Asil ora dingerteni</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Kanggo nyunting setelan newsletter panjenengan, mangga bukak pranala ing ngisor 
         <source>No newsletters available.</source>
         <translation>Ora ana newsletter sing kasedhiya.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Aku setuju.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Kanggo nyunting setelan newsletter panjenengan, mangga bukak pranala ing ngisor 
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email wis digunakake dening panganggo newsletter liyane.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Idin</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Dhaptar %list ora bisa dilanggani ing kene.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Dhaptar %list ora nyedhiyakake format output %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Dhaptar sing dipilih ora nyedhiyakake minat %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versi idin dudu sing saiki: versi saiki yaiku %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Teks idin wis owah. Mangga diwaca maneh.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Panjenengan kudu sarujuk karo teks idin.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Kanggo nyunting setelan newsletter panjenengan, mangga bukak pranala ing ngisor 
     <message>
         <source>Remove subscription</source>
         <translation>Copot langganan</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Idin</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Yen panjenengan ora ngirim panjaluk iki, abaikan email iki: ora ana sing owah.</
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, dikirim %date: %sent saka %items email</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Pangiriman</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dikirim dening cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Antrian tugas: durung ana tugas</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Antrian tugas: tugas pangiriman gagal</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Antrian tugas: lagi dikirim</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Antrian tugas: dicoba maneh</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Antrian tugas: rampung</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Antrian tugas: ngenteni</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Kahanan tugas</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Lakon sabanjure</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Cobaan</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kasalahan pungkasan</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Tugas pangiriman kanggo kiriman iki gagal ing saben cobaan. Ora ana sing dikirim nganti dicoba maneh ing antrian tugas.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ngenteni</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>lagi dikirim</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>wis dikirim</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ngenteni cobaan maneh</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ditutup</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>asil ora dingerteni</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Email kanggo %count panampa bisa uga wis metu, bisa uga durung: proses sing ngirim mandheg sadurunge nyathet asile. Email kasebut ora dikirim maneh kajaba panjenengan milih ngono.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Kirim maneh</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Pangiriman liwat antrian</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Kiriman liwat antrian tugas</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Diuripake, nanging ora kasedhiya</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ekstensi expqueue ora aktif ing akses situs iki: bagean cronjob sing ngirim buletin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabel antrian tugas ora ana: bagean cronjob sing ngirim buletin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count item kanthi asil ora dingerteni dikirim maneh.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count item kanthi asil ora dingerteni ditutup.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Iya, aku kepengin nampa buletin liwat email. Alamat emailku lan data sing dakisi mung digunakake kanggo ngirim buletin. Aku bisa njabut idinku kapan wae liwat pranala mandheg langganan ing saben buletin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Panjenengan ora diidini nggunakake fungsi buletin %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Panjaluk buletin kakehan: paling akeh %limit. Coba maneh ing %reset detik.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Pranala iki ora (maneh) sah.</translation>
     </message>
 </context>
 </TS>

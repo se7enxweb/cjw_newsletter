@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ܒܛܠܐ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ܡܫܬܕܪܐ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ܦܘܠܛܐ ܠܐ ܝܕܝܥܐ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ܠܝܬ ܓܠܝ̈ܘܢܐ ܐܚܒܪܝܐ ܕܡܫܬܟܚܝܢ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ܡܫܬܠܡ ܐܢܐ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ܒܪܝܕܐ ܐܠܩܛܪܘܢܝܐ ܗܢܐ ܗܫܐ ܡܬܦܠܚ ܡܢ ܡܦܠܚܢܐ ܐܚܪܢܐ ܕܓܠܝܘܢܐ ܐܚܒܪܝܐ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ܫܠܡܘܬܐ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ܠܪܫܝܡܬܐ %list ܠܐ ܡܫܟܚܐ ܡܫܬܡܥܢܘܬܐ ܗܪܟܐ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ܪܫܝܡܬܐ %list ܠܐ ܝܗܒܐ ܦܘܪܡܐܛ ܕܦܘܠܛܐ %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ܪܫܝܡܬܐ ܕܓܒܝܬܘܢ ܠܐ ܝܗܒܢ ܢܨܝܚܘܬܐ %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ܢܘܣܚܐ ܕܫܠܡܘܬܐ ܠܐ ܗܝ ܕܗܫܐ: ܢܘܣܚܐ ܕܗܫܐ %version ܗܝ.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ܟܬܒܐ ܕܫܠܡܘܬܐ ܐܫܬܚܠܦ. ܒܒܥܘ ܩܪܘ ܠܗ ܬܘܒ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ܘܠܐ ܠܟܘܢ ܠܡܫܬܠܡܘ ܠܟܬܒܐ ܕܫܠܡܘܬܐ.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ܫܩܠܐ ܕܐܫܬܪܟܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ܫܠܡܘܬܐ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name»، ܐܫܬܕܪ %date: %sent ܡܢ %items ܒܪܝ̈ܕܐ</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ܡܫܠܡܢܘܬܐ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>ܐܫܬܠܡ ܒܝܕܐ ܕcron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܥܕܟܝܠ ܠܝܬ ܥܒܕܐ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܥܒܕܐ ܕܡܫܠܡܢܘܬܐ ܠܐ ܐܨܠܚ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܡܫܬܕܪܐ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܢܣܝܘܢܐ ܬܘܒ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܫܠܡ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ܣܕܪܐ ܕܥܒܕܐ: ܡܣܟܐ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ܡܩܡܐ ܕܥܒܕܐ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ܪܗܛܐ ܕܒܬܪܗ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ܢܣܝܘܢܐ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ܛܥܝܘܬܐ ܐܚܪܝܬܐ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ܥܒܕܐ ܕܡܫܠܡܢܘܬܐ ܕܗܢܐ ܫܘܕܪܐ ܠܐ ܐܨܠܚ ܒܟܠ ܢܣܝܘܢܐ. ܡܕܡ ܠܐ ܡܫܬܕܪ ܥܕܡܐ ܕܢܬܢܣܐ ܬܘܒ ܒܣܕܪܐ ܕܥܒܕܐ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ܡܣܟܐ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ܡܫܬܕܪܐ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ܐܫܬܕܪ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ܡܣܟܐ ܠܢܣܝܘܢܐ ܐܚܪܢܐ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ܐܚܝܕܐ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ܦܘܠܛܐ ܠܐ ܝܕܝܥܐ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ܐܓܪܬܐ ܕܒܪܝܕܐ ܕ%count ܡܩܒܠܢܐ ܐܦܫܪ ܕܢܦܩܘ ܘܐܦܫܪ ܕܠܐ: ܣܘܥܪܢܐ ܕܡܫܕܪ ܗܘܐ ܠܗܝܢ ܩܡ ܩܕܡ ܕܢܟܬܘܒ ܠܦܘܠܛܐ. ܠܐ ܡܫܬܕܪܢ ܬܘܒ ܐܠܐ ܐܢ ܐܢܬܘܢ ܓܒܝܬܘܢ ܗܟܢܐ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ܫܕܪܐ ܬܘܒ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ܐܚܘܕܐ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ܡܫܠܡܢܘܬܐ ܒܣܕܪܐ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ܫܘܕܪܐ ܥܒܪܝܢ ܒܣܕܪܐ ܕܥܒܕܐ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ܡܢܗܪܐ، ܐܠܐ ܠܐ ܡܛܝܐ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ܬܘܣܦܬܐ expqueue ܠܐ ܦܥܠܐ ܒܗܢܐ ܡܥܠܢܐ ܕܐܬܪܐ: ܡܢܘܬܐ ܕcronjob ܡܫܕܪܢ ܠܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ܦܢܩܝܬܐ ܕܣܕܪܐ ܕܥܒܕܐ ܚܣܝܪܢ: ܡܢܘܬܐ ܕcronjob ܡܫܕܪܢ ܠܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ܡܢܘܬܐ ܕܦܘܠܛܐ ܠܐ ܝܕܝܥܐ (%count) ܡܫܬܕܪܢ ܬܘܒ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ܡܢܘܬܐ ܕܦܘܠܛܐ ܠܐ ܝܕܝܥܐ (%count) ܡܬܐܚܕܢ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ܐܝܢ، ܨܒܐ ܐܢܐ ܠܡܩܒܠܘ ܐܓܪܬܐ ܕܚܘܕܬܐ ܒܒܪܝܕܐ ܐܠܩܛܪܘܢܝܐ. ܡܘܢܥܐ ܕܒܪܝܕܐ ܕܝܠܝ ܘܡܠܐ ܕܡܥܠܢܐ ܐܢܐ ܡܫܬܡܫܢ ܒܠܚܘܕ ܠܫܘܕܪܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ. ܡܫܟܚ ܐܢܐ ܠܡܫܩܠ ܫܠܡܘܬܝ ܒܟܠ ܙܒܢ ܒܩܛܪܐ ܕܦܪܝܫܘܬܐ ܡܢ ܡܫܬܡܥܢܘܬܐ ܕܐܝܬ ܒܟܠ ܐܓܪܬܐ ܕܚܘܕܬܐ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ܠܐ ܫܠܝܛ ܠܟܘܢ ܠܡܫܬܡܫܘ ܒܣܘܥܘܪܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ܣܓܝܐܝܢ ܫܐܠܬܐ ܕܐܓܪܬܐ ܕܚܘܕܬܐ: ܠܟܠ ܗܝܘܬܪ %limit. ܢܣܘ ܬܘܒ ܒܬܪ %reset ܪܦܦܐ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ܗܢܐ ܩܛܪܐ ܠܐ ܫܪܝܪ (ܬܘܒ).</translation>
     </message>
 </context>
 </TS>
