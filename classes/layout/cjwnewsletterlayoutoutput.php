@@ -92,6 +92,9 @@ class CjwNewsletterLayoutOutput
             return $result;
         $result['published'] = true;
         $result['layout_id'] = (int)$layout->attribute( 'id' );
+        // the edition-articles block shows the articles of this edition
+        $edition = eZContentObject::fetch( (int)$row->attribute( 'contentobject_id' ) );
+        CjwNewsletterArticlesBlockHandler::$editionNodeId = $edition ? (int)$edition->attribute( 'main_node_id' ) : 0;
         $prepared = expLayoutsRenderer::prepareLayout( $layout, CjwNewsletterEditionLayout::STATUS_PUBLISHED );
         if ( !is_array( $prepared ) )
             return $result;

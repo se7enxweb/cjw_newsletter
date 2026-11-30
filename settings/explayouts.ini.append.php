@@ -44,6 +44,49 @@ AvailableBlocks[]=single
 AvailableBlocks[]=column
 AvailableBlocks[]=two_columns
 
+# the blocks of newsletters: mail layouts only (Group=mail), never offered for a page
+AvailableBlocks[]=newsletter_articles
+AvailableBlocks[]=newsletter_interests
+AvailableBlocks[]=newsletter_condition
+
+[BlockDefinition_newsletter_articles]
+Name=Edition articles
+Handler=CjwNewsletterArticlesBlockHandler
+Group=mail
+Category=basic
+ViewTypes[]=list
+ViewTypes[]=cards
+ViewTypeNames[list]=List
+ViewTypeNames[cards]=Cards
+
+[BlockDefinition_newsletter_interests]
+Name=Articles for your interests
+Handler=CjwNewsletterInterestsBlockHandler
+Group=mail
+Category=basic
+ViewTypes[]=default
+
+[BlockDefinition_newsletter_condition]
+Name=Conditional blocks
+Handler=CjwNewsletterConditionBlockHandler
+Group=mail
+Category=containers
+ViewTypes[]=default
+IsContainer=1
+Placeholders[]=main
+
+[MailBlock_newsletter_articles]
+HtmlTemplate=design:newsletter/layout/block/newsletter_articles.tpl
+TextTemplate=design:newsletter/layout/block_text/newsletter_articles.tpl
+
+[MailBlock_newsletter_interests]
+HtmlTemplate=design:newsletter/layout/block/newsletter_interests.tpl
+TextTemplate=design:newsletter/layout/block_text/newsletter_interests.tpl
+
+[MailBlock_newsletter_condition]
+HtmlTemplate=design:newsletter/layout/block/newsletter_condition.tpl
+TextTemplate=design:newsletter/layout/block_text/newsletter_condition.tpl
+
 [MailBlock_title]
 HtmlTemplate=design:newsletter/layout/block/title.tpl
 TextTemplate=design:newsletter/layout/block_text/title.tpl
