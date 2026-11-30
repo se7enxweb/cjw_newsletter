@@ -1,0 +1,29 @@
+{
+    "from": "5.1.0",
+    "to": "5.2.0",
+    "comment": "Layout editions: the collection cjwnl_edition_layout (an edition object and the mail layout it is composed of).",
+    "collections": [
+        {
+            "name": "cjwnl_edition_layout",
+            "indexes": [
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "layout_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_edition_layout_layout"
+                    }
+                }
+            ]
+        }
+    ]
+}

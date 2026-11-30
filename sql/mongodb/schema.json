@@ -204,6 +204,28 @@
             ]
         },
         {
+            "name": "cjwnl_edition_layout",
+            "indexes": [
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "layout_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_edition_layout_layout"
+                    }
+                }
+            ]
+        },
+        {
             "name": "cjwnl_edition_send",
             "indexes": [
                 {

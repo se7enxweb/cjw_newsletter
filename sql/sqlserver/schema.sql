@@ -3,12 +3,12 @@
 -- schema handler of the engine; do not edit by hand. A new installation creates the same tables from
 -- share/db_schema.dba; this file is for a database administrator who creates them by hand.
 -- Tables: cjwnl_ab_test, cjwnl_ab_variant, cjwnl_approval, cjwnl_article_pool, cjwnl_blacklist_item, cjwnl_edition,
---   cjwnl_edition_article, cjwnl_edition_send, cjwnl_edition_send_item, cjwnl_edition_send_output, cjwnl_import,
---   cjwnl_import_mapping, cjwnl_interest, cjwnl_link, cjwnl_link_click, cjwnl_list, cjwnl_mailbox,
---   cjwnl_mailbox_item, cjwnl_mailin_address, cjwnl_mailin_message, cjwnl_migration_log, cjwnl_open,
---   cjwnl_schedule, cjwnl_schedule_log, cjwnl_send_batch, cjwnl_sms_code, cjwnl_sms_inbound, cjwnl_sms_message,
---   cjwnl_stat_total, cjwnl_subscription, cjwnl_test_group, cjwnl_segment, cjwnl_throttle_state, cjwnl_user,
---   cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member
+--   cjwnl_edition_article, cjwnl_edition_layout, cjwnl_edition_send, cjwnl_edition_send_item,
+--   cjwnl_edition_send_output, cjwnl_import, cjwnl_import_mapping, cjwnl_interest, cjwnl_link, cjwnl_link_click,
+--   cjwnl_list, cjwnl_mailbox, cjwnl_mailbox_item, cjwnl_mailin_address, cjwnl_mailin_message,
+--   cjwnl_migration_log, cjwnl_open, cjwnl_schedule, cjwnl_schedule_log, cjwnl_send_batch, cjwnl_sms_code,
+--   cjwnl_sms_inbound, cjwnl_sms_message, cjwnl_stat_total, cjwnl_subscription, cjwnl_test_group, cjwnl_segment,
+--   cjwnl_throttle_state, cjwnl_user, cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member
 
 CREATE TABLE cjwnl_ab_test (
   id INT IDENTITY(1,1) NOT NULL,
@@ -116,6 +116,15 @@ CREATE TABLE cjwnl_edition_article (
 ALTER TABLE cjwnl_edition_article ADD CONSTRAINT [PK_cjwnl_edition_article] PRIMARY KEY (id);
 CREATE UNIQUE INDEX [cjwnl_edition_article_edition] ON cjwnl_edition_article (edition_contentobject_id, contentobject_id);
 CREATE INDEX [cjwnl_edition_article_object] ON cjwnl_edition_article (contentobject_id);
+
+CREATE TABLE cjwnl_edition_layout (
+  contentobject_id INT CONSTRAINT [DF_cjwnl_edition_layout_contentobject_id] DEFAULT 0 NOT NULL,
+  layout_id INT CONSTRAINT [DF_cjwnl_edition_layout_layout_id] DEFAULT 0 NOT NULL,
+  created INT CONSTRAINT [DF_cjwnl_edition_layout_created] DEFAULT 0 NOT NULL,
+  creator_id INT CONSTRAINT [DF_cjwnl_edition_layout_creator_id] DEFAULT 0 NOT NULL
+);
+ALTER TABLE cjwnl_edition_layout ADD CONSTRAINT [PK_cjwnl_edition_layout] PRIMARY KEY (contentobject_id);
+CREATE INDEX [cjwnl_edition_layout_layout] ON cjwnl_edition_layout (layout_id);
 
 CREATE TABLE cjwnl_edition_send (
   id INT IDENTITY(1,1) NOT NULL,

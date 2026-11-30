@@ -531,6 +531,15 @@ CREATE UNIQUE INDEX cjwnl_edition_article_edition ON cjwnl_edition_article USING
 CREATE INDEX cjwnl_edition_article_object ON cjwnl_edition_article USING btree ( contentobject_id );
 ALTER TABLE ONLY cjwnl_edition_article ADD CONSTRAINT cjwnl_edition_article_pkey PRIMARY KEY ( id );
 
+CREATE TABLE IF NOT EXISTS cjwnl_edition_layout (
+  contentobject_id integer DEFAULT 0 NOT NULL,
+  layout_id integer DEFAULT 0 NOT NULL,
+  created integer DEFAULT 0 NOT NULL,
+  creator_id integer DEFAULT 0 NOT NULL
+);
+CREATE INDEX cjwnl_edition_layout_layout ON cjwnl_edition_layout USING btree ( layout_id );
+ALTER TABLE ONLY cjwnl_edition_layout ADD CONSTRAINT cjwnl_edition_layout_pkey PRIMARY KEY ( contentobject_id );
+
 CREATE SEQUENCE IF NOT EXISTS cjwnl_approval_id_seq
   START 1
   INCREMENT 1
