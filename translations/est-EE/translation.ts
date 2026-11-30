@@ -7587,4 +7587,251 @@ Kui te seda taotlust ei saatnud, eirake seda meili: midagi ei muutu.</translatio
         <translation>„%name“, saadetud %date: %sent / %items meili</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>TI-teenus ei ole saadaval.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Teil ei ole lubatud TI-teenust kasutada.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Teil ei ole lubatud TI-teenuse mudelit kasutada.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>TI-teenus ei ole õigesti seadistatud.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>TI-teenust ei tohi selle väljaande jaoks kasutada: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>TI-teenus ei andnud vastust.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>TI-teenus ei andnud kasutatavaid ettepanekuid. Proovige uuesti.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>TI-teenuse vastust ei saanud lugeda.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Päring TI-teenusele ebaõnnestus.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>TI ülevaatus ei leidnud midagi.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Väljaanne on ülevaatuse piirist pikem: üle vaadati ainult esimesed %count märki.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Väljaannet ei leitud.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Väljaannet ei saanud kuvada.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>See ei ole uudiskirja väljaanne.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Vastu võetakse ainult POST-päringuid.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Tundmatu käsk.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Teil ei ole lubatud uudiskirju saata.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Teksti kontroll: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>teadmata</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Teemas on %length märki; üle %limit lõigatakse telefonides sageli ära.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Eelpäises (klass %class) on %length märki; soovitatav on kõige rohkem %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Teemal puudub eelpäis (element klassiga %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Tellimuse tühistamise link puudub.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Kohustuslik tekst „%text“ puudub (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Pildil puudub alternatiivtekst.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Lingil puudub siht.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Linkide kontroll leidis, et see aadress ei kehti (viimati kontrollitud: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Linkide kontroll ei ole seda aadressi veel kontrollinud.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Teema on peamiselt suurtähtedega, mida rämpspostifiltrid sageli karistavad.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Teemas on %count hüüumärki; üle %limit käivitavad sageli rämpspostifiltrid.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-versioonis on pilte, kuid ainult %count märki teksti (soovitatav vähemalt %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Objekti „%object“ väli „%field“ sisaldab endiselt TI-teksti, mida keegi pole kontrollinud.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Teksti kontroll</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Teksti kontroll ei leidnud midagi.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Leiud on hoiatused ega peata saatmist, välja arvatud juhul, kui administraator on mõne kontrolli muutnud blokeerivaks. Testsaatmist ei peatata kunagi.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Leid</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Väljundvorming</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kus</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokeerib saatmise</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>märkus</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>hoiatus</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>väljaanne</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>TI — kontrolli</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Kasuta</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>TI-teenuselt küsitakse …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>õigekiri</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>toon</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>rämpspostifilter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ebaselge</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Teemaettepanekud</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>TI-teenus pakub väljaande sisu põhjal välja teemasid A/B-testi jaoks. Kasuta paneb ettepaneku esimesse tühja teemavarianti; midagi, mida olete sisestanud, ei asendata. Kontrollige iga ettepanekut enne saatmist.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Paku teemasid</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Igas teemavariandis on tekst: tühjendage üks, et ettepanekut kasutada.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>TI ülevaatus</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>TI-teenus vaatab teksti üle õigekirja, grammatika, tooni ja sõnastuse osas, mis rämpspostifiltritele ei meeldi. Leiud on vihjed; väljaandes ei muudeta midagi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Keel</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Vaata tekst üle</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>TI-teenusele saadetakse ainult väljaande enda sisu lahendamata kohatäidetega; tellijate andmeid ei saadeta.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>TI ettepanek</translation>
+    </message>
+</context>
 </TS>

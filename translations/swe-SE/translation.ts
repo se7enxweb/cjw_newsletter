@@ -8578,4 +8578,251 @@ Om du inte skickade denna begäran kan du bortse från detta meddelande: ingenti
         <translation>Borttagen från nyhetsbrevets svartlista</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI-tjänsten är inte tillgänglig.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Du får inte använda AI-tjänsten.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Du får inte använda AI-tjänstens modell.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI-tjänsten är inte korrekt konfigurerad.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>AI-tjänsten får inte användas för denna utgåva: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI-tjänsten gav inget svar.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI-tjänsten gav inga användbara förslag. Försök igen.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI-tjänstens svar kunde inte läsas.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Förfrågan till AI-tjänsten misslyckades.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI-granskningen hittade ingenting.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Utgåvan är längre än granskningsgränsen: bara de första %count tecknen granskades.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Utgåvan kunde inte hittas.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Utgåvan kunde inte renderas.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Detta är inte en nyhetsbrevsutgåva.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Endast POST-förfrågningar accepteras.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Okänt kommando.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Du får inte skicka nyhetsbrev.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Textkontroll: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>okänt</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Ämnet har %length tecken; mer än %limit kapas ofta på telefoner.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Förhandstexten (klass %class) har %length tecken; högst %limit rekommenderas.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Temat har ingen förhandstext (ett element med klassen %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ingen avregistreringslänk.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Den obligatoriska texten ”%text” saknas (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>En bild saknar alternativ text.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>En länk saknar mål.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Länkkontrollen fann denna adress ogiltig (senast kontrollerad: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Länkkontrollen har ännu inte kontrollerat denna adress.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Ämnet är mest skrivet med versaler, vilket skräppostfilter ofta straffar.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Ämnet har %count utropstecken; fler än %limit utlöser ofta skräppostfilter.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-versionen har bilder men bara %count tecken text (minst %limit rekommenderas).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Fältet ”%field” i ”%object” innehåller fortfarande AI-text som ingen har kontrollerat.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Textkontroll</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Textkontrollen hittade ingenting.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Fynd är varningar och stoppar inte utskicket, om inte administratören har gjort en kontroll blockerande. Ett testutskick stoppas aldrig.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Fynd</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Utdataformat</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Var</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blockerar utskicket</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>anmärkning</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>varning</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>utgåvan</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kontrollera</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Använd</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Frågar AI-tjänsten …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>stavning</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatik</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>skräppostfilter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>otydligt</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Ämnesförslag</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI-tjänsten föreslår ämnen för A/B-testet utifrån utgåvans innehåll. Använd lägger ett förslag i den första tomma ämnesvarianten; inget du har skrivit ersätts. Kontrollera varje förslag innan du skickar.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Föreslå ämnen</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Alla ämnesvarianter innehåller text: töm en för att använda ett förslag.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI-granskning</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI-tjänsten granskar texten med avseende på stavning, grammatik, ton och formuleringar som skräppostfilter ogillar. Fynden är tips; ingenting i utgåvan ändras.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Språk</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Granska texten</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Endast utgåvans eget innehåll skickas till AI-tjänsten, med platshållarna olösta; inga prenumerantdata.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI-förslag</translation>
+    </message>
+</context>
 </TS>

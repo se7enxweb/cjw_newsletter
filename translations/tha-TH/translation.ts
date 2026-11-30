@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot; ส่งเมื่อ %date: ส่งแล้ว %sent จาก %items อีเมล</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>บริการ AI ไม่พร้อมใช้งาน</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ใช้บริการ AI</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ใช้โมเดลของบริการ AI</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>บริการ AI ไม่ได้กำหนดค่าอย่างถูกต้อง</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ไม่สามารถใช้บริการ AI กับฉบับนี้ได้: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>บริการ AI ไม่ได้ให้คำตอบ</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>บริการ AI ไม่ได้ให้ข้อเสนอที่ใช้ได้ โปรดลองอีกครั้ง</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ไม่สามารถอ่านคำตอบของบริการ AI ได้</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>คำขอไปยังบริการ AI ล้มเหลว</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>การตรวจทานโดย AI ไม่พบสิ่งใด</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ฉบับนี้ยาวเกินขีดจำกัดการตรวจทาน: ตรวจทานเฉพาะ %count อักขระแรก</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ไม่พบฉบับนี้</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ไม่สามารถแสดงผลฉบับนี้ได้</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>นี่ไม่ใช่ฉบับของจดหมายข่าว</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>รับเฉพาะคำขอ POST เท่านั้น</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>คำสั่งที่ไม่รู้จัก</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>คุณไม่ได้รับอนุญาตให้ส่งจดหมายข่าว</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>การตรวจข้อความ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ไม่ทราบ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>หัวเรื่องมี %length อักขระ เกิน %limit มักถูกตัดบนโทรศัพท์</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ข้อความพรีเฮดเดอร์ (คลาส %class) มี %length อักขระ แนะนำไม่เกิน %limit</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>สกินไม่มีพรีเฮดเดอร์ (องค์ประกอบที่มีคลาส %class)</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>ไม่มีลิงก์ยกเลิกการสมัครรับ</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ไม่มีข้อความที่จำเป็น "%text" (%part)</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>มีรูปภาพที่ไม่มีข้อความแทน</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>มีลิงก์ที่ไม่มีปลายทาง</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>การตรวจลิงก์พบว่าที่อยู่นี้ไม่ถูกต้อง (ตรวจล่าสุด: %checked)</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>การตรวจลิงก์ยังไม่ได้ตรวจที่อยู่นี้</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>หัวเรื่องเป็นตัวพิมพ์ใหญ่เป็นส่วนใหญ่ ซึ่งตัวกรองสแปมมักลงโทษ</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>หัวเรื่องมีเครื่องหมายอัศเจรีย์ %count ตัว มากกว่า %limit มักทำให้ตัวกรองสแปมทำงาน</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>เวอร์ชัน HTML มีรูปภาพแต่มีข้อความเพียง %count อักขระ (แนะนำอย่างน้อย %limit)</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>ฟิลด์ "%field" ของ "%object" ยังมีข้อความจาก AI ที่ยังไม่มีใครตรวจ</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>การตรวจข้อความ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ตกลง</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>การตรวจข้อความไม่พบสิ่งใด</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>สิ่งที่พบเป็นคำเตือนและไม่หยุดการส่ง เว้นแต่ผู้ดูแลระบบตั้งการตรวจให้เป็นการบล็อก การส่งทดสอบจะไม่ถูกหยุดเลย</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>สิ่งที่พบ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>รูปแบบเอาต์พุต</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ที่ใด</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>บล็อกการส่ง</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>หมายเหตุ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>คำเตือน</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ฉบับนี้</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ตรวจสอบ</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ใช้</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>กำลังถามบริการ AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>การสะกด</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ไวยากรณ์</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>น้ำเสียง</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ตัวกรองสแปม</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ไม่ชัดเจน</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ข้อเสนอหัวเรื่อง</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>บริการ AI เสนอหัวเรื่องสำหรับการทดสอบ A/B จากเนื้อหาของฉบับ ใช้ จะใส่ข้อเสนอลงในตัวแปรหัวเรื่องที่ว่างอันแรก สิ่งที่คุณพิมพ์จะไม่ถูกแทนที่ โปรดตรวจทุกข้อเสนอก่อนส่ง</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>เสนอหัวเรื่อง</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ตัวแปรหัวเรื่องทุกอันมีข้อความแล้ว: ล้างหนึ่งอันเพื่อใช้ข้อเสนอ</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>การตรวจทานโดย AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>บริการ AI ตรวจทานข้อความด้านการสะกด ไวยากรณ์ น้ำเสียง และถ้อยคำที่ตัวกรองสแปมไม่ชอบ สิ่งที่พบเป็นเพียงคำแนะนำ จะไม่มีการเปลี่ยนแปลงใดในฉบับ</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ภาษา</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ตรวจทานข้อความ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ส่งเฉพาะเนื้อหาของฉบับเองไปยังบริการ AI โดยไม่แทนค่าตัวยึดตำแหน่ง ไม่มีข้อมูลของผู้สมัครรับ</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ข้อเสนอจาก AI</translation>
+    </message>
+</context>
 </TS>

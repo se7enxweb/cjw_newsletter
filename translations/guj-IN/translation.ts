@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot;, %date એ મોકલેલ: %items માંથી %sent મેઇલ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI સેવા ઉપલબ્ધ નથી.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>આપને AI સેવા વાપરવાની પરવાનગી નથી.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>આપને AI સેવાનું મૉડલ વાપરવાની પરવાનગી નથી.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI સેવા યોગ્ય રીતે ગોઠવાયેલી નથી.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>આ અંક માટે AI સેવા વાપરી શકાતી નથી: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI સેવાએ કોઈ જવાબ આપ્યો નહીં.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI સેવાએ ઉપયોગી સૂચનો આપ્યાં નહીં. ફરી પ્રયાસ કરો.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI સેવાનો જવાબ વાંચી શકાયો નહીં.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI સેવાને મોકલેલી વિનંતી નિષ્ફળ ગઈ.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI સમીક્ષાને કંઈ મળ્યું નહીં.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>અંક સમીક્ષા મર્યાદા કરતાં લાંબો છે: ફક્ત પહેલા %count અક્ષરોની સમીક્ષા થઈ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>અંક મળ્યો નહીં.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>અંક રેન્ડર થઈ શક્યો નહીં.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>આ ન્યૂઝલેટરનો અંક નથી.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ફક્ત POST વિનંતીઓ સ્વીકારાય છે.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>અજ્ઞાત આદેશ.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>આપને ન્યૂઝલેટર મોકલવાની પરવાનગી નથી.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>લખાણ તપાસ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>અજ્ઞાત</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>વિષયમાં %length અક્ષરો છે; %limit થી વધુ ઘણીવાર ફોન પર કપાઈ જાય છે.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>પ્રીહેડર (ક્લાસ %class) માં %length અક્ષરો છે; વધુમાં વધુ %limit ની ભલામણ છે.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>સ્કિનમાં કોઈ પ્રીહેડર નથી (ક્લાસ %class વાળું ઘટક).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>કોઈ અનસબ્સ્ક્રાઇબ લિંક નથી.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>આવશ્યક લખાણ "%text" ખૂટે છે (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>એક છબીનું કોઈ વૈકલ્પિક લખાણ નથી.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>એક લિંકનું કોઈ લક્ષ્ય નથી.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>લિંક તપાસે આ સરનામું અમાન્ય જોયું (છેલ્લી તપાસ: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>લિંક તપાસે હજી આ સરનામું તપાસ્યું નથી.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>વિષય મોટે ભાગે મોટા અક્ષરોમાં છે, જેને સ્પામ ફિલ્ટર ઘણીવાર દંડિત કરે છે.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>વિષયમાં %count ઉદ્ગારચિહ્નો છે; %limit થી વધુ ઘણીવાર સ્પામ ફિલ્ટર સક્રિય કરે છે.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML સંસ્કરણમાં છબીઓ છે પણ ફક્ત %count અક્ષર લખાણ છે (ઓછામાં ઓછા %limit ની ભલામણ).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" ના ફીલ્ડ "%field" માં હજી પણ AI નું લખાણ છે જે કોઈએ તપાસ્યું નથી.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>લખાણ તપાસ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ઠીક છે</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>લખાણ તપાસને કંઈ મળ્યું નહીં.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>તારણો ચેતવણીઓ છે અને મોકલણી અટકાવતા નથી, સિવાય કે એડમિનિસ્ટ્રેટરે કોઈ તપાસને અવરોધક બનાવી હોય. ટેસ્ટ મોકલણી ક્યારેય અટકાવાતી નથી.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>તારણ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>આઉટપુટ ફૉર્મેટ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ક્યાં</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>મોકલણી અટકાવે છે</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>નોંધ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ચેતવણી</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>અંક</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — તપાસો</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>વાપરો</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI સેવાને પૂછાઈ રહ્યું છે …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>જોડણી</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>વ્યાકરણ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>લહેજો</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>સ્પામ ફિલ્ટર</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>અસ્પષ્ટ</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>વિષયનાં સૂચનો</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI સેવા અંકની સામગ્રીમાંથી A/B ટેસ્ટ માટે વિષયો સૂચવે છે. વાપરો સૂચનને પહેલા ખાલી વિષય-પ્રકારમાં મૂકે છે; આપે લખેલું કંઈ બદલાતું નથી. મોકલતા પહેલાં દરેક સૂચન તપાસો.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>વિષયો સૂચવો</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>દરેક વિષય-પ્રકારમાં લખાણ છે: સૂચન વાપરવા માટે એકને ખાલી કરો.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI સમીક્ષા</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI સેવા લખાણની જોડણી, વ્યાકરણ, લહેજો અને સ્પામ ફિલ્ટરને ન ગમતા શબ્દપ્રયોગની સમીક્ષા કરે છે. તારણો સંકેતો છે; અંકમાં કંઈ બદલાતું નથી.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ભાષા</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>લખાણની સમીક્ષા કરો</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI સેવાને ફક્ત અંકની પોતાની સામગ્રી, વણઉકેલ્યા પ્લેસહોલ્ડર સાથે, મોકલાય છે; સબ્સ્ક્રાઇબરનો કોઈ ડેટા નહીં.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI સૂચન</translation>
+    </message>
+</context>
 </TS>

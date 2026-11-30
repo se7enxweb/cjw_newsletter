@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>«%name», надіслано %date: %sent із %items листів</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Сервіс ШІ недоступний.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Вам не дозволено використовувати сервіс ШІ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Вам не дозволено використовувати модель сервісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Сервіс ШІ налаштовано неправильно.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Сервіс ШІ не можна використовувати для цього випуску: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Сервіс ШІ не дав відповіді.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Сервіс ШІ не дав придатних пропозицій. Спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Не вдалося прочитати відповідь сервісу ШІ.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Запит до сервісу ШІ не виконано.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Перевірка ШІ нічого не знайшла.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Випуск довший за ліміт перевірки: перевірено лише перші %count символів.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Випуск не знайдено.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Не вдалося сформувати випуск.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Це не випуск розсилки.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Приймаються лише запити POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Невідома команда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Вам не дозволено надсилати розсилки.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Перевірка тексту: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>невідомо</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>У темі %length символів; понад %limit на телефонах часто обрізається.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>У прехедері (клас %class) %length символів; рекомендовано не більше %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Тема оформлення не має прехедера (елемента з класом %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Немає посилання для відписки.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Бракує обов’язкового тексту «%text» (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Зображення не має альтернативного тексту.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Посилання не має цілі.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Перевірка посилань визнала цю адресу недійсною (остання перевірка: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Перевірка посилань ще не перевіряла цю адресу.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Тема написана переважно великими літерами, за що спам-фільтри часто карають.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>У темі %count знаків оклику; понад %limit часто спрацьовують спам-фільтри.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML-версія має зображення, але лише %count символів тексту (рекомендовано щонайменше %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Поле «%field» об’єкта «%object» досі містить текст ШІ, який ніхто не перевірив.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Перевірка тексту</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Перевірка тексту нічого не знайшла.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Зауваження є попередженнями й не зупиняють надсилання, якщо тільки адміністратор не зробив перевірку блокувальною. Тестове надсилання ніколи не зупиняється.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Зауваження</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Формат виводу</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Де</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>блокує надсилання</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>примітка</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>попередження</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>випуск</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ШІ — перевірити</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Використати</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Запит до сервісу ШІ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>орфографія</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам-фільтр</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>незрозуміло</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Пропозиції теми</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Сервіс ШІ пропонує теми для A/B-тесту на основі вмісту випуску. «Використати» вставляє пропозицію в перший порожній варіант теми; нічого з того, що ви ввели, не замінюється. Перевірте кожну пропозицію перед надсиланням.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Запропонувати теми</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Усі варіанти теми містять текст: очистьте один, щоб використати пропозицію.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Перевірка ШІ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Сервіс ШІ перевіряє текст на орфографію, граматику, тон і формулювання, які не люблять спам-фільтри. Зауваження — це підказки; у випуску нічого не змінюється.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Мова</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Перевірити текст</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>До сервісу ШІ надсилається лише власний вміст випуску з нерозкритими заповнювачами; жодних даних підписників.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Пропозиція ШІ</translation>
+    </message>
+</context>
 </TS>

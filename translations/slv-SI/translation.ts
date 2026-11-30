@@ -7587,4 +7587,251 @@ prejeli smo zahtevo po e-pošti za odjavo tega naslova od našega novičnika. Za
         <translation>„%name“, poslano %date: poslanih %sent od %items sporočil</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Storitev UI ni na voljo.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Storitve UI ne smete uporabljati.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Modela storitve UI ne smete uporabljati.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Storitev UI ni pravilno nastavljena.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Storitve UI ni dovoljeno uporabiti za to izdajo: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Storitev UI ni dala odgovora.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Storitev UI ni dala uporabnih predlogov. Poskusite znova.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Odgovora storitve UI ni bilo mogoče prebrati.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Zahteva za storitev UI ni uspela.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Pregled UI ni našel ničesar.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Izdaja je daljša od omejitve pregleda: pregledanih je bilo le prvih %count znakov.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Izdaje ni bilo mogoče najti.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Izdaje ni bilo mogoče upodobiti.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>To ni izdaja glasila.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Sprejete so samo zahteve POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Neznan ukaz.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Glasil ne smete pošiljati.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Preverjanje besedila: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>neznano</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Zadeva ima %length znakov; več kot %limit se na telefonih pogosto odreže.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Predglava (razred %class) ima %length znakov; priporočeno je največ %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Preobleka nima predglave (elementa z razredom %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Ni povezave za odjavo.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Manjka obvezno besedilo "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Slika nima nadomestnega besedila.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Povezava nima cilja.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Preverjanje povezav je ta naslov označilo kot neveljaven (zadnje preverjanje: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Preverjanje povezav tega naslova še ni preverilo.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Zadeva je večinoma z velikimi črkami, kar filtri za neželeno pošto pogosto kaznujejo.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Zadeva ima %count klicajev; več kot %limit pogosto sproži filtre za neželeno pošto.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Različica HTML ima slike, a le %count znakov besedila (priporočeno vsaj %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Polje "%field" objekta "%object" še vedno vsebuje besedilo UI, ki ga ni nihče preveril.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Preverjanje besedila</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>V redu</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Preverjanje besedila ni našlo ničesar.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Ugotovitve so opozorila in ne ustavijo pošiljanja, razen če je skrbnik neko preverjanje nastavil kot blokirajoče. Testno pošiljanje se nikoli ne ustavi.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Ugotovitev</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Izhodna oblika</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kje</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokira pošiljanje</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>opomba</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>opozorilo</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>izdaja</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>UI — preveri</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Uporabi</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Poizvedovanje pri storitvi UI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>pravopis</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>slovnica</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filter za neželeno pošto</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>nejasno</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Predlogi zadeve</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Storitev UI predlaga zadeve za test A/B na podlagi vsebine izdaje. Uporabi vstavi predlog v prvo prazno različico zadeve; nič, kar ste vnesli, se ne zamenja. Pred pošiljanjem preverite vsak predlog.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Predlagaj zadeve</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Vse različice zadeve vsebujejo besedilo: izpraznite eno, da uporabite predlog.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Pregled UI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Storitev UI pregleda besedilo glede pravopisa, slovnice, tona in izrazov, ki jih filtri za neželeno pošto ne marajo. Ugotovitve so namigi; v izdaji se nič ne spremeni.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Jezik</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Preglej besedilo</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Storitvi UI se pošlje samo lastna vsebina izdaje z nerazrešenimi ograditvami; nobenih podatkov naročnikov.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Predlog UI</translation>
+    </message>
+</context>
 </TS>

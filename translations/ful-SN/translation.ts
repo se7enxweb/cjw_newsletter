@@ -7587,4 +7587,251 @@ So wanaa an nelli ɗaɓɓitgol ngoo, jaɓu iimeel ndee ko alaa: alaa ko wayloo.<
         <translation>&quot;%name&quot;, neldaama %date: %sent e iimeelji %items</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Carwol AI heɓaaka.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>A yamiraaka huutoraade carwol AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>A yamiraaka huutoraade misal carwol AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Carwol AI teelaaka no haanirta.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Carwol AI huutortaake e yaltannde ndee: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Carwol AI jaabaaki.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Carwol AI hokkaani miijooji huutoreteeji. Etu kadi.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Jaabawol carwol AI janngaaka.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ɗaɓɓaande carwol AI njaltaani.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ƴeewndo AI heɓaani hay huunde.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Yaltannde ndee ɓurii juutde keerol ƴeewndo: alkuluuje %count adiiɗe tan ƴeewaa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Yaltannde ndee yiytaaka.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Yaltannde ndee hollaaka.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ɗum wonaa yaltannde ɓaawo-anndinol.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ɗaɓɓaanɗe POST tan jaɓetee.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Yamiroore anndaaka.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>A yamiraaka neldude ɓaawo-anndinol.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Ƴeewndo binndol: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>anndaaka</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tiitoonde ndee ina jogii alkuluuje %length; ko ɓuri %limit ina taƴetee e njogaaje.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Tiitoonde adiinde (klaas %class) ina jogii alkuluuje %length; ko ɓuri heewde ko %limit wasiyaama.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Mbaydi ndi alaa tiitoonde adiinde (geɗal jogiingal klaas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Alaa jokkol acc tokkitaagol.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Binndol haanngol "%text" ngol alaa (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Natal gootal alaa binndol lomtingol.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Jokkol gootol alaa ɗo yahata.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Ƴeewndo jokkolɗe tawii ñiiɓirde ndee moƴƴaani (ƴeewndo sakkitiiɗo: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Ƴeewndo jokkolɗe ƴeewaani ñiiɓirde ndee tawo.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tiitoonde ndee ko alkuluuje mawɗe e ko ɓuri heewde, ɗum noon ceɗɗe spam ina lepta ɗum ko heewi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tiitoonde ndee ina jogii maandeeji haaynaali %count; ko ɓuri %limit ina fintina ceɗɗe spam ko heewi.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Yamre HTML ina jogii nate kono alkuluuje binndol %count tan (wasiyaama hay %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Geɗal "%field" e "%object" ina jogii tawo binndol AI ngol hay gooto ƴeewaani.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Ƴeewndo binndol</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ɗum moƴƴii</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ƴeewndo binndol heɓaani hay huunde.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Ko yiytaa ko jeertine, ɗi ndartintaa neldagol, si tawii jiiloowo oo waɗaani ƴeewndo haɗoowo. Neldagol ƴeewndo darnataake abada.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Ko yiytaa</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format yaltirde</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hol to</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ina haɗa neldagol</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>tintinol</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>jeertinol</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>yaltannde ndee</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ƴeewto</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Huutoro</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ina naamnee carwol AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>binndi</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>jeɗɗol ɗemngal</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>hito</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ceɗol spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>laaɓaani</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Miijooji tiitoonde</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Carwol AI ina wasiya tiitooɗe ngam ƴeewndo A/B iwde e loowdi yaltannde ndee. Huutoro ina waɗa miijo e mbaydi tiitoonde adiinde mehiinde; alaa ko mbinndu-ɗaa lomtinte. Ƴeewto miijo kala hade neldude.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Wasiyo tiitooɗe</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Mbaydi tiitoonde kala ina jogii binndol: momtu gooto ngam huutoraade miijo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Ƴeewndo AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Carwol AI ina ƴeewa binndol ngol e binndi, jeɗɗol ɗemngal, hito e konngi ɗi ceɗɗe spam njiɗaa. Ko yiytaa ko tintine; alaa ko waylotee e yaltannde ndee.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Ɗemngal</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Ƴeewto binndol</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Loowdi yaltannde ndee tan neldetee carwol AI, e nokkuuje ɗe kawritaaka; alaa humpito tokkitooɓe.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Miijo AI</translation>
+    </message>
+</context>
 </TS>

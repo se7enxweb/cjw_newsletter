@@ -7590,4 +7590,251 @@ tlhobghachvam DangeHbe&apos;chugh, De&apos;wI&apos; QInvam yIbuSHa&apos;: pagh c
         <translation>&quot;%name&quot;, %date ngeHlu&apos;ta&apos;: %sent / %items De&apos;wI&apos; QIn</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>De'wI' val QaH lo'laHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>De'wI' val QaH Dalo'meH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>De'wI' val QaH tIq Dalo'meH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>De'wI' val QaH lughbe'qu'moHlu'.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>QIn nav chovnatlhvamvaD De'wI' val QaH lo'laHbe'lu': %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>De'wI' val QaH jangbe'.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>De'wI' val QaH ghItlhmey lo'laHbogh nobbe'. yInIDqa'.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>De'wI' val QaH jang laDlaHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>De'wI' val QaHvaD tlhobghach Qapbe'pu'.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>De'wI' val noD pagh tu'.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>QIn nav chovnatlh nI' law' noDmeH veH nI' puS: ngutlh %count wa'DIch neH noDlu'.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>QIn nav chovnatlh tu'laHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>QIn nav chovnatlh 'aghlaHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>QIn nav chovnatlh ghaHbe'.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST tlhobmey neH laj.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ra'ghach Sovbe'lu'bogh.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>QIn navmey DangeHmeH chaw' Daghajbe'.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ghItlh noDghach: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>Sovbe'lu'</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>QIn pong ngutlh %length ghaj; %limit ngutlh law' tu'lu'chugh, ghogh HablI'Daq pe'lu'qu'.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>nav nach wa'DIch (Segh %class) ngutlh %length ghaj; %limit ngutlh neH chup.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Dir nav nach wa'DIch ghajbe' (Doch Segh %class ghajbogh).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>jeSghach yImev rarwI'Hom tu'lu'be'.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ghItlh ponlu'bogh "%text" tu'lu'be' (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>mIllogh wa' latlh ghItlh ghajbe'.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>rarwI'Hom wa' Ququ' ghajbe'.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>rarwI'Hom noDghach Daqvam lo'laHbe'lu' 'e' tu' (noDghach Qav: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>rarwI'Hom noDghach Daqvam noDbe' 'ach.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>QIn pong ngutlh tIn law' ghaj, 'ej ngutlh tIn law' tu'DI' QIn naQ wIghoS 'IjwI'mey ghaHmey bIjqu'.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>QIn pong mu'ghom Qoch rItlh %count ghaj; %limit law' tu'lu'chugh QIn naQ 'IjwI'mey vemqu'.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML mIllogh ghaj, 'ach ghItlh ngutlh %count neH ghaj (%limit ngutlh puS chup).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" yoS "%field" De'wI' val ghItlh ghajtaH — pagh noDpu'.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ghItlh noDghach</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>lu'</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ghItlh noDghach pagh tu'.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>ghu'mey tu'lu'bogh ghuHmoHmey ghaH, ngeHghach mevmoHbe' — noDghach wa' bachmoHwI' chenmoHpu'chugh loH neH mevmoH. waH ngeHghach not mevmoHlu'.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>ghu' tu'lu'bogh</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>'aghmeH Segh</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>nuqDaq</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ngeHghach bot</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>qonwI'</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ghuHmoH</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>QIn nav chovnatlh</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>De'wI' val — yInoD</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>yIlo'</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>De'wI' val QaH yu'lu'taH …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ngutlh ghItlhghach</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>pab</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ghogh Segh</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>QIn naQ wIghoS 'IjwI'</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>Huvbe'</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>QIn pong chupmey</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>QIn nav chovnatlh ngaSbogh De'vo' A/B waHvaD QIn pongmey chup De'wI' val QaH. yIlo' chup lan QIn pong Segh chIm wa'DIchDaq; ghItlhpu'bogh Doch pagh tamlu'. bIngeHpa' chup Hoch yInoD.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>QIn pongmey yIchup</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>QIn pong Segh Hoch ghItlh ghaj: chup Dalo'meH wa' yIchImmoH.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>De'wI' val noD</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ngutlh ghItlhghach, pab, ghogh Segh, mu'mey QIn naQ wIghoS 'IjwI'mey muSbogh je noD De'wI' val QaH. ghu'mey tu'lu'bogh qeSmey neH ghaH; QIn nav chovnatlhDaq pagh choHlu'.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Hol</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ghItlh yInoD</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>De'wI' val QaHvaD QIn nav chovnatlh De' neH ngeHlu', Daqmey lanlu'bogh tamlu'be'; jeSwI'pu' De' pagh ngeHlu'.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>De'wI' val chup</translation>
+    </message>
+</context>
 </TS>

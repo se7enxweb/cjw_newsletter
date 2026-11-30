@@ -7587,4 +7587,251 @@ Ja šo pieprasījumu nesūtījāt jūs, ignorējiet šo e-pasta ziņojumu: nekas
         <translation>„%name“, nosūtīts %date: %sent no %items e-pasta ziņojumiem</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>MI pakalpojums nav pieejams.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Jums nav atļauts izmantot MI pakalpojumu.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Jums nav atļauts izmantot MI pakalpojuma modeli.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>MI pakalpojums nav pareizi konfigurēts.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>MI pakalpojumu nedrīkst izmantot šim izdevumam: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>MI pakalpojums nesniedza atbildi.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>MI pakalpojums nesniedza izmantojamus priekšlikumus. Mēģiniet vēlreiz.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>MI pakalpojuma atbildi nevarēja nolasīt.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Pieprasījums MI pakalpojumam neizdevās.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>MI pārskatīšana neko neatrada.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Izdevums ir garāks par pārskatīšanas ierobežojumu: tika pārskatītas tikai pirmās %count rakstzīmes.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Izdevumu nevarēja atrast.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Izdevumu nevarēja atveidot.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Tas nav biļetena izdevums.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Tiek pieņemti tikai POST pieprasījumi.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Nezināma komanda.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Jums nav atļauts sūtīt biļetenus.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Teksta pārbaude: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nezināms</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tematā ir %length rakstzīmes; vairāk nekā %limit tālruņos bieži tiek nogriezts.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Priekšgalvenē (klase %class) ir %length rakstzīmes; ieteicams ne vairāk kā %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Apvalkam nav priekšgalvenes (elementa ar klasi %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nav abonementa atteikšanas saites.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Trūkst obligātā teksta “%text” (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Attēlam nav alternatīvā teksta.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Saitei nav mērķa.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Saišu pārbaude atzina šo adresi par nederīgu (pēdējā pārbaude: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Saišu pārbaude šo adresi vēl nav pārbaudījusi.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Temats lielākoties ir ar lielajiem burtiem, ko surogātpasta filtri bieži soda.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tematā ir %count izsaukuma zīmes; vairāk nekā %limit bieži iedarbina surogātpasta filtrus.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML versijā ir attēli, bet tikai %count teksta rakstzīmes (ieteicams vismaz %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Objekta “%object” laukā “%field” joprojām ir MI teksts, ko neviens nav pārbaudījis.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Teksta pārbaude</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Labi</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Teksta pārbaude neko neatrada.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Konstatējumi ir brīdinājumi un neaptur nosūtīšanu, ja vien administrators kādu pārbaudi nav padarījis bloķējošu. Testa nosūtīšana nekad netiek apturēta.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Konstatējums</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Izvades formāts</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kur</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bloķē nosūtīšanu</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>piezīme</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>brīdinājums</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>izdevums</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>MI — pārbaudīt</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Izmantot</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Vaicā MI pakalpojumam …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>pareizrakstība</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tonis</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>surogātpasta filtrs</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>neskaidrs</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Tematu priekšlikumi</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>MI pakalpojums no izdevuma satura piedāvā tematus A/B testam. Izmantot ievieto priekšlikumu pirmajā tukšajā temata variantā; nekas no jūsu ievadītā netiek aizstāts. Pirms nosūtīšanas pārbaudiet katru priekšlikumu.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Ieteikt tematus</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Visos temata variantos ir teksts: iztukšojiet vienu, lai izmantotu priekšlikumu.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>MI pārskatīšana</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>MI pakalpojums pārskata tekstu attiecībā uz pareizrakstību, gramatiku, toni un formulējumiem, kas nepatīk surogātpasta filtriem. Konstatējumi ir norādes; izdevumā nekas netiek mainīts.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Valoda</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Pārskatīt tekstu</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>MI pakalpojumam tiek nosūtīts tikai paša izdevuma saturs ar neatrisinātiem vietturiem; nekādu abonentu datu.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>MI priekšlikums</translation>
+    </message>
+</context>
 </TS>

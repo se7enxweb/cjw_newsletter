@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot;، %date دا يوللانغان: %items ئېلخەتتىن %sent</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىنى ئىشلەتكىلى بولمايدۇ.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>سىزنىڭ سۈنئىي ئەقىل مۇلازىمىتىنى ئىشلىتىش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>سىزنىڭ سۈنئىي ئەقىل مۇلازىمىتىنىڭ مودېلىنى ئىشلىتىش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى توغرا سەپلەنمىگەن.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىنى بۇ سان ئۈچۈن ئىشلەتكىلى بولمايدۇ: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى جاۋاب بەرمىدى.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى ئىشلەتكىلى بولىدىغان تەكلىپ بەرمىدى. قايتا سىناڭ.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىنىڭ جاۋابىنى ئوقۇغىلى بولمىدى.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىگە يوللانغان تەلەپ مەغلۇپ بولدى.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>سۈنئىي ئەقىل تەكشۈرۈشى ھېچنېمە تاپالمىدى.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>سان تەكشۈرۈش چېكىدىن ئۇزۇن: پەقەت ئالدىنقى %count ھەرپلا تەكشۈرۈلدى.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>سان تېپىلمىدى.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ساننى كۆرسەتكىلى بولمىدى.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>بۇ خەۋەر خېتىنىڭ سانى ئەمەس.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>پەقەت POST تەلەپلىرىلا قوبۇل قىلىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>نامەلۇم بۇيرۇق.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>سىزنىڭ خەۋەر خېتى يوللاش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>تېكىست تەكشۈرۈش: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>نامەلۇم</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ماۋزۇدا %length ھەرپ بار؛ %limit دىن ئارتۇقى تېلېفونلاردا دائىم كېسىلىدۇ.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ئالدىن ماۋزۇدا (%class تۈرى) %length ھەرپ بار؛ ئەڭ كۆپ بولغاندا %limit تەۋسىيە قىلىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>تېرىدە ئالدىن ماۋزۇ يوق (%class تۈرىدىكى ئېلېمېنت).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>مەشتەرىلىكتىن چىقىش ئۇلانمىسى يوق.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>زۆرۈر «%text» تېكىستى يوق (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>بىر رەسىمنىڭ ئورۇنباسار تېكىستى يوق.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>بىر ئۇلانمىنىڭ نىشانى يوق.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ئۇلانما تەكشۈرۈش بۇ ئادرېسنى ئىناۋەتسىز دەپ تاپتى (ئاخىرقى تەكشۈرۈش: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ئۇلانما تەكشۈرۈش بۇ ئادرېسنى تېخى تەكشۈرمىدى.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ماۋزۇ ئاساسەن چوڭ ھەرپلەر بىلەن يېزىلغان، ئەخلەت خەت سۈزگۈچلىرى بۇنى دائىم جازالايدۇ.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ماۋزۇدا %count ئۈندەش بەلگىسى بار؛ %limit دىن ئارتۇقى ئەخلەت خەت سۈزگۈچلىرىنى دائىم قوزغايدۇ.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML نەشرىدە رەسىملەر بار، ئەمما پەقەت %count ھەرپ تېكىست بار (ئاز دېگەندە %limit تەۋسىيە قىلىنىدۇ).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>«%object» نىڭ «%field» بۆلىكىدە تېخى ھېچكىم تەكشۈرمىگەن سۈنئىي ئەقىل تېكىستى بار.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>تېكىست تەكشۈرۈش</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>بولىدۇ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>تېكىست تەكشۈرۈش ھېچنېمە تاپالمىدى.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>بايقالمىلار ئاگاھلاندۇرۇش بولۇپ، يوللاشنى توختاتمايدۇ، باشقۇرغۇچى بىرەر تەكشۈرۈشنى توسقۇچ قىلمىغان بولسا. سىناق يوللاش ھەرگىز توختىتىلمايدۇ.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>بايقالما</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>چىقىرىش فورماتى</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>قەيەردە</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>يوللاشنى توسىدۇ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ئىزاھ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ئاگاھلاندۇرۇش</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>سان</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>سۈنئىي ئەقىل — تەكشۈر</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ئىشلەت</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىدىن سوراۋاتىدۇ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ئىملا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>گرامماتىكا</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ئاھاڭ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ئەخلەت خەت سۈزگۈچى</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ئېنىق ئەمەس</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ماۋزۇ تەكلىپلىرى</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى ساننىڭ مەزمۇنىدىن A/B سىنىقى ئۈچۈن ماۋزۇ تەكلىپ قىلىدۇ. «ئىشلەت» تەكلىپنى بىرىنچى بوش ماۋزۇ نۇسخىسىغا قويىدۇ؛ سىز يازغان ھېچنەرسە ئالماشتۇرۇلمايدۇ. يوللاشتىن بۇرۇن ھەر بىر تەكلىپنى تەكشۈرۈڭ.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ماۋزۇ تەكلىپ قىل</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ھەممە ماۋزۇ نۇسخىسىدا تېكىست بار: تەكلىپ ئىشلىتىش ئۈچۈن بىرىنى بوشىتىڭ.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>سۈنئىي ئەقىل تەكشۈرۈشى</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتى تېكىستنى ئىملا، گرامماتىكا، ئاھاڭ ۋە ئەخلەت خەت سۈزگۈچلىرى ياقتۇرمايدىغان ئىپادىلەر جەھەتتىن تەكشۈرىدۇ. بايقالمىلار كۆرسەتمە؛ ساندا ھېچنەرسە ئۆزگەرتىلمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>تىل</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>تېكىستنى تەكشۈر</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>سۈنئىي ئەقىل مۇلازىمىتىگە پەقەت ساننىڭ ئۆز مەزمۇنىلا ھەل قىلىنمىغان ئورۇن ئىگىلىرى بىلەن يوللىنىدۇ؛ مەشتەرىلەرنىڭ ھېچقانداق ئۇچۇرى يوللانمايدۇ.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>سۈنئىي ئەقىل تەكلىپى</translation>
+    </message>
+</context>
 </TS>

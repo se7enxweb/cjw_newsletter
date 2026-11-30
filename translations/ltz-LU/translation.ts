@@ -7587,4 +7587,251 @@ Wann Dir dës Ufro net geschéckt hutt, ignoréiert dës E-Mail: et ännert sech
         <translation>&quot;%name&quot;, geschéckt de %date: %sent vu(n) %items Mailen</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>De KI-Service ass net disponibel.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Dir däerft de KI-Service net benotzen.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Dir däerft de Modell vum KI-Service net benotzen.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>De KI-Service ass net richteg agestallt.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>De KI-Service däerf fir dës Ausgab net benotzt ginn: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>De KI-Service huet keng Äntwert ginn.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>De KI-Service huet keng brauchbar Virschléi gemaach. Probéiert et nach eng Kéier.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>D'Äntwert vum KI-Service konnt net gelies ginn.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>D'Ufro un de KI-Service ass feelgeschloen.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>D'KI-Iwwerpréiwung huet näischt fonnt.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>D'Ausgab ass méi laang wéi d'Préifgrenz: nëmmen déi éischt %count Zeeche goufen iwwerpréift.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>D'Ausgab gouf net fonnt.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>D'Ausgab konnt net duergestallt ginn.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Dat ass keng Newsletter-Ausgab.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Nëmme POST-Ufroe ginn ugeholl.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Onbekannte Befeel.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Dir däerft keng Newsletteren schécken.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Textpréiwung: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>onbekannt</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>De Sujet huet %length Zeechen; méi wéi %limit ginn op Handyen dacks ofgeschnidden.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>De Preheader (Klass %class) huet %length Zeechen; recommandéiert sinn héchstens %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>D'Ausgesinn huet kee Preheader (en Element mat der Klass %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Keen Ofmellungslink.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>De verlaangten Text „%text“ feelt (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>E Bild huet keen alternativen Text.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>E Link huet keen Zil.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>D'Linkpréiwung huet dës Adress als ongëlteg fonnt (lescht Préiwung: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>D'Linkpréiwung huet dës Adress nach net gepréift.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>De Sujet ass meeschtens a Groussbuschtawen, wat Spamfilteren dacks bestrofen.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>De Sujet huet %count Ausruffzeechen; méi wéi %limit léisen dacks Spamfilteren aus.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>D'HTML-Versioun huet Biller, mä nëmmen %count Zeechen Text (mindestens %limit recommandéiert).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>D'Feld „%field“ vun „%object“ huet nach ëmmer KI-Text, deen keen iwwerpréift huet.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Textpréiwung</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>D'Textpréiwung huet näischt fonnt.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Befunde si Warnungen a stoppen de Versand net, ausser den Administrateur huet eng Préiwung blockéierend gemaach. En Testversand gëtt ni gestoppt.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Befund</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Ausgabformat</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wou</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blockéiert de Versand</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>Hiweis</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>d'Ausgab</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>KI — préiwen</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Benotzen</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>De KI-Service gëtt gefrot …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>Schreifweis</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>Grammatik</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>Toun</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>Spamfilter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>onkloer</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Sujet-Virschléi</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>De KI-Service proposéiert Sujeten fir den A/B-Test aus dem Inhalt vun der Ausgab. Benotzen setzt e Virschlag an déi éischt eidel Sujet-Variant; näischt, wat Dir aginn hutt, gëtt ersat. Préift all Virschlag, ier Dir schéckt.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Sujeten proposéieren</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>All Sujet-Variant huet Text: maacht eng eidel, fir e Virschlag ze benotzen.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>KI-Iwwerpréiwung</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>De KI-Service iwwerpréift den Text op Schreifweis, Grammatik, Toun a Formuléierungen, déi Spamfilteren net gär hunn. D'Befunde sinn Hiweiser; an der Ausgab gëtt näischt geännert.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Sprooch</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Text iwwerpréiwen</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Nëmmen den eegenen Inhalt vun der Ausgab gëtt un de KI-Service geschéckt, mat net opgeléisten Plazhalter; keng Abonnentendonnéeën.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>KI-Virschlag</translation>
+    </message>
+</context>
 </TS>

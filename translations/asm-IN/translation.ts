@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot;, %date ত পঠোৱা: %items টা মেইলৰ %sent টা</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI সেৱা উপলব্ধ নহয়।</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>আপোনাক AI সেৱা ব্যৱহাৰ কৰাৰ অনুমতি নাই।</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>আপোনাক AI সেৱাৰ মডেল ব্যৱহাৰ কৰাৰ অনুমতি নাই।</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI সেৱা সঠিকভাৱে কনফিগাৰ কৰা হোৱা নাই।</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>এই সংস্কৰণৰ বাবে AI সেৱা ব্যৱহাৰ কৰিব নোৱাৰি: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI সেৱাই কোনো উত্তৰ নিদিলে।</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI সেৱাই ব্যৱহাৰযোগ্য প্ৰস্তাৱ নিদিলে। পুনৰ চেষ্টা কৰক।</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI সেৱাৰ উত্তৰ পঢ়িব পৰা নগ'ল।</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI সেৱালৈ অনুৰোধ বিফল হ'ল।</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI পৰ্যালোচনাই একো নাপালে।</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>সংস্কৰণটো পৰ্যালোচনাৰ সীমাতকৈ দীঘল: কেৱল প্ৰথম %count টা আখৰ পৰ্যালোচনা কৰা হ'ল।</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>সংস্কৰণটো পোৱা নগ'ল।</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>সংস্কৰণটো ৰেণ্ডাৰ কৰিব পৰা নগ'ল।</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>এইটো নিউজলেটাৰৰ সংস্কৰণ নহয়।</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>কেৱল POST অনুৰোধ গ্ৰহণ কৰা হয়।</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>অজ্ঞাত আদেশ।</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>আপোনাক নিউজলেটাৰ পঠিওৱাৰ অনুমতি নাই।</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>পাঠ পৰীক্ষা: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>অজ্ঞাত</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>বিষয়ত %length টা আখৰ আছে; %limit তকৈ বেছি প্ৰায়ে ফোনত কাটি দিয়া হয়।</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>প্ৰিহেডাৰত (ক্লাছ %class) %length টা আখৰ আছে; সৰ্বাধিক %limit পৰামৰ্শ দিয়া হয়।</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>স্কিনত কোনো প্ৰিহেডাৰ নাই (%class ক্লাছৰ উপাদান)।</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>গ্ৰাহকভুক্তি বাতিলৰ কোনো লিংক নাই।</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>প্ৰয়োজনীয় পাঠ "%text" নাই (%part)।</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>এখন ছবিৰ বিকল্প পাঠ নাই।</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>এটা লিংকৰ লক্ষ্য নাই।</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>লিংক পৰীক্ষাই এই ঠিকনাটো অবৈধ বুলি পালে (শেষ পৰীক্ষা: %checked)।</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>লিংক পৰীক্ষাই এতিয়াও এই ঠিকনাটো পৰীক্ষা কৰা নাই।</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>বিষয়টো বেছিভাগ ডাঙৰ আখৰত আছে, যাৰ বাবে স্পাম ফিল্টাৰে প্ৰায়ে শাস্তি দিয়ে।</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>বিষয়ত %count টা বিস্ময়বোধক চিহ্ন আছে; %limit তকৈ বেছিয়ে প্ৰায়ে স্পাম ফিল্টাৰ সক্ৰিয় কৰে।</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML সংস্কৰণত ছবি আছে কিন্তু কেৱল %count টা আখৰৰ পাঠ (অন্ততঃ %limit পৰামৰ্শ দিয়া হয়)।</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" ৰ "%field" ক্ষেত্ৰত এতিয়াও AI ৰ পাঠ আছে যিটো কোনেও পৰীক্ষা কৰা নাই।</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>পাঠ পৰীক্ষা</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ঠিক আছে</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>পাঠ পৰীক্ষাই একো নাপালে।</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>সন্ধানসমূহ সতৰ্কবাণী আৰু প্ৰেৰণ বন্ধ নকৰে, যদিহে প্ৰশাসকে কোনো পৰীক্ষাক বাধাদায়ক কৰা নাই। পৰীক্ষামূলক প্ৰেৰণ কেতিয়াও বন্ধ কৰা নহয়।</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>সন্ধান</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>আউটপুট ফৰ্মেট</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ক'ত</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>প্ৰেৰণ বাধা দিয়ে</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>টোকা</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>সতৰ্কবাণী</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>সংস্কৰণ</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — পৰীক্ষা কৰক</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ব্যৱহাৰ কৰক</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI সেৱাক সোধা হৈছে …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>বানান</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ব্যাকৰণ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>সুৰ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>স্পাম ফিল্টাৰ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>অস্পষ্ট</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>বিষয়ৰ প্ৰস্তাৱ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI সেৱাই সংস্কৰণৰ বিষয়বস্তুৰ পৰা A/B পৰীক্ষাৰ বাবে বিষয় প্ৰস্তাৱ কৰে। ব্যৱহাৰ কৰক বুটামে প্ৰস্তাৱটো প্ৰথম খালী বিষয়-ৰূপত ৰাখে; আপুনি লিখা একো সলনি নহয়। পঠিওৱাৰ আগতে প্ৰতিটো প্ৰস্তাৱ পৰীক্ষা কৰক।</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>বিষয় প্ৰস্তাৱ কৰক</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>প্ৰতিটো বিষয়-ৰূপত পাঠ আছে: প্ৰস্তাৱ ব্যৱহাৰ কৰিবলৈ এটা খালী কৰক।</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI পৰ্যালোচনা</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI সেৱাই পাঠৰ বানান, ব্যাকৰণ, সুৰ আৰু স্পাম ফিল্টাৰে পছন্দ নকৰা শব্দৰ বাবে পৰ্যালোচনা কৰে। সন্ধানসমূহ ইংগিত; সংস্কৰণত একো সলনি কৰা নহয়।</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ভাষা</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>পাঠ পৰ্যালোচনা কৰক</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI সেৱালৈ কেৱল সংস্কৰণৰ নিজৰ বিষয়বস্তু, অমীমাংসিত প্লেচহ'ল্ডাৰৰ সৈতে, পঠিওৱা হয়; গ্ৰাহকৰ কোনো তথ্য নহয়।</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI প্ৰস্তাৱ</translation>
+    </message>
+</context>
 </TS>

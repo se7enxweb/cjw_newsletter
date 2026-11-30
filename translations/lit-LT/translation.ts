@@ -7587,4 +7587,251 @@ Jei šio prašymo nesiuntėte, nekreipkite dėmesio į šį laišką: niekas nep
         <translation>„%name“, išsiųsta %date: %sent iš %items laiškų</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>DI paslauga nepasiekiama.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Jums neleidžiama naudoti DI paslaugos.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Jums neleidžiama naudoti DI paslaugos modelio.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>DI paslauga netinkamai sukonfigūruota.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>DI paslaugos negalima naudoti šiam leidimui: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>DI paslauga nepateikė atsakymo.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>DI paslauga nepateikė tinkamų pasiūlymų. Bandykite dar kartą.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Nepavyko perskaityti DI paslaugos atsakymo.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Užklausa DI paslaugai nepavyko.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>DI peržiūra nieko nerado.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Leidimas ilgesnis už peržiūros ribą: peržiūrėti tik pirmieji %count simboliai.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Leidimas nerastas.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Nepavyko atvaizduoti leidimo.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Tai ne naujienlaiškio leidimas.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Priimamos tik POST užklausos.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Nežinoma komanda.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Jums neleidžiama siųsti naujienlaiškių.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Teksto patikra: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nežinoma</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Temoje yra %length simbolių; daugiau nei %limit telefonuose dažnai nukerpama.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Antraštės įžangoje (klasė %class) yra %length simbolių; rekomenduojama daugiausia %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Apvalkalas neturi antraštės įžangos (elemento su klase %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nėra prenumeratos atsisakymo nuorodos.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Trūksta privalomo teksto „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Paveikslėlis neturi alternatyviojo teksto.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Nuoroda neturi tikslo.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Nuorodų patikra nustatė, kad šis adresas negalioja (paskutinį kartą tikrinta: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Nuorodų patikra šio adreso dar netikrino.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tema daugiausia parašyta didžiosiomis raidėmis, o tai šlamšto filtrai dažnai baudžia.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Temoje yra %count šauktukų; daugiau nei %limit dažnai suaktyvina šlamšto filtrus.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML versijoje yra paveikslėlių, bet tik %count teksto simbolių (rekomenduojama bent %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Objekto „%object“ laukelyje „%field“ vis dar yra DI teksto, kurio niekas nepatikrino.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Teksto patikra</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Gerai</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Teksto patikra nieko nerado.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Radiniai yra įspėjimai ir nesustabdo siuntimo, nebent administratorius kurią nors patikrą padarė blokuojančia. Bandomasis siuntimas niekada nesustabdomas.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Radinys</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Išvesties formatas</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kur</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokuoja siuntimą</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>pastaba</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>įspėjimas</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>leidimas</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>DI — tikrinti</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Naudoti</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Klausiama DI paslaugos …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>rašyba</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tonas</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>šlamšto filtras</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>neaišku</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Temos pasiūlymai</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>DI paslauga pagal leidimo turinį siūlo temas A/B testui. Naudoti įrašo pasiūlymą į pirmą tuščią temos variantą; niekas, ką įvedėte, nepakeičiama. Prieš siųsdami patikrinkite kiekvieną pasiūlymą.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Pasiūlyti temas</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Visuose temos variantuose yra teksto: išvalykite vieną, kad galėtumėte naudoti pasiūlymą.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>DI peržiūra</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>DI paslauga peržiūri tekstą dėl rašybos, gramatikos, tono ir formuluočių, kurių nemėgsta šlamšto filtrai. Radiniai yra užuominos; leidime niekas nekeičiama.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Kalba</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Peržiūrėti tekstą</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>DI paslaugai siunčiamas tik paties leidimo turinys su neišskleistais vietos rezervavimo ženklais; jokių prenumeratorių duomenų.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>DI pasiūlymas</translation>
+    </message>
+</context>
 </TS>

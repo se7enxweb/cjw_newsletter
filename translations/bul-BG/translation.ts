@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>„%name“, изпратено %date: %sent от %items писма</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Услугата за ИИ не е налична.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Нямате право да използвате услугата за ИИ.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Нямате право да използвате модела на услугата за ИИ.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Услугата за ИИ не е конфигурирана правилно.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Услугата за ИИ не може да се използва за това издание: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Услугата за ИИ не даде отговор.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Услугата за ИИ не даде използваеми предложения. Опитайте отново.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Отговорът на услугата за ИИ не можа да бъде прочетен.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Заявката към услугата за ИИ е неуспешна.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Прегледът с ИИ не откри нищо.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Изданието е по-дълго от ограничението за преглед: прегледани са само първите %count знака.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Изданието не е намерено.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Изданието не можа да бъде генерирано.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Това не е издание на бюлетин.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Приемат се само заявки POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Неизвестна команда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Нямате право да изпращате бюлетини.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Проверка на текста: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>неизвестно</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Темата има %length знака; над %limit често се отрязват на телефоните.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Предзаглавието (клас %class) има %length знака; препоръчват се най-много %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Обликът няма предзаглавие (елемент с класа %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Няма връзка за отписване.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Липсва задължителният текст „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Изображение няма алтернативен текст.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Връзка няма цел.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Проверката на връзките намери този адрес за невалиден (последна проверка: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Проверката на връзките още не е проверила този адрес.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Темата е предимно с главни букви, което спам филтрите често наказват.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Темата има %count удивителни знака; повече от %limit често задействат спам филтрите.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML версията има изображения, но само %count знака текст (препоръчват се поне %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Полето „%field“ на „%object“ все още съдържа текст от ИИ, който никой не е проверил.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Проверка на текста</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Проверката на текста не откри нищо.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Констатациите са предупреждения и не спират изпращането, освен ако администраторът не е направил някоя проверка блокираща. Тестово изпращане никога не се спира.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Констатация</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Изходен формат</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Къде</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>блокира изпращането</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>бележка</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>предупреждение</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>изданието</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ИИ — проверка</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Използвай</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Запитване към услугата за ИИ …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>правопис</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>спам филтър</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>неясно</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Предложения за тема</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Услугата за ИИ предлага теми за A/B теста въз основа на съдържанието на изданието. „Използвай“ поставя предложение в първия празен вариант на темата; нищо от въведеното от вас не се заменя. Проверете всяко предложение, преди да изпратите.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Предложи теми</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Всички варианти на темата съдържат текст: изпразнете един, за да използвате предложение.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Преглед с ИИ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Услугата за ИИ преглежда текста за правопис, граматика, тон и формулировки, които спам филтрите не харесват. Констатациите са подсказки; в изданието нищо не се променя.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Език</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Прегледай текста</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Към услугата за ИИ се изпраща само собственото съдържание на изданието, с неразрешени контейнери; никакви данни за абонати.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Предложение от ИИ</translation>
+    </message>
+</context>
 </TS>

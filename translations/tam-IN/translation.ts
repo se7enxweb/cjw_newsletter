@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot;, %date அன்று அனுப்பப்பட்டது: %items மின்னஞ்சல்களில் %sent</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI சேவை கிடைக்கவில்லை.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI சேவையைப் பயன்படுத்த உங்களுக்கு அனுமதி இல்லை.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI சேவையின் மாதிரியைப் பயன்படுத்த உங்களுக்கு அனுமதி இல்லை.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI சேவை சரியாக உள்ளமைக்கப்படவில்லை.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>இந்த வெளியீட்டுக்கு AI சேவையைப் பயன்படுத்த முடியாது: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI சேவை பதில் அளிக்கவில்லை.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI சேவை பயன்படுத்தக்கூடிய பரிந்துரைகளை அளிக்கவில்லை. மீண்டும் முயற்சிக்கவும்.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI சேவையின் பதிலைப் படிக்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI சேவைக்கான கோரிக்கை தோல்வியடைந்தது.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI மதிப்பாய்வு எதையும் கண்டறியவில்லை.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>வெளியீடு மதிப்பாய்வு வரம்பை விட நீளமானது: முதல் %count எழுத்துகள் மட்டுமே மதிப்பாய்வு செய்யப்பட்டன.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>வெளியீடு கிடைக்கவில்லை.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>வெளியீட்டை வழங்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>இது செய்திமடல் வெளியீடு அல்ல.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST கோரிக்கைகள் மட்டுமே ஏற்கப்படும்.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>தெரியாத கட்டளை.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>செய்திமடல்களை அனுப்ப உங்களுக்கு அனுமதி இல்லை.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>உரைச் சரிபார்ப்பு: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>தெரியவில்லை</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>பொருளில் %length எழுத்துகள் உள்ளன; %limit-க்கு மேல் தொலைபேசிகளில் அடிக்கடி வெட்டப்படும்.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>முன்தலைப்பில் (வகுப்பு %class) %length எழுத்துகள் உள்ளன; அதிகபட்சம் %limit பரிந்துரைக்கப்படுகிறது.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>தோற்றத்தில் முன்தலைப்பு இல்லை (%class வகுப்புள்ள உறுப்பு).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>சந்தாவிலிருந்து விலகும் இணைப்பு இல்லை.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>தேவையான உரை "%text" இல்லை (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ஒரு படத்திற்கு மாற்று உரை இல்லை.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ஒரு இணைப்புக்கு இலக்கு இல்லை.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>இணைப்புச் சரிபார்ப்பு இந்த முகவரியைச் செல்லாதது எனக் கண்டது (கடைசிச் சரிபார்ப்பு: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>இணைப்புச் சரிபார்ப்பு இந்த முகவரியை இன்னும் சரிபார்க்கவில்லை.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>பொருள் பெரும்பாலும் பெரிய எழுத்துகளில் உள்ளது, இதை ஸ்பேம் வடிகட்டிகள் அடிக்கடி தண்டிக்கும்.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>பொருளில் %count ஆச்சரியக்குறிகள் உள்ளன; %limit-க்கு மேல் அடிக்கடி ஸ்பேம் வடிகட்டிகளைத் தூண்டும்.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML பதிப்பில் படங்கள் உள்ளன, ஆனால் %count எழுத்துகள் உரை மட்டுமே (குறைந்தது %limit பரிந்துரைக்கப்படுகிறது).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object"-இன் "%field" புலத்தில் யாரும் சரிபார்க்காத AI உரை இன்னும் உள்ளது.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>உரைச் சரிபார்ப்பு</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>சரி</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>உரைச் சரிபார்ப்பு எதையும் கண்டறியவில்லை.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>கண்டுபிடிப்புகள் எச்சரிக்கைகள்; நிர்வாகி ஒரு சரிபார்ப்பைத் தடுக்கும் வகையில் அமைக்காதவரை அவை அனுப்புதலை நிறுத்தாது. சோதனை அனுப்புதல் ஒருபோதும் நிறுத்தப்படாது.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>கண்டுபிடிப்பு</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>வெளியீட்டு வடிவம்</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>எங்கே</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>அனுப்புதலைத் தடுக்கிறது</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>குறிப்பு</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>எச்சரிக்கை</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>வெளியீடு</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — சரிபார்</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>பயன்படுத்து</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI சேவையிடம் கேட்கப்படுகிறது …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>எழுத்துப்பிழை</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>இலக்கணம்</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>தொனி</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ஸ்பேம் வடிகட்டி</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>தெளிவற்றது</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>பொருள் பரிந்துரைகள்</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI சேவை வெளியீட்டின் உள்ளடக்கத்திலிருந்து A/B சோதனைக்கான பொருள்களைப் பரிந்துரைக்கிறது. பயன்படுத்து ஒரு பரிந்துரையை முதல் வெற்றுப் பொருள் மாறுபாட்டில் வைக்கும்; நீங்கள் தட்டச்சு செய்த எதுவும் மாற்றப்படாது. அனுப்பும் முன் ஒவ்வொரு பரிந்துரையையும் சரிபார்க்கவும்.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>பொருள்களைப் பரிந்துரை</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ஒவ்வொரு பொருள் மாறுபாட்டிலும் உரை உள்ளது: ஒரு பரிந்துரையைப் பயன்படுத்த ஒன்றைக் காலியாக்கவும்.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI மதிப்பாய்வு</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI சேவை உரையை எழுத்துப்பிழை, இலக்கணம், தொனி மற்றும் ஸ்பேம் வடிகட்டிகள் விரும்பாத சொற்கள் ஆகியவற்றுக்காக மதிப்பாய்வு செய்கிறது. கண்டுபிடிப்புகள் குறிப்புகள்; வெளியீட்டில் எதுவும் மாற்றப்படாது.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>மொழி</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>உரையை மதிப்பாய்வு செய்</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>வெளியீட்டின் சொந்த உள்ளடக்கம் மட்டுமே, தீர்க்கப்படாத இடஒதுக்கிகளுடன், AI சேவைக்கு அனுப்பப்படும்; சந்தாதாரர் தரவு இல்லை.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI பரிந்துரை</translation>
+    </message>
+</context>
 </TS>

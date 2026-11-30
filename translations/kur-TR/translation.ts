@@ -7587,4 +7587,251 @@ Heke we ev daxwaz neşandibe, guh nedin vê nameyê: tu tişt naguhere.</transla
         <translation>&quot;%name&quot;, di %date de hate şandin: %sent ji %items nameyan</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Xizmeta ZA ne berdest e.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Destûra we tune ku hûn xizmeta ZA bikar bînin.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Destûra we tune ku hûn modela xizmeta ZA bikar bînin.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Xizmeta ZA bi rêkûpêk nehatiye mîhengkirin.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Xizmeta ZA ji bo vê hejmarê nayê bikaranîn: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Xizmeta ZA tu bersiv neda.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Xizmeta ZA tu pêşniyarên bikêr nedan. Dîsa biceribînin.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Bersiva xizmeta ZA nehat xwendin.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Daxwaza ji xizmeta ZA re bi ser neket.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Venêrîna ZA tiştek nedît.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Hejmar ji sînorê venêrînê dirêjtir e: tenê %count tîpên pêşîn hatin venêrîn.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Hejmar nehat dîtin.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Hejmar nehat nîşandan.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ev ne hejmareke nûçenameyê ye.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Tenê daxwazên POST tên pejirandin.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Fermana nenas.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Destûra we tune ku hûn nûçenameyan bişînin.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontrola nivîsê: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>nenas</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mijar %length tîp e; ji %limit zêdetir pir caran li ser telefonan tê birîn.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Pêşserî (çîna %class) %length tîp e; herî zêde %limit tê pêşniyarkirin.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Rû (skin) pêşserî tune (hêmanek bi çîna %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Girêdana betalkirina abonetiyê tune.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Nivîsa pêwîst "%text" tune (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Wêneyek nivîsa alternatîf tune.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Girêdanek armanc tune.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kontrola girêdanan ev navnîşan ne derbasdar dît (kontrola dawî: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kontrola girêdanan hêj ev navnîşan kontrol nekiriye.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mijar bi piranî bi tîpên mezin e, ku parzûnên spamê pir caran ceza dikin.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mijar %count nîşanên baneşanê hene; ji %limit zêdetir pir caran parzûnên spamê çalak dikin.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Guhertoya HTML wêne hene lê tenê %count tîpên nivîsê (herî kêm %limit tê pêşniyarkirin).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Qada "%field" ya "%object" hêj nivîsa ZA dihewîne ku kesî kontrol nekiriye.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontrola nivîsê</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Baş e</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kontrola nivîsê tiştek nedît.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Dîtin hişyarî ne û şandinê ranawestînin, heta ku rêveber kontrolekê asteng nekiribe. Şandina ceribandinê qet nayê rawestandin.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Dîtin</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formata derketinê</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Li ku</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>şandinê asteng dike</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nîşe</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>hişyarî</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>hejmar</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ZA — kontrol bike</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Bikar bîne</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ji xizmeta ZA tê pirsîn …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>rastnivîs</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>rêziman</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>awaz</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>parzûna spamê</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ne zelal</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Pêşniyarên mijarê</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Xizmeta ZA ji naveroka hejmarê mijaran ji bo ceribandina A/B pêşniyar dike. Bikar bîne pêşniyarekê dixe guhertoya mijarê ya vala ya yekem; tiştekî ku we nivîsandiye nayê guhertin. Berî şandinê her pêşniyarekê kontrol bikin.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mijaran pêşniyar bike</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Di her guhertoya mijarê de nivîs heye: yekê vala bikin da ku pêşniyarekê bikar bînin.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Venêrîna ZA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Xizmeta ZA nivîsê ji bo rastnivîs, rêziman, awaz û gotinên ku parzûnên spamê hez nakin vedinêre. Dîtin şîret in; di hejmarê de tiştek nayê guhertin.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Ziman</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Nivîsê venêre</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Tenê naveroka hejmarê bi xwe ji xizmeta ZA re tê şandin, bi cîgirên neçareserkirî; tu daneyên aboneyan nayên şandin.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Pêşniyara ZA</translation>
+    </message>
+</context>
 </TS>

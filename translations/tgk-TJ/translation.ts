@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot;, фиристода шуд %date: %sent аз %items нома</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Хидмати ЗС дастрас нест.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ба шумо истифодаи хидмати ЗС иҷозат нест.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ба шумо истифодаи модели хидмати ЗС иҷозат нест.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Хидмати ЗС дуруст танзим нашудааст.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Хидмати ЗС барои ин шумора истифода шуда наметавонад: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Хидмати ЗС ҷавоб надод.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Хидмати ЗС пешниҳодҳои қобили истифода надод. Дубора кӯшиш кунед.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Ҷавоби хидмати ЗС-ро хондан ғайриимкон шуд.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Дархост ба хидмати ЗС ноком шуд.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Санҷиши ЗС ҳеҷ чиз наёфт.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Шумора аз ҳадди санҷиш дарозтар аст: танҳо %count аломати аввал санҷида шуданд.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Шумора ёфт нашуд.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Шумораро нишон додан ғайриимкон шуд.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ин шумораи хабарнома нест.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Танҳо дархостҳои POST қабул карда мешаванд.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Фармони номаълум.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ба шумо фиристодани хабарномаҳо иҷозат нест.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Санҷиши матн: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>номаълум</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Мавзӯъ %length аломат дорад; бештар аз %limit дар телефонҳо аксар вақт бурида мешавад.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Пешсарлавҳа (синфи %class) %length аломат дорад; на бештар аз %limit тавсия дода мешавад.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Пӯст пешсарлавҳа надорад (унсур бо синфи %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Пайванди бекор кардани обуна нест.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Матни ҳатмии "%text" мавҷуд нест (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Тасвир матни иловагӣ надорад.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Пайванд ҳадаф надорад.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Санҷиши пайвандҳо ин суроғаро беэътибор донист (санҷиши охирин: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Санҷиши пайвандҳо ин суроғаро ҳанӯз насанҷидааст.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Мавзӯъ асосан бо ҳарфҳои калон навишта шудааст, ки филтрҳои спам аксар вақт онро ҷазо медиҳанд.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Мавзӯъ %count аломати хитоб дорад; бештар аз %limit аксар вақт филтрҳои спамро фаъол мекунад.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Версияи HTML тасвирҳо дорад, вале танҳо %count аломат матн (на камтар аз %limit тавсия дода мешавад).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Майдони "%field"-и "%object" ҳанӯз матни ЗС дорад, ки касе онро насанҷидааст.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Санҷиши матн</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Хуб</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Санҷиши матн ҳеҷ чиз наёфт.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Бозёфтҳо огоҳиҳо мебошанд ва фиристоданро қатъ намекунанд, агар маъмур ягон санҷишро бастакунанда накарда бошад. Фиристодани санҷишӣ ҳеҷ гоҳ қатъ карда намешавад.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Бозёфт</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Формати баровард</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Дар куҷо</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>фиристоданро манъ мекунад</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>эзоҳ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>огоҳӣ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>шумора</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ЗС — санҷидан</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Истифода бурдан</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Аз хидмати ЗС пурсида мешавад …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>имло</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>грамматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>оҳанг</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>филтри спам</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>норавшан</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Пешниҳодҳои мавзӯъ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Хидмати ЗС аз мундариҷаи шумора барои санҷиши A/B мавзӯъҳо пешниҳод мекунад. "Истифода бурдан" пешниҳодро ба аввалин варианти холии мавзӯъ мегузорад; ҳеҷ чизе, ки шумо навиштаед, иваз намешавад. Пеш аз фиристодан ҳар пешниҳодро санҷед.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Пешниҳоди мавзӯъҳо</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Ҳамаи вариантҳои мавзӯъ матн доранд: барои истифодаи пешниҳод якеро холӣ кунед.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Санҷиши ЗС</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Хидмати ЗС матнро аз ҷиҳати имло, грамматика, оҳанг ва ибораҳое, ки филтрҳои спам дӯст намедоранд, месанҷад. Бозёфтҳо маслиҳатҳо мебошанд; дар шумора ҳеҷ чиз тағйир дода намешавад.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Забон</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Санҷидани матн</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ба хидмати ЗС танҳо мундариҷаи худи шумора бо ҷойнигоҳдорҳои ҳалнашуда фиристода мешавад; ҳеҷ маълумоти обуначиён.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Пешниҳоди ЗС</translation>
+    </message>
+</context>
 </TS>

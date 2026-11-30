@@ -7587,4 +7587,251 @@ Ak ste túto žiadosť neposlali, ignorujte tento e-mail: nič sa nezmení.</tra
         <translation>„%name“, odoslané %date: odoslané správy %sent z %items</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Služba AI nie je dostupná.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Službu AI nesmiete používať.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Model služby AI nesmiete používať.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Služba AI nie je správne nastavená.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Službu AI nemožno pre toto vydanie použiť: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Služba AI nedala žiadnu odpoveď.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Služba AI nedala žiadne použiteľné návrhy. Skúste to znova.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Odpoveď služby AI sa nepodarilo prečítať.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Požiadavka na službu AI zlyhala.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Kontrola AI nič nenašla.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Vydanie je dlhšie ako limit kontroly: skontrolovaných bolo len prvých %count znakov.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Vydanie sa nenašlo.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Vydanie sa nepodarilo vykresliť.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Toto nie je vydanie bulletinu.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Prijímajú sa iba požiadavky POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Neznámy príkaz.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Nesmiete odosielať bulletiny.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontrola textu: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>neznáme</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Predmet má %length znakov; viac ako %limit sa na telefónoch často oreže.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Preheader (trieda %class) má %length znakov; odporúča sa najviac %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Vzhľad nemá preheader (prvok s triedou %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Chýba odkaz na odhlásenie z odberu.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Chýba povinný text „%text“ (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Obrázok nemá alternatívny text.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Odkaz nemá cieľ.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Kontrola odkazov vyhodnotila túto adresu ako neplatnú (naposledy kontrolované: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Kontrola odkazov túto adresu ešte neskontrolovala.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Predmet je prevažne veľkými písmenami, čo spamové filtre často trestajú.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Predmet má %count výkričníkov; viac ako %limit často spúšťa spamové filtre.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Verzia HTML má obrázky, ale iba %count znakov textu (odporúča sa aspoň %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Pole „%field“ objektu „%object“ stále obsahuje text AI, ktorý nikto neskontroloval.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontrola textu</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Kontrola textu nič nenašla.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Zistenia sú upozornenia a odoslanie nezastavia, pokiaľ správca nenastavil niektorú kontrolu ako blokujúcu. Testovacie odoslanie sa nikdy nezastaví.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Zistenie</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Výstupný formát</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kde</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blokuje odoslanie</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>poznámka</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>upozornenie</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>vydanie</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — skontrolovať</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Použiť</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Dopytuje sa služba AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>pravopis</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tón</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spamový filter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>nejasné</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Návrhy predmetu</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Služba AI navrhuje predmety pre A/B test z obsahu vydania. Použiť vloží návrh do prvej prázdnej varianty predmetu; nič, čo ste napísali, sa nenahradí. Pred odoslaním každý návrh skontrolujte.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Navrhnúť predmety</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Každá varianta predmetu obsahuje text: vyprázdnite jednu, aby ste mohli použiť návrh.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Kontrola AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Služba AI kontroluje text z hľadiska pravopisu, gramatiky, tónu a formulácií, ktoré spamové filtre nemajú rady. Zistenia sú tipy; vo vydaní sa nič nemení.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Jazyk</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Skontrolovať text</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Službe AI sa posiela iba vlastný obsah vydania s nerozvinutými zástupnými symbolmi; žiadne údaje odberateľov.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Návrh AI</translation>
+    </message>
+</context>
 </TS>

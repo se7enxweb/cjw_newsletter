@@ -7587,4 +7587,251 @@ Se vostede non enviou esta solicitude, ignore este correo: non cambia nada.</tra
         <translation>&quot;%name&quot;, enviado o %date: %sent de %items correos</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>O servizo de IA non está dispoñible.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Non pode usar o servizo de IA.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Non pode usar o modelo do servizo de IA.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>O servizo de IA non está configurado correctamente.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>O servizo de IA non se pode usar para esta edición: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>O servizo de IA non deu ningunha resposta.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>O servizo de IA non deu propostas utilizables. Ténteo de novo.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Non se puido ler a resposta do servizo de IA.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>A solicitude ao servizo de IA fallou.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>A revisión da IA non atopou nada.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>A edición supera o límite de revisión: só se revisaron os primeiros %count caracteres.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Non se atopou a edición.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Non se puido xerar a edición.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Isto non é unha edición de boletín.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Só se aceptan solicitudes POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Orde descoñecida.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Non pode enviar boletíns.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Comprobación do texto: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>descoñecido</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>O asunto ten %length caracteres; máis de %limit adoitan cortarse nos teléfonos.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>O preencabezado (clase %class) ten %length caracteres; recoméndanse como máximo %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>O aspecto non ten preencabezado (un elemento coa clase %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Non hai ligazón para darse de baixa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Falta o texto obrigatorio "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Unha imaxe non ten texto alternativo.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Unha ligazón non ten destino.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>A comprobación de ligazóns considerou este enderezo non válido (última comprobación: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>A comprobación de ligazóns aínda non comprobou este enderezo.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>O asunto está case todo en maiúsculas, algo que os filtros de spam adoitan penalizar.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>O asunto ten %count signos de exclamación; máis de %limit adoitan activar os filtros de spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>A versión HTML ten imaxes pero só %count caracteres de texto (recoméndanse polo menos %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>O campo "%field" de "%object" aínda contén texto de IA que ninguén revisou.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Comprobación do texto</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Aceptar</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>A comprobación do texto non atopou nada.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Os achados son avisos e non deteñen o envío, agás que o administrador fixese bloqueante unha comprobación. Un envío de proba nunca se detén.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Achado</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formato de saída</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Onde</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bloquea o envío</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nota</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>aviso</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>a edición</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — comprobar</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Usar</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Consultando o servizo de IA …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ortografía</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramática</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtro de spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>pouco claro</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Propostas de asunto</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>O servizo de IA propón asuntos para a proba A/B a partir do contido da edición. Usar pon unha proposta na primeira variante de asunto baleira; non se substitúe nada do que escribiu. Revise cada proposta antes de enviar.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Propor asuntos</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Todas as variantes de asunto teñen texto: baleire unha para usar unha proposta.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Revisión da IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>O servizo de IA revisa o texto en canto a ortografía, gramática, ton e expresións que non lles gustan aos filtros de spam. Os achados son indicacións; non se cambia nada na edición.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Lingua</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Revisar o texto</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ao servizo de IA só se envía o contido propio da edición, cos marcadores sen resolver; ningún dato de subscritores.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Proposta da IA</translation>
+    </message>
+</context>
 </TS>

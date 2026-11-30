@@ -7587,4 +7587,251 @@ Raha tsy ianao no nandefa ity fangatahana ity, ariaro ity mailaka ity: tsy misy 
         <translation>&quot;%name&quot;, nalefa %date: mailaka %sent amin&apos;ny %items</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Tsy misy ny tolotra AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Tsy mahazo mampiasa ny tolotra AI ianao.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Tsy mahazo mampiasa ny modely an'ny tolotra AI ianao.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Tsy voalamina tsara ny tolotra AI.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Tsy azo ampiasaina amin'ity fanontana ity ny tolotra AI: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Tsy namaly ny tolotra AI.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Tsy nanome soso-kevitra azo ampiasaina ny tolotra AI. Andramo indray.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Tsy voavaky ny valin'ny tolotra AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Tsy nahomby ny fangatahana tamin'ny tolotra AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Tsy nahita na inona na inona ny fandinihan'ny AI.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Lava noho ny fetran'ny fandinihana ny fanontana: ny litera %count voalohany ihany no nodinihina.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Tsy hita ny fanontana.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Tsy azo naseho ny fanontana.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Tsy fanontana taratasy vaovao ity.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ny fangatahana POST ihany no ekena.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Baiko tsy fantatra.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Tsy mahazo mandefa taratasy vaovao ianao.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Fanamarinana lahatsoratra: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>tsy fantatra</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Manana litera %length ny lohahevitra; matetika tapahina amin'ny finday izay mihoatra ny %limit.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Manana litera %length ny loha-teny mialoha (kilasy %class); %limit indrindra no atolotra.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Tsy manana loha-teny mialoha ny hoditra (singa manana ny kilasy %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Tsy misy rohy fanesorana ny fanoratana anarana.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Tsy eo ny lahatsoratra ilaina "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Misy sary tsy manana lahatsoratra solony.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Misy rohy tsy manana tanjona.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Hitan'ny fanamarinana rohy fa tsy manan-kery ity adiresy ity (fanamarinana farany: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Mbola tsy nohamarinin'ny fanamarinana rohy ity adiresy ity.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Soratra lehibe ny ankamaroan'ny lohahevitra, izay matetika sazian'ny sivana spam.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Manana mari-piontanana %count ny lohahevitra; matetika mampandeha ny sivana spam izay mihoatra ny %limit.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Manana sary ny dika HTML nefa lahatsoratra litera %count ihany (%limit farafahakeliny no atolotra).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Mbola misy lahatsoratra AI tsy nohamarinin'olona ny saha "%field" an'ny "%object".</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Fanamarinana lahatsoratra</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Eny</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Tsy nahita na inona na inona ny fanamarinana lahatsoratra.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Fampitandremana ireo zavatra hita ary tsy manakana ny fandefasana, raha tsy nataon'ny mpitantana ho manakana ny fanamarinana iray. Tsy sakanana mihitsy ny fandefasana andrana.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Zavatra hita</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Endrika famoahana</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Aiza</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>manakana ny fandefasana</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>fanamarihana</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>fampitandremana</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ny fanontana</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — hamarino</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Ampiasao</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Manontany ny tolotra AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>tsipelina</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>fitsipi-pitenenana</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>feo</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>sivana spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>tsy mazava</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Soso-kevitra lohahevitra</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Manolotra lohahevitra ho an'ny andrana A/B avy amin'ny votoatin'ny fanontana ny tolotra AI. Ny Ampiasao dia mametraka soso-kevitra ao amin'ny endrika lohahevitra foana voalohany; tsy misy soloina izay nosoratanao. Hamarino ny soso-kevitra tsirairay alohan'ny handefasana.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Manolora lohahevitra</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Misy lahatsoratra ny endrika lohahevitra rehetra: foano ny iray hampiasana soso-kevitra.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Fandinihan'ny AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Dinihin'ny tolotra AI ny lahatsoratra amin'ny tsipelina, fitsipi-pitenenana, feo ary teny tsy tian'ny sivana spam. Toro-hevitra ireo zavatra hita; tsy misy ovaina ao amin'ny fanontana.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Fiteny</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Dinihina ny lahatsoratra</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ny votoatin'ny fanontana ihany no alefa any amin'ny tolotra AI, miaraka amin'ireo mpitana toerana tsy voavaha; tsy misy angona momba ny mpanoratra anarana.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Soso-kevitry ny AI</translation>
+    </message>
+</context>
 </TS>

@@ -7587,4 +7587,251 @@ Mura tusa a sheol an t-iarratas seo, déan neamhaird den ríomhphost seo: ní at
         <translation>&quot;%name&quot;, seolta %date: %sent as %items ríomhphost</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Níl an tseirbhís IS ar fáil.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Níl cead agat an tseirbhís IS a úsáid.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Níl cead agat samhail na seirbhíse IS a úsáid.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Níl an tseirbhís IS cumraithe i gceart.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ní féidir an tseirbhís IS a úsáid don eagrán seo: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Níor thug an tseirbhís IS aon fhreagra.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Níor thug an tseirbhís IS aon mholtaí inúsáidte. Bain triail eile as.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Níorbh fhéidir freagra na seirbhíse IS a léamh.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Theip ar an iarratas chuig an tseirbhís IS.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ní bhfuair athbhreithniú IS aon rud.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Tá an t-eagrán níos faide ná teorainn an athbhreithnithe: níor athbhreithníodh ach an chéad %count carachtar.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Níorbh fhéidir an t-eagrán a aimsiú.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Níorbh fhéidir an t-eagrán a rindreáil.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ní eagrán nuachtlitreach é seo.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ní ghlactar ach le hiarratais POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ordú anaithnid.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Níl cead agat nuachtlitreacha a sheoladh.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Seiceáil téacs: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>anaithnid</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Tá %length carachtar san ábhar; is minic a ghearrtar níos mó ná %limit ar ghutháin.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Tá %length carachtar sa réamhcheanntásc (aicme %class); moltar %limit ar a mhéad.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Níl réamhcheanntásc ag an gcraiceann (eilimint leis an aicme %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Níl nasc díliostála ann.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Tá an téacs riachtanach "%text" ar iarraidh (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Níl téacs malartach ag íomhá.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Níl sprioc ag nasc.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Fuair an tseiceáil nasc go bhfuil an seoladh seo neamhbhailí (seiceáilte go deireanach: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Níor sheiceáil an tseiceáil nasc an seoladh seo fós.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Tá an t-ábhar i gceannlitreacha den chuid is mó, rud a ghearrann scagairí turscair pionós air go minic.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Tá %count comhartha uaillbhreasa san ábhar; is minic a spreagann níos mó ná %limit scagairí turscair.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Tá íomhánna sa leagan HTML ach níl ann ach %count carachtar téacs (moltar %limit ar a laghad).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Tá téacs IS nár sheiceáil aon duine fós sa réimse "%field" de "%object".</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Seiceáil téacs</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ní bhfuair an tseiceáil téacs aon rud.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Is rabhaidh iad na torthaí agus ní stopann siad an seoladh, mura bhfuil seiceáil déanta bacach ag an riarthóir. Ní stoptar seoladh tástála riamh.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Toradh</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Formáid aschuir</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Cá háit</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>cuireann sé bac ar an seoladh</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nóta</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rabhadh</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>an t-eagrán</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IS — seiceáil</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Úsáid</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ag fiafraí den tseirbhís IS …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>litriú</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramadach</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>scagaire turscair</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>doiléir</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Moltaí ábhair</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Molann an tseirbhís IS ábhair don tástáil A/B ó ábhar an eagráin. Cuireann Úsáid moladh sa chéad leagan ábhair folamh; ní athraítear aon rud a chlóscríobh tú. Seiceáil gach moladh sula seolann tú.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Mol ábhair</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Tá téacs i ngach leagan ábhair: folmhaigh ceann acu chun moladh a úsáid.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Athbhreithniú IS</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Déanann an tseirbhís IS athbhreithniú ar an téacs ó thaobh litrithe, gramadaí, toin agus foclaíochta nach maith le scagairí turscair. Leideanna iad na torthaí; ní athraítear aon rud san eagrán.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Teanga</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Athbhreithnigh an téacs</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ní sheoltar chuig an tseirbhís IS ach ábhar an eagráin féin, gan a áitchoinneálaithe a réiteach; gan aon sonraí síntiúsóirí.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Moladh IS</translation>
+    </message>
+</context>
 </TS>

@@ -7587,4 +7587,251 @@ Jekk ma bgħatx din it-talba, injora din l-email: xejn ma jinbidel.</translation
         <translation>“%name”, mibgħuta %date: %sent minn %items emails</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Is-servizz tal-IA mhux disponibbli.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>M'għandekx permess tuża s-servizz tal-IA.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>M'għandekx permess tuża l-mudell tas-servizz tal-IA.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Is-servizz tal-IA mhux konfigurat sew.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Is-servizz tal-IA ma jistax jintuża għal din l-edizzjoni: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Is-servizz tal-IA ma ta l-ebda tweġiba.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Is-servizz tal-IA ma ta l-ebda proposta li tista' tintuża. Erġa' pprova.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>It-tweġiba tas-servizz tal-IA ma setgħetx tinqara.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>It-talba lis-servizz tal-IA falliet.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ir-reviżjoni tal-IA ma sabet xejn.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>L-edizzjoni hija itwal mil-limitu tar-reviżjoni: ġew riveduti biss l-ewwel %count karattri.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>L-edizzjoni ma nstabitx.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>L-edizzjoni ma setgħetx tintwera.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Din mhix edizzjoni ta' bullettin.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Huma aċċettati biss talbiet POST.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Kmand mhux magħruf.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>M'għandekx permess tibgħat bullettini.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Kontroll tat-test: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>mhux magħruf</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Is-suġġett għandu %length karattru; aktar minn %limit spiss jinqata' fuq it-telefowns.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Il-preheader (klassi %class) għandu %length karattru; huwa rakkomandat l-aktar %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>It-tema m'għandhiex preheader (element bil-klassi %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>L-ebda link biex jirtira l-abbonament.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>It-test meħtieġ "%text" huwa nieqes (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Immaġni m'għandhiex test alternattiv.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Link m'għandhiex destinazzjoni.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Il-kontroll tal-links sab dan l-indirizz mhux validu (l-aħħar kontroll: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Il-kontroll tal-links għadu ma kkontrollax dan l-indirizz.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Is-suġġett huwa l-aktar b'ittri kbar, ħaġa li l-filtri tal-ispam spiss jippenalizzaw.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Is-suġġett għandu %count sinjal ta' esklamazzjoni; aktar minn %limit spiss jixgħelu l-filtri tal-ispam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Il-verżjoni HTML għandha immaġnijiet iżda %count karattru ta' test biss (rakkomandat mill-inqas %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Il-qasam "%field" ta' "%object" għad fih test tal-IA li ħadd ma ċċekkja.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Kontroll tat-test</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Il-kontroll tat-test ma sab xejn.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Is-sejbiet huma twissijiet u ma jwaqqfux il-bgħit, sakemm l-amministratur ma għamilx kontroll wieħed li jimblokka. Bgħit ta' prova qatt ma jitwaqqaf.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Sejba</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format tal-output</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Fejn</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>jimblokka l-bgħit</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nota</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>twissija</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>l-edizzjoni</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>IA — iċċekkja</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Uża</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Qed jiġi mistoqsi s-servizz tal-IA …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ortografija</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ton</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>filtru tal-ispam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>mhux ċar</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Proposti għas-suġġett</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Is-servizz tal-IA jipproponi suġġetti għat-test A/B mill-kontenut tal-edizzjoni. Uża jpoġġi proposta fl-ewwel varjant vojt tas-suġġett; xejn minn dak li ktibt ma jiġi sostitwit. Iċċekkja kull proposta qabel ma tibgħat.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Ipproponi suġġetti</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Kull varjant tas-suġġett fih it-test: battal wieħed biex tuża proposta.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Reviżjoni tal-IA</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Is-servizz tal-IA jirrevedi t-test għall-ortografija, il-grammatika, it-ton u l-kliem li l-filtri tal-ispam ma jħobbux. Is-sejbiet huma suġġerimenti; xejn ma jinbidel fl-edizzjoni.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Lingwa</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Irrevedi t-test</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Lis-servizz tal-IA jintbagħat biss il-kontenut proprju tal-edizzjoni, bil-placeholders mhux solvuti; l-ebda data tal-abbonati.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Proposta tal-IA</translation>
+    </message>
+</context>
 </TS>

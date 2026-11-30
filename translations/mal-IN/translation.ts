@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>“%name”, %date ന് അയച്ചു: %items മെയിലുകളിൽ %sent</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI സേവനം ലഭ്യമല്ല.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI സേവനം ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI സേവനത്തിന്റെ മോഡൽ ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI സേവനം ശരിയായി കോൺഫിഗർ ചെയ്തിട്ടില്ല.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ഈ ലക്കത്തിന് AI സേവനം ഉപയോഗിക്കാൻ കഴിയില്ല: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI സേവനം മറുപടി നൽകിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI സേവനം ഉപയോഗയോഗ്യമായ നിർദ്ദേശങ്ങൾ നൽകിയില്ല. വീണ്ടും ശ്രമിക്കുക.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI സേവനത്തിന്റെ മറുപടി വായിക്കാൻ കഴിഞ്ഞില്ല.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI സേവനത്തിലേക്കുള്ള അഭ്യർത്ഥന പരാജയപ്പെട്ടു.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI അവലോകനം ഒന്നും കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ലക്കം അവലോകന പരിധിയേക്കാൾ നീളമുള്ളതാണ്: ആദ്യ %count അക്ഷരങ്ങൾ മാത്രമേ അവലോകനം ചെയ്തുള്ളൂ.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ലക്കം കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ലക്കം റെൻഡർ ചെയ്യാൻ കഴിഞ്ഞില്ല.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ഇത് ഒരു വാർത്താക്കുറിപ്പ് ലക്കമല്ല.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST അഭ്യർത്ഥനകൾ മാത്രമേ സ്വീകരിക്കൂ.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>അജ്ഞാത കമാൻഡ്.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>വാർത്താക്കുറിപ്പുകൾ അയയ്ക്കാൻ നിങ്ങൾക്ക് അനുമതിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>വാചക പരിശോധന: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>അജ്ഞാതം</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>വിഷയത്തിൽ %length അക്ഷരങ്ങളുണ്ട്; %limit-ൽ കൂടുതൽ ഫോണുകളിൽ പലപ്പോഴും മുറിഞ്ഞുപോകും.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>പ്രീഹെഡറിൽ (ക്ലാസ് %class) %length അക്ഷരങ്ങളുണ്ട്; പരമാവധി %limit ശുപാർശ ചെയ്യുന്നു.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>സ്കിനിൽ പ്രീഹെഡർ ഇല്ല (%class ക്ലാസുള്ള ഘടകം).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>അൺസബ്സ്ക്രൈബ് ലിങ്ക് ഇല്ല.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ആവശ്യമായ വാചകം "%text" ഇല്ല (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ഒരു ചിത്രത്തിന് പകരം വാചകമില്ല.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ഒരു ലിങ്കിന് ലക്ഷ്യമില്ല.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ലിങ്ക് പരിശോധന ഈ വിലാസം അസാധുവാണെന്ന് കണ്ടെത്തി (അവസാന പരിശോധന: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ലിങ്ക് പരിശോധന ഈ വിലാസം ഇതുവരെ പരിശോധിച്ചിട്ടില്ല.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>വിഷയം ഏറെയും വലിയക്ഷരങ്ങളിലാണ്, ഇതിന് സ്പാം ഫിൽട്ടറുകൾ പലപ്പോഴും ശിക്ഷിക്കും.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>വിഷയത്തിൽ %count ആശ്ചര്യചിഹ്നങ്ങളുണ്ട്; %limit-ൽ കൂടുതൽ പലപ്പോഴും സ്പാം ഫിൽട്ടറുകളെ പ്രവർത്തിപ്പിക്കും.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML പതിപ്പിൽ ചിത്രങ്ങളുണ്ട്, പക്ഷേ %count അക്ഷരങ്ങളുടെ വാചകം മാത്രം (കുറഞ്ഞത് %limit ശുപാർശ ചെയ്യുന്നു).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object"-ന്റെ "%field" ഫീൽഡിൽ ആരും പരിശോധിക്കാത്ത AI വാചകം ഇപ്പോഴും ഉണ്ട്.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>വാചക പരിശോധന</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ശരി</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>വാചക പരിശോധന ഒന്നും കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>കണ്ടെത്തലുകൾ മുന്നറിയിപ്പുകളാണ്, അയയ്ക്കൽ നിർത്തില്ല, അഡ്മിനിസ്ട്രേറ്റർ ഏതെങ്കിലും പരിശോധന തടയുന്നതാക്കിയിട്ടില്ലെങ്കിൽ. ടെസ്റ്റ് അയയ്ക്കൽ ഒരിക്കലും നിർത്തില്ല.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>കണ്ടെത്തൽ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ഔട്ട്പുട്ട് ഫോർമാറ്റ്</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>എവിടെ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>അയയ്ക്കൽ തടയുന്നു</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>കുറിപ്പ്</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>മുന്നറിയിപ്പ്</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ലക്കം</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — പരിശോധിക്കുക</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ഉപയോഗിക്കുക</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI സേവനത്തോട് ചോദിക്കുന്നു …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>അക്ഷരത്തെറ്റ്</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>വ്യാകരണം</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>ശൈലി</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>സ്പാം ഫിൽട്ടർ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>അവ്യക്തം</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>വിഷയ നിർദ്ദേശങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI സേവനം ലക്കത്തിന്റെ ഉള്ളടക്കത്തിൽ നിന്ന് A/B ടെസ്റ്റിനായി വിഷയങ്ങൾ നിർദ്ദേശിക്കുന്നു. ഉപയോഗിക്കുക ഒരു നിർദ്ദേശം ആദ്യത്തെ ശൂന്യമായ വിഷയ വകഭേദത്തിൽ ഇടുന്നു; നിങ്ങൾ ടൈപ്പ് ചെയ്ത ഒന്നും മാറ്റില്ല. അയയ്ക്കുന്നതിന് മുമ്പ് ഓരോ നിർദ്ദേശവും പരിശോധിക്കുക.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>വിഷയങ്ങൾ നിർദ്ദേശിക്കുക</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>എല്ലാ വിഷയ വകഭേദങ്ങളിലും വാചകമുണ്ട്: ഒരു നിർദ്ദേശം ഉപയോഗിക്കാൻ ഒന്ന് ശൂന്യമാക്കുക.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI അവലോകനം</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI സേവനം വാചകം അക്ഷരത്തെറ്റ്, വ്യാകരണം, ശൈലി, സ്പാം ഫിൽട്ടറുകൾക്ക് ഇഷ്ടമല്ലാത്ത പദപ്രയോഗങ്ങൾ എന്നിവയ്ക്കായി അവലോകനം ചെയ്യുന്നു. കണ്ടെത്തലുകൾ സൂചനകളാണ്; ലക്കത്തിൽ ഒന്നും മാറ്റില്ല.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ഭാഷ</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>വാചകം അവലോകനം ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ലക്കത്തിന്റെ സ്വന്തം ഉള്ളടക്കം മാത്രം, പരിഹരിക്കാത്ത പ്ലേസ്‌ഹോൾഡറുകളോടെ, AI സേവനത്തിലേക്ക് അയയ്ക്കുന്നു; സബ്‌സ്ക്രൈബർമാരുടെ ഡാറ്റ ഒന്നുമില്ല.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI നിർദ്ദേശം</translation>
+    </message>
+</context>
 </TS>

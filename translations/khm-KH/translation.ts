@@ -7587,4 +7587,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>&quot;%name&quot; បានផ្ញើ %date ៖ សំបុត្រ %sent នៃ %items</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>សេវា AI មិនអាចប្រើបានទេ។</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យប្រើសេវា AI ទេ។</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យប្រើគំរូរបស់សេវា AI ទេ។</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>សេវា AI មិនត្រូវបានកំណត់រចនាសម្ព័ន្ធត្រឹមត្រូវទេ។</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>មិនអាចប្រើសេវា AI សម្រាប់ការចេញផ្សាយនេះទេ៖ %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>សេវា AI មិនបានផ្តល់ចម្លើយទេ។</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>សេវា AI មិនបានផ្តល់សំណើដែលអាចប្រើបានទេ។ សូមព្យាយាមម្តងទៀត។</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>មិនអាចអានចម្លើយរបស់សេវា AI បានទេ។</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>សំណើទៅសេវា AI បានបរាជ័យ។</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ការត្រួតពិនិត្យដោយ AI មិនបានរកឃើញអ្វីទេ។</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ការចេញផ្សាយវែងជាងដែនកំណត់ត្រួតពិនិត្យ៖ មានតែតួអក្សរ %count ដំបូងប៉ុណ្ណោះដែលត្រូវបានត្រួតពិនិត្យ។</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>រកមិនឃើញការចេញផ្សាយទេ។</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>មិនអាចបង្ហាញការចេញផ្សាយបានទេ។</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>នេះមិនមែនជាការចេញផ្សាយព្រឹត្តិប័ត្រព័ត៌មានទេ។</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ទទួលយកតែសំណើ POST ប៉ុណ្ណោះ។</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>ពាក្យបញ្ជាមិនស្គាល់។</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យផ្ញើព្រឹត្តិប័ត្រព័ត៌មានទេ។</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>ការពិនិត្យអត្ថបទ៖ %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>មិនស្គាល់</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ប្រធានបទមាន %length តួអក្សរ។ លើសពី %limit ច្រើនតែត្រូវកាត់នៅលើទូរសព្ទ។</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ផ្នែកមុនក្បាល (ថ្នាក់ %class) មាន %length តួអក្សរ។ ណែនាំឱ្យមិនលើស %limit។</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>សំបកមិនមានផ្នែកមុនក្បាលទេ (ធាតុដែលមានថ្នាក់ %class)។</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>គ្មានតំណឈប់ទទួល។</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>ខ្វះអត្ថបទចាំបាច់ "%text" (%part)។</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>រូបភាពមួយគ្មានអត្ថបទជំនួស។</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>តំណមួយគ្មានគោលដៅ។</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>ការពិនិត្យតំណបានរកឃើញថាអាសយដ្ឋាននេះមិនត្រឹមត្រូវ (ពិនិត្យចុងក្រោយ៖ %checked)។</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ការពិនិត្យតំណមិនទាន់បានពិនិត្យអាសយដ្ឋាននេះទេ។</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ប្រធានបទភាគច្រើនជាអក្សរធំ ដែលតម្រងសារឥតបានការច្រើនតែដាក់ពិន័យ។</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ប្រធានបទមានសញ្ញាឧទាន %count។ លើសពី %limit ច្រើនតែធ្វើឱ្យតម្រងសារឥតបានការដំណើរការ។</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>កំណែ HTML មានរូបភាព ប៉ុន្តែមានអត្ថបទតែ %count តួអក្សរ (ណែនាំយ៉ាងហោចណាស់ %limit)។</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>វាល "%field" នៃ "%object" នៅតែមានអត្ថបទ AI ដែលគ្មាននរណាពិនិត្យ។</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>ការពិនិត្យអត្ថបទ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>យល់ព្រម</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ការពិនិត្យអត្ថបទមិនបានរកឃើញអ្វីទេ។</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>លទ្ធផលរកឃើញជាការព្រមាន ហើយមិនបញ្ឈប់ការផ្ញើទេ លុះត្រាតែអ្នកគ្រប់គ្រងបានកំណត់ការពិនិត្យមួយជាការរារាំង។ ការផ្ញើសាកល្បងមិនដែលត្រូវបានបញ្ឈប់ទេ។</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>លទ្ធផលរកឃើញ</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ទម្រង់លទ្ធផល</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>កន្លែង</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>រារាំងការផ្ញើ</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>កំណត់ចំណាំ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ការព្រមាន</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ការចេញផ្សាយ</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — ពិនិត្យ</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ប្រើ</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>កំពុងសួរសេវា AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>អក្ខរាវិរុទ្ធ</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>វេយ្យាករណ៍</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>សំនៀង</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>តម្រងសារឥតបានការ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>មិនច្បាស់</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>សំណើប្រធានបទ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>សេវា AI ស្នើប្រធានបទសម្រាប់ការសាកល្បង A/B ពីខ្លឹមសារនៃការចេញផ្សាយ។ ប្រើ ដាក់សំណើមួយក្នុងបំរែបំរួលប្រធានបទទទេដំបូង។ គ្មានអ្វីដែលអ្នកបានវាយត្រូវបានជំនួសទេ។ សូមពិនិត្យសំណើនីមួយៗមុនពេលផ្ញើ។</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ស្នើប្រធានបទ</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>បំរែបំរួលប្រធានបទទាំងអស់មានអត្ថបទ៖ សូមសម្អាតមួយដើម្បីប្រើសំណើ។</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ការត្រួតពិនិត្យដោយ AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>សេវា AI ត្រួតពិនិត្យអត្ថបទលើអក្ខរាវិរុទ្ធ វេយ្យាករណ៍ សំនៀង និងពាក្យពេចន៍ដែលតម្រងសារឥតបានការមិនចូលចិត្ត។ លទ្ធផលរកឃើញគ្រាន់តែជាការណែនាំ គ្មានអ្វីត្រូវបានផ្លាស់ប្តូរក្នុងការចេញផ្សាយទេ។</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ភាសា</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>ត្រួតពិនិត្យអត្ថបទ</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>មានតែខ្លឹមសារផ្ទាល់នៃការចេញផ្សាយប៉ុណ្ណោះ ដែលត្រូវបានផ្ញើទៅសេវា AI ជាមួយកន្លែងដាក់ដែលមិនទាន់ដោះស្រាយ។ គ្មានទិន្នន័យអ្នកជាវទេ។</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>សំណើរបស់ AI</translation>
+    </message>
+</context>
 </TS>

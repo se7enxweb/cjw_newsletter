@@ -7587,4 +7587,251 @@ Inā ʻaʻole ʻoe i hoʻouna i kēia noi, mai nānā i kēia leka: ʻaʻohe mea
         <translation>&quot;%name&quot;, hoʻouna ʻia %date: %sent o nā leka he %items</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ʻAʻole loaʻa ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>ʻAʻole ʻae ʻia ʻoe e hoʻohana i ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>ʻAʻole ʻae ʻia ʻoe e hoʻohana i ke kumu hoʻohālike o ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ʻAʻole i hoʻonohonoho pololei ʻia ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ʻAʻole hiki ke hoʻohana i ka lawelawe AI no kēia paʻi: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ʻAʻole i pane mai ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ʻAʻole i hāʻawi ka lawelawe AI i nā manaʻo hiki ke hoʻohana ʻia. E hoʻāʻo hou.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>ʻAʻole hiki ke heluhelu i ka pane a ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ua hāʻule ka noi i ka lawelawe AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ʻAʻohe mea i loaʻa i ka nānā AI.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ʻOi aku ka lōʻihi o ka paʻi ma mua o ka palena nānā: ua nānā ʻia nā hua %count mua wale nō.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ʻAʻole i loaʻa ka paʻi.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ʻAʻole hiki ke hōʻike i ka paʻi.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ʻAʻole kēia he paʻi nūhou leka.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>ʻAe ʻia nā noi POST wale nō.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Kauoha ʻike ʻole ʻia.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>ʻAʻole ʻae ʻia ʻoe e hoʻouna i nā nūhou leka.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Nānā palapala: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ʻike ʻole ʻia</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>He %length mau hua ko ke kumuhana; ʻoki pinepine ʻia ma nā kelepona ke ʻoi aku ma mua o %limit.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>He %length mau hua ko ke poʻo mua (papa %class); ʻōlelo ʻia ʻo %limit ka nui loa.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>ʻAʻohe poʻo mua o ka ʻili (he mea me ka papa %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>ʻAʻohe loulou kāpae kākau inoa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Nalo ka palapala pono "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ʻAʻohe palapala ʻē aʻe o kekahi kiʻi.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>ʻAʻohe wahi e hele ai o kekahi loulou.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Ua ʻike ka nānā loulou ʻaʻole kūpono kēia wahi (nānā hope loa: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>ʻAʻole i nānā ka nānā loulou i kēia wahi.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Ma nā hua nui ka hapa nui o ke kumuhana, a hoʻopaʻi pinepine nā kānana pāma i kēia.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>He %count mau kaha pūʻiwa ko ke kumuhana; hoʻāla pinepine ka ʻoi aku ma mua o %limit i nā kānana pāma.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>He mau kiʻi ko ka mana HTML akā he %count hua palapala wale nō (ʻōlelo ʻia ʻo %limit ka liʻiliʻi loa).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Aia nō i ke kahua "%field" o "%object" ka palapala AI ʻaʻole i nānā ʻia e kekahi.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Nānā palapala</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ua pono</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>ʻAʻohe mea i loaʻa i ka nānā palapala.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>He mau ʻōlelo aʻo nā mea i loaʻa a ʻaʻole lākou e kāohi i ka hoʻouna ʻana, ke ʻole ka luna hoʻomalu i hoʻolilo i kekahi nānā i mea kāohi. ʻAʻole loa e kāohi ʻia ka hoʻouna hoʻāʻo.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Mea i loaʻa</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ʻAno hoʻopuka</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ma hea</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>kāohi i ka hoʻouna ʻana</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>palapala hoʻomanaʻo</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ʻōlelo aʻo</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ka paʻi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — nānā</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Hoʻohana</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Ke nīnau nei i ka lawelawe AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>pela</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>pilina ʻōlelo</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>leo</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>kānana pāma</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>maopopo ʻole</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Nā manaʻo kumuhana</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Hāʻawi ka lawelawe AI i nā manaʻo kumuhana no ka hoʻāʻo A/B mai ka ʻike o ka paʻi. Hoʻokomo ʻo Hoʻohana i kekahi manaʻo i ke ʻano kumuhana hakahaka mua; ʻaʻohe mea āu i kākau ai e pani ʻia. E nānā i kēlā me kēia manaʻo ma mua o ka hoʻouna ʻana.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Hāʻawi i nā manaʻo kumuhana</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>He palapala ko kēlā me kēia ʻano kumuhana: e hoʻohakahaka i hoʻokahi no ka hoʻohana ʻana i kekahi manaʻo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Nānā AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Nānā ka lawelawe AI i ka palapala no ka pela, ka pilina ʻōlelo, ka leo a me nā hua ʻōlelo makemake ʻole ʻia e nā kānana pāma. He mau hōʻailona wale nō nā mea i loaʻa; ʻaʻohe mea e loli ʻia ma ka paʻi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ʻŌlelo</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Nānā i ka palapala</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Hoʻouna ʻia ka ʻike ponoʻī o ka paʻi wale nō i ka lawelawe AI, me nā mea hoʻopaʻa wahi ʻaʻole i hoʻoholo ʻia; ʻaʻohe ʻikepili o nā mea kākau inoa.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Manaʻo AI</translation>
+    </message>
+</context>
 </TS>
