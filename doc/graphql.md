@@ -9,8 +9,10 @@ same consent.
 
 - **Exponential 6.0.15 or later (7.0.0 included)** with the GraphQL API switched on (`./console exp:graphql:enable`)
   and its library `webonyx/graphql-php`. The extension adds its part of the schema through a schema extension with
-  mutations and event kinds (`expGraphQLMutationExtension`, `expGraphQLEventExtension`, both new in 6.0.15). A kernel
-  with the GraphQL API but without them cannot load the class; the version is not checked in code.
+  mutations (`expGraphQLMutationExtension`, new in 6.0.15); the version is not checked in code.
+- The newsletter's own event kinds (section 11) need a kernel with event kinds of packages
+  (`expGraphQLEventExtension`). On a kernel without them, including earlier development builds of 6.0.15, the
+  package loads and works as well, and its events are the kernel's `mutation` event instead.
 - At least one newsletter list named public (section 2) and a consent text (section 3). Without both, the schema has
   nothing of the newsletter.
 
@@ -214,7 +216,9 @@ locations. The event names the list, never the person. An import writes no event
 
 ### The newsletter's own event kinds
 
-The schema extension declares two event kinds of the package (`expGraphQLEventExtension::eventKinds()`):
+A schema extension of its own, `CjwNewsletterGraphQLEventKinds` (listed in the extension's `settings/graphql.ini.append.php`),
+declares two event kinds of the package (`expGraphQLEventExtension::eventKinds()`) on a kernel that has event kinds of
+packages; on an older kernel it loads as well and declares nothing:
 
 | Kind | Enum value (subscriptions) | When | Fields (`data`) |
 |---|---|---|---|
@@ -246,7 +250,8 @@ subscription {
 
 ### Without the kinds: the `mutation` event
 
-Where the kinds are not registered (no list is public in the siteaccess) the same changes are written as the kernel's
+Where the kinds are not registered (a kernel without event kinds of packages, or no list is public in the siteaccess)
+the same changes are written as the kernel's
 event `mutation`, with the mutation name `newsletterSubscriptionConfirmed` or `newsletterUnsubscribed` and the list's
 object id, and no `data`:
 

@@ -26,9 +26,10 @@ consent text has changed".
 - Added: The opt-in and information mails of an API sign-up can link to a page of the front end (`ConfirmUrl`).
 - Added: Confirmed and ended subscriptions are events of the kernel's GraphQL event journal, for webhooks and GraphQL
   subscriptions: the package's own kinds `newsletter.subscription.confirmed` and `newsletter.unsubscribed` (declared by
-  the schema extension, fields `listId` and `status`, bound to the list), or, where the kinds are not registered (no
-  public list in the siteaccess), the kind `mutation` with the names `newsletterSubscriptionConfirmed` and
-  `newsletterUnsubscribed`. The list's object id, nothing of the person.
+  the schema extension CjwNewsletterGraphQLEventKinds, fields `listId` and `status`, bound to the list), or, where the
+  kinds are not registered (a kernel without event kinds of packages, or no public list in the siteaccess), the kind
+  `mutation` with the names `newsletterSubscriptionConfirmed` and `newsletterUnsubscribed`. The list's object id,
+  nothing of the person. The package loads on kernels without event kinds of packages too.
 - Updated: The subscribe form checks every field before it looks the address up and answers the same for a known and
   a new address: a known address no longer skips the checks, and the form no longer tells templates that the address
   exists (`user_email_already_exists` is always false). A blacklisted or suppressed address gets no mail.

@@ -40,7 +40,8 @@ What you get:
   kernel's `Exponential\Runnable` classes, and the deliverability, consent and approval features use the kernel's
   e-mail preferences and collaboration inbox (see [doc/upgrade-4.2.md](doc/upgrade-4.2.md#1-requirements)).
 - The newsletter on the GraphQL API ([doc/graphql.md](doc/graphql.md)) needs Exponential 6.0.15 or later, 7.0.0
-  included, with the GraphQL API switched on.
+  included, with the GraphQL API switched on. Its own event kinds need a kernel with event kinds of packages; on a
+  kernel without them the events are the kernel's `mutation` event.
 - PHP 8.0 or later (tested up to 8.5).
 - MySQL / MariaDB, PostgreSQL or SQLite.
 - The PHP command line on the server, for the cron, the preview and background jobs.
