@@ -202,6 +202,11 @@ creates its tables with `exp:upgrade:database`, creates a newsletter list (`test
 5. the kernel's live suite (`vendor/bin/phpunit --testsuite cjw_newsletter`, with `EXP_TEST_SITEACCESS=admin` and
    `CJWNL_TEST_LIST_OBJECT_ID`).
 
+Every leg runs on the project's self-hosted runner (`runs-on: [self-hosted, 7x-db]`) and its steps in a throwaway job container (`ubuntu:24.04`) with the database as a service container on
+the job's own network, reached by the name `db`, up to three legs side by side. Nothing is installed on the runner, no port of
+the runner is published and no container name can collide, so the workflow is safe on a self-hosted runner that is a
+shared machine as well. The databases of a leg are made by `tests/ci/prepare-database.php` with PHP's own drivers.
+
 When the site cannot be installed on a leg, the leg writes the database settings itself and still runs the schema
 install (`--install`), the schema check, the upgrade check and the package tests; the live suite needs a site and is
 skipped. Every part that fails or does not run fails the leg; the job summary shows one row per engine and the logs
