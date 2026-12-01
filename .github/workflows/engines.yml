@@ -34,7 +34,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  # a run of another package_ref (a baseline) is a group of its own, so it does not cancel the run of the branch
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ inputs.package_ref || 'branch' }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
