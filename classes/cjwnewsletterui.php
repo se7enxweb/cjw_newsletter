@@ -160,11 +160,12 @@ class CjwNewsletterUI
 
     /*!
      \static
-     The COUNT of a table with custom conditions through eZPersistentObject, which works on every database.
+     The COUNT of a table with custom conditions through eZPersistentObject, which works on every database (no ORDER BY:
+     PostgreSQL refuses one on a column outside the aggregate).
     */
     static function countRows( $definition, $table, $where )
     {
-        $rows = eZPersistentObject::fetchObjectList( $definition, array(), array( $definition['keys'][0] => array( '>', 0 ) ), null, null, false, false,
+        $rows = eZPersistentObject::fetchObjectList( $definition, array(), array( $definition['keys'][0] => array( '>', 0 ) ), false, null, false, false,
                                                      array( array( 'operation' => 'COUNT( ' . $table . '.' . $definition['keys'][0] . ' )', 'name' => 'row_count' ) ),
                                                      null, $where !== '' ? ' AND ' . $where : null );
         return $rows ? (int)$rows[0]['row_count'] : 0;

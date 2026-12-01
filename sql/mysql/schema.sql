@@ -160,6 +160,8 @@ CREATE TABLE cjwnl_mailbox (
   is_ssl tinyint(1) NOT NULL DEFAULT '0',
   is_activated tinyint(1) DEFAULT '1',
   last_server_connect int(11) DEFAULT NULL,
+  imap_folder varchar(255) NOT NULL DEFAULT '',
+  processed_folder varchar(255) NOT NULL DEFAULT '',
   PRIMARY KEY (id)
 ) ENGINE=InnoDB;
 

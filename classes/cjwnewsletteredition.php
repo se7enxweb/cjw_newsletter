@@ -296,19 +296,25 @@ class CjwNewsletterEdition extends eZPersistentObject
     /**
      * Fetch data from list
      *
-     * @todo check if objects exists
-     * @return unknown_type
+     * @return mixed the content of the list's newsletter list attribute; null when the edition's attribute, its
+     *               version or the list node is gone
      */
     function getListAttributeContent()
     {
         // current
         $editionSendAttribute = eZContentObjectAttribute::fetch( $this->attribute('contentobject_attribute_id'), $this->attribute('contentobject_attribute_version'), true );
+        if ( !is_object( $editionSendAttribute ) )
+            return null;
 
         $objectVersion = $editionSendAttribute->attribute('object_version');
+        if ( !is_object( $objectVersion ) )
+            return null;
         $mainParentNodeId = $objectVersion->attribute('main_parent_node_id');
 
         // fetch outputformats from list
         $listNode = eZContentObjectTreeNode::fetch( $mainParentNodeId );
+        if ( !is_object( $listNode ) )
+            return null;
         $listDataMap = $listNode->DataMap();
         $listAttributeContent = NULL;
 

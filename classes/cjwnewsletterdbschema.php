@@ -681,8 +681,9 @@ class CjwNewsletterDbSchema
 
     /**
      * A schema in the form two readings of the same tables compare equal in, whatever wrote them: no default and a
-     * NULL default are the same, and on PostgreSQL every integer type is one type (tinyint is created as smallint),
-     * every text type is text, and an index is named without the "<table>__" prefix the handler gives it.
+     * NULL default are the same; MySQL 8 reads integer types back without their display width; on PostgreSQL, SQL
+     * Server and Oracle every integer type is one type (tinyint is created as smallint or int) and every text type is
+     * text; on PostgreSQL an index is named without the "<table>__" prefix the handler gives it.
      *
      * @param string $engine
      * @param array $schema
@@ -700,9 +701,12 @@ class CjwNewsletterDbSchema
                     $field['default'] = null;
                 if ( empty( $field['not_null'] ) )
                     unset( $field['not_null'] );
-                if ( $engine === 'postgresql' )
+                $integer = in_array( $field['type'], array( 'tinyint', 'smallint', 'int', 'integer', 'bigint' ), true );
+                if ( $engine === 'mysql' && $integer )
+                    unset( $field['length'] );
+                if ( in_array( $engine, array( 'postgresql', 'sqlserver', 'oracle' ), true ) )
                 {
-                    if ( in_array( $field['type'], array( 'tinyint', 'smallint', 'int', 'integer', 'bigint' ), true ) )
+                    if ( $integer )
                     {
                         $field['type'] = 'int';
                         unset( $field['length'] );

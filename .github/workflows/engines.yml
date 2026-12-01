@@ -24,13 +24,21 @@ on:
     branches: [ master, main ]
   pull_request:
   workflow_dispatch:
+    inputs:
+      package_ref:
+        description: 'The ref of the package to test (a tag, branch or commit; empty: the ref the workflow runs from). The checks and helpers come from the workflow ref.'
+        required: false
+        default: ''
 
 permissions:
   contents: read
 
+# One group per branch, pull request or tag (and per package_ref of a dispatch, so a baseline run of an older
+# release and a run of the branch itself never cancel each other): a newer push cancels the run it supersedes.
+# A release tag and a scheduled run are never cancelled.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event.inputs.package_ref || 'self' }}
+  cancel-in-progress: ${{ github.event_name != 'schedule' && !startsWith(github.ref, 'refs/tags/') }}
 
 env:
   COMPOSER_ROOT_VERSION: dev-main
@@ -39,8 +47,11 @@ env:
 jobs:
   engine:
     name: ${{ matrix.label }}
-    # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04
-    runs-on: ubuntu-24.04
+    # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04.
+    # Our own runner (self-hosted, 7x-db: Ubuntu 24.04 like GitHub's, with a Docker of its own, one job at a time)
+    # for a push, a manual dispatch or a pull request from a branch of se7enxweb/cjw_newsletter itself. A pull
+    # request from a fork runs on GitHub-hosted runners only, so outside code never reaches our machine.
+    runs-on: ${{ github.repository == 'se7enxweb/cjw_newsletter' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && fromJSON('["self-hosted", "7x-db"]') || 'ubuntu-24.04' }}
     timeout-minutes: 150
     strategy:
       fail-fast: false
@@ -77,7 +88,7 @@ jobs:
             postgresql)
               docker run -d --name db -p 5432:5432 -e POSTGRES_PASSWORD="$DB_PASSWORD" postgres:17
               wait_for 60 "docker exec db pg_isready -h 127.0.0.1 -U postgres"
-              for d in exponential cjwnl_upgrade cjwnl_fresh; do docker exec db psql -v ON_ERROR_STOP=1 -U postgres -c "CREATE DATABASE $d"; done
+              for d in nl_test cjwnl_upgrade cjwnl_fresh; do docker exec db psql -v ON_ERROR_STOP=1 -U postgres -c "CREATE DATABASE $d"; done
               ;;
             mongodb)
               docker run -d --name db -p 27017:27017 mongo:7
@@ -86,16 +97,25 @@ jobs:
             mariadb)
               docker run -d --name db -p 3306:3306 -e MARIADB_ROOT_PASSWORD="$DB_PASSWORD" mariadb:11.8
               wait_for 60 "docker exec db mariadb -uroot -p\"$DB_PASSWORD\" -e 'SELECT 1'"
-              docker exec db mariadb -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE exponential CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
+              docker exec db mariadb -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE nl_test CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
               ;;
             mysql)
               docker run -d --name db -p 3306:3306 -e MYSQL_ROOT_PASSWORD="$DB_PASSWORD" mysql:8.0 --default-authentication-plugin=mysql_native_password
               wait_for 60 "docker exec db mysql -h127.0.0.1 -uroot -p\"$DB_PASSWORD\" -e 'SELECT 1'"
-              docker exec db mysql -h127.0.0.1 -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE exponential CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
+              docker exec db mysql -h127.0.0.1 -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE nl_test CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
               ;;
             oracle)
               docker run -d --name db -p 1521:1521 -e ORACLE_PASSWORD="$DB_PASSWORD" -e APP_USER=exponential -e APP_USER_PASSWORD="$DB_PASSWORD" gvenzl/oracle-free:23-slim
               wait_for 120 "docker exec db healthcheck.sh"
+              # the site's database setting must be a test name for the kernel's live tests: a TNS alias nl_test of
+              # the service FREEPDB1 (exp:install --db-name=@nl_test keeps the alias as the Database setting)
+              mkdir -p "$RUNNER_TEMP/tns"
+              echo "nl_test = (DESCRIPTION = (ADDRESS = (PROTOCOL = TCP)(HOST = 127.0.0.1)(PORT = 1521))(CONNECT_DATA = (SERVICE_NAME = FREEPDB1)))" > "$RUNNER_TEMP/tns/tnsnames.ora"
+              echo "TNS_ADMIN=$RUNNER_TEMP/tns" >> "$GITHUB_ENV"
+              # commands the tests start in a child process without the environment look in the client's default
+              # place (no ORACLE_HOME: /lib/network/admin)
+              sudo mkdir -p /lib/network/admin
+              sudo cp "$RUNNER_TEMP/tns/tnsnames.ora" /lib/network/admin/tnsnames.ora
               # the two databases of the upgrade check are users (schemas) on Oracle
               printf '%s\n' \
                 "CREATE USER cjwnl_upgrade IDENTIFIED BY \"$DB_PASSWORD\" QUOTA UNLIMITED ON USERS;" \
@@ -106,7 +126,7 @@ jobs:
             sqlserver)
               docker run -d --name db -p 1433:1433 -e ACCEPT_EULA=Y -e MSSQL_PID=Developer -e MSSQL_SA_PASSWORD="$DB_PASSWORD" -e MSSQL_MEMORY_LIMIT_MB=2048 mcr.microsoft.com/mssql/server:2022-latest
               wait_for 100 "docker exec db /opt/mssql-tools18/bin/sqlcmd -C -No -S localhost -U sa -P \"$DB_PASSWORD\" -Q 'SELECT 1'"
-              for d in exponential cjwnl_upgrade cjwnl_fresh; do
+              for d in nl_test cjwnl_upgrade cjwnl_fresh; do
                 docker exec db /opt/mssql-tools18/bin/sqlcmd -C -No -b -S localhost -U sa -P "$DB_PASSWORD" \
                   -Q "CREATE DATABASE $d COLLATE Latin1_General_100_CI_AS_SC_UTF8; ALTER DATABASE $d SET READ_COMMITTED_SNAPSHOT ON;"
               done
@@ -156,8 +176,25 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: extension/cjw_newsletter
+          ref: ${{ inputs.package_ref || '' }}
           # the tags: the upgrade check starts from released schemas
           fetch-depth: 0
+
+      # Another ref of the package (package_ref, e.g. the previous release as a baseline): the schema tools and the CI
+      # helper come from the workflow's own ref, where the package has them; nothing else is changed
+      - name: Schema tools of the workflow ref
+        if: inputs.package_ref != ''
+        run: |
+          git -C extension/cjw_newsletter log --oneline -1
+          tools="$RUNNER_TEMP/cjwnl-tools"
+          git -C extension/cjw_newsletter worktree add --detach "$tools" "${{ github.sha }}"
+          for f in classes/cjwnewsletterdbschema.php classes/runnable/commands/php_dbschema.php bin/php/dbschema.php tests/ci/newsletter-list.php; do
+            if [ ! -e "extension/cjw_newsletter/$f" ]; then
+              mkdir -p "extension/cjw_newsletter/$(dirname "$f")"
+              cp "$tools/$f" "extension/cjw_newsletter/$f"
+              echo "from the workflow ref: $f"
+            fi
+          done
 
       - name: Generate autoloads
         run: php bin/php/ezpgenerateautoloads.php -s -e
@@ -169,18 +206,25 @@ jobs:
           mkdir -p settings/override
           printf '<?php /* #?ini charset="utf-8"?\n[ManualSettings]\nBuildOnInstall=disabled\n*/ ?>\n' > settings/override/exphelp.ini.append.php
           case "$ENGINE" in
-            sqlite)     set -- --db=sqlite ;;
-            postgresql) set -- --db=pgsql --db-host=127.0.0.1 --db-port=5432 --db-name=exponential --db-user=postgres ;;
-            mongodb)    set -- --db=mongodb --db-host=127.0.0.1 --db-port=27017 --db-name=exponential ;;
-            mariadb)    set -- --db=mariadb --db-host=127.0.0.1 --db-port=3306 --db-name=exponential --db-user=root ;;
-            mysql)      set -- --db=mysql --db-host=127.0.0.1 --db-port=3306 --db-name=exponential --db-user=root ;;
-            oracle)     set -- --db=oracle --db-host=127.0.0.1 --db-port=1521 --db-name=FREEPDB1 --db-user=exponential ;;
-            sqlserver)  set -- --db=sqlserver --db-host=127.0.0.1 --db-port=1433 --db-name=exponential --db-user=sa --db-trust-server-certificate ;;
+            sqlite)     set -- --db=sqlite --db-name=nl_test.db ;;
+            postgresql) set -- --db=pgsql --db-host=127.0.0.1 --db-port=5432 --db-name=nl_test --db-user=postgres ;;
+            mongodb)    set -- --db=mongodb --db-host=127.0.0.1 --db-port=27017 --db-name=nl_test ;;
+            mariadb)    set -- --db=mariadb --db-host=127.0.0.1 --db-port=3306 --db-name=nl_test --db-user=root ;;
+            mysql)      set -- --db=mysql --db-host=127.0.0.1 --db-port=3306 --db-name=nl_test --db-user=root ;;
+            oracle)     set -- --db=oracle --db-host=127.0.0.1 --db-port=1521 --db-name=@nl_test --db-user=exponential ;;
+            sqlserver)  set -- --db=sqlserver --db-host=127.0.0.1 --db-port=1433 --db-name=nl_test --db-user=sa --db-trust-server-certificate ;;
           esac
           start=$(date +%s)
           EXP_INSTALL_DB_PASSWORD="$DB_PASSWORD" php bin/php/install.php "$@" --apply --password=Ci-Newsletter-Admin-2026 --no-crontab 2>&1 | tee "$REPORT/install.log"
           status=${PIPESTATUS[0]}
           echo "installed in $(( $(date +%s) - start )) s, exit $status"
+          # the kernel's live tests write only to a database named as a test one (a plain name with the word test);
+          # the SQLite installer wants a file extension, so the file is renamed afterwards
+          if [ "$ENGINE" = sqlite ] && [ "$status" = 0 ]; then
+            mv var/storage/sqlite3/nl_test.db var/storage/sqlite3/nl_test
+            sed -i 's/^Database=nl_test\.db$/Database=nl_test/' settings/override/site.ini.append.php
+            grep -q '^Database=nl_test$' settings/override/site.ini.append.php
+          fi
           exit $status
 
       # Without a site the package's schema tools still need the database settings and the extensions
@@ -188,12 +232,12 @@ jobs:
         if: steps.install.outcome != 'success'
         run: |
           case "$ENGINE" in
-            sqlite)     impl=sqlite3;      server=;          port=;      user=;            db=exponential.db ;;
-            postgresql) impl=ezpostgresql; server=127.0.0.1; port=5432;  user=postgres;    db=exponential ;;
-            mongodb)    impl=mongodb;      server=127.0.0.1; port=27017; user=;            db=exponential ;;
-            mariadb|mysql) impl=ezmysqli;  server=127.0.0.1; port=3306;  user=root;        db=exponential ;;
-            oracle)     impl=ezoracle;     server=127.0.0.1; port=1521;  user=exponential; db=127.0.0.1:1521/FREEPDB1 ;;
-            sqlserver)  impl=sqlserver;    server=127.0.0.1; port=1433;  user=sa;          db=exponential ;;
+            sqlite)     impl=sqlite3;      server=;          port=;      user=;            db=nl_test ;;
+            postgresql) impl=ezpostgresql; server=127.0.0.1; port=5432;  user=postgres;    db=nl_test ;;
+            mongodb)    impl=mongodb;      server=127.0.0.1; port=27017; user=;            db=nl_test ;;
+            mariadb|mysql) impl=ezmysqli;  server=127.0.0.1; port=3306;  user=root;        db=nl_test ;;
+            oracle)     impl=ezoracle;     server=127.0.0.1; port=1521;  user=exponential; db=nl_test ;;
+            sqlserver)  impl=sqlserver;    server=127.0.0.1; port=1433;  user=sa;          db=nl_test ;;
           esac
           {
             echo '<?php /* #?ini charset="utf-8"?'
@@ -247,7 +291,9 @@ jobs:
         continue-on-error: true
         run: |
           sa="-s admin"; [ -n "${NO_SITE:-}" ] && sa=
-          php extension/cjw_newsletter/bin/php/dbschema.php $sa --check 2>&1 | tee "$REPORT/schema.log"
+          # tables and columns must equal share/db_schema.dba; the definitions are listed as notes, since each engine's
+          # handler reads some back in its own words (Oracle's shortened index names, MySQL 8 without display widths)
+          php extension/cjw_newsletter/bin/php/dbschema.php $sa --check --level=columns 2>&1 | tee "$REPORT/schema.log"
           test "${PIPESTATUS[0]}" = 0
 
       - name: Upgrade check
@@ -307,6 +353,30 @@ jobs:
         env:
           EXP_TEST_SITEACCESS: admin
         run: vendor/bin/phpunit --colors=always --log-junit "$REPORT/live.xml" --testsuite cjw_newsletter
+
+      - name: Failing tests
+        if: always()
+        run: |
+          # one line per failing or erroring test: <suite> <class>::<test> <failure|error>, for diffs between runs
+          python3 -I - "$REPORT" <<'PY'
+          import sys, os, xml.etree.ElementTree as ET
+          report = sys.argv[1]
+          lines = []
+          for suite, name in (('package', 'package.xml'), ('live', 'live.xml')):
+              path = os.path.join(report, name)
+              if not os.path.isfile(path) or os.path.getsize(path) == 0:
+                  lines.append('%s (not run)' % suite)
+                  continue
+              for case in ET.parse(path).getroot().iter('testcase'):
+                  for kind in ('failure', 'error'):
+                      if case.find(kind) is not None:
+                          cls = (case.get('class') or case.get('classname') or '').split('\\')[-1]
+                          lines.append('%s %s::%s %s' % (suite, cls, case.get('name'), kind))
+          with open(os.path.join(report, 'failing-tests.txt'), 'w') as f:
+              f.write('\n'.join(sorted(set(lines))) + '\n')
+          print('%d failing or erroring tests' % sum(1 for l in lines if not l.endswith('(not run)')))
+          PY
+          cat "$REPORT/failing-tests.txt"
 
       - name: Summary
         if: always()

@@ -44,11 +44,16 @@ Engine notes:
 
 - **Oracle**: two columns are reserved words and are created quoted: `cjwnl_approval."COMMENT"` and
   `cjwnl_schedule."MODE"`. Oracle stores an empty string as NULL, so ezoracle writes text columns with the default `''`
-  without NOT NULL.
+  without NOT NULL. Use ezoracle 2.3.16 or later: earlier versions write a text of more than 4000 bytes as one literal,
+  which Oracle refuses (ORA-01704), so an edition's output could not be stored and its sends failed.
 - **SQL Server**: create the database with a UTF-8 collation and `READ_COMMITTED_SNAPSHOT ON` (see the kernel's
   `doc/eng-us/DATABASES.md`).
 - **MongoDB**: there are no columns; each collection gets its indexes (unique for a primary or unique index). A field
   exists once a document has it.
+  Known limit: the edition filter of the content fetches (`extendedattributefilter/cjwnewslettereditionfilter.php`:
+  editions by state, e.g. the archive) nests a sub-select that joins `cjwnl_edition_send` with `ezcontentobject`; the
+  kernel's MongoDB adapter finds nothing for it, so those lists stay empty on MongoDB. Conditions of one-table queries
+  name their columns without the table: the adapter matches no document for `table.column` there.
 
 ## 3. Upgrades: update/database/\<engine\>/
 
@@ -182,11 +187,14 @@ On every push to master, every pull request and by hand (`workflow_dispatch`), o
 | SQL Server 2022 | `mcr.microsoft.com/mssql/server:2022-latest` | sqlsrv, pdo_sqlsrv, pdo_odbc, ODBC Driver 18 |
 
 Each leg checks out the kernel (`se7enxweb/exponential`, main), installs it with Composer, puts this checkout at
-`extension/cjw_newsletter`, installs a site with `exp:install --apply --db=<engine>`, switches the newsletter on and
+`extension/cjw_newsletter`, installs a site with `exp:install --apply --db=<engine>` on a database named `nl_test`
+(the kernel's live tests write only to a database whose name has the word `test`; Oracle's database setting is its
+service name, so there they run as the kernel allows without one), switches the newsletter on and
 creates its tables with `exp:upgrade:database`, creates a newsletter list (`tests/ci/newsletter-list.php`), and runs:
 
 1. the generated schema files check (`--check-files`),
-2. the schema check (`--check`),
+2. the schema check (`--check --level=columns`: tables and columns must equal `share/db_schema.dba`; the definitions
+   are listed as notes, as Oracle reads its shortened index names back and other handlers word some types otherwise),
 3. the upgrade check from the engine's baseline and from the newest release tag (from the release's own
    `sql/<engine>/schema.sql` where it shipped one, at the level `columns`; otherwise from its `share/db_schema.dba`,
    exactly),

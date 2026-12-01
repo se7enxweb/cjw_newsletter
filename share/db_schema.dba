@@ -2007,6 +2007,20 @@ $schema = array (
         'type' => 'int',
         'default' => NULL,
       ),
+      'imap_folder' => 
+      array (
+        'length' => 255,
+        'type' => 'varchar',
+        'not_null' => '1',
+        'default' => '',
+      ),
+      'processed_folder' => 
+      array (
+        'length' => 255,
+        'type' => 'varchar',
+        'not_null' => '1',
+        'default' => '',
+      ),
     ),
     'indexes' => 
     array (

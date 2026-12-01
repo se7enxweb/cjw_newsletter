@@ -324,7 +324,9 @@ CREATE TABLE cjwnl_mailbox (
   delete_mails_from_server SMALLINT CONSTRAINT [DF_cjwnl_mailbox_delete_mails_from_server] DEFAULT 0 NOT NULL,
   is_ssl SMALLINT CONSTRAINT [DF_cjwnl_mailbox_is_ssl] DEFAULT 0 NOT NULL,
   is_activated SMALLINT CONSTRAINT [DF_cjwnl_mailbox_is_activated] DEFAULT 1 NULL,
-  last_server_connect INT CONSTRAINT [DF_cjwnl_mailbox_last_server_connect] DEFAULT NULL NULL
+  last_server_connect INT CONSTRAINT [DF_cjwnl_mailbox_last_server_connect] DEFAULT NULL NULL,
+  imap_folder NVARCHAR(255) CONSTRAINT [DF_cjwnl_mailbox_imap_folder] DEFAULT N'' NOT NULL,
+  processed_folder NVARCHAR(255) CONSTRAINT [DF_cjwnl_mailbox_processed_folder] DEFAULT N'' NOT NULL
 );
 ALTER TABLE cjwnl_mailbox ADD CONSTRAINT [PK_cjwnl_mailbox] PRIMARY KEY (id);
 
