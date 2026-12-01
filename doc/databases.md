@@ -203,7 +203,7 @@ creates its tables with `exp:upgrade:database`, creates a newsletter list (`test
    `CJWNL_TEST_LIST_OBJECT_ID`).
 
 Every leg runs on the project's self-hosted runner (`runs-on: [self-hosted, 7x-db]`) and its steps in a throwaway job container (`ubuntu:24.04`) with the database as a service container on
-the job's own network, reached by the name `db`, one leg at a time. Nothing is installed on the runner, no port of
+the job's own network, reached by the name `db`, up to three legs side by side. Nothing is installed on the runner, no port of
 the runner is published and no container name can collide, so the workflow is safe on a self-hosted runner that is a
 shared machine as well. The databases of a leg are made by `tests/ci/prepare-database.php` with PHP's own drivers.
 

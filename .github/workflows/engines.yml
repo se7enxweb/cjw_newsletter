@@ -2,7 +2,7 @@
 # MySQL, Oracle (extension ezoracle, oci8) and Microsoft SQL Server (sqlsrv, pdo_sqlsrv, PDO_ODBC).
 #
 # Each leg runs in a throwaway job container with its database as a service container (name db) on the job's own
-# network, one leg at a time: nothing is installed on the runner and no runner port is used.
+# network, up to three legs side by side: nothing is installed on the runner and no runner port is used.
 # Each leg checks out the kernel (se7enxweb/exponential, main) as the host, installs it with Composer, puts this
 # checkout at extension/cjw_newsletter, installs a site on the leg's database (exp:install), switches the newsletter
 # on and creates its tables the way an existing site does (exp:upgrade:database, step 6.0.15-active-extension-tables),
@@ -72,10 +72,14 @@ jobs:
           MSSQL_SA_PASSWORD: ${{ matrix.password }}
           MSSQL_MEMORY_LIMIT_MB: '2048'
         options: ${{ matrix.service_options }}
+    # the steps use bash (PIPESTATUS, process substitution); a job container's default shell is sh
+    defaults:
+      run:
+        shell: bash
     strategy:
       fail-fast: false
-      # one leg at a time: the runners are shared with the kernel's CI, and a self-hosted runner is one machine
-      max-parallel: 1
+      # each leg has its own job network and containers, so legs can run side by side without touching each other
+      max-parallel: 3
       matrix:
         include:
           - engine: sqlite
