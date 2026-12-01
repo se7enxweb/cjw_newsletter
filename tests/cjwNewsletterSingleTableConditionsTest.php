@@ -36,4 +36,22 @@ class cjwNewsletterSingleTableConditionsTest extends cjwNewsletterQueueLiveTestC
         $this->assertCount( 1, $page );
         $this->assertSame( $email, (string)$page[0]->attribute( 'email' ) );
     }
+
+    public function testTheBlacklistPageFindsTheNoteWhateverTheCase()
+    {
+        $email = 'nltest-stb-' . getmypid() . '-' . mt_rand() . '@example.invalid';
+        $item = CjwNewsletterBlacklistItem::create( $email, 'Probe NOTE ' . getmypid() );
+        $item->store();
+        try
+        {
+            $total = 0;
+            $page = CjwNewsletterBlacklistItem::fetchPage( 'probe note ' . getmypid(), 'id', 'desc', 10, 0, $total );
+            $this->assertSame( 1, $total );
+            $this->assertSame( $email, (string)$page[0]->attribute( 'email' ) );
+        }
+        finally
+        {
+            $item->remove();
+        }
+    }
 }
