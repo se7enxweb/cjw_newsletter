@@ -186,7 +186,8 @@ Each leg checks out the kernel (`se7enxweb/exponential`, main), installs it with
 creates its tables with `exp:upgrade:database`, creates a newsletter list (`tests/ci/newsletter-list.php`), and runs:
 
 1. the generated schema files check (`--check-files`),
-2. the schema check (`--check`),
+2. the schema check (`--check --level=columns`: tables and columns must equal `share/db_schema.dba`; the definitions
+   are listed as notes, as Oracle reads its shortened index names back and other handlers word some types otherwise),
 3. the upgrade check from the engine's baseline and from the newest release tag (from the release's own
    `sql/<engine>/schema.sql` where it shipped one, at the level `columns`; otherwise from its `share/db_schema.dba`,
    exactly),

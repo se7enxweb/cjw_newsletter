@@ -214,6 +214,34 @@ class cjwNewsletterDbSchemaTest extends TestCase
         $this->assertSame( 'mongodb', CjwNewsletterDbSchema::engineName( 'mongodb' ) );
     }
 
+    /**
+     * Readings of the same tables that differ only in what an engine keeps: no default and NULL are the same
+     * everywhere; MySQL 8 reads tinyint back without its display width; PostgreSQL, SQL Server and Oracle have one
+     * integer and one text family (tinyint is created as smallint or int, text as a large text type).
+     */
+    public function testCanonicalFormsOfTheEnginesReadings()
+    {
+        $dba = array( 't' => array( 'fields' => array(
+            'a' => array( 'length' => 4, 'type' => 'tinyint', 'not_null' => '1', 'default' => '0' ),
+            'b' => array( 'type' => 'text', 'default' => null ),
+            'c' => array( 'length' => 255, 'type' => 'varchar', 'not_null' => '1', 'default' => '' ) ), 'indexes' => array() ) );
+        $mysql = array( 't' => array( 'fields' => array(
+            'a' => array( 'type' => 'tinyint', 'not_null' => '1', 'default' => '0' ),
+            'b' => array( 'type' => 'text', 'default' => false ),
+            'c' => array( 'length' => 255, 'type' => 'varchar', 'not_null' => '1', 'default' => '' ) ), 'indexes' => array() ) );
+        $this->assertEquals( CjwNewsletterDbSchema::canonical( 'mysql', $dba ), CjwNewsletterDbSchema::canonical( 'mysql', $mysql ) );
+        $wide = array( 't' => array( 'fields' => array(
+            'a' => array( 'type' => 'int', 'length' => 6, 'not_null' => '1', 'default' => 0 ),
+            'b' => array( 'type' => 'longtext', 'default' => null ),
+            'c' => array( 'length' => 255, 'type' => 'varchar', 'not_null' => '1', 'default' => '' ) ), 'indexes' => array() ) );
+        foreach ( array( 'postgresql', 'sqlserver', 'oracle' ) as $engine )
+            $this->assertEquals( CjwNewsletterDbSchema::canonical( $engine, $dba ), CjwNewsletterDbSchema::canonical( $engine, $wide ), $engine );
+        // a different length of a text column still differs
+        $other = $mysql;
+        $other['t']['fields']['c']['length'] = 100;
+        $this->assertNotEquals( CjwNewsletterDbSchema::canonical( 'mysql', $dba ), CjwNewsletterDbSchema::canonical( 'mysql', $other ) );
+    }
+
     public function testMongoUpdateFilesAreValid()
     {
         foreach ( CjwNewsletterDbSchema::allUpdateFiles( 'mongodb', self::base() ) as $file )
