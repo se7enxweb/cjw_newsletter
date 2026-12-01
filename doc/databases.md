@@ -44,7 +44,8 @@ Engine notes:
 
 - **Oracle**: two columns are reserved words and are created quoted: `cjwnl_approval."COMMENT"` and
   `cjwnl_schedule."MODE"`. Oracle stores an empty string as NULL, so ezoracle writes text columns with the default `''`
-  without NOT NULL.
+  without NOT NULL. Use ezoracle 2.3.16 or later: earlier versions write a text of more than 4000 bytes as one literal,
+  which Oracle refuses (ORA-01704), so an edition's output could not be stored and its sends failed.
 - **SQL Server**: create the database with a UTF-8 collation and `READ_COMMITTED_SNAPSHOT ON` (see the kernel's
   `doc/eng-us/DATABASES.md`).
 - **MongoDB**: there are no columns; each collection gets its indexes (unique for a primary or unique index). A field
