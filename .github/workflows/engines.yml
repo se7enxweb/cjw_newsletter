@@ -33,10 +33,11 @@ on:
 permissions:
   contents: read
 
-# One group per branch, pull request or tag: a newer push cancels the run it supersedes. A release tag and a
-# scheduled run are never cancelled.
+# One group per branch, pull request or tag (and per package_ref of a dispatch, so a baseline run of an older
+# release and a run of the branch itself never cancel each other): a newer push cancels the run it supersedes.
+# A release tag and a scheduled run are never cancelled.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event.inputs.package_ref || 'self' }}
   cancel-in-progress: ${{ github.event_name != 'schedule' && !startsWith(github.ref, 'refs/tags/') }}
 
 env:
