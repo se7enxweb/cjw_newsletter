@@ -67,6 +67,16 @@
                 <label><input type="radio" name="is_ssl" value="0"{if $mailbox.is_ssl|lt( 1 )} checked="checked"{/if} /> {'False'|i18n( 'cjw_newsletter/mailbox_edit' )}</label>
             </div>
         </fieldset>
+                <div class="a4-field">
+            <label for="nl-mb-imap-folder">{'Folder to read'|i18n( 'cjw_newsletter/mailbox_edit' )}</label>
+            <input id="nl-mb-imap-folder" class="a4-input" type="text" name="imap_folder" value="{$mailbox.imap_folder|wash}" maxlength="255" aria-describedby="nl-mb-imap-folder-help"{if is_set( $errors.imap_folder )} aria-invalid="true"{/if} />
+            <span class="a4-help" id="nl-mb-imap-folder-help">{'IMAP only. Empty: INBOX.'|i18n( 'cjw_newsletter/mailbox_edit' )}</span>
+        </div>
+        <div class="a4-field">
+            <label for="nl-mb-processed-folder">{'Processed folder'|i18n( 'cjw_newsletter/mailbox_edit' )}</label>
+            <input id="nl-mb-processed-folder" class="a4-input" type="text" name="processed_folder" value="{$mailbox.processed_folder|wash}" maxlength="255" aria-describedby="nl-mb-processed-folder-help"{if is_set( $errors.processed_folder )} aria-invalid="true"{/if} />
+            <span class="a4-help" id="nl-mb-processed-folder-help">{'IMAP only. Processed mails are moved here; empty: they stay, or are deleted as set below.'|i18n( 'cjw_newsletter/mailbox_edit' )}</span>
+        </div>
         <fieldset class="a4-field">
             <legend>{'Delete mails from server'|i18n( 'cjw_newsletter/mailbox_edit' )}</legend>
             <div class="a4-radios">
