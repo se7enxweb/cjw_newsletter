@@ -84,7 +84,8 @@ class CjwNewsletterBounce
      * @param string $raw the whole message
      * @param string $code the SMTP code the newsletter's parser found (CjwNewsletterMailParser), '' or '0' for none
      * @return array kind (hard, soft, delay, autoreply, complaint, none), detail (status code or feedback type), addresses (failed
-     *               recipients the kernel read, lower case), source (kernel, code or headers)
+     *               recipients the kernel read, lower case), reason (the kernel's reason, e.g. mailbox-full, else ''),
+     *               source (kernel, code or headers)
      */
     static function classify( $raw, $code = '' )
     {
@@ -92,16 +93,17 @@ class CjwNewsletterBounce
         {
             $c = expMailBounceReader::classify( (string)$raw );
             if ( is_array( $c ) && isset( $c['kind'] ) && $c['kind'] !== self::NONE )
-                return array( 'kind' => (string)$c['kind'], 'detail' => (string)$c['detail'], 'addresses' => (array)$c['addresses'], 'source' => 'kernel' );
+                return array( 'kind' => (string)$c['kind'], 'detail' => (string)$c['detail'], 'addresses' => (array)$c['addresses'],
+                              'reason' => isset( $c['reason'] ) ? (string)$c['reason'] : '', 'source' => 'kernel' );
             // a feedback report marked not-spam is no complaint, whatever codes the text has
             if ( is_array( $c ) && isset( $c['detail'] ) && $c['detail'] === 'not-spam' )
-                return array( 'kind' => self::NONE, 'detail' => 'not-spam', 'addresses' => array(), 'source' => 'kernel' );
+                return array( 'kind' => self::NONE, 'detail' => 'not-spam', 'addresses' => array(), 'reason' => '', 'source' => 'kernel' );
         }
         // a reply marked automatic is no bounce, whatever reply codes its text quotes
         if ( self::isAutomaticReply( $raw ) )
-            return array( 'kind' => self::AUTOREPLY, 'detail' => '', 'addresses' => array(), 'source' => 'headers' );
+            return array( 'kind' => self::AUTOREPLY, 'detail' => '', 'addresses' => array(), 'reason' => '', 'source' => 'headers' );
         $kind = self::kindOfCode( $code );
-        return array( 'kind' => $kind, 'detail' => $kind === self::NONE ? '' : trim( (string)$code ), 'addresses' => array(), 'source' => 'code' );
+        return array( 'kind' => $kind, 'detail' => $kind === self::NONE ? '' : trim( (string)$code ), 'addresses' => array(), 'reason' => '', 'source' => 'code' );
     }
 
     /**
@@ -249,13 +251,14 @@ class CjwNewsletterBounce
      * @param CjwNewsletterEditionSendItem|null $sendItem the item the mail was sent for, when known
      * @param CjwNewsletterUser|null $user the newsletter user, when known (else the one of the item)
      * @param bool $dryRun only say what would be done
-     * @return array kind, action (none, suppressed, retry, bounced, ignored), detail, retry_at
+     * @return array kind, action (none, suppressed, retry, bounced, ignored), detail, reason, retry_at
      */
     static function handle( array $classification, $sendItem = null, $user = null, $dryRun = false )
     {
         $kind = isset( $classification['kind'] ) ? (string)$classification['kind'] : self::NONE;
         $detail = isset( $classification['detail'] ) ? (string)$classification['detail'] : '';
-        $result = array( 'kind' => $kind, 'action' => 'none', 'detail' => $detail, 'retry_at' => 0 );
+        $result = array( 'kind' => $kind, 'action' => 'none', 'detail' => $detail,
+                         'reason' => isset( $classification['reason'] ) ? (string)$classification['reason'] : '', 'retry_at' => 0 );
         if ( !is_object( $user ) && is_object( $sendItem ) )
             $user = $sendItem->attribute( 'newsletter_user_object' );
         if ( $kind === self::DELAY || $kind === self::AUTOREPLY )

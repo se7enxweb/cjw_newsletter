@@ -455,6 +455,7 @@ class CjwNewsletterMailboxItem extends eZPersistentObject
                 $this->setAttribute( 'bounce_code', substr( $classification['detail'] !== '' ? $classification['detail'] : $classification['kind'], 0, 50 ) );
             }
             $parsedResult['bounce_kind'] = $classification['kind'];
+            $parsedResult['bounce_reason'] = $classification['reason'];
             if ( $classification['kind'] !== CjwNewsletterBounce::NONE && ( $sendItemObject || $newsletterUser ) )
             {
                 $handled = CjwNewsletterBounce::handle( $classification, $sendItemObject, $newsletterUser );

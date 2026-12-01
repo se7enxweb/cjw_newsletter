@@ -40,6 +40,16 @@ copies into the returned message.
 | **delay** (a delivery status notification that only says the mail is delayed, action `delayed`, e.g. `4.2.2`; the server keeps trying) | Nothing. The send item and the user stay as they are and no retry is scheduled: the mail may still arrive, and the server reports the final result later. |
 | **autoreply** (an out-of-office reply or other automatic message that is not a delivery status notification: `Auto-Submitted` other than `no`, or `Precedence` bulk, junk or list) | Nothing, even if the text quotes a reply code such as `450`. A real bounce that carries such a header is still a bounce: the kernel's classification wins, and a delivery report (`multipart/report`) or a message from `MAILER-DAEMON@` or `postmaster@` is never taken for a reply. |
 
+The parse log of a mail account item (`parse_result`) carries the kind (`bounce_kind`) and, when the kernel gives one,
+the reason (`bounce_reason`, for example `mailbox-full` or `unknown-address`; empty when the newsletter judged the
+message by its SMTP code). The reason is only recorded: it changes none of the actions above.
+
+**Two thresholds, independent.** `[BounceSettings] BounceThresholdValue` of the newsletter sets when a *subscriber's*
+status becomes bounced. The kernel's `[BounceSettings] SoftBounceThreshold` (mailpreferences.ini, off by default)
+suppresses an *address* site-wide after that many soft bounces within `SoftBounceWindowDays`; newsletter mail counts
+because it passes the kernel's gate. The newsletter never suppresses an address for soft bounces itself. A suppression
+made by the kernel reaches the newsletter blacklist through the suppression listener, like every other suppression.
+
 With `SuppressHardBounces=disabled`, a hard bounce only marks the newsletter user as bounced, as before 4.2.0.
 
 A mail the mail server refuses at once while the queue sends it is handled the same way. A permanent failure is a hard

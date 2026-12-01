@@ -8,6 +8,8 @@
   missing processed folder is created; a failed move deletes nothing. New columns `imap_folder` and `processed_folder`
   on `cjwnl_mailbox` (update file `4.3/dbupdate-4.3.3-to-4.3.4.sql`).
 - Added: `[BounceSettings] MailboxConnectTimeout` (default 3 seconds) sets how long a mail account waits for its server.
+- Added: The parse log of a mail account item names the reason the kernel gives for a returned message (for example
+  `mailbox-full`, `unknown-address`) as `bounce_reason`; what is done with the message does not change.
 
 4.3.3
 =====
