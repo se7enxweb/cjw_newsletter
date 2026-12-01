@@ -615,6 +615,8 @@ CREATE TABLE cjwnl_mailbox (
   is_ssl INTEGER DEFAULT 0 NOT NULL,
   is_activated INTEGER DEFAULT 1,
   last_server_connect INTEGER,
+  imap_folder VARCHAR2(255),
+  processed_folder VARCHAR2(255),
   PRIMARY KEY ( id )
 );
 

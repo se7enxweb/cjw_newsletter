@@ -36,6 +36,39 @@ class MailboxEdit extends \Exponential\Runnable\ModuleView
         return '/' . $path;
     }
 
+    /**
+     * The two IMAP folder fields of the form, trimmed and checked.
+     * An empty folder read is the INBOX; an empty processed folder means no move.
+     *
+     * @param array $post the posted variables
+     * @return array array( 'data' => array( 'imap_folder', 'processed_folder' ), 'errors' => array( field => message ) )
+     */
+    public static function fieldsFromPost( array $post )
+    {
+        $data = array();
+        $errors = array();
+        foreach ( array( 'imap_folder', 'processed_folder' ) as $field )
+        {
+            $data[$field] = isset( $post[$field] ) ? trim( (string)$post[$field] ) : '';
+            if ( strlen( $data[$field] ) > 255 )
+            {
+                $errors[$field] = \ezpI18n::tr( 'cjw_newsletter/mailbox_edit', 'The folder name has at most 255 characters.' );
+            }
+        }
+        if ( $data['processed_folder'] !== '' && !isset( $errors['processed_folder'] ) )
+        {
+            $read = $data['imap_folder'] === '' ? 'INBOX' : $data['imap_folder'];
+            // INBOX is case-insensitive in IMAP, other folder names are not
+            $same = $read === $data['processed_folder']
+                || ( strcasecmp( $read, 'INBOX' ) === 0 && strcasecmp( $data['processed_folder'], 'INBOX' ) === 0 );
+            if ( $same )
+            {
+                $errors['processed_folder'] = \ezpI18n::tr( 'cjw_newsletter/mailbox_edit', 'The processed folder must differ from the folder read.' );
+            }
+        }
+        return array( 'data' => $data, 'errors' => $errors );
+    }
+
     public function run( array $scope )
     {
         // the including function's variables ($Params, $Module, $cli, ...)
@@ -91,6 +124,10 @@ class MailboxEdit extends \Exponential\Runnable\ModuleView
             {
                 $data[$field] = $http->hasPostVariable( $field ) ? trim( (string)$http->postVariable( $field ) ) : $default;
             }
+            $folders = self::fieldsFromPost( array( 'imap_folder' => $http->postVariable( 'imap_folder', '' ),
+                                                        'processed_folder' => $http->postVariable( 'processed_folder', '' ) ) );
+            $data = array_merge( $data, $folders['data'] );
+            $errors = array_merge( $errors, $folders['errors'] );
             if ( !in_array( $data['type'], array( 'imap', 'pop3' ) ) )
             {
                 $data['type'] = 'imap';

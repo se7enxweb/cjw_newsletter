@@ -195,7 +195,7 @@ The other blocks of `cjw_newsletter.ini` and the guide that explains them:
 | Blocks | Guide |
 |---|---|
 | `[NewsletterUserSettings]`, `[NewsletterFilterSettings]`, `[NewsletterCsvImportSettings]`, `[ImportMappingSettings]`, `[EznewsletterImportSettings]` | [Import, export and migration](doc/importexport.md) |
-| `[DeliverabilitySettings]`, `[ThrottleSettings]`, `[TestSendSettings]`, `[MailInSettings]` | [Deliverability](doc/deliverability.md) |
+| `[DeliverabilitySettings]`, `[ThrottleSettings]`, `[TestSendSettings]`, `[MailInSettings]`, `[MailboxAuthSettings]` (OAuth 2.0 for mail accounts) | [Deliverability](doc/deliverability.md) |
 | `[ScheduleSettings]`, `[ArticlePoolSettings]`, `[ApprovalSettings]` | [Editorial](doc/editorial.md) |
 | `[PlaceholderSettings]`, `[ConditionTagSettings]`, `[InterestSettings]`, `[LanguageSettings]`, `[TextViewSettings]`, `[Skin_*]` | [Rendering](doc/rendering.md) |
 | `[TrackingSettings]`, `[ABTestSettings]`, `[StatisticsSettings]` | [Statistics](doc/statistics.md) |

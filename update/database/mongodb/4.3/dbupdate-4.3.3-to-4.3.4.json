@@ -1,0 +1,9 @@
+{
+    "from": "4.3.3",
+    "to": "4.3.4",
+    "comment": "Two fields of cjwnl_mailbox: the IMAP folder to read and the folder processed messages are moved to, empty (INBOX, no move) on every existing mailbox.",
+    "fields": [
+        { "collection": "cjwnl_mailbox", "field": "imap_folder", "default": "" },
+        { "collection": "cjwnl_mailbox", "field": "processed_folder", "default": "" }
+    ]
+}

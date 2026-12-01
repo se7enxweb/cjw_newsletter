@@ -40,6 +40,28 @@ copies into the returned message.
 | **delay** (a delivery status notification that only says the mail is delayed, action `delayed`, e.g. `4.2.2`; the server keeps trying) | Nothing. The send item and the user stay as they are and no retry is scheduled: the mail may still arrive, and the server reports the final result later. |
 | **autoreply** (an out-of-office reply or other automatic message that is not a delivery status notification: `Auto-Submitted` other than `no`, or `Precedence` bulk, junk or list) | Nothing, even if the text quotes a reply code such as `450`. A real bounce that carries such a header is still a bounce: the kernel's classification wins, and a delivery report (`multipart/report`) or a message from `MAILER-DAEMON@` or `postmaster@` is never taken for a reply. |
 
+**One classification per message.** A newsletter mail account makes one classification of each stored message
+(`CjwNewsletterBounce::classify()`), and that one classification gives the code recorded with the item, the kind in
+the parse log and the action taken. The code (`bounce_code`) is the enhanced status code of the recipient that decided
+the kind (for example `5.1.1`), the feedback type of a report (for example `abuse`), the kind itself when the
+classifier gives no code, or `0` when the message is no bounce, a delay notice or an automatic reply. There is no
+second, code-based parser any more.
+
+**Without the kernel.** When the kernel's classifier is not available, the newsletter judges a delivery status
+notification by the status or diagnostic code of any of its recipients (a permanent one first, not only the first
+recipient), wherever the status part stands in the message, and without one by the first text part. A text that only
+looks like a status (`5x1y1`) is not read as one.
+
+The parse log of a mail account item (`parse_result`) carries the kind (`bounce_kind`) and, when the kernel gives one,
+the reason (`bounce_reason`, for example `mailbox-full` or `unknown-address`; empty when the newsletter judged the
+message by its SMTP code). The reason is only recorded: it changes none of the actions above.
+
+**Two thresholds, independent.** `[BounceSettings] BounceThresholdValue` of the newsletter sets when a *subscriber's*
+status becomes bounced. The kernel's `[BounceSettings] SoftBounceThreshold` (mailpreferences.ini, off by default)
+suppresses an *address* site-wide after that many soft bounces within `SoftBounceWindowDays`; newsletter mail counts
+because it passes the kernel's gate. The newsletter never suppresses an address for soft bounces itself. A suppression
+made by the kernel reaches the newsletter blacklist through the suppression listener, like every other suppression.
+
 With `SuppressHardBounces=disabled`, a hard bounce only marks the newsletter user as bounced, as before 4.2.0.
 
 A mail the mail server refuses at once while the queue sends it is handled the same way. A permanent failure is a hard
@@ -52,8 +74,46 @@ tried again at the next run. For IMAP the deleted messages are expunged at the e
 the connection closes. A mail account that fails to connect or to fetch is logged with its id and does not stop the
 other accounts.
 
+**Folder, processed folder and timeout.** A mail account of the type IMAP has two more fields. The **IMAP folder** is
+the folder the account reads; empty means `INBOX`. The **processed folder** is where the messages go once they are
+stored (or already known); empty means they are not moved and the delete flag rules as above. The two folders must
+differ. With a processed folder the messages are moved instead of deleted: with the mail package's `MOVE` command
+(`moveMessages()`) when the package has it, otherwise copied, deleted and expunged. A processed folder that does not
+exist is created once and the move tried again; if the move still fails the error is logged (`move-failed`, with the
+mailbox id, the folder and the reason) and nothing is deleted, so the messages are found again at the next run. A
+message that cannot be stored is never moved. POP3 has no folders and ignores both fields. The time to wait for the
+mail server when connecting (IMAP and POP3) is `cjw_newsletter.ini [BounceSettings] MailboxConnectTimeout`, in
+seconds, at least 1, default 3.
+
+An existing installation adds the two columns with `update/database/<engine>/4.3/dbupdate-4.3.3-to-4.3.4.sql`
+(run once).
+
 The suppression list is the kernel's: Setup > E-mail preferences > Suppression list shows and lifts entries. A lifted
 address also comes off the newsletter blacklist.
+
+### OAuth 2.0 for newsletter mail accounts
+
+Some mail providers accept no password for IMAP or POP3 and want an OAuth 2.0 access token (the SASL mechanism
+XOAUTH2). A newsletter mail account can log in that way. The settings are per account, keyed by the account's user
+name, and belong in the unversioned settings override, not in the versioned INI:
+
+```ini
+[MailboxAuthSettings]
+AuthMethod[reader@example.org]=xoauth2
+TokenSource[reader@example.org]=file:/srv/tokens/reader.token
+```
+
+- `AuthMethod` is empty by default: the stored password is used for a plain login, as before. `xoauth2` works for
+  IMAP; for POP3 it needs a mail package that supports it, otherwise the account reports an error instead of logging in.
+- `TokenSource` names where the current token is read at each connect: `file:<path>`, `env:<name>` or `class:<name>`.
+  Left empty, the password field of the account holds the token. A token that is missing or empty gives the error
+  "no token for mailbox <user name>"; no login is attempted.
+- The token is never stored in the account, never put into the logged settings and never written to the newsletter
+  log. Getting and refreshing the token is the job of a process outside the CMS that writes the token file.
+
+The bounce reader of the e-mail preferences (`mailpreferences.ini [BounceSettings]`) has the same two settings (plus `apop` for POP3),
+`AuthMethod` and `TokenSource`. The token source forms, the file permissions, the package version and the cache rule
+after changing settings are described in `doc/eng-us/features/6.0/mail-oauth2.md` of Exponential.
 
 ## 2. Soft bounces: sending again
 
