@@ -64,6 +64,16 @@
             <input type="radio" name="is_ssl" value="1"{if $mailbox.is_ssl|gt( 0 )} checked="checked"{/if} /> {'True'|i18n( 'cjw_newsletter/mailbox_edit' )}
             <input type="radio" name="is_ssl" value="0"{if $mailbox.is_ssl|lt( 1 )} checked="checked"{/if} /> {'False'|i18n( 'cjw_newsletter/mailbox_edit' )}
         </div>
+        <div class="block {if is_set( $errors.imap_folder )}nl-field-error{/if}">
+            <label for="nl-mb-imap-folder">{'Folder to read'|i18n( 'cjw_newsletter/mailbox_edit' )}</label>
+            <input id="nl-mb-imap-folder" class="halfbox" type="text" name="imap_folder" value="{$mailbox.imap_folder|wash}" maxlength="255" />
+            <span class="nl-hint">{'IMAP only. Empty: INBOX.'|i18n( 'cjw_newsletter/mailbox_edit' )}</span>
+        </div>
+        <div class="block {if is_set( $errors.processed_folder )}nl-field-error{/if}">
+            <label for="nl-mb-processed-folder">{'Processed folder'|i18n( 'cjw_newsletter/mailbox_edit' )}</label>
+            <input id="nl-mb-processed-folder" class="halfbox" type="text" name="processed_folder" value="{$mailbox.processed_folder|wash}" maxlength="255" />
+            <span class="nl-hint">{'IMAP only. Processed mails are moved here; empty: they stay, or are deleted as set below.'|i18n( 'cjw_newsletter/mailbox_edit' )}</span>
+        </div>
         <div class="block">
             <label>{'Delete mails from server'|i18n( 'cjw_newsletter/mailbox_edit' )}</label>
             <input type="radio" name="delete_mails_from_server" value="1"{if $mailbox.delete_mails_from_server|gt( 0 )} checked="checked"{/if} /> {'True'|i18n( 'cjw_newsletter/mailbox_edit' )}

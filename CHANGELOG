@@ -1,7 +1,6 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
 Unreleased
-==========
 
 Release note: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` once before the new files are used (two
 new columns of `cjwnl_subscription`). The shipped settings switch a consent box on the subscribe form on, with the
@@ -62,6 +61,26 @@ consent text has changed".
 - Added: The workflow .github/workflows/engines.yml installs a site with the newsletter on SQLite, PostgreSQL,
   MongoDB, MariaDB, MySQL, Oracle and SQL Server and runs the package tests, the kernel's live suite, the schema check
   and the upgrade check on each.
+=======
+4.3.4
+=====
+
+- Added: A mail account can name the IMAP folder it reads (empty is INBOX) and a processed folder: stored messages are
+  moved there instead of deleted, with the server's MOVE command when the mail package has it, else copy and delete. A
+  missing processed folder is created; a failed move deletes nothing. New columns `imap_folder` and `processed_folder`
+  on `cjwnl_mailbox` (update file `4.3/dbupdate-4.3.3-to-4.3.4.sql`).
+- Added: `[BounceSettings] MailboxConnectTimeout` (default 3 seconds) sets how long a mail account waits for its server.
+- Added: The parse log of a mail account item names the reason the kernel gives for a returned message (for example
+  `mailbox-full`, `unknown-address`) as `bounce_reason`; what is done with the message does not change.
+- Removed: The code-based bounce parser of the mail account (`CjwNewsletterMailParser::standardParser()` and
+  `fetchErrorByStatus()`) and `CjwNewsletterBounce::handleMailboxItem()`; each returned message is classified once and
+  that result gives the recorded code, the kind and the action.
+- Fixed: A delivery status notification whose status part is not the second part is read (the old parser assumed the
+  second part).
+- Fixed: A notification with several recipients is judged by the recipient that failed, not only the first one.
+- Fixed: Text such as `5x1y1` is no longer read as the status 5.1.1 (the dots of the pattern were not escaped).
+- Fixed: A delivery status notification that only reports delayed recipients is no bounce (kind `delay`) when the
+  kernel cannot classify it, as in the kernel's classifier.
 
 4.3.3
 =====
