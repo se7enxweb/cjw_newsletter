@@ -47,7 +47,8 @@ env:
 jobs:
   engine:
     name: ${{ matrix.label }}
-    runs-on: ubuntu-24.04
+    # the project's runner on the database host; the job container below keeps every step off that machine
+    runs-on: [self-hosted, 7x-db]
     timeout-minutes: 150
     # Every step runs in a throwaway job container and the database is a service container on the job's own network,
     # reached by the name db: nothing is installed on the runner, no port of the runner is used and no name can collide
