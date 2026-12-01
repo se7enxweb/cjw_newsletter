@@ -77,7 +77,7 @@ jobs:
             postgresql)
               docker run -d --name db -p 5432:5432 -e POSTGRES_PASSWORD="$DB_PASSWORD" postgres:17
               wait_for 60 "docker exec db pg_isready -h 127.0.0.1 -U postgres"
-              for d in exponential cjwnl_upgrade cjwnl_fresh; do docker exec db psql -v ON_ERROR_STOP=1 -U postgres -c "CREATE DATABASE $d"; done
+              for d in nl_test cjwnl_upgrade cjwnl_fresh; do docker exec db psql -v ON_ERROR_STOP=1 -U postgres -c "CREATE DATABASE $d"; done
               ;;
             mongodb)
               docker run -d --name db -p 27017:27017 mongo:7
@@ -86,12 +86,12 @@ jobs:
             mariadb)
               docker run -d --name db -p 3306:3306 -e MARIADB_ROOT_PASSWORD="$DB_PASSWORD" mariadb:11.8
               wait_for 60 "docker exec db mariadb -uroot -p\"$DB_PASSWORD\" -e 'SELECT 1'"
-              docker exec db mariadb -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE exponential CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
+              docker exec db mariadb -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE nl_test CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
               ;;
             mysql)
               docker run -d --name db -p 3306:3306 -e MYSQL_ROOT_PASSWORD="$DB_PASSWORD" mysql:8.0 --default-authentication-plugin=mysql_native_password
               wait_for 60 "docker exec db mysql -h127.0.0.1 -uroot -p\"$DB_PASSWORD\" -e 'SELECT 1'"
-              docker exec db mysql -h127.0.0.1 -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE exponential CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
+              docker exec db mysql -h127.0.0.1 -uroot -p"$DB_PASSWORD" -e "CREATE DATABASE nl_test CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_upgrade CHARACTER SET utf8mb4; CREATE DATABASE cjwnl_fresh CHARACTER SET utf8mb4;"
               ;;
             oracle)
               docker run -d --name db -p 1521:1521 -e ORACLE_PASSWORD="$DB_PASSWORD" -e APP_USER=exponential -e APP_USER_PASSWORD="$DB_PASSWORD" gvenzl/oracle-free:23-slim
@@ -106,7 +106,7 @@ jobs:
             sqlserver)
               docker run -d --name db -p 1433:1433 -e ACCEPT_EULA=Y -e MSSQL_PID=Developer -e MSSQL_SA_PASSWORD="$DB_PASSWORD" -e MSSQL_MEMORY_LIMIT_MB=2048 mcr.microsoft.com/mssql/server:2022-latest
               wait_for 100 "docker exec db /opt/mssql-tools18/bin/sqlcmd -C -No -S localhost -U sa -P \"$DB_PASSWORD\" -Q 'SELECT 1'"
-              for d in exponential cjwnl_upgrade cjwnl_fresh; do
+              for d in nl_test cjwnl_upgrade cjwnl_fresh; do
                 docker exec db /opt/mssql-tools18/bin/sqlcmd -C -No -b -S localhost -U sa -P "$DB_PASSWORD" \
                   -Q "CREATE DATABASE $d COLLATE Latin1_General_100_CI_AS_SC_UTF8; ALTER DATABASE $d SET READ_COMMITTED_SNAPSHOT ON;"
               done
@@ -169,18 +169,25 @@ jobs:
           mkdir -p settings/override
           printf '<?php /* #?ini charset="utf-8"?\n[ManualSettings]\nBuildOnInstall=disabled\n*/ ?>\n' > settings/override/exphelp.ini.append.php
           case "$ENGINE" in
-            sqlite)     set -- --db=sqlite ;;
-            postgresql) set -- --db=pgsql --db-host=127.0.0.1 --db-port=5432 --db-name=exponential --db-user=postgres ;;
-            mongodb)    set -- --db=mongodb --db-host=127.0.0.1 --db-port=27017 --db-name=exponential ;;
-            mariadb)    set -- --db=mariadb --db-host=127.0.0.1 --db-port=3306 --db-name=exponential --db-user=root ;;
-            mysql)      set -- --db=mysql --db-host=127.0.0.1 --db-port=3306 --db-name=exponential --db-user=root ;;
+            sqlite)     set -- --db=sqlite --db-name=nl_test.db ;;
+            postgresql) set -- --db=pgsql --db-host=127.0.0.1 --db-port=5432 --db-name=nl_test --db-user=postgres ;;
+            mongodb)    set -- --db=mongodb --db-host=127.0.0.1 --db-port=27017 --db-name=nl_test ;;
+            mariadb)    set -- --db=mariadb --db-host=127.0.0.1 --db-port=3306 --db-name=nl_test --db-user=root ;;
+            mysql)      set -- --db=mysql --db-host=127.0.0.1 --db-port=3306 --db-name=nl_test --db-user=root ;;
             oracle)     set -- --db=oracle --db-host=127.0.0.1 --db-port=1521 --db-name=FREEPDB1 --db-user=exponential ;;
-            sqlserver)  set -- --db=sqlserver --db-host=127.0.0.1 --db-port=1433 --db-name=exponential --db-user=sa --db-trust-server-certificate ;;
+            sqlserver)  set -- --db=sqlserver --db-host=127.0.0.1 --db-port=1433 --db-name=nl_test --db-user=sa --db-trust-server-certificate ;;
           esac
           start=$(date +%s)
           EXP_INSTALL_DB_PASSWORD="$DB_PASSWORD" php bin/php/install.php "$@" --apply --password=Ci-Newsletter-Admin-2026 --no-crontab 2>&1 | tee "$REPORT/install.log"
           status=${PIPESTATUS[0]}
           echo "installed in $(( $(date +%s) - start )) s, exit $status"
+          # the kernel's live tests write only to a database named as a test one (a plain name with the word test);
+          # the SQLite installer wants a file extension, so the file is renamed afterwards
+          if [ "$ENGINE" = sqlite ] && [ "$status" = 0 ]; then
+            mv var/storage/sqlite3/nl_test.db var/storage/sqlite3/nl_test
+            sed -i 's/^Database=nl_test\.db$/Database=nl_test/' settings/override/site.ini.append.php
+            grep -q '^Database=nl_test$' settings/override/site.ini.append.php
+          fi
           exit $status
 
       # Without a site the package's schema tools still need the database settings and the extensions
@@ -188,12 +195,12 @@ jobs:
         if: steps.install.outcome != 'success'
         run: |
           case "$ENGINE" in
-            sqlite)     impl=sqlite3;      server=;          port=;      user=;            db=exponential.db ;;
-            postgresql) impl=ezpostgresql; server=127.0.0.1; port=5432;  user=postgres;    db=exponential ;;
-            mongodb)    impl=mongodb;      server=127.0.0.1; port=27017; user=;            db=exponential ;;
-            mariadb|mysql) impl=ezmysqli;  server=127.0.0.1; port=3306;  user=root;        db=exponential ;;
+            sqlite)     impl=sqlite3;      server=;          port=;      user=;            db=nl_test ;;
+            postgresql) impl=ezpostgresql; server=127.0.0.1; port=5432;  user=postgres;    db=nl_test ;;
+            mongodb)    impl=mongodb;      server=127.0.0.1; port=27017; user=;            db=nl_test ;;
+            mariadb|mysql) impl=ezmysqli;  server=127.0.0.1; port=3306;  user=root;        db=nl_test ;;
             oracle)     impl=ezoracle;     server=127.0.0.1; port=1521;  user=exponential; db=127.0.0.1:1521/FREEPDB1 ;;
-            sqlserver)  impl=sqlserver;    server=127.0.0.1; port=1433;  user=sa;          db=exponential ;;
+            sqlserver)  impl=sqlserver;    server=127.0.0.1; port=1433;  user=sa;          db=nl_test ;;
           esac
           {
             echo '<?php /* #?ini charset="utf-8"?'

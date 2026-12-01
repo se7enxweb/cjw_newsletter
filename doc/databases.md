@@ -49,6 +49,10 @@ Engine notes:
   `doc/eng-us/DATABASES.md`).
 - **MongoDB**: there are no columns; each collection gets its indexes (unique for a primary or unique index). A field
   exists once a document has it.
+  Known limit: the edition filter of the content fetches (`extendedattributefilter/cjwnewslettereditionfilter.php`:
+  editions by state, e.g. the archive) nests a sub-select that joins `cjwnl_edition_send` with `ezcontentobject`; the
+  kernel's MongoDB adapter finds nothing for it, so those lists stay empty on MongoDB. Conditions of one-table queries
+  name their columns without the table: the adapter matches no document for `table.column` there.
 
 ## 3. Upgrades: update/database/\<engine\>/
 
@@ -182,7 +186,9 @@ On every push to master, every pull request and by hand (`workflow_dispatch`), o
 | SQL Server 2022 | `mcr.microsoft.com/mssql/server:2022-latest` | sqlsrv, pdo_sqlsrv, pdo_odbc, ODBC Driver 18 |
 
 Each leg checks out the kernel (`se7enxweb/exponential`, main), installs it with Composer, puts this checkout at
-`extension/cjw_newsletter`, installs a site with `exp:install --apply --db=<engine>`, switches the newsletter on and
+`extension/cjw_newsletter`, installs a site with `exp:install --apply --db=<engine>` on a database named `nl_test`
+(the kernel's live tests write only to a database whose name has the word `test`; Oracle's database setting is its
+service name, so there they run as the kernel allows without one), switches the newsletter on and
 creates its tables with `exp:upgrade:database`, creates a newsletter list (`tests/ci/newsletter-list.php`), and runs:
 
 1. the generated schema files check (`--check-files`),
