@@ -13,8 +13,8 @@
         <p><code>{$display|wash}</code></p>
         <p>{'Mails to it are no longer acted on. The messages it got stay in the list.'|i18n( 'cjw_newsletter/deliverability' )}</p>
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton" value="{'Yes, remove'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
-            <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+            <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton" value="{'Yes, remove'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Yes, remove'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
+            <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
         </div>
     </div>
     {else}
@@ -63,9 +63,9 @@
             </div>
         </div>
         <div class="a4-card-foot">
-            <input class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Store'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
-            <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
-            {if $address.id}<input class="a4-btn" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'cjw_newsletter/deliverability' )|wash}" />{/if}
+            <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Store'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span>{'Store'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
+            <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
+            {if $address.id}<button class="a4-btn" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>{/if}
         </div>
     </div>
     {/if}

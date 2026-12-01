@@ -60,9 +60,9 @@
   height: 70vh;
   min-height: 24em;
   margin: 0.5em 0 1em;
-  border: 1px solid var(--a4-line, #d5d9df);
+  border: 1px solid var(--a4-line, #cbd5e1);
   border-radius: var(--a4-radius, 4px);
-  background: #fff;
+  background: var(--a4-card, #ffffff);
   color-scheme: light;
 }
 

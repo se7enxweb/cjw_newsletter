@@ -85,12 +85,12 @@
         {if $newsletter_user.status|ne(8)}
         <form method="post" action={'newsletter/blacklist_item_add'|ezurl}>
             <input type="hidden" name="Email" value="{$newsletter_user.email|wash}" />
-            <button class="a4-btn" type="submit" name="CreateBlacklistEntryButton" value="{'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}" title="{'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}"><span class="a4-icon a4-bi-lock-fill" aria-hidden="true"></span> {'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}</button>
+            <button class="a4-btn" type="submit" name="CreateBlacklistEntryButton" value="{'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}" title="{'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span> {'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}</button>
         </form>
         {else}
         <form method="post" action={'newsletter/blacklist_item_remove'|ezurl}>
             <input type="hidden" name="Email" value="{$newsletter_user.email|wash}" />
-            <button class="a4-btn" type="submit" name="RemoveBlacklistEntryButton" value="{'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}" title="{'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}">{'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}</button>
+            <button class="a4-btn" type="submit" name="RemoveBlacklistEntryButton" value="{'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}" title="{'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span> {'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}</button>
         </form>
         {/if}
     </div>

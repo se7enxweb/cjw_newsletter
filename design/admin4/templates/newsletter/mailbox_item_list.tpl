@@ -13,8 +13,8 @@
     <p class="a4-intro">{'Collect reads the active mail accounts and stores the new mails; Parse looks at the stored mails and sets the status of the users that bounced. Both run in the background.'|i18n( 'extension/cjw_newsletter' )}</p>
 
     <form class="a4-toolbar" action={'newsletter/mailbox_item_list'|ezurl} method="post">
-        <input class="a4-btn a4-btn-primary" type="submit" name="ConnectMailboxButton" value="{'Collect all mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}"{if $active_mailboxes|eq( 0 )} disabled="disabled" title="{'No mail account is active.'|i18n( 'extension/cjw_newsletter' )|wash}"{/if} />
-        <input class="a4-btn" type="submit" name="BounceMailItemButton" value="{'Parse mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}" />
+        <button class="a4-btn a4-btn-primary" type="submit" name="ConnectMailboxButton" value="{'Collect all mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}"{if $active_mailboxes|eq( 0 )} disabled="disabled" title="{'No mail account is active.'|i18n( 'extension/cjw_newsletter' )|wash}"{/if}>{'Collect all mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}</button>
+        <button class="a4-btn" type="submit" name="BounceMailItemButton" value="{'Parse mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}">{'Parse mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}</button>
         <a class="a4-btn" href={'newsletter/mailbox_list'|ezurl}><span class="a4-icon a4-bi-inbox" aria-hidden="true"></span>{'Mail accounts'|i18n( 'extension/cjw_newsletter' )}</a>
     </form>
 

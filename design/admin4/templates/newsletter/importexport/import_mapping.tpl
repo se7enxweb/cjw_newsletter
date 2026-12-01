@@ -145,24 +145,24 @@
         </section>
 
         <div class="a4-toolbar">
-            <input class="a4-btn" type="submit" name="PreviewButton" value="{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}" />
-            <input class="a4-btn" type="submit" name="DryRunButton" value="{'Dry run'|i18n( 'cjw_newsletter/importexport' )|wash}" title="{'Check every row and count, write nothing'|i18n( 'cjw_newsletter/importexport' )|wash}" />
-            <input class="a4-btn a4-btn-primary" type="submit" name="ImportButton" value="{'Import %count rows'|i18n( 'cjw_newsletter/importexport',, hash( '%count', $row_count ) )|wash}" data-nl-confirm-button="{'Import the rows into the list now? The consent source is written to the consent log of every person.'|i18n( 'cjw_newsletter/importexport' )|wash}" />
-            <input class="a4-btn" type="submit" name="CancelButton" value="{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}" />
+            <button class="a4-btn" type="submit" name="PreviewButton" value="{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-eye" aria-hidden="true"></span>{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
+            <button class="a4-btn" type="submit" name="DryRunButton" value="{'Dry run'|i18n( 'cjw_newsletter/importexport' )|wash}" title="{'Check every row and count, write nothing'|i18n( 'cjw_newsletter/importexport' )|wash}">{'Dry run'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
+            <button class="a4-btn a4-btn-primary" type="submit" name="ImportButton" value="{'Import %count rows'|i18n( 'cjw_newsletter/importexport',, hash( '%count', $row_count ) )|wash}" data-nl-confirm-button="{'Import the rows into the list now? The consent source is written to the consent log of every person.'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'Import %count rows'|i18n( 'cjw_newsletter/importexport',, hash( '%count', $row_count ) )|wash}</button>
+            <button class="a4-btn" type="submit" name="CancelButton" value="{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
         </div>
         <div class="a4-card a4-section">
             <div class="a4-searchrow">
                 <label for="nl-ie-mapping-name">{'Save the mapping as'|i18n( 'cjw_newsletter/importexport' )}</label>
                 <input id="nl-ie-mapping-name" type="text" name="MappingName" maxlength="255" size="24" value="" />
-                <input class="a4-btn" type="submit" name="SaveMappingButton" value="{'Save mapping'|i18n( 'cjw_newsletter/importexport' )|wash}" />
+                <button class="a4-btn" type="submit" name="SaveMappingButton" value="{'Save mapping'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span>{'Save mapping'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
             </div>
         </div>
     </form>
     {else}
     <div class="a4-toolbar">
         <a class="a4-btn" href={concat( 'newsletter/subscription_list/', $list_node.node_id )|ezurl}>{'Subscriptions of the list'|i18n( 'cjw_newsletter/importexport' )}</a>
-        <a class="a4-btn" href={concat( 'newsletter/import_view/', $import.id )|ezurl}>{'Import details'|i18n( 'cjw_newsletter/importexport' )}</a>
-        <a class="a4-btn" href={concat( 'newsletter/import_mapping/0/(list)/', $list_node.node_id )|ezurl}>{'New import'|i18n( 'cjw_newsletter/importexport' )}</a>
+        <a class="a4-btn" href={concat( 'newsletter/import_view/', $import.id )|ezurl}><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'Import details'|i18n( 'cjw_newsletter/importexport' )}</a>
+        <a class="a4-btn" href={concat( 'newsletter/import_mapping/0/(list)/', $list_node.node_id )|ezurl}><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'New import'|i18n( 'cjw_newsletter/importexport' )}</a>
     </div>
     {/if}
 

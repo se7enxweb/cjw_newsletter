@@ -29,7 +29,7 @@
             <option value="{$filtertype.identifier|wash}">{$filtertype.name|wash}</option>
             {/foreach}
         </select>
-        <input class="a4-btn a4-btn-small" type="submit" name="CustomActionButton[{$attribute.id}_new_filter]" value="+" aria-label="{concat( 'Filter'|i18n( 'cjw_newsletter/datatype/cjwnewsletterlistvirtual' ), ' +' )|wash}" />
+        <button class="a4-btn a4-btn-small" type="submit" name="CustomActionButton[{$attribute.id}_new_filter]" value="+" aria-label="{concat( 'Filter'|i18n( 'cjw_newsletter/datatype/cjwnewsletterlistvirtual' ), ' +' )|wash}">+</button>
     </div>
 
     {include uri='design:newsletter/filtertype/formbuilder.tpl'
@@ -38,7 +38,7 @@
              post_var_remove=concat( $attribute_base, '_filter_remove_index_', $attribute.id, '[]' )}
 
     <div class="a4-row">
-        <input class="a4-btn a4-btn-small" type="submit" name="CustomActionButton[{$attribute.id}_remove_selected]" value="{'Remove selected'|i18n( 'design/standard/content/datatype' )|wash}" />
+        <button class="a4-btn a4-btn-small" type="submit" name="CustomActionButton[{$attribute.id}_remove_selected]" value="{'Remove selected'|i18n( 'design/standard/content/datatype' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove selected'|i18n( 'design/standard/content/datatype' )|wash}</button>
     </div>
 </fieldset>
 

@@ -147,22 +147,22 @@
     {* Remove and move button *}
     <div class="a4-actions">
         {if $can_remove}
-            <input class="a4-btn" type="submit" name="RemoveButton" value="{'Remove selected'|i18n( 'design/admin/node/view/full' )}" title="{'Remove the selected items from the list above.'|i18n( 'design/admin/node/view/full' )}" />
+            <button class="a4-btn" type="submit" name="RemoveButton" value="{'Remove selected'|i18n( 'design/admin/node/view/full' )}" title="{'Remove the selected items from the list above.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove selected'|i18n( 'design/admin/node/view/full' )}</button>
         {else}
-            <input class="a4-btn" type="submit" name="RemoveButton" value="{'Remove selected'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to remove any of the items from the list above.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+            <button class="a4-btn" type="submit" name="RemoveButton" value="{'Remove selected'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to remove any of the items from the list above.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove selected'|i18n( 'design/admin/node/view/full' )}</button>
         {/if}
         {if $can_move}
-            <input class="a4-btn" type="submit" name="MoveButton" value="{'Move selected'|i18n( 'design/admin/node/view/full' )}" title="{'Move the selected items from the list above.'|i18n( 'design/admin/node/view/full' )}" />
+            <button class="a4-btn" type="submit" name="MoveButton" value="{'Move selected'|i18n( 'design/admin/node/view/full' )}" title="{'Move the selected items from the list above.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move selected'|i18n( 'design/admin/node/view/full' )}</button>
         {else}
-            <input class="a4-btn" type="submit" name="MoveButton" value="{'Move selected'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to move any of the items from the list above.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+            <button class="a4-btn" type="submit" name="MoveButton" value="{'Move selected'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to move any of the items from the list above.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move selected'|i18n( 'design/admin/node/view/full' )}</button>
         {/if}
     </div>
     <div class="a4-actions">
         {* Update priorities button *}
         {if $priority}
-            <input id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'Apply changes to the priorities of the items in the list above.'|i18n( 'design/admin/node/view/full' )}" />
+            <button id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'Apply changes to the priorities of the items in the list above.'|i18n( 'design/admin/node/view/full' )}">{'Update priorities'|i18n( 'design/admin/node/view/full' )}</button>
         {else}
-            <input id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'You cannot update the priorities because you do not have permission to edit the current item or because a non-priority sorting method is used.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+            <button id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'You cannot update the priorities because you do not have permission to edit the current item or because a non-priority sorting method is used.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled">{'Update priorities'|i18n( 'design/admin/node/view/full' )}</button>
         {/if}
     </div>
 </div>
@@ -228,7 +228,7 @@
                    </select>
                 {/if}
 
-                <input class="a4-btn" type="submit" name="NewButton" value="{'Here'|i18n( 'design/admin/node/view/full' )}" title="{'Create a new item in the current location. Use the menu on the left to select the type of  item.'|i18n( 'design/admin/node/view/full' )}" />
+                <button class="a4-btn" type="submit" name="NewButton" value="{'Here'|i18n( 'design/admin/node/view/full' )}" title="{'Create a new item in the current location. Use the menu on the left to select the type of  item.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Here'|i18n( 'design/admin/node/view/full' )}</button>
                 <input type="hidden" name="ViewMode" value="full" />
 
                 {undef $can_create_languages $can_create_classes $cjwnl_class_languages}
@@ -236,7 +236,7 @@
                 <select class="a4-input" id="ClassID" name="ClassID" disabled="disabled" aria-label="{'Not available'|i18n( 'design/admin/node/view/full' )}">
                 <option value="">{'Not available'|i18n( 'design/admin/node/view/full' )}</option>
                 </select>
-                <input class="a4-btn" type="submit" name="NewButton" value="{'Here'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to create new items in the current location.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+                <button class="a4-btn" type="submit" name="NewButton" value="{'Here'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to create new items in the current location.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Here'|i18n( 'design/admin/node/view/full' )}</button>
             {/if}
         </div>
     </div>
@@ -275,7 +275,7 @@
                 <option value="1"{if eq($node.sort_order, 1)} selected="selected"{/if}>{'Ascending'|i18n( 'design/admin/node/view/full' )}</option>
             </select>
 
-            <input id="ezasi-sort-set"{if is_set( $viewmode_newsletter )|not} data-cjwnl-sort-highlight=""{/if} class="a4-btn" type="submit" name="SetSorting" value="{'Set'|i18n( 'design/admin/node/view/full' )}" title="{$title}" {$disabled} />
+            <button id="ezasi-sort-set"{if is_set( $viewmode_newsletter )|not} data-cjwnl-sort-highlight=""{/if} class="a4-btn" type="submit" name="SetSorting" value="{'Set'|i18n( 'design/admin/node/view/full' )}" title="{$title}" {$disabled}>{'Set'|i18n( 'design/admin/node/view/full' )}</button>
         </div>
 
             {/let}

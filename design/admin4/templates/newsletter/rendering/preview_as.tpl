@@ -24,7 +24,7 @@
         </div>
         {/if}
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" value="{'Show'|i18n( $i18n )|wash}" />
+            <button class="a4-btn a4-btn-primary" type="submit" value="{'Show'|i18n( $i18n )|wash}">{'Show'|i18n( $i18n )|wash}</button>
         </div>
     </form>
 

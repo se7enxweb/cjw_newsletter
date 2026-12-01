@@ -15,6 +15,8 @@
  *          (the mailed preview's white page aside) and defines no token of its own
  *  A4-05 - Every cjwnl-a4-* rule of the stylesheet is used by a template
  *  A4-06 - Inside an installation: every a4-bi-* icon the templates use is defined by the kernel's components.css
+ *  A4-07 - No <input ... a4-btn ...> in admin4 templates: a button is a <button>. The files listed in INPUT_BUTTONS_LEFT
+ *          still have one; the list only shrinks.
  *
  * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
@@ -31,6 +33,12 @@ class cjwNewsletterAdmin4Test extends TestCase
     const NOT_ADMINISTRATION = '#^templates/(newsletter/(configure|subscribe[a-z_]*|unsubscribe[a-z_]*|mail/.*|deliverability/mail/.*|sms/(confirm|subscribe_part)|rendering/plaintext_attribute)|mail/.*|mailpreferences/.*|notification/handler/cjwnewsletter/parts/.*)\.tpl$#';
 
     const STYLESHEET = 'design/standard/stylesheets/cjw_newsletter_admin4.css';
+
+    /**
+     * Admin4 templates (relative to the extension) that still style an <input> as a button. Only ever remove entries.
+     */
+    const INPUT_BUTTONS_LEFT = array(
+    );
 
     private static function root(): string
     {
@@ -114,6 +122,21 @@ class cjwNewsletterAdmin4Test extends TestCase
             $this->assertDoesNotMatchRegularExpression( '/class="(button|defaultbutton|halfbox|box)"/', $source, $path );
             $this->assertDoesNotMatchRegularExpression( '/(crystal|\|ezimage\b|\.(png|gif)["\'])/i', $source, $path );
         }
+    }
+
+    /** A4-07 */
+    public function testNoInputStyledAsButton()
+    {
+        $found = array();
+        foreach ( self::design( 'admin4' ) as $path => $source )
+            if ( preg_match( '/<input\b[^>]*\ba4-btn\b/', $source ) )
+                $found[] = 'design/admin4/' . $path;
+        sort( $found );
+
+        $this->assertSame( array(), array_values( array_diff( $found, self::INPUT_BUTTONS_LEFT ) ),
+            'input styled as a button in a template that is not in INPUT_BUTTONS_LEFT: use a <button>' );
+        $this->assertSame( array(), array_values( array_diff( self::INPUT_BUTTONS_LEFT, $found ) ),
+            'no input styled as a button any more (or the file is gone): remove it from INPUT_BUTTONS_LEFT' );
     }
 
     /** A4-04 */

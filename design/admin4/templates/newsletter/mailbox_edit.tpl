@@ -19,8 +19,8 @@
         <input type="hidden" name="redirect" value="{$redirect_uri|wash}" />
     </div></div>
     <div class="a4-toolbar">
-        <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton" value="{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}" />
-        <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}" />
+        <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton" value="{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}</button>
     </div>
     {else}
 
@@ -96,9 +96,9 @@
     </div></div>
 
     <div class="a4-toolbar">
-        <input class="a4-btn a4-btn-primary" type="submit" name="PublishButton" value="{'Store Changes'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}" />
-        <input class="a4-btn" type="submit" name="DiscardButton" value="{'Discard'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}" />
-        {if $mailbox_id}<input class="a4-btn a4-btn-outline-danger" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}" />{/if}
+        <button class="a4-btn a4-btn-primary" type="submit" name="PublishButton" value="{'Store Changes'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}"><span class="a4-icon a4-bi-send" aria-hidden="true"></span>{'Store Changes'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}</button>
+        <button class="a4-btn" type="submit" name="DiscardButton" value="{'Discard'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Discard'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}</button>
+        {if $mailbox_id}<button class="a4-btn a4-btn-outline-danger" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}</button>{/if}
     </div>
     {/if}
 </form>

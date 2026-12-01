@@ -27,7 +27,7 @@
                         <input type="hidden" value="{$newsletter_list_node.node_id}" name="ContentNodeID"/>
                         <input type="hidden" value="{$newsletter_list_node.node_id}" name="NodeID"/>
                         <input type="hidden" value="cjw_newsletter_edition" name="ClassIdentifier"/>
-                        <input class="a4-btn a4-btn-small" type="submit" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}" />
+                        <button class="a4-btn a4-btn-small" type="submit" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}</button>
                     </form>
                     {/if}
                 </td>
@@ -54,7 +54,7 @@
                             <input type="hidden" value="{$edition_draft_node.contentobject_id}" name="ContentObjectID" />
                             <input type="hidden" value="{'newsletter/index'}" name="RedirectIfDiscarded" />
                             <input type="hidden" name="ContentObjectLanguageCode" value="{$edition_draft_node.object.current_language}" />
-                            <input class="a4-btn a4-btn-small" type="submit" title="{'Edit newsletter'|i18n( 'cjw_newsletter/index' )}" value="{'Edit'|i18n( 'cjw_newsletter/index' )}" name="EditButton" />
+                            <button class="a4-btn a4-btn-small" type="submit" title="{'Edit newsletter'|i18n( 'cjw_newsletter/index' )}" value="{'Edit'|i18n( 'cjw_newsletter/index' )}" name="EditButton"><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'cjw_newsletter/index' )}</button>
                         </form>
                         {/if}
                     </td>
@@ -81,7 +81,7 @@
                         <input type="hidden" value="{$newsletter_v_list_node.node_id}" name="ContentNodeID"/>
                         <input type="hidden" value="{$newsletter_v_list_node.node_id}" name="NodeID"/>
                         <input type="hidden" value="cjw_newsletter_edition" name="ClassIdentifier"/>
-                        <input class="a4-btn a4-btn-small" type="submit" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}" />
+                        <button class="a4-btn a4-btn-small" type="submit" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}</button>
                     </form>
                     {/if}
                 </td>
@@ -108,7 +108,7 @@
                             <input type="hidden" value="{$edition_draft_node.contentobject_id}" name="ContentObjectID" />
                             <input type="hidden" value="{'newsletter/index'}" name="RedirectIfDiscarded" />
                             <input type="hidden" name="ContentObjectLanguageCode" value="{$edition_draft_node.object.current_language}" />
-                            <input class="a4-btn a4-btn-small" type="submit" title="{'Edit newsletter'|i18n( 'cjw_newsletter/index' )}" value="{'Edit'|i18n( 'cjw_newsletter/index' )}" name="EditButton" />
+                            <button class="a4-btn a4-btn-small" type="submit" title="{'Edit newsletter'|i18n( 'cjw_newsletter/index' )}" value="{'Edit'|i18n( 'cjw_newsletter/index' )}" name="EditButton"><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'cjw_newsletter/index' )}</button>
                         </form>
                         {/if}
                     </td>

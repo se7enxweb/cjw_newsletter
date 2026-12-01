@@ -7,7 +7,7 @@
             <h1 class="a4-pagehead-title">{'Recurring sends'|i18n( 'cjw_newsletter/editorial' )} [{$schedules|count}]</h1>
         </div>
         <div class="a4-pagehead-actions">
-            <a class="a4-btn a4-btn-primary" href={'newsletter/schedule_edit/0'|ezurl}>{'New recurring send'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <a class="a4-btn a4-btn-primary" href={'newsletter/schedule_edit/0'|ezurl}><span class="a4-icon a4-bi-envelope" aria-hidden="true"></span>{'New recurring send'|i18n( 'cjw_newsletter/editorial' )}</a>
             <a class="a4-btn" href={'newsletter/article_pool_list'|ezurl}>{'Article pools'|i18n( 'cjw_newsletter/editorial' )}</a>
         </div>
     </div>
@@ -20,8 +20,8 @@
         <p>{$confirm_remove.list_name|wash}: {$confirm_remove.recurrence_text|wash}</p>
         <p>{'The editions and sends it made stay; its log is removed.'|i18n( 'cjw_newsletter/editorial' )}</p>
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton[{$confirm_remove.id}]" value="{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-            <a class="a4-btn" href={'newsletter/schedule_list'|ezurl}>{'Cancel'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton[{$confirm_remove.id}]" value="{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+            <a class="a4-btn" href={'newsletter/schedule_list'|ezurl}><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/editorial' )}</a>
         </div>
     </form>
     {/if}
@@ -64,12 +64,12 @@
             </td>
             <td>
                 <div class="a4-actions">
-                    <a class="a4-btn a4-btn-small" href={concat( 'newsletter/schedule_edit/', $s.id )|ezurl}>{'Edit'|i18n( 'cjw_newsletter/editorial' )}</a>
-                    {if $s.is_active}<input class="a4-btn a4-btn-small" type="submit" name="PauseButton[{$s.id}]" value="{'Pause'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-                    {else}<input class="a4-btn a4-btn-small" type="submit" name="ResumeButton[{$s.id}]" value="{'Resume'|i18n( 'cjw_newsletter/editorial' )|wash}" />{/if}
-                    <input class="a4-btn a4-btn-small" type="submit" name="DryRunButton[{$s.id}]" value="{'Try'|i18n( 'cjw_newsletter/editorial' )|wash}" title="{'Say what a run would do now, change nothing'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-                    <input class="a4-btn a4-btn-small" type="submit" name="RunButton[{$s.id}]" value="{'Run now'|i18n( 'cjw_newsletter/editorial' )|wash}" data-nl-confirm-button="{'Run this recurring send now? It makes the send at once.'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-                    <input class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$s.id}]" value="{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+                    <a class="a4-btn a4-btn-small" href={concat( 'newsletter/schedule_edit/', $s.id )|ezurl}><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'cjw_newsletter/editorial' )}</a>
+                    {if $s.is_active}<button class="a4-btn a4-btn-small" type="submit" name="PauseButton[{$s.id}]" value="{'Pause'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-pause-fill" aria-hidden="true"></span>{'Pause'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+                    {else}<button class="a4-btn a4-btn-small" type="submit" name="ResumeButton[{$s.id}]" value="{'Resume'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-play-fill" aria-hidden="true"></span>{'Resume'|i18n( 'cjw_newsletter/editorial' )|wash}</button>{/if}
+                    <button class="a4-btn a4-btn-small" type="submit" name="DryRunButton[{$s.id}]" value="{'Try'|i18n( 'cjw_newsletter/editorial' )|wash}" title="{'Say what a run would do now, change nothing'|i18n( 'cjw_newsletter/editorial' )|wash}">{'Try'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+                    <button class="a4-btn a4-btn-small" type="submit" name="RunButton[{$s.id}]" value="{'Run now'|i18n( 'cjw_newsletter/editorial' )|wash}" data-nl-confirm-button="{'Run this recurring send now? It makes the send at once.'|i18n( 'cjw_newsletter/editorial' )|wash}">{'Run now'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+                    <button class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$s.id}]" value="{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
                 </div>
             </td>
         </tr>
