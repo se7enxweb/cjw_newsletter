@@ -690,6 +690,15 @@ class CjwNewsletterRunner
 
                             $sendResult = $resultArray['send_result'];
 
+                            if ( !empty( $resultArray['empty_body'] ) )
+                            {
+                                // the edition rendered nothing (the output is fixed when the send is made): a fault of
+                                // the list, not of the address; nobody is bounced, the items stay open until the send is aborted
+                                $progressMonitor->addEntry( "[EMPTY] $itemCounter/$itemsNotSend",
+                                    "Newsletter send item {$id} not sent: the edition has no content; send stopped. Abort the send, check the main siteaccess of the list and send the edition again." );
+                                $totals['failed']++;
+                                break 2;
+                            }
                             if ( !empty( $resultArray['blocked'] ) )
                             {
                                 // the person's e-mail preferences refuse it (all optional e-mail off, the

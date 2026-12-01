@@ -194,14 +194,24 @@ class Send extends \Exponential\Runnable\ModuleView
                 if ( $sendNewsletterOutDatetime && $sendNewsletterOutConfirm === true )
                 {
                     $createResult = $attributeEditionContent->createNewsletterSendObject( $sendNewsletterOutDatetime );
+                    // an edition that renders nothing is not queued: the cron could only stop on it
+                    if ( is_object( $createResult ) && !$createResult->hasContent() )
+                    {
+                        $createResult->remove();
+                        $createResult = false;
+                        $message_warning = \ezpI18n::tr( 'cjw_newsletter/send', 'The edition has no content to send (neither HTML nor text). Check the main siteaccess of the list: it must render this edition.' );
+                    }
                     // extension point: the parts of the send form store what they posted on the new send
                     if ( is_object( $createResult ) )
                         \CjwNewsletterExtensionPoints::call( 'sendFormStored', array( $createResult, $http, $objectVersion ) );
                     // redirect to current url   newsletter/send/ nodeId to loose the post variables
                     // return $module->redirectCurrent();
 
-                    $redirectUri = "/content/view/full/$nodeId";
-                    return $this->viewResult( isset( $Result ) ? $Result : null,  $module->redirectTo( $redirectUri ) );
+                    if ( $createResult !== false )
+                    {
+                        $redirectUri = "/content/view/full/$nodeId";
+                        return $this->viewResult( isset( $Result ) ? $Result : null,  $module->redirectTo( $redirectUri ) );
+                    }
                 }
             }
 
