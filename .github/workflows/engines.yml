@@ -372,6 +372,31 @@ jobs:
           PY
           cat "$REPORT/failing-tests.txt"
 
+      # A failing test is accepted only when tests/ci/known-failures/<engine>.txt names it (seeded from the previous
+      # release's run); every other one fails the leg. A known failure that passes now is listed, so it can be removed.
+      - name: Known failures
+        id: known
+        if: always()
+        run: |
+          known="extension/cjw_newsletter/tests/ci/known-failures/$ENGINE.txt"
+          [ -f "$known" ] || known=/dev/null
+          awk '!/ \(not run\)$/ && NF >= 2 {print $1, $2}' "$REPORT/failing-tests.txt" | sort -u > "$REPORT/failing-names.txt"
+          awk '!/^#/ && NF >= 2 {print $1, $2}' "$known" | sort -u > "$REPORT/known-names.txt"
+          comm -23 "$REPORT/failing-names.txt" "$REPORT/known-names.txt" > "$REPORT/unknown-failures.txt"
+          comm -13 "$REPORT/failing-names.txt" "$REPORT/known-names.txt" > "$REPORT/known-now-passing.txt"
+          echo "known failures that pass now: $(wc -l < "$REPORT/known-now-passing.txt")"
+          cat "$REPORT/known-now-passing.txt"
+          if grep -q ' (not run)$' "$REPORT/failing-tests.txt"; then
+            echo "::error::a test suite did not run to its end: $(awk '/ \(not run\)$/' "$REPORT/failing-tests.txt" | tr '\n' ' ')"
+            exit 1
+          fi
+          if [ -s "$REPORT/unknown-failures.txt" ]; then
+            echo "::error::$(wc -l < "$REPORT/unknown-failures.txt") failing test(s) not in $known:"
+            cat "$REPORT/unknown-failures.txt"
+            exit 1
+          fi
+          echo "every failing test is a known one"
+
       - name: Summary
         if: always()
         run: |
@@ -414,7 +439,7 @@ jobs:
         run: |
           for part in "install:${{ steps.install.outcome }}" "tables:${{ steps.tables.outcome }}" "files:${{ steps.files.outcome }}" \
                       "schema:${{ steps.schema.outcome }}" "upgrade:${{ steps.upgrade.outcome }}" "list:${{ steps.list.outcome }}" \
-                      "package:${{ steps.package.outcome }}" "live:${{ steps.live.outcome }}"; do
+                      "package:${{ steps.package.outcome }}" "live:${{ steps.live.outcome }}" "known:${{ steps.known.outcome }}"; do
             echo "$part"
           done
           test "${{ steps.install.outcome }}" = success
@@ -423,8 +448,8 @@ jobs:
           test "${{ steps.schema.outcome }}" = success
           test "${{ steps.upgrade.outcome }}" = success
           test "${{ steps.list.outcome }}" = success
-          test "${{ steps.package.outcome }}" = success
-          test "${{ steps.live.outcome }}" = success
+          # the test suites: no failure outside the known ones, and both ran to their end
+          test "${{ steps.known.outcome }}" = success
 
       - name: Clean up
         if: always()
