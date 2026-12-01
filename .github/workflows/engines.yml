@@ -24,6 +24,11 @@ on:
     branches: [ master, main ]
   pull_request:
   workflow_dispatch:
+    inputs:
+      package_ref:
+        description: 'The ref of the package to test (a tag, branch or commit; empty: the ref the workflow runs from). The checks and helpers come from the workflow ref.'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -96,6 +101,11 @@ jobs:
             oracle)
               docker run -d --name db -p 1521:1521 -e ORACLE_PASSWORD="$DB_PASSWORD" -e APP_USER=exponential -e APP_USER_PASSWORD="$DB_PASSWORD" gvenzl/oracle-free:23-slim
               wait_for 120 "docker exec db healthcheck.sh"
+              # the site's database setting must be a test name for the kernel's live tests: a TNS alias nl_test of
+              # the service FREEPDB1 (exp:install --db-name=@nl_test keeps the alias as the Database setting)
+              mkdir -p "$RUNNER_TEMP/tns"
+              echo "nl_test = (DESCRIPTION = (ADDRESS = (PROTOCOL = TCP)(HOST = 127.0.0.1)(PORT = 1521))(CONNECT_DATA = (SERVICE_NAME = FREEPDB1)))" > "$RUNNER_TEMP/tns/tnsnames.ora"
+              echo "TNS_ADMIN=$RUNNER_TEMP/tns" >> "$GITHUB_ENV"
               # the two databases of the upgrade check are users (schemas) on Oracle
               printf '%s\n' \
                 "CREATE USER cjwnl_upgrade IDENTIFIED BY \"$DB_PASSWORD\" QUOTA UNLIMITED ON USERS;" \
@@ -156,8 +166,25 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: extension/cjw_newsletter
+          ref: ${{ inputs.package_ref || '' }}
           # the tags: the upgrade check starts from released schemas
           fetch-depth: 0
+
+      # Another ref of the package (package_ref, e.g. the previous release as a baseline): the schema tools and the CI
+      # helper come from the workflow's own ref, where the package has them; nothing else is changed
+      - name: Schema tools of the workflow ref
+        if: inputs.package_ref != ''
+        run: |
+          git -C extension/cjw_newsletter log --oneline -1
+          tools="$RUNNER_TEMP/cjwnl-tools"
+          git -C extension/cjw_newsletter worktree add --detach "$tools" "${{ github.sha }}"
+          for f in classes/cjwnewsletterdbschema.php classes/runnable/commands/php_dbschema.php bin/php/dbschema.php tests/ci/newsletter-list.php; do
+            if [ ! -e "extension/cjw_newsletter/$f" ]; then
+              mkdir -p "extension/cjw_newsletter/$(dirname "$f")"
+              cp "$tools/$f" "extension/cjw_newsletter/$f"
+              echo "from the workflow ref: $f"
+            fi
+          done
 
       - name: Generate autoloads
         run: php bin/php/ezpgenerateautoloads.php -s -e
@@ -174,7 +201,7 @@ jobs:
             mongodb)    set -- --db=mongodb --db-host=127.0.0.1 --db-port=27017 --db-name=nl_test ;;
             mariadb)    set -- --db=mariadb --db-host=127.0.0.1 --db-port=3306 --db-name=nl_test --db-user=root ;;
             mysql)      set -- --db=mysql --db-host=127.0.0.1 --db-port=3306 --db-name=nl_test --db-user=root ;;
-            oracle)     set -- --db=oracle --db-host=127.0.0.1 --db-port=1521 --db-name=FREEPDB1 --db-user=exponential ;;
+            oracle)     set -- --db=oracle --db-host=127.0.0.1 --db-port=1521 --db-name=@nl_test --db-user=exponential ;;
             sqlserver)  set -- --db=sqlserver --db-host=127.0.0.1 --db-port=1433 --db-name=nl_test --db-user=sa --db-trust-server-certificate ;;
           esac
           start=$(date +%s)
@@ -199,7 +226,7 @@ jobs:
             postgresql) impl=ezpostgresql; server=127.0.0.1; port=5432;  user=postgres;    db=nl_test ;;
             mongodb)    impl=mongodb;      server=127.0.0.1; port=27017; user=;            db=nl_test ;;
             mariadb|mysql) impl=ezmysqli;  server=127.0.0.1; port=3306;  user=root;        db=nl_test ;;
-            oracle)     impl=ezoracle;     server=127.0.0.1; port=1521;  user=exponential; db=127.0.0.1:1521/FREEPDB1 ;;
+            oracle)     impl=ezoracle;     server=127.0.0.1; port=1521;  user=exponential; db=nl_test ;;
             sqlserver)  impl=sqlserver;    server=127.0.0.1; port=1433;  user=sa;          db=nl_test ;;
           esac
           {
@@ -316,6 +343,30 @@ jobs:
         env:
           EXP_TEST_SITEACCESS: admin
         run: vendor/bin/phpunit --colors=always --log-junit "$REPORT/live.xml" --testsuite cjw_newsletter
+
+      - name: Failing tests
+        if: always()
+        run: |
+          # one line per failing or erroring test: <suite> <class>::<test> <failure|error>, for diffs between runs
+          python3 -I - "$REPORT" <<'PY'
+          import sys, os, xml.etree.ElementTree as ET
+          report = sys.argv[1]
+          lines = []
+          for suite, name in (('package', 'package.xml'), ('live', 'live.xml')):
+              path = os.path.join(report, name)
+              if not os.path.isfile(path) or os.path.getsize(path) == 0:
+                  lines.append('%s (not run)' % suite)
+                  continue
+              for case in ET.parse(path).getroot().iter('testcase'):
+                  for kind in ('failure', 'error'):
+                      if case.find(kind) is not None:
+                          cls = (case.get('class') or case.get('classname') or '').split('\\')[-1]
+                          lines.append('%s %s::%s %s' % (suite, cls, case.get('name'), kind))
+          with open(os.path.join(report, 'failing-tests.txt'), 'w') as f:
+              f.write('\n'.join(sorted(set(lines))) + '\n')
+          print('%d failing or erroring tests' % sum(1 for l in lines if not l.endswith('(not run)')))
+          PY
+          cat "$REPORT/failing-tests.txt"
 
       - name: Summary
         if: always()
