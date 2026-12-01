@@ -247,7 +247,9 @@ jobs:
         continue-on-error: true
         run: |
           sa="-s admin"; [ -n "${NO_SITE:-}" ] && sa=
-          php extension/cjw_newsletter/bin/php/dbschema.php $sa --check 2>&1 | tee "$REPORT/schema.log"
+          # tables and columns must equal share/db_schema.dba; the definitions are listed as notes, since each engine's
+          # handler reads some back in its own words (Oracle's shortened index names, MySQL 8 without display widths)
+          php extension/cjw_newsletter/bin/php/dbschema.php $sa --check --level=columns 2>&1 | tee "$REPORT/schema.log"
           test "${PIPESTATUS[0]}" = 0
 
       - name: Upgrade check
