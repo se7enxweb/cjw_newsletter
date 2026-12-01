@@ -611,9 +611,10 @@ found by its identifier (`cjwnl_edition_<contentobject_id>`); `layout_id` follow
 
 | Column | Type | Meaning |
 |---|---|---|
-| `contentobject_id` | int, default `0` | Key: content object id of the edition. |
+| `id` | int, auto increment | Key (auto increment). |
+| `contentobject_id` | int, default `0` | Content object id of the edition; one row per edition (unique). |
 | `layout_id` | int, default `0` | Id of the layout (`explayouts_layout.id`). |
 | `created` | int, default `0` | When the edition was composed of blocks (Unix time). |
 | `creator_id` | int, default `0` | Content object id of the user who did it. |
 
-Indexes: primary key `contentobject_id`; `cjwnl_edition_layout_layout` (layout_id).
+Indexes: `cjwnl_edition_layout_object` (unique, contentobject_id); `cjwnl_edition_layout_layout` (layout_id).

@@ -103,12 +103,13 @@ CREATE  UNIQUE INDEX cjwnl_edition_article_edition ON cjwnl_edition_article  ( e
 CREATE  INDEX cjwnl_edition_article_object ON cjwnl_edition_article  ( contentobject_id );
 
 CREATE TABLE cjwnl_edition_layout (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
   contentobject_id INTEGER(11) NOT NULL DEFAULT '0',
   layout_id INTEGER(11) NOT NULL DEFAULT '0',
   created INTEGER(11) NOT NULL DEFAULT '0',
-  creator_id INTEGER(11) NOT NULL DEFAULT '0',
-  PRIMARY KEY ( contentobject_id )
+  creator_id INTEGER(11) NOT NULL DEFAULT '0'
 );
+CREATE  UNIQUE INDEX cjwnl_edition_layout_object ON cjwnl_edition_layout  ( contentobject_id );
 CREATE  INDEX cjwnl_edition_layout_layout ON cjwnl_edition_layout  ( layout_id );
 
 CREATE TABLE cjwnl_edition_send (

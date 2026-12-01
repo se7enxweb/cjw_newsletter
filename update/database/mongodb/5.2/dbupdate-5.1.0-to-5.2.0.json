@@ -8,10 +8,19 @@
             "indexes": [
                 {
                     "keys": {
-                        "contentobject_id": 1
+                        "id": 1
                     },
                     "options": {
                         "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "contentobject_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_edition_layout_object",
                         "unique": true
                     }
                 },

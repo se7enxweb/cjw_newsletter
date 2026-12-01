@@ -679,6 +679,11 @@ $schema = array (
     'name' => 'cjwnl_edition_layout',
     'fields' =>
     array (
+      'id' =>
+      array (
+        'type' => 'auto_increment',
+        'default' => false,
+      ),
       'contentobject_id' =>
       array (
         'length' => 11,
@@ -713,6 +718,14 @@ $schema = array (
       'PRIMARY' =>
       array (
         'type' => 'primary',
+        'fields' =>
+        array (
+          0 => 'id',
+        ),
+      ),
+      'cjwnl_edition_layout_object' =>
+      array (
+        'type' => 'unique',
         'fields' =>
         array (
           0 => 'contentobject_id',

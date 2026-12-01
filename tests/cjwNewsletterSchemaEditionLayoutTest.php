@@ -62,14 +62,18 @@ class cjwNewsletterSchemaEditionLayoutTest extends TestCase
         include self::ext() . '/share/db_schema.dba';
         $this->assertArrayHasKey( self::TABLE, $schema );
         $table = $schema[self::TABLE];
-        $this->assertSame( array( 'contentobject_id', 'layout_id', 'created', 'creator_id' ), array_keys( $table['fields'] ) );
-        foreach ( $table['fields'] as $name => $field )
+        // an id like every table of the package, and one row per edition object
+        $this->assertSame( array( 'id', 'contentobject_id', 'layout_id', 'created', 'creator_id' ), array_keys( $table['fields'] ) );
+        $this->assertSame( 'auto_increment', $table['fields']['id']['type'] );
+        foreach ( array( 'contentobject_id', 'layout_id', 'created', 'creator_id' ) as $name )
         {
+            $field = $table['fields'][$name];
             $this->assertSame( 'int', $field['type'], $name );
             $this->assertSame( '1', (string)$field['not_null'], $name );
             $this->assertSame( 0, $field['default'], $name );
         }
-        $this->assertSame( array( 'type' => 'primary', 'fields' => array( 'contentobject_id' ) ), $table['indexes']['PRIMARY'] );
+        $this->assertSame( array( 'type' => 'primary', 'fields' => array( 'id' ) ), $table['indexes']['PRIMARY'] );
+        $this->assertSame( array( 'type' => 'unique', 'fields' => array( 'contentobject_id' ) ), $table['indexes']['cjwnl_edition_layout_object'] );
         $this->assertSame( array( 'type' => 'non-unique', 'fields' => array( 'layout_id' ) ), $table['indexes']['cjwnl_edition_layout_layout'] );
     }
 
@@ -80,6 +84,7 @@ class cjwNewsletterSchemaEditionLayoutTest extends TestCase
             $sql = file_get_contents( self::ext() . "/sql/$engine/schema.sql" );
             $this->assertMatchesRegularExpression( '/CREATE TABLE (?:IF NOT EXISTS )?\[?' . self::TABLE . '\]? \(/', $sql, "$engine schema" );
             $this->assertMatchesRegularExpression( '/cjwnl_edition_layout_layout/', $sql, "$engine index" );
+            $this->assertMatchesRegularExpression( '/cjwnl_edition_layout_object/', $sql, "$engine unique index" );
         }
         $json = json_decode( file_get_contents( self::ext() . '/sql/mongodb/schema.json' ), true );
         $this->assertContains( self::TABLE, array_column( $json['collections'], 'name' ) );
@@ -93,6 +98,7 @@ class cjwNewsletterSchemaEditionLayoutTest extends TestCase
             $sql = preg_replace( '/^--[^\n]*/m', '', file_get_contents( self::upgrade( $engine ) ) );
             $this->assertMatchesRegularExpression( '/CREATE TABLE \[?' . self::TABLE . '\]? \(/', $sql, "$engine: the table" );
             $this->assertStringContainsString( 'cjwnl_edition_layout_layout', $sql, "$engine: the index" );
+            $this->assertStringContainsString( 'cjwnl_edition_layout_object', $sql, "$engine: the unique index" );
             $this->assertStringNotContainsString( '`', $sql, "$engine: no backticks" );
             $this->assertStringNotContainsString( 'IF NOT EXISTS', $sql, "$engine: runs once" );
         }

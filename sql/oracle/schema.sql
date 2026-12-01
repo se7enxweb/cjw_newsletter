@@ -241,17 +241,33 @@ CREATE INDEX cjwnl_edition_article_object ON cjwnl_edition_article ( contentobje
 
 
 
+BEGIN
+  EXECUTE IMMEDIATE 'CREATE SEQUENCE se_cjwnl_edition_layout';
+EXCEPTION WHEN OTHERS THEN
+  IF SQLCODE != -955 THEN RAISE; END IF;
+END;
+/
 
 CREATE TABLE cjwnl_edition_layout (
+  id INTEGER NOT NULL,
   contentobject_id INTEGER DEFAULT 0 NOT NULL,
   layout_id INTEGER DEFAULT 0 NOT NULL,
   created INTEGER DEFAULT 0 NOT NULL,
   creator_id INTEGER DEFAULT 0 NOT NULL,
-  PRIMARY KEY ( contentobject_id )
+  PRIMARY KEY ( id )
 );
 
+CREATE OR REPLACE TRIGGER cjwnl_edition_layout_id_tr
+BEFORE INSERT ON cjwnl_edition_layout FOR EACH ROW WHEN (new.id IS NULL)
+BEGIN
+  SELECT se_cjwnl_edition_layout.nextval INTO :new.id FROM dual;
+END;
+/
 
 CREATE INDEX cjwnl_edition_layout_layout ON cjwnl_edition_layout ( layout_id );
+
+
+CREATE UNIQUE INDEX cjwnl_edition_layout_object ON cjwnl_edition_layout ( contentobject_id );
 
 
 

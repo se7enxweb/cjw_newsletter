@@ -33,7 +33,7 @@ php extension/cjw_newsletter/bin/php/dbschema.php -s <admin siteaccess> --update
 | SQL Server | `update/database/sqlserver/5.2/dbupdate-5.1.0-to-5.2.0.sql` |
 | MongoDB | `update/database/mongodb/5.2/dbupdate-5.1.0-to-5.2.0.json` |
 
-What it does: new table `cjwnl_edition_layout` (`contentobject_id` primary key, `layout_id`, `created`,
+What it does: new table `cjwnl_edition_layout` (`id` key, `contentobject_id` unique, `layout_id`, `created`,
 `creator_id`, index on `layout_id`): one row per edition object that is composed of blocks.
 
 ## 4. Caches

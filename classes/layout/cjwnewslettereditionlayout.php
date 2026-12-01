@@ -29,12 +29,15 @@ class CjwNewsletterEditionLayout extends eZPersistentObject
     {
         return array(
             'fields' => array(
+                'id' => array( 'name' => 'Id', 'datatype' => 'integer', 'default' => 0, 'required' => true ),
                 'contentobject_id' => array( 'name' => 'ContentobjectId', 'datatype' => 'integer', 'default' => 0, 'required' => true ),
                 'layout_id' => array( 'name' => 'LayoutId', 'datatype' => 'integer', 'default' => 0, 'required' => true ),
                 'created' => array( 'name' => 'Created', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
                 'creator_id' => array( 'name' => 'CreatorId', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
             ),
-            'keys' => array( 'contentobject_id' ),
+            'keys' => array( 'id' ),
+            'increment_key' => 'id',
+            'sort' => array( 'id' => 'desc' ),
             'function_attributes' => array( 'layout_identifier' => 'layoutIdentifier',
                                             'published_layout' => 'publishedLayout',
                                             'draft_layout' => 'draftLayout',
@@ -57,20 +60,79 @@ class CjwNewsletterEditionLayout extends eZPersistentObject
         return $row ? $row : null;
     }
 
+    /** @return CjwNewsletterEditionLayout|null the row of an edition (the unique index contentobject_id) */
+    static function fetchByContentobjectId( $objectId )
+    {
+        return self::fetchByEdition( $objectId );
+    }
+
     /**
-     * Stores the row of an edition.
+     * A new row, not stored yet: the defaults of the definition, overridden by $row.
+     *
+     * @param array $row field => value
+     * @return CjwNewsletterEditionLayout
+     */
+    static function create( $row = array() )
+    {
+        $data = array();
+        $definition = self::definition();
+        foreach ( $definition['fields'] as $name => $field )
+            $data[$name] = array_key_exists( $name, (array)$row ) ? $row[$name] : $field['default'];
+        unset( $data['id'] );
+        return new CjwNewsletterEditionLayout( $data );
+    }
+
+    /**
+     * Stores the row that makes an edition a layout edition.
      *
      * @param int $objectId
      * @param int $layoutId
      * @param int $userId
      * @return CjwNewsletterEditionLayout
      */
-    static function create( $objectId, $layoutId, $userId )
+    static function link( $objectId, $layoutId, $userId )
     {
-        $row = new CjwNewsletterEditionLayout( array( 'contentobject_id' => (int)$objectId, 'layout_id' => (int)$layoutId,
-                                                      'created' => time(), 'creator_id' => (int)$userId ) );
+        $row = self::create( array( 'contentobject_id' => (int)$objectId, 'layout_id' => (int)$layoutId,
+                                    'created' => time(), 'creator_id' => (int)$userId ) );
         $row->store();
         return $row;
+    }
+
+    /**
+     * @param int $id
+     * @return CjwNewsletterEditionLayout|null
+     */
+    static function fetch( $id )
+    {
+        if ( (int)$id <= 0 )
+            return null;
+        $row = eZPersistentObject::fetchObject( self::definition(), null, array( 'id' => (int)$id ), true );
+        return $row ? $row : null;
+    }
+
+    /**
+     * @param array|null $conditions field => value (eZPersistentObject conditions)
+     * @param int $limit 0 = all
+     * @param int $offset
+     * @param array|null $sorts field => asc|desc, null = newest id first
+     * @return CjwNewsletterEditionLayout[]
+     */
+    static function fetchList( $conditions = null, $limit = 0, $offset = 0, $sorts = null )
+    {
+        $limits = $limit > 0 ? array( 'offset' => (int)$offset, 'length' => (int)$limit ) : null;
+        return (array)eZPersistentObject::fetchObjectList( self::definition(), null, $conditions, $sorts === null ? array( 'id' => 'desc' ) : $sorts, $limits, true );
+    }
+
+    /** @return int */
+    static function fetchListCount( $conditions = null )
+    {
+        return (int)eZPersistentObject::count( self::definition(), $conditions );
+    }
+
+    /** @return CjwNewsletterEditionLayout[] the editions of a layout row (the index layout_id) */
+    static function fetchListByLayoutId( $layoutId )
+    {
+        return self::fetchList( array( 'layout_id' => (int)$layoutId ) );
     }
 
     /** Removes the row of an edition (the layout stays). */

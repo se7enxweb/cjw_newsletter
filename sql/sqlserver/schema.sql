@@ -118,12 +118,14 @@ CREATE UNIQUE INDEX [cjwnl_edition_article_edition] ON cjwnl_edition_article (ed
 CREATE INDEX [cjwnl_edition_article_object] ON cjwnl_edition_article (contentobject_id);
 
 CREATE TABLE cjwnl_edition_layout (
+  id INT IDENTITY(1,1) NOT NULL,
   contentobject_id INT CONSTRAINT [DF_cjwnl_edition_layout_contentobject_id] DEFAULT 0 NOT NULL,
   layout_id INT CONSTRAINT [DF_cjwnl_edition_layout_layout_id] DEFAULT 0 NOT NULL,
   created INT CONSTRAINT [DF_cjwnl_edition_layout_created] DEFAULT 0 NOT NULL,
   creator_id INT CONSTRAINT [DF_cjwnl_edition_layout_creator_id] DEFAULT 0 NOT NULL
 );
-ALTER TABLE cjwnl_edition_layout ADD CONSTRAINT [PK_cjwnl_edition_layout] PRIMARY KEY (contentobject_id);
+ALTER TABLE cjwnl_edition_layout ADD CONSTRAINT [PK_cjwnl_edition_layout] PRIMARY KEY (id);
+CREATE UNIQUE INDEX [cjwnl_edition_layout_object] ON cjwnl_edition_layout (contentobject_id);
 CREATE INDEX [cjwnl_edition_layout_layout] ON cjwnl_edition_layout (layout_id);
 
 CREATE TABLE cjwnl_edition_send (

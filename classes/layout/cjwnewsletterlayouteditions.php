@@ -85,7 +85,7 @@ class CjwNewsletterLayoutEditions
             $row->store();
         }
         else
-            $row = CjwNewsletterEditionLayout::create( $objectId, (int)$layout->attribute( 'id' ), (int)$userId );
+            $row = CjwNewsletterEditionLayout::link( $objectId, (int)$layout->attribute( 'id' ), (int)$userId );
         $db->commit();
         return $row;
     }
@@ -148,7 +148,7 @@ class CjwNewsletterLayoutEditions
             return null;
         }
         CjwNewsletterEditionLayout::removeByEdition( $copyId );
-        $row = CjwNewsletterEditionLayout::create( $copyId, (int)$layout->attribute( 'id' ), (int)eZUser::currentUserID() );
+        $row = CjwNewsletterEditionLayout::link( $copyId, (int)$layout->attribute( 'id' ), (int)eZUser::currentUserID() );
         $db->commit();
         return $row;
     }
