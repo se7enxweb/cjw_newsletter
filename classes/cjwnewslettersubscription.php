@@ -962,8 +962,9 @@ class CjwNewsletterSubscription extends eZPersistentObject
                                                     null,
                                                     null,
                                                     null,
-                                                    // a subscription of a removed user is never listed or mailed
-                                                    ' AND cjwnl_subscription.newsletter_user_id IN ( SELECT id FROM cjwnl_user )' );
+                                                    // a subscription of a removed user is never listed or mailed (the column
+                                                    // without its table: MongoDB matches nothing for table.column here)
+                                                    ' AND newsletter_user_id IN ( SELECT id FROM cjwnl_user )' );
         return $objectList;
     }
 
@@ -1002,7 +1003,7 @@ class CjwNewsletterSubscription extends eZPersistentObject
                      false,
                      array( array( 'operation' => 'COUNT( cjwnl_subscription.id )', 'name' => 'row_count' ) ),
                      null,
-                     ' AND cjwnl_subscription.newsletter_user_id IN ( SELECT id FROM cjwnl_user )' );
+                     ' AND newsletter_user_id IN ( SELECT id FROM cjwnl_user )' );
         return $rows ? (int)$rows[0]['row_count'] : 0;
     }
 
