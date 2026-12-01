@@ -106,6 +106,10 @@ jobs:
               mkdir -p "$RUNNER_TEMP/tns"
               echo "nl_test = (DESCRIPTION = (ADDRESS = (PROTOCOL = TCP)(HOST = 127.0.0.1)(PORT = 1521))(CONNECT_DATA = (SERVICE_NAME = FREEPDB1)))" > "$RUNNER_TEMP/tns/tnsnames.ora"
               echo "TNS_ADMIN=$RUNNER_TEMP/tns" >> "$GITHUB_ENV"
+              # commands the tests start in a child process without the environment look in the client's default
+              # place (no ORACLE_HOME: /lib/network/admin)
+              sudo mkdir -p /lib/network/admin
+              sudo cp "$RUNNER_TEMP/tns/tnsnames.ora" /lib/network/admin/tnsnames.ora
               # the two databases of the upgrade check are users (schemas) on Oracle
               printf '%s\n' \
                 "CREATE USER cjwnl_upgrade IDENTIFIED BY \"$DB_PASSWORD\" QUOTA UNLIMITED ON USERS;" \
