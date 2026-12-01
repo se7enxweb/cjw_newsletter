@@ -412,7 +412,11 @@ class CjwNewsletterMailbox extends eZPersistentObject
         try
         {
             // authenticate twise is not allowed
-            $ezcTransportObject->authenticate( $userName, $password );
+            list( $method, $secret ) = $this->authenticationFor( $mailboxType, $userName, $password );
+            if ( $method === null )
+                $ezcTransportObject->authenticate( $userName, $password );
+            else
+                $ezcTransportObject->authenticate( $userName, $secret, $method );
         }
         catch( Exception $e )
         {
@@ -463,6 +467,62 @@ class CjwNewsletterMailbox extends eZPersistentObject
 
     }
 
+
+    /** @return bool the installed mail package knows XOAUTH2 for POP3 */
+    protected function pop3HasXoauth2()
+    {
+        return defined( 'ezcMailPop3Transport::AUTH_XOAUTH2' );
+    }
+
+    /**
+     * The login method and secret for an account, from [MailboxAuthSettings] of cjw_newsletter.ini
+     * (AuthMethod[<user name>], TokenSource[<user name>]). Without a setting this is the plain login
+     * with the stored password. The token is never logged or stored.
+     *
+     * @param string $type 'imap' or 'pop3'
+     * @param string $userName
+     * @param string $password
+     * @return array array( method, secret ): the transport's auth constant (null = plain login) and the password or token
+     * @throws ezcMailTransportException when the method is unusable or no token is available
+     */
+    protected function authenticationFor( $type, $userName, $password )
+    {
+        $ini = eZINI::instance( 'cjw_newsletter.ini' );
+        $methods = $ini->hasVariable( 'MailboxAuthSettings', 'AuthMethod' ) ? (array)$ini->variable( 'MailboxAuthSettings', 'AuthMethod' ) : array();
+        $method = isset( $methods[$userName] ) ? strtolower( trim( (string)$methods[$userName] ) ) : '';
+        if ( $method === '' || $method === 'login' || $method === 'plain' )
+            return array( null, $password );
+        if ( $method !== 'xoauth2' )
+            throw new ezcMailTransportException( 'unknown AuthMethod for mailbox ' . $userName );
+
+        if ( $type === 'pop3' )
+        {
+            if ( !$this->pop3HasXoauth2() )
+                throw new ezcMailTransportException( 'the mail package has no XOAUTH2 for POP3' );
+            $constant = constant( 'ezcMailPop3Transport::AUTH_XOAUTH2' );
+        }
+        else
+        {
+            $constant = ezcMailImapTransport::AUTH_XOAUTH2;
+        }
+
+        $sources = $ini->hasVariable( 'MailboxAuthSettings', 'TokenSource' ) ? (array)$ini->variable( 'MailboxAuthSettings', 'TokenSource' ) : array();
+        $source = isset( $sources[$userName] ) ? trim( (string)$sources[$userName] ) : '';
+        if ( class_exists( 'eZMailTokenSource' ) )
+        {
+            $token = eZMailTokenSource::resolve( $source, $password, $userName, 'newsletter' );
+        }
+        else
+        {
+            // Older kernel: the password field holds the token.
+            CjwNewsletterLog::writeError( 'CjwNewsletterMailbox::authenticationFor', 'mailbox', 'no-token-source',
+                                          array( 'error-code' => 'eZMailTokenSource is missing, the password field is used as the token' ) );
+            $token = $password;
+        }
+        if ( (string)$token === '' )
+            throw new ezcMailTransportException( 'no token for mailbox ' . $userName );
+        return array( $constant, $token );
+    }
 
     /**
      * disconnect connection
