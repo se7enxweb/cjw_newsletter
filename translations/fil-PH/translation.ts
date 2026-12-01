@@ -8019,4 +8019,191 @@ Kung hindi ikaw ang nagpadala ng kahilingang ito, huwag pansinin ang mail na ito
         <translation>Mungkahi ng AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Buuin gamit ang mga block</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>I-edit ang layout</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Ihiwalay ang layout</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Pagsusuri ng mail</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Pagsusuri ng mail ng "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Edisyong may layout</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Binuo mula sa mga block</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ipinapakita ng skin</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>nai-publish</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>hindi kailanman nai-publish</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>mga pagbabagong hindi pa nai-publish</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ang edisyon</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>babala</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Babala</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Mga babala</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Saan</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ang buong mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Block %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Magbasa pa</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Laki ng bahaging HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ng %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Laki ng bahaging HTML: %size ng %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Walang nakita ang pagsusuri ng mail.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>May mga babala ang pagsusuri ng mail. Hindi nito pinipigilan ang pagpapadala.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Binabasa ng pagsusuri ang mail ayon sa pagkakapakita nito (sa skin at pangunahing wika ng listahan); hindi nito ito binubuksan sa mga mail program. Hindi pinipigilan ng mga babala ang pagpapadala.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Hindi kailanman nai-publish ang layout: tinatanggihan ang pagpapadala hangga't hindi ito nai-publish.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>May mga pagbabagong hindi pa nai-publish ang layout: ang nai-publish na estado ang sinusuri at ipinapadala.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>May mga pagbabagong hindi pa nai-publish ang layout: ang nai-publish na estado ang ipinapadala.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Hindi kailanman nai-publish ang layout ng edisyong ito. I-publish muna ito sa layout editor.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Hindi kayang i-frame ng skin na %skin ang isang edisyong may layout. Pumili ng ibang skin.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Hindi magawa ang layout ng edisyon.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Walang layout ang edisyong ito. Piliin muna ang "Buuin gamit ang mga block".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Muling ipinapakita ng skin nito ang edisyon. Itinatago ang layout nito bilang hindi ginagamit na mail layout.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ipinadala ang edisyong ito kasama ang layout nito: pinananatili ng naipadalang edisyon ang layout nito.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Ang bahaging HTML ay %size byte, higit sa %limit: pinuputol ng ilang mail program ang mail at ipinapakita ang natitira sa likod lamang ng isang link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Walang anyong pang-mail ang block na ito at hindi ito ipinapakita sa mail.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Walang alternatibong teksto ang isang larawan sa block na ito: walang nakukuha kapalit nito ang mga humaharang ng larawan at ang mga screen reader.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Ibinigay ang larawan sa pamamagitan ng address nito at hindi alam ang laki nito: ipinapakita ito ng mail sa lapad ng lugar nito at iniaangkop ng mail program ang laki.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Tinanggal sa HTML ng block na ito, dahil hindi ito pinapatakbo o ipinapakita ng mga mail program: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>May mga elementong style o class ang HTML ng block na ito: hindi pinapansin ng maraming mail program ang mga ito. Gumagana ang mga inline na style.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Pareho ang teksto ng block na ito sa bawat wika ng listahan: walang salin ang teksto ng block.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Ang mga artikulo ng edisyon, ayon sa pagkakasunod nito (kasama ang mga artikulo mula sa mga pool).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Ang mga artikulo para sa mga interes ng bawat subscriber, pinupunan kapag ipinadala ang mail.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ipinapakita lamang sa mga subscriber na tumutugma: %condition</translation>
+    </message>
+</context>
 </TS>

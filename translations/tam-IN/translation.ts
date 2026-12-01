@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI பரிந்துரை</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>தொகுதிகளால் அமை</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>தளவமைப்பைத் திருத்து</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>தளவமைப்பைப் பிரி</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>மின்னஞ்சல் சரிபார்ப்பு</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" மின்னஞ்சல் சரிபார்ப்பு</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>தளவமைப்பு</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>தளவமைப்புடன் கூடிய வெளியீடு</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>தொகுதிகளால் அமைந்தது</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>தோற்றத்தால் காட்டப்படுகிறது</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>வெளியிடப்பட்டது</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ஒருபோதும் வெளியிடப்படவில்லை</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>வெளியிடப்படாத மாற்றங்கள்</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>வெளியீடு</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>சரி</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>எச்சரிக்கை</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>எச்சரிக்கை</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>எச்சரிக்கைகள்</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>எங்கே</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>முழு மின்னஞ்சல்</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>தொகுதி %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>மேலும் படிக்க</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML பகுதியின் அளவு</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit பைட்டுகளில் %size</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML பகுதியின் அளவு: %limit பைட்டுகளில் %size.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>மின்னஞ்சல் சரிபார்ப்பு எதையும் கண்டறியவில்லை.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>மின்னஞ்சல் சரிபார்ப்பில் எச்சரிக்கைகள் உள்ளன. அவை அனுப்புதலை நிறுத்தாது.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>சரிபார்ப்பு மின்னஞ்சலை அது உருவாக்கப்படும் விதத்திலேயே படிக்கிறது (பட்டியலின் தோற்றம் மற்றும் முதன்மை மொழியில்); அதை மின்னஞ்சல் நிரல்களில் திறப்பதில்லை. எச்சரிக்கைகள் அனுப்புதலை நிறுத்தாது.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>தளவமைப்பு ஒருபோதும் வெளியிடப்படவில்லை: வெளியிடப்படும் வரை அனுப்புதல் மறுக்கப்படும்.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>தளவமைப்பில் வெளியிடப்படாத மாற்றங்கள் உள்ளன: வெளியிடப்பட்ட நிலை சரிபார்க்கப்பட்டு அனுப்பப்படும்.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>தளவமைப்பில் வெளியிடப்படாத மாற்றங்கள் உள்ளன: வெளியிடப்பட்ட நிலை அனுப்பப்படும்.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>இந்த வெளியீட்டின் தளவமைப்பு ஒருபோதும் வெளியிடப்படவில்லை. முதலில் அதைத் தளவமைப்புத் திருத்தியில் வெளியிடவும்.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>தோற்றம் %skin தளவமைப்புடன் கூடிய வெளியீட்டுக்குச் சட்டமிட முடியாது. வேறு தோற்றத்தைத் தேர்ந்தெடுக்கவும்.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>வெளியீட்டின் தளவமைப்பை உருவாக்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>இந்த வெளியீட்டுக்குத் தளவமைப்பு இல்லை. முதலில் "தொகுதிகளால் அமை" என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>வெளியீடு மீண்டும் அதன் தோற்றத்தால் காட்டப்படுகிறது. அதன் தளவமைப்பு பயன்படுத்தப்படாத மின்னஞ்சல் தளவமைப்பாக வைக்கப்படும்.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>இந்த வெளியீடு அதன் தளவமைப்புடன் அனுப்பப்பட்டது: அனுப்பப்பட்ட வெளியீடு அதன் தளவமைப்பை வைத்திருக்கும்.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML பகுதி %size பைட்டுகள், %limit-ஐ விட அதிகம்: சில மின்னஞ்சல் நிரல்கள் மின்னஞ்சலை வெட்டி மீதியை ஒரு இணைப்பின் பின்னால் மட்டுமே காட்டும்.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>இந்தத் தொகுதிக்கு மின்னஞ்சல் வடிவம் இல்லை, அது மின்னஞ்சலில் காட்டப்படாது.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>இந்தத் தொகுதியின் ஒரு படத்துக்கு மாற்று உரை இல்லை: படங்களைத் தடுப்பவர்களும் திரை வாசிப்பான்களும் அதற்குப் பதிலாக எதையும் பெறமாட்டார்கள்.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>படம் அதன் முகவரியால் தரப்பட்டுள்ளது, அதன் அளவு தெரியவில்லை: மின்னஞ்சல் அதை அதன் இடத்தின் அகலத்தில் காட்டுகிறது, மின்னஞ்சல் நிரல் அதன் அளவை மாற்றுகிறது.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>மின்னஞ்சல் நிரல்கள் இதை இயக்குவதோ காட்டுவதோ இல்லாததால், இந்தத் தொகுதியின் HTML-இலிருந்து அகற்றப்பட்டது: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>இந்தத் தொகுதியின் HTML-இல் style கூறுகள் அல்லது வகுப்புகள் உள்ளன: பல மின்னஞ்சல் நிரல்கள் அவற்றைப் புறக்கணிக்கின்றன. இன்லைன் பாணிகள் வேலை செய்யும்.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>இந்தத் தொகுதியின் உரை பட்டியலின் எல்லா மொழிகளிலும் ஒன்றே: தொகுதி உரைக்கு மொழிபெயர்ப்பு இல்லை.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>வெளியீட்டின் கட்டுரைகள், அதன் வரிசையில் (தொகுப்புகளின் கட்டுரைகள் உட்பட).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ஒவ்வொரு சந்தாதாரரின் ஆர்வங்களுக்கான கட்டுரைகள், அனுப்பும்போது நிரப்பப்படும்.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>பொருந்தும் சந்தாதாரர்களுக்கு மட்டும் காட்டப்படும்: %condition</translation>
+    </message>
+</context>
 </TS>

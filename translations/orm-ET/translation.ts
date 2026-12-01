@@ -8019,4 +8019,191 @@ Gaaffiin kun kan keessan yoo hin taane, imeelii kana dhiisaa: homaa hin jijjiira
         <translation>Yaada AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Bilookiin qopheessi</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Caasaa fuulaa gulaali</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Caasaa fuulaa adda baasi</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Sakatta'iinsa ergaa</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Sakatta'iinsa ergaa "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Caasaa fuulaa</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Baasii caasaa fuulaa qabu</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Bilookiin kan qophaa'e</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Bifaan kan agarsiifame</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>maxxanfameera</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>gonkumaa hin maxxanfamne</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>jijjiiramoota hin maxxanfamne</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Baasicha</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Tole</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>akeekkachiisa</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Akeekkachiisa</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Akeekkachiisota</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Eessatti</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ergaa guutuu</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bilookii %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Dabalata dubbisi</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Hamma kutaa HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size bayitii %limit keessaa</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Hamma kutaa HTML: %size bayitii %limit keessaa.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Sakatta'iinsi ergaa homaa hin arganne.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Sakatta'iinsi ergaa akeekkachiisota qaba. Ergaa hin dhaabsisan.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Sakatta'iinsi ergaa akkuma agarsiifamutti dubbisa (bifa fi afaan ijoo tarreetiin); sagantaalee ergaa keessatti hin banu. Akeekkachiisonni ergaa hin dhaabsisan.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Caasaan fuulaa gonkumaa hin maxxanfamne: hanga maxxanfamutti ergaan ni didama.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Caasaan fuulaa jijjiiramoota hin maxxanfamne qaba: haalli maxxanfame sakatta'amee ergama.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Caasaan fuulaa jijjiiramoota hin maxxanfamne qaba: haalli maxxanfame ergama.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Caasaan fuulaa baasii kanaa gonkumaa hin maxxanfamne. Dura gulaalaa caasaa fuulaa keessatti maxxansaa.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Bifti %skin baasii caasaa fuulaa qabu daangessuu hin danda'u. Bifa biraa filadhaa.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Caasaan fuulaa baasichaa uumamuu hin dandeenye.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Baasiin kun caasaa fuulaa hin qabu. Dura "Bilookiin qopheessi" filadhaa.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Baasichi ammas bifa isaatiin agarsiifama. Caasaan fuulaa isaa akka caasaa ergaa hin fayyadamneetti kuufama.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Baasiin kun caasaa fuulaa isaa waliin ergame: baasiin ergame caasaa fuulaa isaa ni qabata.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Kutaan HTML bayitii %size, %limit caalaa: sagantaaleen ergaa tokko tokko ergaa ni muru, kan hafe immoo liinkii duuba qofatti agarsiisu.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bilookiin kun bifa ergaa hin qabu, ergaa keessattis hin mul'atu.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Suuraan bilookii kanaa barreeffama bakka bu'aa hin qabu: warri suuraa cufanii fi dubbistoonni iskiriinii bakka isaa homaa hin argatan.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Suuraan teessoo isaatiin kenname, hammi isaas hin beekamu: ergaan bal'ina bakka isaatiin agarsiisa, sagantaan ergaa immoo hamma isaa ni jijjiira.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Sagantaaleen ergaa waan hin hojjechiifneef yookaan hin agarsiisneef HTML bilookii kanaa keessaa haqame: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML bilookii kanaa wantoota style yookaan kutaalee qaba: sagantaaleen ergaa hedduun isaan bira darbu. Akkaataan sarara keessaa ni hojjeta.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Barreeffamni bilookii kanaa afaan tarree hundaan tokkuma: barreeffamni bilookii hiika hin qabu.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Barruulee baasichaa, akkaataa tartiiba isaatiin (barruulee kuusaa irraa dabalatee).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Barruulee hawwii hordofaa tokkoon tokkoo isaaniif, yeroo ergaan ergamu guutaman.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Hordoftoota walsiman qofaaf ni agarsiifama: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -8019,4 +8019,191 @@ Soki otindaki lisenga oyo te, tika mail oyo: eloko ekobongwana te.</translation>
         <translation>Likanisi ya AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Bongisa na ba-bloc</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Bongola ndenge ya kotya</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Kabola ndenge ya kotya</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Botali ya mail</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Botali ya mail "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Ndenge ya kotya</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Édition na ndenge ya kotya</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Ebongisami na ba-bloc</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ezali kolakisama na lolenge</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ebimisami</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ebimisami naino te</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>mbongwana oyo ebimisami naino te</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Édition</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Malamu</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>likebisi</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Likebisi</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Makebisi</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wapi</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>mail mobimba</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloc %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Tánga mingi</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Monene ya eteni HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size na kati ya ba-octet %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Monene ya eteni HTML: %size na kati ya ba-octet %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Botali ya mail emoni eloko moko te.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Botali ya mail ezali na makebisi. Etɛlɛmisaka botindi te.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Botali etángaka mail ndenge elakisamaka (na lolenge mpe lokota monene ya liste); efungolaka yango te na ba-programme ya mail. Makebisi etɛlɛmisaka botindi te.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Ndenge ya kotya ebimisami naino te: botindi eboyami tii ekobimisama.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Ndenge ya kotya ezali na mbongwana oyo ebimisami naino te: ezalela oyo ebimisami nde etalami mpe etindami.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Ndenge ya kotya ezali na mbongwana oyo ebimisami naino te: ezalela oyo ebimisami nde etindami.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Ndenge ya kotya ya édition oyo ebimisami naino te. Bóbimisa yango liboso na mobongisi ya ndenge ya kotya.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Lolenge %skin ekoki te kotya ekɛ́ngɛ na édition oyo ezali na ndenge ya kotya. Bópona lolenge mosusu.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Bakokaki te kosala ndenge ya kotya ya édition.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Édition oyo ezali na ndenge ya kotya te. Bópona liboso "Bongisa na ba-bloc".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Édition ezali lisusu kolakisama na lolenge na yango. Ndenge ya kotya na yango ebombami lokola ndenge ya kotya ya mail oyo esalelamaka te.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Édition oyo etindamaki elongo na ndenge ya kotya na yango: édition oyo etindami ebombaka ndenge ya kotya na yango.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Eteni HTML ezali na ba-octet %size, eleki %limit: ba-programme mosusu ya mail ekataka mail mpe elakisaka oyo etikali kaka nsima ya lien.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bloc oyo ezali na lolenge ya mail te mpe emonanaka na mail te.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Elilingi moko ya bloc oyo ezali na makomi ya kozwa esika te: baoyo bakangaka bililingi mpe batángi ya ekrá bazwaka eloko moko te na esika na yango.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Elilingi epesami na adrɛsi na yango mpe monene na yango eyebani te: mail elakisaka yango na bonene ya esika na yango mpe programme ya mail ebongolaka monene na yango.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Elongolami na HTML ya bloc oyo, mpo ba-programme ya mail esalaka yango te to elakisaka yango te: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ya bloc oyo ezali na biloko ya style to ba-classe: ba-programme mingi ya mail ebwakaka yango. Ba-style oyo ezali na molɔngɔ esalaka.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Makomi ya bloc oyo ezali ndenge moko na minoko nyonso ya liste: makomi ya bloc ezali na libongoli te.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Ba-article ya édition, na molɔngɔ na yango (ba-article ya ba-pool ezali kati).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Ba-article mpo na bamposa ya moto nyonso oyo amikomisi, etondisamaka ntango mail etindamaka.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Elakisamaka kaka epai ya bato oyo bamikomisi mpe bakokani: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -8019,4 +8019,191 @@ Tí o kò bá fi ìbéèrè yìí ránṣẹ́, má ṣe fiyè sí ímeèlì yì
         <translation>Àbá AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Ṣètò pẹ̀lú báláàkì</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Ṣàtúnṣe ìṣètò ojú ìwé</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Yà ìṣètò ojú ìwé kúrò</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Àyẹ̀wò lẹ́tà</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Àyẹ̀wò lẹ́tà "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Ìṣètò ojú ìwé</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Ẹ̀dà tó ní ìṣètò</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>A ṣètò rẹ̀ pẹ̀lú báláàkì</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Àwọ̀ ló ń ṣàfihàn rẹ̀</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>a ti tẹ̀ ẹ́ jáde</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>a kò tíì tẹ̀ ẹ́ jáde rí</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>àwọn àyípadà tí a kò tíì tẹ̀ jáde</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ẹ̀dà náà</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ó dáa</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ìkìlọ̀</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Ìkìlọ̀</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Àwọn ìkìlọ̀</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Níbo</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>gbogbo lẹ́tà náà</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Báláàkì %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Ka síwájú</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ìwọ̀n apá HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size nínú báìtì %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ìwọ̀n apá HTML: %size nínú báìtì %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Àyẹ̀wò lẹ́tà kò rí nǹkan kan.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Àyẹ̀wò lẹ́tà ní ìkìlọ̀. Wọn kò dá ìfiránṣẹ́ dúró.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Àyẹ̀wò náà ń ka lẹ́tà bí a ṣe ń ṣàfihàn rẹ̀ (nínú àwọ̀ àti èdè pàtàkì àtòjọ náà); kò ṣí i nínú àwọn ètò lẹ́tà. Ìkìlọ̀ kò dá ìfiránṣẹ́ dúró.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>A kò tíì tẹ ìṣètò ojú ìwé jáde rí: a kọ ìfiránṣẹ́ títí a ó fi tẹ̀ ẹ́ jáde.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Ìṣètò ojú ìwé ní àwọn àyípadà tí a kò tíì tẹ̀ jáde: ipò tí a ti tẹ̀ jáde ni a ń yẹ̀ wò tí a sì ń fi ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Ìṣètò ojú ìwé ní àwọn àyípadà tí a kò tíì tẹ̀ jáde: ipò tí a ti tẹ̀ jáde ni a ń fi ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>A kò tíì tẹ ìṣètò ẹ̀dà yìí jáde rí. Ẹ kọ́kọ́ tẹ̀ ẹ́ jáde nínú olùṣàtúnṣe ìṣètò.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Àwọ̀ %skin kò lè fi férémù yí ẹ̀dà tó ní ìṣètò ká. Ẹ yan àwọ̀ mìíràn.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>A kò lè ṣẹ̀dá ìṣètò ẹ̀dà náà.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ẹ̀dà yìí kò ní ìṣètò. Ẹ kọ́kọ́ yan "Ṣètò pẹ̀lú báláàkì".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Àwọ̀ rẹ̀ tún ń ṣàfihàn ẹ̀dà náà. A pa ìṣètò rẹ̀ mọ́ gẹ́gẹ́ bí ìṣètò lẹ́tà tí a kò lò.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>A fi ẹ̀dà yìí ránṣẹ́ pẹ̀lú ìṣètò rẹ̀: ẹ̀dà tí a ti fi ránṣẹ́ máa ń pa ìṣètò rẹ̀ mọ́.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Apá HTML jẹ́ báìtì %size, ó ju %limit lọ: àwọn ètò lẹ́tà kan máa ń gé lẹ́tà náà, wọ́n sì máa ń fi ìyókù hàn lẹ́yìn ìjápọ̀ nìkan.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Báláàkì yìí kò ní ìrísí lẹ́tà, a kò sì fi hàn nínú lẹ́tà.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Àwòrán kan nínú báláàkì yìí kò ní ọ̀rọ̀ àfidípò: àwọn tó ń dí àwòrán àti àwọn olùka ojú-iboju kò rí nǹkan kan dípò rẹ̀.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>A fi àwòrán náà hàn nípasẹ̀ àdírẹ́sì rẹ̀, a kò sì mọ ìwọ̀n rẹ̀: lẹ́tà ń fi hàn ní fífẹ̀ ààyè rẹ̀, ètò lẹ́tà sì ń yí ìwọ̀n rẹ̀ padà.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>A yọ ọ́ kúrò nínú HTML báláàkì yìí, nítorí àwọn ètò lẹ́tà kò ṣiṣẹ́ rẹ̀ tàbí fi hàn: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML báláàkì yìí ní àwọn èròjà style tàbí kíláàsì: ọ̀pọ̀ ètò lẹ́tà kò kà wọ́n sí. Àwọn àṣà inú ìlà ń ṣiṣẹ́.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Ọ̀rọ̀ báláàkì yìí jẹ́ ọ̀kan náà ní gbogbo èdè àtòjọ náà: ọ̀rọ̀ báláàkì kò ní ìtúmọ̀.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Àwọn àpilẹ̀kọ ẹ̀dà náà, ní ìtẹ̀léra rẹ̀ (pẹ̀lú àwọn àpilẹ̀kọ láti inú àkójọ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Àwọn àpilẹ̀kọ fún ohun ìfẹ́ olùforúkọsílẹ̀ kọ̀ọ̀kan, a ń fi wọ́n kún un nígbà tí a bá ń fi lẹ́tà ránṣẹ́.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>A fi hàn fún àwọn olùforúkọsílẹ̀ tó bá a mu nìkan: %condition</translation>
+    </message>
+</context>
 </TS>

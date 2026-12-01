@@ -8019,4 +8019,191 @@ Ha nem Ön küldte ezt a kérést, hagyja figyelmen kívül ezt a levelet: semmi
         <translation>MI-javaslat</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Összeállítás blokkokból</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Elrendezés szerkesztése</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Elrendezés leválasztása</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Levél ellenőrzése</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>A(z) „%name” levél ellenőrzése</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Elrendezés</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Elrendezéses kiadás</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Blokkokból összeállítva</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>A megjelenés jeleníti meg</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>közzétéve</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>soha nem volt közzétéve</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>közzé nem tett módosítások</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>A kiadás</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>figyelmeztetés</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Figyelmeztetés</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Figyelmeztetések</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hol</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>az egész levél</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>%id. blokk</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Tovább olvasom</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>A HTML-rész mérete</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit bájt</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>A HTML-rész mérete: %size / %limit bájt.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>A levél ellenőrzése nem talált semmit.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>A levél ellenőrzése figyelmeztetéseket talált. Ezek nem állítják le a küldést.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Az ellenőrzés úgy olvassa a levelet, ahogy az elkészül (a lista megjelenésében és fő nyelvén); nem nyitja meg levelezőprogramokban. A figyelmeztetések nem állítják le a küldést.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Az elrendezést soha nem tették közzé: a küldést elutasítjuk, amíg közzé nem teszik.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Az elrendezésnek közzé nem tett módosításai vannak: a közzétett állapotot ellenőrizzük és küldjük.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Az elrendezésnek közzé nem tett módosításai vannak: a közzétett állapotot küldjük.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Ennek a kiadásnak az elrendezését soha nem tették közzé. Először tegye közzé az elrendezésszerkesztőben.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>A(z) %skin megjelenés nem tud keretet adni egy elrendezéses kiadásnak. Válasszon másik megjelenést.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>A kiadás elrendezését nem sikerült létrehozni.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ennek a kiadásnak nincs elrendezése. Először válassza az „Összeállítás blokkokból” lehetőséget.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>A kiadást ismét a megjelenése jeleníti meg. Az elrendezése nem használt levélelrendezésként megmarad.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ezt a kiadást az elrendezésével küldték el: egy elküldött kiadás megtartja az elrendezését.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>A HTML-rész %size bájt, több mint %limit: egyes levelezőprogramok megvágják a levelet, és a többit csak egy hivatkozás mögött mutatják.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ennek a blokknak nincs levélbeli megjelenítése, és nem jelenik meg a levélben.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>A blokk egyik képének nincs alternatív szövege: aki letiltja a képeket, és aki képernyőolvasót használ, a helyén semmit sem kap.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>A kép a címével van megadva, és a mérete nem ismert: a levél a helyének szélességében mutatja, a levelezőprogram pedig átméretezi.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Eltávolítva a blokk HTML-jéből, mert a levelezőprogramok nem futtatják és nem jelenítik meg: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>A blokk HTML-jében style elemek vagy osztályok vannak: több levelezőprogram figyelmen kívül hagyja őket. A beágyazott stílusok működnek.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>A blokk szövege a lista minden nyelvén ugyanaz: a blokkszövegnek nincs fordítása.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>A kiadás cikkei a sorrendjében (a gyűjtőkből származó cikkekkel együtt).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Az egyes feliratkozók érdeklődési köréhez illő cikkek, küldéskor kerülnek be.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Csak a megfelelő feliratkozóknak jelenik meg: %condition</translation>
+    </message>
+</context>
 </TS>

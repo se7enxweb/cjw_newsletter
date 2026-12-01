@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI යෝජනාව</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>කොටස් වලින් රචනා කරන්න</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>පිරිසැලසුම සංස්කරණය කරන්න</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>පිරිසැලසුම වෙන් කරන්න</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>තැපැල් පරීක්ෂාව</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" තැපැල් පරීක්ෂාව</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>පිරිසැලසුම</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>පිරිසැලසුම සහිත නිකුතුව</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>කොටස් වලින් සෑදූ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>තේමාව මගින් විදහා දක්වන ලද</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ප්‍රකාශිත</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>කිසිදා ප්‍රකාශ කර නැත</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ප්‍රකාශ නොකළ වෙනස්කම්</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>නිකුතුව</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>හරි</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>අනතුරු ඇඟවීම</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>අනතුරු ඇඟවීම</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>අනතුරු ඇඟවීම්</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>කොහේද</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>සම්පූර්ණ තැපෑල</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>කොටස %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>තවත් කියවන්න</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML කොටසේ ප්‍රමාණය</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>බයිට %limit න් %size</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML කොටසේ ප්‍රමාණය: බයිට %limit න් %size.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>තැපැල් පරීක්ෂාවට කිසිවක් හමු නොවීය.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>තැපැල් පරීක්ෂාවේ අනතුරු ඇඟවීම් ඇත. ඒවා යැවීම නතර නොකරයි.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>පරීක්ෂාව තැපෑල එය විදහා දක්වන ආකාරයටම කියවයි (ලැයිස්තුවේ තේමාවෙන් සහ ප්‍රධාන භාෂාවෙන්); එය තැපැල් වැඩසටහන්වල විවෘත නොකරයි. අනතුරු ඇඟවීම් යැවීම නතර නොකරයි.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>පිරිසැලසුම කිසිදා ප්‍රකාශ කර නැත: ප්‍රකාශ කරන තුරු යැවීම ප්‍රතික්ෂේප වේ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>පිරිසැලසුමේ ප්‍රකාශ නොකළ වෙනස්කම් ඇත: ප්‍රකාශිත තත්ත්වය පරීක්ෂා කර යවනු ලැබේ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>පිරිසැලසුමේ ප්‍රකාශ නොකළ වෙනස්කම් ඇත: ප්‍රකාශිත තත්ත්වය යවනු ලැබේ.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>මෙම නිකුතුවේ පිරිසැලසුම කිසිදා ප්‍රකාශ කර නැත. පළමුව එය පිරිසැලසුම් සංස්කාරකයේ ප්‍රකාශ කරන්න.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>තේමාව %skin හට පිරිසැලසුම සහිත නිකුතුවකට රාමුවක් දිය නොහැක. වෙනත් තේමාවක් තෝරන්න.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>නිකුතුවේ පිරිසැලසුම සෑදිය නොහැකි විය.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>මෙම නිකුතුවට පිරිසැලසුමක් නැත. පළමුව "කොටස් වලින් රචනා කරන්න" තෝරන්න.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>නිකුතුව නැවත එහි තේමාව මගින් විදහා දක්වයි. එහි පිරිසැලසුම භාවිත නොකළ තැපැල් පිරිසැලසුමක් ලෙස තබා ගැනේ.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>මෙම නිකුතුව එහි පිරිසැලසුම සමඟ යවන ලදී: යවන ලද නිකුතුවක් එහි පිරිසැලසුම තබා ගනී.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML කොටස බයිට %size කි, %limit ට වඩා වැඩිය: සමහර තැපැල් වැඩසටහන් තැපෑල කපා ඉතිරිය සබැඳියක් පිටුපස පමණක් පෙන්වයි.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>මෙම කොටසට තැපැල් ස්වරූපයක් නැති අතර එය තැපෑලේ නොපෙන්වයි.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>මෙම කොටසේ රූපයකට විකල්ප පාඨයක් නැත: රූප අවහිර කරන අයට සහ තිර කියවන්නන්ට එහි ස්ථානයේ කිසිවක් නොලැබේ.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>රූපය එහි ලිපිනයෙන් දී ඇති අතර එහි ප්‍රමාණය නොදනී: තැපෑල එය එහි ස්ථානයේ පළලින් පෙන්වන අතර තැපැල් වැඩසටහන එය පරිමාණය කරයි.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>තැපැල් වැඩසටහන් එය ධාවනය හෝ පෙන්වීම නොකරන නිසා මෙම කොටසේ HTML වෙතින් ඉවත් කරන ලදී: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>මෙම කොටසේ HTML හි style මූලද්‍රව්‍ය හෝ පන්ති ඇත: බොහෝ තැපැල් වැඩසටහන් ඒවා නොසලකයි. පේළිගත විලාස ක්‍රියා කරයි.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>මෙම කොටසේ පාඨය ලැයිස්තුවේ සෑම භාෂාවකම එකම වේ: කොටස් පාඨයට පරිවර්තනයක් නැත.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>නිකුතුවේ ලිපි, එහි අනුපිළිවෙළට (සංචිතවල ලිපි ද ඇතුළුව).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>එක් එක් දායකයාගේ රුචිකත්වයන්ට ලිපි, තැපෑල යවන විට පුරවනු ලැබේ.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ගැළපෙන දායකයන්ට පමණක් පෙන්වයි: %condition</translation>
+    </message>
+</context>
 </TS>

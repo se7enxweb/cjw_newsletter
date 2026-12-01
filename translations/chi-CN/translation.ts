@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI 建议</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>用区块组合</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>编辑布局</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>分离布局</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>邮件检查</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>“%name”的邮件检查</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>布局</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>布局期刊</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>由区块组合</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>由皮肤渲染</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>已发布</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>从未发布</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>未发布的更改</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>期刊</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>整封邮件</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>区块 %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>阅读更多</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML 部分的大小</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit 字节</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML 部分的大小：%size / %limit 字节。</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>邮件检查未发现问题。</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>邮件检查有警告。警告不会阻止发送。</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>检查按邮件的渲染结果读取邮件（使用列表的皮肤和主语言）；它不会在邮件程序中打开邮件。警告不会阻止发送。</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>布局从未发布：在发布之前拒绝发送。</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>布局有未发布的更改：检查并发送已发布的状态。</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>布局有未发布的更改：发送已发布的状态。</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>此期刊的布局从未发布。请先在布局编辑器中发布。</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>皮肤 %skin 无法框住布局期刊。请选择其他皮肤。</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>无法创建期刊的布局。</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>此期刊没有布局。请先选择“用区块组合”。</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>期刊重新由其皮肤渲染。其布局作为未使用的邮件布局保留。</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>此期刊已随其布局发送：已发送的期刊保留其布局。</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML 部分有 %size 字节，超过 %limit：一些邮件程序会截断邮件，只在链接后显示其余部分。</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>此区块没有邮件呈现，不会在邮件中显示。</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>此区块的一张图片没有替代文本：屏蔽图片的读者和屏幕阅读器在其位置上得不到任何内容。</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>图片由其地址指定且大小未知：邮件按其位置的宽度显示，邮件程序会缩放它。</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>已从此区块的 HTML 中移除，因为邮件程序不会运行或显示它：%list。</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>此区块的 HTML 含有 style 元素或类：许多邮件程序会忽略它们。内联样式有效。</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>此区块的文本在列表的每种语言中都相同：区块文本没有翻译。</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>期刊的文章，按其顺序（包括来自池的文章）。</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>符合每位订阅者兴趣的文章，在发送时填入。</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>仅向符合条件的订阅者显示：%condition</translation>
+    </message>
+</context>
 </TS>

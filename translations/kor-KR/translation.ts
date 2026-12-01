@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI 제안</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>블록으로 구성</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>레이아웃 편집</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>레이아웃 분리</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>메일 검사</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" 메일 검사</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>레이아웃</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>레이아웃 호</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>블록으로 구성됨</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>스킨으로 렌더링됨</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>게시됨</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>게시된 적 없음</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>게시되지 않은 변경</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>호</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>확인</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>경고</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>경고</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>경고</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>위치</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>메일 전체</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>블록 %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>더 읽기</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML 부분 크기</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit바이트</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML 부분 크기: %size / %limit바이트.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>메일 검사에서 아무것도 발견되지 않았습니다.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>메일 검사에 경고가 있습니다. 경고는 발송을 막지 않습니다.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>검사는 메일을 렌더링되는 그대로 읽습니다(목록의 스킨과 기본 언어로). 메일 프로그램에서 열지는 않습니다. 경고는 발송을 막지 않습니다.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>레이아웃이 한 번도 게시되지 않았습니다. 게시될 때까지 발송이 거부됩니다.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>레이아웃에 게시되지 않은 변경이 있습니다. 게시된 상태를 검사하고 발송합니다.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>레이아웃에 게시되지 않은 변경이 있습니다. 게시된 상태를 발송합니다.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>이 호의 레이아웃은 한 번도 게시되지 않았습니다. 먼저 레이아웃 편집기에서 게시하십시오.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>스킨 %skin은(는) 레이아웃 호를 감쌀 수 없습니다. 다른 스킨을 선택하십시오.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>호의 레이아웃을 만들 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>이 호에는 레이아웃이 없습니다. 먼저 "블록으로 구성"을 선택하십시오.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>호가 다시 스킨으로 렌더링됩니다. 레이아웃은 사용하지 않는 메일 레이아웃으로 보존됩니다.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>이 호는 레이아웃과 함께 발송되었습니다. 발송된 호는 레이아웃을 유지합니다.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML 부분이 %size바이트로 %limit을(를) 넘습니다. 일부 메일 프로그램은 메일을 잘라 나머지를 링크 뒤에만 보여 줍니다.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>이 블록은 메일용 표현이 없어 메일에 표시되지 않습니다.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>이 블록의 이미지에 대체 텍스트가 없습니다. 이미지를 차단하는 독자와 화면 낭독기는 그 자리에서 아무것도 받지 못합니다.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>이미지가 주소로 지정되어 크기를 알 수 없습니다. 메일은 자리의 너비로 표시하고 메일 프로그램이 크기를 조정합니다.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>메일 프로그램이 실행하거나 표시하지 않으므로 이 블록의 HTML에서 제거했습니다: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>이 블록의 HTML에 style 요소나 클래스가 있습니다. 여러 메일 프로그램이 이를 무시합니다. 인라인 스타일은 작동합니다.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>이 블록의 텍스트는 목록의 모든 언어에서 같습니다. 블록 텍스트에는 번역이 없습니다.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>호의 기사, 호의 순서대로(풀의 기사 포함).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>각 구독자의 관심 분야에 맞는 기사로, 발송할 때 채워집니다.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>조건에 맞는 구독자에게만 표시: %condition</translation>
+    </message>
+</context>
 </TS>

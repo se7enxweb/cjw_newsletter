@@ -8019,4 +8019,191 @@ Dacă nu ați trimis această solicitare, ignorați acest e-mail: nu se schimbă
         <translation>Propunere AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Compune din blocuri</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Editează aspectul</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Detașează aspectul</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Verificarea e-mailului</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Verificarea e-mailului „%name”</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Aspect</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Ediție cu aspect</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Compusă din blocuri</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Generată de temă</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publicat</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nepublicat niciodată</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>modificări nepublicate</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ediția</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>avertisment</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Avertisment</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Avertismente</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Unde</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>întregul e-mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blocul %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Citește mai mult</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Dimensiunea părții HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size din %limit octeți</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Dimensiunea părții HTML: %size din %limit octeți.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Verificarea e-mailului nu a găsit nimic.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Verificarea e-mailului are avertismente. Ele nu opresc trimiterea.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Verificarea citește e-mailul așa cum este generat (în tema și limba principală a listei); nu îl deschide în programe de e-mail. Avertismentele nu opresc o trimitere.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Aspectul nu a fost publicat niciodată: trimiterea este refuzată până când va fi publicat.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Aspectul are modificări nepublicate: se verifică și se trimite starea publicată.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Aspectul are modificări nepublicate: se trimite starea publicată.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Aspectul acestei ediții nu a fost publicat niciodată. Publicați-l mai întâi în editorul de aspect.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Tema %skin nu poate încadra o ediție cu aspect. Alegeți altă temă.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Aspectul ediției nu a putut fi creat.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Această ediție nu are aspect. Alegeți mai întâi „Compune din blocuri”.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Ediția este din nou generată de tema sa. Aspectul ei este păstrat ca aspect de e-mail nefolosit.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Această ediție a fost trimisă cu aspectul ei: o ediție trimisă își păstrează aspectul.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Partea HTML are %size octeți, mai mult de %limit: unele programe de e-mail taie e-mailul și arată restul doar în spatele unui link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Acest bloc nu are o redare pentru e-mail și nu este afișat în e-mail.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>O imagine din acest bloc nu are text alternativ: cei care blochează imaginile și cei care folosesc un cititor de ecran nu primesc nimic în locul ei.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Imaginea este dată prin adresa ei și dimensiunea nu este cunoscută: e-mailul o arată la lățimea locului ei, iar programul de e-mail o scalează.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Eliminat din HTML-ul acestui bloc, deoarece programele de e-mail nu îl execută și nu îl afișează: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML-ul acestui bloc are elemente style sau clase: mai multe programe de e-mail le ignoră. Stilurile inline funcționează.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Textul acestui bloc este același în fiecare limbă a listei: textul blocurilor nu are traducere.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Articolele ediției, în ordinea ei (inclusiv articolele din pooluri).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Articolele potrivite intereselor fiecărui abonat, inserate la trimitere.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Afișat doar abonaților care corespund: %condition</translation>
+    </message>
+</context>
 </TS>

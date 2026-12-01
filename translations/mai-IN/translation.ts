@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>एआई सुझाव</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ब्लॉक सँ बनाउ</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>लेआउट संपादित करू</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>लेआउट अलग करू</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>मेल जाँच</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" क मेल जाँच</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>लेआउट</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>लेआउट बला संस्करण</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ब्लॉक सँ बनल</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>स्किन द्वारा रेंडर कएल</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>प्रकाशित</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>कहियो प्रकाशित नहि</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>अप्रकाशित परिवर्तन</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>संस्करण</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ठीक अछि</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>चेतावनी</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>चेतावनी</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>चेतावनी सभ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>कतय</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>समूचा मेल</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ब्लॉक %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>आगाँ पढ़ू</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML भागक आकार</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit मे सँ %size बाइट</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML भागक आकार: %limit मे सँ %size बाइट।</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>मेल जाँचकेँ किछुओ नहि भेटल।</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>मेल जाँचमे चेतावनी अछि। ओ पठाएब नहि रोकैत अछि।</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>जाँच मेलकेँ ओहिना पढ़ैत अछि जेना ओ रेंडर होइत अछि (सूचीक स्किन आ मुख्य भाषामे); ओ ओकरा मेल प्रोग्राममे नहि खोलैत अछि। चेतावनी पठाएब नहि रोकैत अछि।</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>लेआउट कहियो प्रकाशित नहि भेल: प्रकाशित होएबा धरि पठाएब अस्वीकार कएल जाइत अछि।</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>लेआउटमे अप्रकाशित परिवर्तन अछि: प्रकाशित स्थिति जाँचल आ पठाओल जाइत अछि।</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>लेआउटमे अप्रकाशित परिवर्तन अछि: प्रकाशित स्थिति पठाओल जाइत अछि।</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>एहि संस्करणक लेआउट कहियो प्रकाशित नहि भेल। पहिने एकरा लेआउट संपादकमे प्रकाशित करू।</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>स्किन %skin लेआउट बला संस्करणकेँ फ्रेम नहि कऽ सकैत अछि। आन स्किन चुनू।</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>संस्करणक लेआउट नहि बनि सकल।</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>एहि संस्करणक कोनो लेआउट नहि अछि। पहिने "ब्लॉक सँ बनाउ" चुनू।</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>संस्करण फेर सँ अपन स्किन द्वारा रेंडर होइत अछि। एकर लेआउट अप्रयुक्त मेल लेआउटक रूपमे राखल जाइत अछि।</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ई संस्करण अपन लेआउटक संग पठाओल गेल: पठाओल संस्करण अपन लेआउट रखैत अछि।</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML भाग %size बाइटक अछि, %limit सँ बेसी: किछु मेल प्रोग्राम मेल काटि दैत अछि आ बाँकी मात्र एकटा लिंकक पाछाँ देखबैत अछि।</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>एहि ब्लॉकक कोनो मेल रूप नहि अछि आ ई मेलमे नहि देखाइत अछि।</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>एहि ब्लॉकक एकटा छविक कोनो वैकल्पिक पाठ नहि अछि: छवि रोकनिहार आ स्क्रीन रीडरकेँ ओकर स्थानपर किछुओ नहि भेटैत अछि।</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>छवि अपन पता सँ देल गेल अछि आ ओकर आकार ज्ञात नहि: मेल ओकरा ओकर स्थानक चौड़ाइमे देखबैत अछि आ मेल प्रोग्राम ओकरा स्केल करैत अछि।</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>एहि ब्लॉकक HTML सँ हटाओल गेल, किएक तँ मेल प्रोग्राम एकरा ने चलबैत अछि ने देखबैत अछि: %list।</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>एहि ब्लॉकक HTML मे style तत्व वा क्लास अछि: कतेको मेल प्रोग्राम ओकरा अनदेखा करैत अछि। इनलाइन स्टाइल काज करैत अछि।</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>एहि ब्लॉकक पाठ सूचीक सभ भाषामे एके अछि: ब्लॉक पाठक कोनो अनुवाद नहि होइत अछि।</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>संस्करणक लेख, ओकर क्रममे (पूलक लेख सहित)।</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>प्रत्येक सदस्यक रुचिक लेख, मेल पठएबा काल भरल जाइत अछि।</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>मात्र मेल खाइत सदस्य सभकेँ देखाओल जाइत अछि: %condition</translation>
+    </message>
+</context>
 </TS>

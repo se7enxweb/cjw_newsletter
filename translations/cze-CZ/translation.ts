@@ -9010,4 +9010,191 @@ Pokud jste tuto žádost neodeslali, tuto zprávu ignorujte: nic se nezmění.</
         <translation>Návrh AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Sestavit z bloků</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Upravit rozvržení</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Odpojit rozvržení</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kontrola e-mailu</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kontrola e-mailu „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Rozvržení</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Vydání s rozvržením</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Sestaveno z bloků</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Vykresleno motivem</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publikováno</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nikdy nepublikováno</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>nepublikované změny</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Vydání</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>varování</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Varování</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Varování</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kde</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>celý e-mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Číst dál</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Velikost části HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size z %limit bajtů</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Velikost části HTML: %size z %limit bajtů.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kontrola e-mailu nic nenašla.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kontrola e-mailu má varování. Odeslání nezastaví.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrola čte e-mail tak, jak je vykreslen (v motivu a hlavním jazyce seznamu); neotevírá ho v poštovních programech. Varování odeslání nezastaví.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Rozvržení nebylo nikdy publikováno: odeslání je odmítnuto, dokud publikováno nebude.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Rozvržení má nepublikované změny: kontroluje se a odesílá publikovaný stav.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Rozvržení má nepublikované změny: odesílá se publikovaný stav.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Rozvržení tohoto vydání nebylo nikdy publikováno. Nejprve ho publikujte v editoru rozvržení.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Motiv %skin nemůže orámovat vydání s rozvržením. Zvolte jiný motiv.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Rozvržení vydání se nepodařilo vytvořit.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Toto vydání nemá rozvržení. Nejprve zvolte „Sestavit z bloků“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Vydání je opět vykreslováno svým motivem. Jeho rozvržení zůstává zachováno jako nepoužité rozvržení e-mailu.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Toto vydání bylo odesláno se svým rozvržením: odeslané vydání si rozvržení ponechává.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Část HTML má %size bajtů, více než %limit: některé poštovní programy e-mail zkrátí a zbytek ukážou jen za odkazem.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Tento blok nemá podobu pro e-mail a v e-mailu se nezobrazí.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Obrázek tohoto bloku nemá alternativní text: kdo blokuje obrázky nebo používá čtečku obrazovky, nedostane místo něj nic.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Obrázek je zadán adresou a jeho velikost není známa: e-mail ho zobrazí v šířce jeho místa a poštovní program ho přizpůsobí.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Odstraněno z HTML tohoto bloku, protože poštovní programy to nespouštějí ani nezobrazují: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML tohoto bloku obsahuje prvky style nebo třídy: řada poštovních programů je ignoruje. Inline styly fungují.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Text tohoto bloku je stejný ve všech jazycích seznamu: text bloků nemá překlad.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Články vydání v jeho pořadí (včetně článků z poolů).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Články podle zájmů každého odběratele, doplněné při odeslání.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Zobrazeno jen odběratelům, kteří odpovídají: %condition</translation>
+    </message>
+</context>
 </TS>

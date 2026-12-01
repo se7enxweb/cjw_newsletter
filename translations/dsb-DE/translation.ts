@@ -8019,4 +8019,191 @@ Jolic njejsćo toś tu pšosbu pósłali, ignorěrujśo toś ten e-mail: nic se 
         <translation>Naraźenje KI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Z blokami zestajaś</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Wugótowanje wobźěłaś</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Wugótowanje wótwězaś</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kontrola mejlki</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kontrola mejlki „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Wugótowanje</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Wudaśe z wugótowanim</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Z blokow zestajone</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Pśez drastwu zwobraznjone</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>wózjawjone</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nigda wózjawjone</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>njewózjawjone změny</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Wudaśe</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>W pórěźe</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>warnowanje</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Warnowanje</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Warnowanja</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Źo</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ceła mejlka</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Dalej cytaś</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Wjelikosć HTML-źěla</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size z %limit bajtow</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Wjelikosć HTML-źěla: %size z %limit bajtow.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kontrola mejlki njejo nic namakała.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kontrola mejlki ma warnowanja. Wóne pósłanje njezajźuju.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrola cyta mejlku tak, ako se zwobraznjujo (w drastwje a głownej rěcy lisćiny); wóna njewócynja ju w mejlowych programach. Warnowanja pósłanje njezajźuju.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Wugótowanje njejo se nigda wózjawiło: pósłanje se wótpokazujo, daniž njejo wózjawjone.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Wugótowanje ma njewózjawjone změny: wózjawjony stań se kontrolěrujo a sćelo.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Wugótowanje ma njewózjawjone změny: wózjawjony stań se sćelo.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Wugótowanje toś togo wudaśa njejo se nigda wózjawiło. Wózjawśo jo nejpjerwjej we wobźěłowaku wugótowanja.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Drastwa %skin njamóžo wudaśe z wugótowanim zawobźeś. Wubjeŕśo drugu drastwu.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Wugótowanje wudaśa njedajo se napóraś.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Toś to wudaśe njama wugótowanje. Wubjeŕśo nejpjerwjej „Z blokami zestajaś“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Wudaśe se zasej pśez swóju drastwu zwobraznjujo. Jogo wugótowanje wóstanjo ako njewužyte mejlowe wugótowanje.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Toś to wudaśe jo se ze swójim wugótowanim pósłało: pósłane wudaśe swójo wugótowanje wobchowajo.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-źěl ma %size bajtow, wěcej ako %limit: někotare mejlowe programy mejlku pśikrotšuju a pokazuju zbytk jano za wótkazom.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Toś ten blok njama mejlowe zwobraznjenje a se w mejlce njepokazujo.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Wobraz toś togo bloka njama alternatiwny tekst: chtož wobraze blokěrujo a chtož cytak wobrazowki wužywa, njedostanjo nic na jogo městnje.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Wobraz jo pśez swóju adresu pódany a jogo wjelikosć njejo znata: mejlka jen w šyrokosći jogo městna pokazujo a mejlowy program jen skalěrujo.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Z HTML toś togo bloka wótpórane, dokulaž mejlowe programy to njewuwjeduju a njepokazuju: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML toś togo bloka ma style-elementy abo klase: wšake mejlowe programy je ignorěruju. Inline-stile funkcioněruju.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Tekst toś togo bloka jo we wšych rěcach lisćiny ten samy: tekst blokow njama pśełožk.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Nastawki wudaśa w jogo pórěźe (nastawki z poolow zapśimjone).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Nastawki za zajmy kuždego abonenta, pśi pósłanju zapisane.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Pokazujo se jano abonentam, kótarež pśitrjefiju: %condition</translation>
+    </message>
+</context>
 </TS>

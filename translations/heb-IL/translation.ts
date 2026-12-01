@@ -8021,4 +8021,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>הצעת בינה מלאכותית</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>הרכבה מבלוקים</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>עריכת פריסה</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ניתוק פריסה</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>בדיקת דואר</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>בדיקת הדואר של "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>פריסה</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>גיליון בפריסה</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>מורכב מבלוקים</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>מוצג על ידי ערכת העיצוב</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>פורסם</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>לא פורסם מעולם</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>שינויים שלא פורסמו</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>הגיליון</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>אישור</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>אזהרה</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>אזהרה</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>אזהרות</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>היכן</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>הדואר כולו</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>בלוק %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>המשך קריאה</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>גודל חלק ה-HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size מתוך %limit בתים</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>גודל חלק ה-HTML: %size מתוך %limit בתים.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>בדיקת הדואר לא מצאה דבר.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>לבדיקת הדואר יש אזהרות. הן אינן עוצרות את השליחה.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>הבדיקה קוראת את הדואר כפי שהוא מוצג (בערכת העיצוב ובשפה הראשית של הרשימה); היא אינה פותחת אותו בתוכנות דואר. אזהרות אינן עוצרות שליחה.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>הפריסה לא פורסמה מעולם: שליחה נדחית עד שתפורסם.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>בפריסה יש שינויים שלא פורסמו: המצב שפורסם הוא שנבדק ונשלח.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>בפריסה יש שינויים שלא פורסמו: המצב שפורסם הוא שנשלח.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>הפריסה של גיליון זה לא פורסמה מעולם. יש לפרסם אותה תחילה בעורך הפריסה.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ערכת העיצוב %skin אינה יכולה למסגר גיליון בפריסה. יש לבחור ערכת עיצוב אחרת.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>לא ניתן היה ליצור את פריסת הגיליון.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>לגיליון זה אין פריסה. יש לבחור תחילה "הרכבה מבלוקים".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>הגיליון מוצג שוב על ידי ערכת העיצוב שלו. הפריסה שלו נשמרת כפריסת דואר שאינה בשימוש.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>גיליון זה נשלח עם הפריסה שלו: גיליון שנשלח שומר על הפריסה שלו.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>חלק ה-HTML הוא %size בתים, יותר מ-%limit: חלק מתוכנות הדואר חותכות את ההודעה ומציגות את השאר רק מאחורי קישור.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>לבלוק זה אין תצוגת דואר והוא אינו מוצג בהודעה.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>לתמונה בבלוק זה אין טקסט חלופי: מי שחוסם תמונות ומי שמשתמש בקורא מסך לא מקבלים דבר במקומה.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>התמונה נתונה לפי כתובתה וגודלה אינו ידוע: ההודעה מציגה אותה ברוחב מקומה ותוכנת הדואר משנה את גודלה.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>הוסר מה-HTML של בלוק זה, כי תוכנות דואר אינן מריצות או מציגות זאת: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ב-HTML של בלוק זה יש רכיבי style או מחלקות: תוכנות דואר רבות מתעלמות מהם. סגנונות מוטבעים עובדים.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>הטקסט של בלוק זה זהה בכל שפות הרשימה: לטקסט בלוקים אין תרגום.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>מאמרי הגיליון, לפי סדרו (כולל מאמרים ממאגרים).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>המאמרים לפי תחומי העניין של כל מנוי, מוכנסים בעת השליחה.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>מוצג רק למנויים המתאימים: %condition</translation>
+    </message>
+</context>
 </TS>

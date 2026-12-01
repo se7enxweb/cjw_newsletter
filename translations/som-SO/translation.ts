@@ -8019,4 +8019,191 @@ Haddii aadan codsigan dirin, iska dhaaf iimeelkan: waxba isma beddelayaan.</tran
         <translation>Soo jeedinta AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Ku dhis blokyo</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Wax ka beddel qaab-dhigga</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Ka saar qaab-dhigga</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Hubinta fariinta</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Hubinta fariinta "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Qaab-dhig</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Daabacaad qaab-dhig leh</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Laga dhisay blokyo</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Muuqaalka ayaa soo bandhiga</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>la daabacay</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>weligiis lama daabicin</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>isbeddello aan la daabicin</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Daabacaadda</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Hagaag</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>digniin</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Digniin</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Digniinno</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Halkee</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>fariinta oo dhan</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Block %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Akhri wax dheeraad ah</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Cabbirka qaybta HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ka mid ah %limit bayt</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Cabbirka qaybta HTML: %size ka mid ah %limit bayt.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Hubinta fariinta waxba ma helin.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Hubinta fariinta waxay leedahay digniinno. Ma joojiyaan dirista.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Hubintu waxay akhridaa fariinta sida loo soo bandhigo (muuqaalka iyo luqadda ugu weyn ee liiska); kuma furto barnaamijyada iimaylka. Digniinnadu ma joojiyaan dirista.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Qaab-dhigga weligiis lama daabicin: dirista waa la diidaa ilaa la daabaco.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Qaab-dhiggu wuxuu leeyahay isbeddello aan la daabicin: xaaladda la daabacay ayaa la hubiyaa oo la diraa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Qaab-dhiggu wuxuu leeyahay isbeddello aan la daabicin: xaaladda la daabacay ayaa la diraa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Qaab-dhigga daabacaaddan weligiis lama daabicin. Marka hore ku daabac tifaftiraha qaab-dhigga.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Muuqaalka %skin ma qaabeyn karo daabacaad qaab-dhig leh. Dooro muuqaal kale.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Qaab-dhigga daabacaadda lama samayn karin.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Daabacaaddan ma laha qaab-dhig. Marka hore dooro "Ku dhis blokyo".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Daabacaadda mar kale waxaa soo bandhiga muuqaalkeeda. Qaab-dhiggeeda waxaa loo hayaa qaab-dhig fariin aan la isticmaalin.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Daabacaaddan waxaa lagu diray qaab-dhiggeeda: daabacaad la diray waxay haysaa qaab-dhiggeeda.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Qaybta HTML waa %size bayt, in ka badan %limit: barnaamijyada iimaylka qaarkood ayaa gooya fariinta oo inta kale ka tusa oo keliya xiriir gadaashiis.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Block-gan ma laha muuqaal fariin lagumana muujiyo fariinta.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Sawir ka mid ah block-gan ma laha qoraal beddel ah: kuwa xannibaya sawirrada iyo akhriyeyaasha shaashadda waxba kama helaan meeshiisa.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Sawirka waxaa lagu bixiyay ciwaankiisa cabbirkiisana lama yaqaan: fariintu waxay ku tustaa ballaca meeshiisa barnaamijka iimaylkuna wuu cabbireeyaa.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Waxaa laga saaray HTML-ka block-gan, maxaa yeelay barnaamijyada iimaylku ma socodsiiyaan mana muujiyaan: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML-ka block-gan wuxuu leeyahay curiyeyaal style ama fasallo: barnaamijyo badan oo iimayl ah ayaa iska indha tira. Qaababka xariiqda gudaha ku jira way shaqeeyaan.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Qoraalka block-gan waa isku mid luqad kasta oo liiska ah: qoraalka block-ga ma laha turjumaad.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Maqaallada daabacaadda, siday u kala horreeyaan (oo ay ku jiraan maqaallada kaydadka).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Maqaallada xiisaha macmiil kasta, waxaa la buuxiyaa marka fariinta la diro.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Waxaa loo muujiyaa oo keliya macaamiisha ku habboon: %condition</translation>
+    </message>
+</context>
 </TS>

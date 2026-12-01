@@ -8019,4 +8019,191 @@ Uma ningalithumelanga lesi sicelo, ningayinaki le imeyili: akukho okuguquka.</tr
         <translation>Isiphakamiso se-AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Hlanganisa ngamabhulokhi</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Hlela ukuhleleka</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Hlukanisa ukuhleleka</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Ukuhlola imeyili</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Ukuhlola imeyili ka-"%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Ukuhleleka</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Uhlelo olunokuhleleka</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Kuhlanganiswe ngamabhulokhi</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Kuboniswa yisikhumba</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>kushicilelwe</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>akukaze kushicilelwe</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>izinguquko ezingashicilelwe</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Uhlelo</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Kulungile</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>isexwayiso</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Isexwayiso</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Izexwayiso</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kuphi</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>imeyili yonke</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Ibhulokhi %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Funda kabanzi</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Usayizi wengxenye ye-HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size kumabhayithi angu-%limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Usayizi wengxenye ye-HTML: %size kumabhayithi angu-%limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Ukuhlola imeyili akutholanga lutho.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Ukuhlola imeyili kunezexwayiso. Azikumisi ukuthumela.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Ukuhlola kufunda imeyili njengoba iboniswa (esikhumbeni nolimini oluyinhloko lohlu); akuyivuli ezinhlelweni zemeyili. Izexwayiso azikumisi ukuthumela.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Ukuhleleka akukaze kushicilelwe: ukuthumela kuyenqatshwa kuze kushicilelwe.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Ukuhleleka kunezinguquko ezingashicilelwe: isimo esishicilelwe siyahlolwa futhi sithunyelwe.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Ukuhleleka kunezinguquko ezingashicilelwe: isimo esishicilelwe siyathunyelwa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Ukuhleleka kwalolu hlelo akukaze kushicilelwe. Kushicilele kuqala kusihleli sokuhleleka.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Isikhumba %skin asikwazi ukufaka ifreyimu ohlelweni olunokuhleleka. Khetha esinye isikhumba.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Ukuhleleka kohlelo akukwazanga ukwakhiwa.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Lolu hlelo alunakuhleleka. Khetha kuqala "Hlanganisa ngamabhulokhi".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Uhlelo luphinde luboniswe yisikhumba salo. Ukuhleleka kwalo kugcinwa njengokuhleleka kwemeyili okungasetshenziswa.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Lolu hlelo lwathunyelwa nokuhleleka kwalo: uhlelo oluthunyelwe lugcina ukuhleleka kwalo.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Ingxenye ye-HTML ingamabhayithi angu-%size, ngaphezu kuka-%limit: ezinye izinhlelo zemeyili zinquma imeyili futhi zibonise okusele ngemuva kwesixhumanisi kuphela.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Le bhulokhi ayinakho ukubonakala kwemeyili futhi ayiboniswa emeyilini.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Isithombe esisodwa kule bhulokhi asinawo umbhalo ongenazindawo: abavimba izithombe nabafundi besikrini abatholi lutho esikhundleni saso.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Isithombe sinikezwe ngekheli laso futhi usayizi waso awaziwa: imeyili isibonisa ngobubanzi bendawo yaso futhi uhlelo lwemeyili lushintsha usayizi waso.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Kususiwe ku-HTML yale bhulokhi, ngoba izinhlelo zemeyili azikusebenzisi noma zikubonise: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>I-HTML yale bhulokhi inezinto ze-style noma amakilasi: izinhlelo eziningi zemeyili ziyazishaya indiva. Izitayela ezingaphakathi komugqa ziyasebenza.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Umbhalo wale bhulokhi uyafana kuzo zonke izilimi zohlu: umbhalo webhulokhi awunakuhumusha.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Izindatshana zohlelo, ngokulandelana kwalo (kuhlanganise nezindatshana ezivela emachibini).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Izindatshana ezihambisana nezintshisekelo zombhalisile ngamunye, zigcwaliswa lapho imeyili ithunyelwa.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Kuboniswa kuphela ababhalisile abafanelekayo: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>پیشنهاد هوش مصنوعی</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ساختن با بلوک‌ها</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ویرایش چیدمان</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>جدا کردن چیدمان</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>بررسی ایمیل</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>بررسی ایمیل «%name»</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>چیدمان</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>شماره با چیدمان</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ساخته‌شده از بلوک‌ها</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>نمایش‌داده‌شده با پوسته</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>منتشرشده</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>هرگز منتشر نشده</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>تغییرات منتشرنشده</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>شماره</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>تأیید</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>هشدار</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>هشدار</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>هشدارها</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>کجا</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>کل ایمیل</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>بلوک %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>ادامه مطلب</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>اندازهٔ بخش HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size از %limit بایت</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>اندازهٔ بخش HTML: %size از %limit بایت.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>بررسی ایمیل چیزی پیدا نکرد.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>بررسی ایمیل هشدار دارد. هشدارها ارسال را متوقف نمی‌کنند.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>بررسی، ایمیل را همان‌گونه که ساخته می‌شود می‌خواند (با پوسته و زبان اصلی فهرست)؛ آن را در برنامه‌های ایمیل باز نمی‌کند. هشدارها ارسال را متوقف نمی‌کنند.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>چیدمان هرگز منتشر نشده است: ارسال تا زمان انتشار آن رد می‌شود.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>چیدمان تغییرات منتشرنشده دارد: وضعیت منتشرشده بررسی و ارسال می‌شود.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>چیدمان تغییرات منتشرنشده دارد: وضعیت منتشرشده ارسال می‌شود.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>چیدمان این شماره هرگز منتشر نشده است. ابتدا آن را در ویرایشگر چیدمان منتشر کنید.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>پوستهٔ %skin نمی‌تواند شمارهٔ دارای چیدمان را قاب بگیرد. پوستهٔ دیگری انتخاب کنید.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>چیدمان شماره ساخته نشد.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>این شماره چیدمان ندارد. ابتدا «ساختن با بلوک‌ها» را انتخاب کنید.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>این شماره دوباره با پوسته‌اش نمایش داده می‌شود. چیدمان آن به‌عنوان چیدمان ایمیل استفاده‌نشده نگه داشته می‌شود.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>این شماره با چیدمانش ارسال شده است: شمارهٔ ارسال‌شده چیدمانش را نگه می‌دارد.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>بخش HTML %size بایت است، بیش از %limit: برخی برنامه‌های ایمیل پیام را کوتاه می‌کنند و بقیه را فقط پشت یک پیوند نشان می‌دهند.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>این بلوک نمایش ایمیلی ندارد و در ایمیل نشان داده نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>تصویری از این بلوک متن جایگزین ندارد: کسانی که تصاویر را مسدود می‌کنند و صفحه‌خوان‌ها چیزی به جای آن دریافت نمی‌کنند.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>تصویر با نشانی‌اش داده شده و اندازه‌اش معلوم نیست: ایمیل آن را به پهنای جایش نشان می‌دهد و برنامهٔ ایمیل اندازه‌اش را تغییر می‌دهد.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>از HTML این بلوک حذف شد، چون برنامه‌های ایمیل آن را اجرا یا نمایش نمی‌دهند: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML این بلوک عنصرهای style یا کلاس دارد: بسیاری از برنامه‌های ایمیل آن‌ها را نادیده می‌گیرند. سبک‌های درون‌خطی کار می‌کنند.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>متن این بلوک در همهٔ زبان‌های فهرست یکسان است: متن بلوک ترجمه ندارد.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>مقاله‌های شماره، به ترتیب آن (با مقاله‌های مخزن‌ها).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>مقاله‌ها بر اساس علاقه‌مندی‌های هر مشترک، هنگام ارسال پر می‌شوند.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>فقط به مشترکانی که مطابقت دارند نشان داده می‌شود: %condition</translation>
+    </message>
+</context>
 </TS>

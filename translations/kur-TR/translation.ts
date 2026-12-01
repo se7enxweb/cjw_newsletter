@@ -8019,4 +8019,191 @@ Heke we ev daxwaz neşandibe, guh nedin vê nameyê: tu tişt naguhere.</transla
         <translation>Pêşniyara ZA</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Bi blokan pêk bîne</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Plansaziyê biguherîne</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Plansaziyê veqetîne</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kontrola e-nameyê</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kontrola e-nameya "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Plansazî</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Hejmara bi plansazî</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Ji blokan pêk hatiye</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ji aliyê rû ve tê nîşandan</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>weşandî</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>qet nehatiye weşandin</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>guhertinên neweşandî</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Hejmar</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Baş e</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>hişyarî</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Hişyarî</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Hişyarî</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Li ku</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>tevahiya e-nameyê</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Zêdetir bixwîne</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Mezinahiya beşa HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ji %limit baytan</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Mezinahiya beşa HTML: %size ji %limit baytan.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kontrola e-nameyê tiştek nedît.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kontrola e-nameyê hişyarî hene. Ew şandinê ranawestînin.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrol e-nameyê wekî ku tê çêkirin dixwîne (di rû û zimanê sereke yê lîsteyê de); wê di bernameyên e-nameyê de venake. Hişyarî şandinê ranawestînin.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Plansazî qet nehatiye weşandin: heta ku were weşandin şandin tê redkirin.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Plansaziyê guhertinên neweşandî hene: rewşa weşandî tê kontrolkirin û şandin.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Plansaziyê guhertinên neweşandî hene: rewşa weşandî tê şandin.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Plansaziya vê hejmarê qet nehatiye weşandin. Pêşî wê di edîtora plansaziyê de biweşîne.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Rûyê %skin nikare hejmareke bi plansazî çarçove bike. Rûyekî din hilbijêre.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Plansaziya hejmarê nehat çêkirin.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Vê hejmarê plansazî tune. Pêşî "Bi blokan pêk bîne" hilbijêre.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Hejmar dîsa ji aliyê rûyê xwe ve tê nîşandan. Plansaziya wê wekî plansaziya e-nameyê ya bikarnehatî tê parastin.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ev hejmar bi plansaziya xwe hat şandin: hejmara şandî plansaziya xwe diparêze.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Beşa HTML %size bayt e, ji %limit zêdetir: hin bernameyên e-nameyê e-nameyê kurt dikin û yên mayî tenê li pişt girêdanekê nîşan didin.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ev blok ji bo e-nameyê nîşandan tune û di e-nameyê de nayê nîşandan.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Wêneyekî vê blokê nivîsa alternatîf tune: kesên ku wêneyan asteng dikin û xwînerên ekranê li şûna wê tiştek nastînin.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Wêne bi navnîşana xwe hatiye dayîn û mezinahiya wê nayê zanîn: e-name wê bi firehiya cihê wê nîşan dide û bernameya e-nameyê wê mezin an biçûk dike.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Ji HTML-a vê blokê hat rakirin, ji ber ku bernameyên e-nameyê wê naxebitînin û nîşan nadin: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML-a vê blokê hêmanên style an çînan hene: gelek bernameyên e-nameyê wan paşguh dikin. Şêwazên di rêzê de dixebitin.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Nivîsa vê blokê di hemû zimanên lîsteyê de yek e: nivîsa blokan wergerandin tune.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Gotarên hejmarê, bi rêza wê (gotarên ji hewzan jî tê de).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Gotar li gorî eleqeyên her aboneyekî, dema şandinê tên dagirtin.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Tenê ji aboneyên ku li hev tên re tê nîşandan: %condition</translation>
+    </message>
+</context>
 </TS>

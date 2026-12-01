@@ -8022,4 +8022,191 @@ tlhobghachvam DangeHbe&apos;chugh, De&apos;wI&apos; QInvam yIbuSHa&apos;: pagh c
         <translation>De'wI' val chup</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ngoghmey yIchenmoH</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>mIch mIw yIchoH</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>mIch mIw yIchev</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>QIn noDghach</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" QIn noDghach</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>mIch mIw</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>mIch mIw QIn nav chovnatlh</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ngoghmeyvo' chenmoHlu'</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Dir 'agh</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ghItlhlu'ta'</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>not ghItlhlu'</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>choHmey ghItlhlu'be'bogh</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>QIn nav chovnatlh</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>lu'</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ghuHmoH</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ghuHmoH</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ghuHmoHmey</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>nuqDaq</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>QIn naQ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ngogh %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>latlh yIlaD</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML 'ay' tIn</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size %limit Hut'onmey</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML 'ay' tIn: %size %limit Hut'onmey.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>QIn noDghach pagh tu'.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>QIn noDghach ghuHmoHmey ghaj. ngeHghach mevmoHbe'.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>QIn 'aghlu'meH mIw lo'taHvIS QIn laD noDghach (tetlh Dir Hol wa'DIch je lo'); QIn ghItlhwI'Daq QIn poSmoHbe'. ghuHmoHmey ngeHghach mevmoHbe'.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>mIch mIw not ghItlhlu': ghItlhlu'pa' ngeHghach lajQo'lu'.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>mIch mIw choHmey ghItlhlu'be'bogh ghaj: ghItlhlu'ta'bogh Dotlh noDlu' 'ej ngeHlu'.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>mIch mIw choHmey ghItlhlu'be'bogh ghaj: ghItlhlu'ta'bogh Dotlh ngeHlu'.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>QIn nav chovnatlhvam mIch mIw not ghItlhlu'. mIch mIw choHwI'Daq wa'DIch yIghItlh.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>mIch mIw QIn nav chovnatlh bIng HeHlaHbe' Dir %skin. latlh Dir yIwIv.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>QIn nav chovnatlh mIch mIw chenmoHlaHbe'lu'.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>mIch mIw ghajbe' QIn nav chovnatlhvam. wa'DIch "ngoghmey yIchenmoH" yIwIv.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>QIn nav chovnatlh 'aghqa' Dirvetlh. mIch mIwDaj pollu' — QIn mIch mIw lo'be'lu'bogh.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>mIch mIwDaj ghajtaHvIS QIn nav chovnatlhvam ngeHlu'ta': QIn nav chovnatlh ngeHlu'ta'bogh mIch mIwDaj polbej.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML 'ay' %size Hut'onmey ghaj, %limit law': QIn ghItlhwI'mey 'op QIn pe' 'ej rarwI'Hom 'emDaq neH ratlhbogh 'agh.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>QIn 'aghmeH mIw ghajbe' ngoghvam 'ej QInDaq 'aghlu'be'.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ngoghvam mIllogh wa' latlh ghItlh ghajbe': mIllogh bachmoHwI'pu' HaSta laDwI'pu' je Daqvetlh pagh Hev.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>mIllogh Daq neH nobmeH lo'lu' 'ej tIn Sovbe'lu': QIn Daq juch 'agh, QIn ghItlhwI' tIn choH.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ngoghvam HTMLvo' teqlu', QIn ghItlhwI'mey ruchmoHbe' 'aghbe' je: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ngoghvam HTML style Doch Segh ghap ghaj: QIn ghItlhwI'mey law' buSbe'. tlhegh ghogh Segh Qap.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>tetlh Hol Hoch ngoghvam ghItlh rap: ngogh ghItlh mughlu'be'.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>QIn nav chovnatlh mu'mey, mIwDaj lo' (Qal'aqmo' mu'mey tIlo'chuq).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>jeSwI' Hoch neHghach mu'mey, QIn ngeHlu'DI' chellu'.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>jeSwI'pu' lughbogh neH 'aghlu': %condition</translation>
+    </message>
+</context>
 </TS>

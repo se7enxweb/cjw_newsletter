@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI સૂચન</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>બ્લૉકથી બનાવો</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>લેઆઉટ સંપાદિત કરો</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>લેઆઉટ અલગ કરો</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>મેલ તપાસ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" ની મેલ તપાસ</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>લેઆઉટ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>લેઆઉટવાળો અંક</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>બ્લૉકથી બનેલ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>સ્કિન દ્વારા રેન્ડર કરેલ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>પ્રકાશિત</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ક્યારેય પ્રકાશિત નથી</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>અપ્રકાશિત ફેરફારો</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>અંક</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ઠીક છે</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ચેતવણી</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ચેતવણી</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ચેતવણીઓ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ક્યાં</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>આખો મેલ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>બ્લૉક %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>વધુ વાંચો</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML ભાગનું કદ</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit માંથી %size બાઇટ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML ભાગનું કદ: %limit માંથી %size બાઇટ.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>મેલ તપાસને કંઈ મળ્યું નહીં.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>મેલ તપાસમાં ચેતવણીઓ છે. તે મોકલણી અટકાવતી નથી.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>તપાસ મેલને તે જેમ રેન્ડર થાય છે તેમ વાંચે છે (સૂચિની સ્કિન અને મુખ્ય ભાષામાં); તે તેને મેલ પ્રોગ્રામમાં ખોલતી નથી. ચેતવણીઓ મોકલણી અટકાવતી નથી.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>લેઆઉટ ક્યારેય પ્રકાશિત થયો નથી: પ્રકાશિત ન થાય ત્યાં સુધી મોકલણી નકારાય છે.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>લેઆઉટમાં અપ્રકાશિત ફેરફારો છે: પ્રકાશિત સ્થિતિ તપાસાય અને મોકલાય છે.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>લેઆઉટમાં અપ્રકાશિત ફેરફારો છે: પ્રકાશિત સ્થિતિ મોકલાય છે.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>આ અંકનો લેઆઉટ ક્યારેય પ્રકાશિત થયો નથી. પહેલાં તેને લેઆઉટ સંપાદકમાં પ્રકાશિત કરો.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>સ્કિન %skin લેઆઉટવાળા અંકને ફ્રેમ કરી શકતી નથી. બીજી સ્કિન પસંદ કરો.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>અંકનો લેઆઉટ બનાવી શકાયો નહીં.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>આ અંકનો કોઈ લેઆઉટ નથી. પહેલાં "બ્લૉકથી બનાવો" પસંદ કરો.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>અંક ફરીથી તેની સ્કિન દ્વારા રેન્ડર થાય છે. તેનો લેઆઉટ ન વપરાયેલા મેલ લેઆઉટ તરીકે રખાય છે.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>આ અંક તેના લેઆઉટ સાથે મોકલાયો હતો: મોકલાયેલ અંક તેનો લેઆઉટ રાખે છે.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML ભાગ %size બાઇટ છે, %limit કરતાં વધુ: કેટલાક મેલ પ્રોગ્રામ મેલ કાપી નાખે છે અને બાકીનું ફક્ત લિંક પાછળ બતાવે છે.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>આ બ્લૉકનું કોઈ મેલ રૂપ નથી અને તે મેલમાં દેખાતો નથી.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>આ બ્લૉકની એક છબીનું વૈકલ્પિક લખાણ નથી: છબીઓ અવરોધનારા અને સ્ક્રીન રીડરને તેની જગ્યાએ કંઈ મળતું નથી.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>છબી તેના સરનામાથી આપેલી છે અને તેનું કદ જાણીતું નથી: મેલ તેને તેની જગ્યાની પહોળાઈમાં બતાવે છે અને મેલ પ્રોગ્રામ તેને માપ આપે છે.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>આ બ્લૉકના HTMLમાંથી દૂર કર્યું, કારણ કે મેલ પ્રોગ્રામ તેને ચલાવતા કે બતાવતા નથી: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>આ બ્લૉકના HTMLમાં style ઘટકો અથવા ક્લાસ છે: ઘણા મેલ પ્રોગ્રામ તેમને અવગણે છે. ઇનલાઇન સ્ટાઇલ કામ કરે છે.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>આ બ્લૉકનું લખાણ સૂચિની દરેક ભાષામાં સરખું છે: બ્લૉક લખાણનો અનુવાદ નથી.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>અંકના લેખો, તેના ક્રમમાં (પૂલના લેખો સહિત).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>દરેક સબ્સ્ક્રાઇબરની રુચિઓ માટેના લેખો, મેલ મોકલતી વખતે ભરાય છે.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ફક્ત મેળ ખાતા સબ્સ્ક્રાઇબરને બતાવાય છે: %condition</translation>
+    </message>
+</context>
 </TS>

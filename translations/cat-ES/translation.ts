@@ -8019,4 +8019,191 @@ Si no has enviat aquesta sol·licitud, ignora aquest correu: no canvia res.</tra
         <translation>Proposta de la IA</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Compon amb blocs</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Edita la disposició</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Desvincula la disposició</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Comprovació del correu</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Comprovació del correu de «%name»</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Disposició</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Edició amb disposició</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Composta amb blocs</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Generada per l'aparença</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publicada</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>mai publicada</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>canvis sense publicar</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>L'edició</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>D'acord</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>avís</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Avís</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Avisos</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>tot el correu</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloc %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Llegeix-ne més</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Mida de la part HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size de %limit bytes</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Mida de la part HTML: %size de %limit bytes.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>La comprovació del correu no ha trobat res.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>La comprovació del correu té avisos. No aturen l'enviament.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>La comprovació llegeix el correu tal com es genera (amb l'aparença i la llengua principal de la llista); no l'obre en programes de correu. Els avisos no aturen un enviament.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>La disposició no s'ha publicat mai: es rebutja l'enviament fins que es publiqui.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>La disposició té canvis sense publicar: es comprova i s'envia l'estat publicat.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>La disposició té canvis sense publicar: s'envia l'estat publicat.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>La disposició d'aquesta edició no s'ha publicat mai. Publiqueu-la primer a l'editor de disposicions.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>L'aparença %skin no pot emmarcar una edició amb disposició. Trieu una altra aparença.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>No s'ha pogut crear la disposició de l'edició.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Aquesta edició no té disposició. Trieu primer «Compon amb blocs».</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>L'edició torna a generar-la la seva aparença. La disposició es conserva com a disposició de correu sense ús.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Aquesta edició es va enviar amb la seva disposició: una edició enviada conserva la seva disposició.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>La part HTML té %size bytes, més de %limit: alguns programes de correu retallen el correu i només mostren la resta darrere d'un enllaç.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Aquest bloc no té representació per a correu i no es mostra al correu.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Una imatge d'aquest bloc no té text alternatiu: qui bloqueja les imatges i qui fa servir un lector de pantalla no rep res al seu lloc.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>La imatge s'indica per la seva adreça i no se'n coneix la mida: el correu la mostra a l'amplada del seu lloc i el programa de correu l'escala.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Eliminat de l'HTML d'aquest bloc, perquè els programes de correu no l'executen ni el mostren: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>L'HTML d'aquest bloc té elements style o classes: diversos programes de correu els ignoren. Els estils en línia funcionen.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>El text d'aquest bloc és el mateix en totes les llengües de la llista: el text dels blocs no té traducció.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Els articles de l'edició, en el seu ordre (inclosos els articles dels fons).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Els articles segons els interessos de cada subscriptor, inserits en enviar.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Es mostra només als subscriptors que coincideixen: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ХОУ-ын санал</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Блокоор бүрдүүлэх</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Зохион байгуулалтыг засах</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Зохион байгуулалтыг салгах</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Захидлын шалгалт</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>«%name» захидлын шалгалт</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Зохион байгуулалт</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Зохион байгуулалттай дугаар</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Блокоор бүрдсэн</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Дүр төрхөөр харуулсан</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>нийтэлсэн</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>хэзээ ч нийтлээгүй</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>нийтлээгүй өөрчлөлтүүд</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Дугаар</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>анхааруулга</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Анхааруулга</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Анхааруулгууд</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Хаана</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>бүх захидал</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Блок %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Цааш унших</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML хэсгийн хэмжээ</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit байт</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML хэсгийн хэмжээ: %size / %limit байт.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Захидлын шалгалт юу ч олсонгүй.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Захидлын шалгалтад анхааруулга байна. Тэдгээр нь илгээлтийг зогсоохгүй.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Шалгалт захидлыг хэрхэн бүтээгддэгээр нь уншина (жагсаалтын дүр төрх, үндсэн хэлээр); үүнийг шуудангийн программд нээхгүй. Анхааруулга илгээлтийг зогсоохгүй.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Зохион байгуулалтыг хэзээ ч нийтлээгүй: нийтлэх хүртэл илгээлтээс татгалзана.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Зохион байгуулалтад нийтлээгүй өөрчлөлт байна: нийтэлсэн төлөвийг шалгаж илгээнэ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Зохион байгуулалтад нийтлээгүй өөрчлөлт байна: нийтэлсэн төлөвийг илгээнэ.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Энэ дугаарын зохион байгуулалтыг хэзээ ч нийтлээгүй. Эхлээд зохион байгуулалтын засварлагчид нийтэлнэ үү.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin дүр төрх зохион байгуулалттай дугаарыг хүрээлж чадахгүй. Өөр дүр төрх сонгоно уу.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Дугаарын зохион байгуулалтыг үүсгэж чадсангүй.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Энэ дугаарт зохион байгуулалт алга. Эхлээд «Блокоор бүрдүүлэх»-ийг сонгоно уу.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Дугаарыг дахин өөрийн дүр төрхөөр харуулна. Түүний зохион байгуулалтыг ашиглагдаагүй захидлын зохион байгуулалт болгон хадгална.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Энэ дугаарыг зохион байгуулалттай нь илгээсэн: илгээсэн дугаар зохион байгуулалтаа хадгална.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML хэсэг %size байт, %limit-ээс их: зарим шуудангийн программ захидлыг тасалж, үлдсэнийг зөвхөн холбоосын ард харуулдаг.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Энэ блокт захидлын харагдац алга бөгөөд захидалд харагдахгүй.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Энэ блокийн зурагт орлох текст алга: зураг хаадаг хүмүүс болон дэлгэц уншигч түүний оронд юу ч авахгүй.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Зургийг хаягаар нь өгсөн бөгөөд хэмжээ нь тодорхойгүй: захидал түүнийг байрныхаа өргөнөөр харуулж, шуудангийн программ масштабладаг.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Шуудангийн программууд ажиллуулдаггүй, харуулдаггүй тул энэ блокийн HTML-ээс хассан: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Энэ блокийн HTML-д style элемент эсвэл анги байна: олон шуудангийн программ тэдгээрийг үл тоодог. Шугамын загварууд ажилладаг.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Энэ блокийн текст жагсаалтын бүх хэлэнд ижил: блокийн текстэд орчуулга алга.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Дугаарын нийтлэлүүд, түүний дарааллаар (сангаас авсан нийтлэлийг оролцуулан).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Захиалагч бүрийн сонирхолд тохирох нийтлэлүүд, илгээх үед бөглөгдөнө.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Зөвхөн тохирох захиалагчдад харуулна: %condition</translation>
+    </message>
+</context>
 </TS>

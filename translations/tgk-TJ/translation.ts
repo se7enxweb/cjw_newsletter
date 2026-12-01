@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Пешниҳоди ЗС</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Аз блокҳо тартиб додан</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Таҳрири тарҳбандӣ</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Ҷудо кардани тарҳбандӣ</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Санҷиши мактуб</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Санҷиши мактуби "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Тарҳбандӣ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Шумора бо тарҳбандӣ</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Аз блокҳо тартиб дода шудааст</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Бо пӯст нишон дода мешавад</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>нашр шудааст</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ҳеҷ гоҳ нашр нашудааст</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>тағйироти нашрнашуда</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Шумора</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Хуб</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>огоҳӣ</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Огоҳӣ</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Огоҳиҳо</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Дар куҷо</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>тамоми мактуб</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Блоки %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Бештар хонед</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Андозаи қисми HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size аз %limit байт</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Андозаи қисми HTML: %size аз %limit байт.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Санҷиши мактуб ҳеҷ чиз наёфт.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Санҷиши мактуб огоҳиҳо дорад. Онҳо фиристоданро қатъ намекунанд.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Санҷиш мактубро ҳамон тавре ки сохта мешавад мехонад (дар пӯст ва забони асосии рӯйхат); онро дар барномаҳои почта намекушояд. Огоҳиҳо фиристоданро қатъ намекунанд.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Тарҳбандӣ ҳеҷ гоҳ нашр нашудааст: то нашр шуданаш фиристодан рад карда мешавад.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Тарҳбандӣ тағйироти нашрнашуда дорад: ҳолати нашршуда санҷида ва фиристода мешавад.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Тарҳбандӣ тағйироти нашрнашуда дорад: ҳолати нашршуда фиристода мешавад.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Тарҳбандии ин шумора ҳеҷ гоҳ нашр нашудааст. Аввал онро дар муҳаррири тарҳбандӣ нашр кунед.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Пӯсти %skin наметавонад шумораи дорои тарҳбандиро чорчӯба кунад. Пӯсти дигарро интихоб кунед.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Тарҳбандии шумораро сохтан ғайриимкон шуд.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ин шумора тарҳбандӣ надорад. Аввал "Аз блокҳо тартиб додан"-ро интихоб кунед.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Шумора боз бо пӯсти худ нишон дода мешавад. Тарҳбандии он ҳамчун тарҳбандии истифоданашудаи мактуб нигоҳ дошта мешавад.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ин шумора бо тарҳбандии худ фиристода шуд: шумораи фиристодашуда тарҳбандии худро нигоҳ медорад.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Қисми HTML %size байт аст, зиёда аз %limit: баъзе барномаҳои почта мактубро кӯтоҳ мекунанд ва боқимондаро танҳо дар паси пайванд нишон медиҳанд.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ин блок намуди мактубӣ надорад ва дар мактуб нишон дода намешавад.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Тасвири ин блок матни иловагӣ надорад: онҳое, ки тасвирҳоро манъ мекунанд, ва хонандагони экран ба ҷои он ҳеҷ чиз намегиранд.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Тасвир бо суроғааш дода шудааст ва андозааш номаълум аст: мактуб онро дар паҳнои ҷояш нишон медиҳад ва барномаи почта онро миқёсбандӣ мекунад.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Аз HTML-и ин блок хориҷ шуд, зеро барномаҳои почта онро иҷро ва нишон намедиҳанд: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML-и ин блок унсурҳои style ё синфҳо дорад: бисёр барномаҳои почта онҳоро нодида мегиранд. Услубҳои дохилӣ кор мекунанд.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Матни ин блок дар ҳамаи забонҳои рӯйхат якхела аст: матни блок тарҷума надорад.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Мақолаҳои шумора, бо тартиби он (бо мақолаҳои ҳавзҳо).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Мақолаҳо мувофиқи дилчаспиҳои ҳар обуначӣ, ҳангоми фиристодан пур карда мешаванд.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Танҳо ба обуначиёни мувофиқ нишон дода мешавад: %condition</translation>
+    </message>
+</context>
 </TS>

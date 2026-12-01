@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI നിർദ്ദേശം</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ബ്ലോക്കുകൾ കൊണ്ട് രചിക്കുക</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ലേഔട്ട് എഡിറ്റ് ചെയ്യുക</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ലേഔട്ട് വേർപെടുത്തുക</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>മെയിൽ പരിശോധന</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" മെയിൽ പരിശോധന</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ലേഔട്ട്</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ലേഔട്ടുള്ള ലക്കം</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ബ്ലോക്കുകൾ കൊണ്ട് രചിച്ചത്</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>സ്കിൻ റെൻഡർ ചെയ്തത്</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>പ്രസിദ്ധീകരിച്ചു</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ഒരിക്കലും പ്രസിദ്ധീകരിച്ചിട്ടില്ല</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>പ്രസിദ്ധീകരിക്കാത്ത മാറ്റങ്ങൾ</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ലക്കം</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ശരി</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>മുന്നറിയിപ്പ്</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>മുന്നറിയിപ്പ്</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>മുന്നറിയിപ്പുകൾ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>എവിടെ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>മുഴുവൻ മെയിൽ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ബ്ലോക്ക് %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>കൂടുതൽ വായിക്കുക</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML ഭാഗത്തിന്റെ വലുപ്പം</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit ബൈറ്റിൽ %size</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML ഭാഗത്തിന്റെ വലുപ്പം: %limit ബൈറ്റിൽ %size.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>മെയിൽ പരിശോധന ഒന്നും കണ്ടെത്തിയില്ല.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>മെയിൽ പരിശോധനയിൽ മുന്നറിയിപ്പുകളുണ്ട്. അവ അയയ്ക്കൽ നിർത്തില്ല.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>പരിശോധന മെയിൽ റെൻഡർ ചെയ്യുന്നതുപോലെ വായിക്കുന്നു (ലിസ്റ്റിന്റെ സ്കിനിലും പ്രധാന ഭാഷയിലും); അത് മെയിൽ പ്രോഗ്രാമുകളിൽ തുറക്കുന്നില്ല. മുന്നറിയിപ്പുകൾ അയയ്ക്കൽ നിർത്തില്ല.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ലേഔട്ട് ഒരിക്കലും പ്രസിദ്ധീകരിച്ചിട്ടില്ല: പ്രസിദ്ധീകരിക്കുന്നതുവരെ അയയ്ക്കൽ നിരസിക്കും.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ലേഔട്ടിൽ പ്രസിദ്ധീകരിക്കാത്ത മാറ്റങ്ങളുണ്ട്: പ്രസിദ്ധീകരിച്ച നില പരിശോധിച്ച് അയയ്ക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ലേഔട്ടിൽ പ്രസിദ്ധീകരിക്കാത്ത മാറ്റങ്ങളുണ്ട്: പ്രസിദ്ധീകരിച്ച നില അയയ്ക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ഈ ലക്കത്തിന്റെ ലേഔട്ട് ഒരിക്കലും പ്രസിദ്ധീകരിച്ചിട്ടില്ല. ആദ്യം ലേഔട്ട് എഡിറ്ററിൽ അത് പ്രസിദ്ധീകരിക്കുക.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>സ്കിൻ %skin-ന് ലേഔട്ടുള്ള ലക്കത്തിന് ഫ്രെയിം നൽകാനാവില്ല. മറ്റൊരു സ്കിൻ തിരഞ്ഞെടുക്കുക.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ലക്കത്തിന്റെ ലേഔട്ട് സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ഈ ലക്കത്തിന് ലേഔട്ട് ഇല്ല. ആദ്യം "ബ്ലോക്കുകൾ കൊണ്ട് രചിക്കുക" തിരഞ്ഞെടുക്കുക.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ലക്കം വീണ്ടും അതിന്റെ സ്കിൻ റെൻഡർ ചെയ്യുന്നു. അതിന്റെ ലേഔട്ട് ഉപയോഗിക്കാത്ത മെയിൽ ലേഔട്ടായി സൂക്ഷിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ഈ ലക്കം അതിന്റെ ലേഔട്ടോടെ അയച്ചു: അയച്ച ലക്കം അതിന്റെ ലേഔട്ട് നിലനിർത്തുന്നു.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML ഭാഗം %size ബൈറ്റാണ്, %limit-ൽ കൂടുതൽ: ചില മെയിൽ പ്രോഗ്രാമുകൾ മെയിൽ മുറിച്ച് ബാക്കി ഒരു ലിങ്കിന് പിന്നിൽ മാത്രം കാണിക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ഈ ബ്ലോക്കിന് മെയിൽ രൂപമില്ല, ഇത് മെയിലിൽ കാണിക്കില്ല.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ഈ ബ്ലോക്കിലെ ഒരു ചിത്രത്തിന് പകരം വാചകമില്ല: ചിത്രങ്ങൾ തടയുന്നവർക്കും സ്ക്രീൻ റീഡറുകൾക്കും അതിന്റെ സ്ഥാനത്ത് ഒന്നും ലഭിക്കില്ല.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>ചിത്രം അതിന്റെ വിലാസം വഴി നൽകിയിരിക്കുന്നു, വലുപ്പം അറിയില്ല: മെയിൽ അത് അതിന്റെ സ്ഥലത്തിന്റെ വീതിയിൽ കാണിക്കുന്നു, മെയിൽ പ്രോഗ്രാം അത് സ്കെയിൽ ചെയ്യുന്നു.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>മെയിൽ പ്രോഗ്രാമുകൾ ഇത് പ്രവർത്തിപ്പിക്കുകയോ കാണിക്കുകയോ ചെയ്യാത്തതിനാൽ ഈ ബ്ലോക്കിന്റെ HTML-ൽ നിന്ന് നീക്കം ചെയ്തു: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ഈ ബ്ലോക്കിന്റെ HTML-ൽ style ഘടകങ്ങളോ ക്ലാസുകളോ ഉണ്ട്: പല മെയിൽ പ്രോഗ്രാമുകളും അവ അവഗണിക്കുന്നു. ഇൻലൈൻ സ്റ്റൈലുകൾ പ്രവർത്തിക്കും.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ഈ ബ്ലോക്കിന്റെ വാചകം ലിസ്റ്റിലെ എല്ലാ ഭാഷകളിലും ഒന്നുതന്നെ: ബ്ലോക്ക് വാചകത്തിന് വിവർത്തനമില്ല.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ലക്കത്തിന്റെ ലേഖനങ്ങൾ, അതിന്റെ ക്രമത്തിൽ (പൂളുകളിലെ ലേഖനങ്ങൾ ഉൾപ്പെടെ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ഓരോ സബ്‌സ്ക്രൈബറുടെയും താൽപ്പര്യങ്ങൾക്കുള്ള ലേഖനങ്ങൾ, മെയിൽ അയയ്ക്കുമ്പോൾ ചേർക്കുന്നു.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>യോജിക്കുന്ന സബ്‌സ്ക്രൈബർമാർക്ക് മാത്രം കാണിക്കുന്നു: %condition</translation>
+    </message>
+</context>
 </TS>

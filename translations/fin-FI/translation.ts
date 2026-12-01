@@ -8019,4 +8019,191 @@ Jos et lähettänyt tätä pyyntöä, jätä tämä viesti huomiotta: mikään e
         <translation>Tekoälyn ehdotus</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Kokoa lohkoista</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Muokkaa asettelua</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Irrota asettelu</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Viestin tarkistus</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Viestin ”%name” tarkistus</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Asettelu</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Asettelullinen numero</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Koottu lohkoista</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ulkoasupohjan muodostama</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>julkaistu</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ei koskaan julkaistu</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>julkaisemattomia muutoksia</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Numero</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>varoitus</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Varoitus</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Varoitukset</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Missä</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>koko viesti</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Lohko %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Lue lisää</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML-osan koko</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit tavua</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML-osan koko: %size / %limit tavua.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Viestin tarkistus ei löytänyt mitään.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Viestin tarkistuksessa on varoituksia. Ne eivät estä lähetystä.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Tarkistus lukee viestin sellaisena kuin se muodostetaan (luettelon ulkoasupohjassa ja pääkielellä); se ei avaa viestiä sähköpostiohjelmissa. Varoitukset eivät estä lähetystä.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Asettelua ei ole koskaan julkaistu: lähetys hylätään, kunnes se on julkaistu.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Asettelussa on julkaisemattomia muutoksia: tarkistetaan ja lähetetään julkaistu tila.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Asettelussa on julkaisemattomia muutoksia: lähetetään julkaistu tila.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Tämän numeron asettelua ei ole koskaan julkaistu. Julkaise se ensin asetteluvalitsimessa.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Ulkoasupohja %skin ei voi kehystää asettelullista numeroa. Valitse toinen ulkoasupohja.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Numeron asettelua ei voitu luoda.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Tällä numerolla ei ole asettelua. Valitse ensin ”Kokoa lohkoista”.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Numeron muodostaa jälleen sen ulkoasupohja. Sen asettelu säilytetään käyttämättömänä viestiasetteluna.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Tämä numero lähetettiin asettelunsa kanssa: lähetetty numero säilyttää asettelunsa.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-osa on %size tavua, enemmän kuin %limit: jotkin sähköpostiohjelmat katkaisevat viestin ja näyttävät loput vain linkin takana.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Tällä lohkolla ei ole viestiesitystä, eikä sitä näytetä viestissä.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Tämän lohkon kuvalla ei ole vaihtoehtoista tekstiä: kuvat estävät lukijat ja ruudunlukijat eivät saa mitään sen tilalle.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Kuva on annettu osoitteellaan, eikä sen kokoa tiedetä: viesti näyttää sen paikkansa levyisenä ja sähköpostiohjelma skaalaa sen.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Poistettu tämän lohkon HTML:stä, koska sähköpostiohjelmat eivät suorita tai näytä sitä: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Tämän lohkon HTML:ssä on style-elementtejä tai luokkia: monet sähköpostiohjelmat ohittavat ne. Rivinsisäiset tyylit toimivat.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Tämän lohkon teksti on sama luettelon kaikilla kielillä: lohkotekstillä ei ole käännöstä.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Numeron artikkelit sen järjestyksessä (myös artikkelit pooleista).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Kunkin tilaajan kiinnostuksen kohteiden artikkelit, lisätään lähetettäessä.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Näytetään vain tilaajille, jotka täyttävät ehdon: %condition</translation>
+    </message>
+</context>
 </TS>
