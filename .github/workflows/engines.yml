@@ -42,6 +42,8 @@ concurrency:
 
 env:
   COMPOSER_ROOT_VERSION: dev-main
+  # the job network of the self-hosted runner has no IPv6 route: Packagist over IPv6 times out
+  COMPOSER_IPRESOLVE: '4'
   CI_COMPOSER_FILE: composer.ci-engines.json
 
 jobs:
