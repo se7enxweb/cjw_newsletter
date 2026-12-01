@@ -81,7 +81,8 @@ class cjwNewsletterSignupLiveTest extends cjwNewsletterSignupLiveCase
         $this->assertSame( 'pending', $rows[0]['action'] );
         $this->assertSame( 'bridge', $rows[0]['source'] );
         $this->assertStringContainsString( 'waiting for the confirmation', $rows[0]['wording'] );
-        $this->assertSame( '', $this->subscriptionRows( $user->attribute( 'email' ) )[0]['consent_channel'] );
+        // an empty column: '' on most engines, NULL on Oracle, which stores an empty string as NULL
+        $this->assertSame( '', (string)$this->subscriptionRows( $user->attribute( 'email' ) )[0]['consent_channel'] );
     }
 
     public function testScopeEndsOnException()
@@ -260,7 +261,8 @@ class cjwNewsletterSignupLiveTest extends cjwNewsletterSignupLiveCase
         $answer = $this->signup()->subscribe( $this->input( $email, array( 'consent_versions' => array(), 'consent_ticked' => array() ) ) );
         $this->assertSame( 'ACCEPTED', $answer['status'], json_encode( $answer['errors'] ) );
         $row = $this->subscriptionRows( $email )[0];
-        $this->assertSame( array( '', 'form' ), array( $row['consent_version'], $row['consent_channel'] ) );
+        // the version is empty: '' on most engines, NULL on Oracle, which stores an empty string as NULL
+        $this->assertSame( array( '', 'form' ), array( (string)$row['consent_version'], (string)$row['consent_channel'] ) );
         if ( CjwNewsletterMailPreferences::available() )
             $this->assertSame( 'bridge', $this->consentRows( $email )[0]['source'], 'the system text, as before' );
     }
