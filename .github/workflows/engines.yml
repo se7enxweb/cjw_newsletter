@@ -162,17 +162,44 @@ jobs:
       - name: Install Microsoft ODBC Driver 18
         if: matrix.engine == 'sqlserver'
         run: |
-          if ! ls /opt/microsoft/msodbcsql18/lib64/libmsodbcsql-18.*.so.* >/dev/null 2>&1; then
-            if ! grep -rqs packages.microsoft.com /etc/apt/sources.list /etc/apt/sources.list.d/; then
-              curl -fsSL https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --batch --yes --dearmor -o /usr/share/keyrings/microsoft-prod.gpg
-              echo "deb [arch=amd64 signed-by=/usr/share/keyrings/microsoft-prod.gpg] https://packages.microsoft.com/ubuntu/$(lsb_release -rs)/prod $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/mssql-release.list
+          # three attempts, 30 s apart: the runner's network to the package mirrors drops out at times
+          for attempt in 1 2 3; do
+            if ls /opt/microsoft/msodbcsql18/lib64/libmsodbcsql-18.*.so.* >/dev/null 2>&1; then
+              break
             fi
-            sudo apt-get -o Acquire::Retries=3 update
-            sudo ACCEPT_EULA=Y apt-get -o Acquire::Retries=3 install -y msodbcsql18 unixodbc-dev
-          fi
+            if ! grep -rqs packages.microsoft.com /etc/apt/sources.list /etc/apt/sources.list.d/; then
+              curl -fsSL --retry 3 https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --batch --yes --dearmor -o /usr/share/keyrings/microsoft-prod.gpg \
+                && echo "deb [arch=amd64 signed-by=/usr/share/keyrings/microsoft-prod.gpg] https://packages.microsoft.com/ubuntu/$(lsb_release -rs)/prod $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/mssql-release.list \
+                || true
+            fi
+            sudo apt-get -o Acquire::Retries=3 update \
+              && sudo ACCEPT_EULA=Y apt-get -o Acquire::Retries=3 install -y msodbcsql18 unixodbc-dev \
+              && break
+            [ "$attempt" = 3 ] && exit 1
+            echo "::warning::ODBC Driver 18 could not be installed (attempt $attempt of 3)"
+            sleep 30
+          done
           ls /opt/microsoft/msodbcsql18/lib64/
 
+      # setup-php downloads from the network; a second attempt when the first fails (the runner's network drops out at
+      # times), after a pause
       - name: Setup PHP
+        id: php1
+        continue-on-error: true
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, libxml, mbstring, pcre, json, iconv, reflection, session, spl, simplexml, gd, intl, xsl, curl, zlib, zip, pdo, pdo_sqlite, sqlite3, ${{ matrix.php_ext }}
+          ini-values: memory_limit=2G
+          coverage: none
+          tools: composer:v2
+
+      - name: Wait before the second attempt of Setup PHP
+        if: steps.php1.outcome != 'success'
+        run: sleep 30
+
+      - name: Setup PHP (second attempt)
+        if: steps.php1.outcome != 'success'
         uses: shivammathur/setup-php@v2
         with:
           php-version: '8.3'
