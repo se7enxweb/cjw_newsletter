@@ -33,9 +33,11 @@ on:
 permissions:
   contents: read
 
+# One group per branch, pull request or tag: a newer push cancels the run it supersedes. A release tag and a
+# scheduled run are never cancelled.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  cancel-in-progress: ${{ github.event_name != 'schedule' && !startsWith(github.ref, 'refs/tags/') }}
 
 env:
   COMPOSER_ROOT_VERSION: dev-main
@@ -44,8 +46,11 @@ env:
 jobs:
   engine:
     name: ${{ matrix.label }}
-    # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04
-    runs-on: ubuntu-24.04
+    # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04.
+    # Our own runner (self-hosted, 7x-db: Ubuntu 24.04 like GitHub's, with a Docker of its own, one job at a time)
+    # for a push, a manual dispatch or a pull request from a branch of se7enxweb/cjw_newsletter itself. A pull
+    # request from a fork runs on GitHub-hosted runners only, so outside code never reaches our machine.
+    runs-on: ${{ github.repository == 'se7enxweb/cjw_newsletter' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && fromJSON('["self-hosted", "7x-db"]') || 'ubuntu-24.04' }}
     timeout-minutes: 150
     strategy:
       fail-fast: false
