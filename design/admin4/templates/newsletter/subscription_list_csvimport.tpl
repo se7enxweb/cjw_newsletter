@@ -99,7 +99,8 @@
 
     {set $csv_header_row = $csv_header_row|trim( $csv_delimiter )}
 <p class="a4-help">{'The expected format of the file, with example rows:'|i18n( 'extension/cjw_newsletter' )}</p>
-<pre class="a4-pre">{$csv_header_row}
+{* The template engine drops the line break after a block tag: {"\n"} ends each line. *}
+<pre class="a4-pre">{$csv_header_row}{"\n"}
 {for 1 to 3 as $counter}
 {def $count = 0}
 {foreach $csv_field_mapping_array as $key => $item}
@@ -112,6 +113,7 @@
 {else}{$item}_{$counter}{/if}
 {/foreach}
 {undef $count}
+{"\n"}
 {/for}
 </pre>
     {undef $csv_header_row $tr_db_keys $tr_csv_fields}
