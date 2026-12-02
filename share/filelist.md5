@@ -1,5 +1,5 @@
 name: cjw_newsletter
-version: 4.3.4
+version: 4.3.5
 files_count: 1001
 
 a65c763ef0340e232cfe8c274f56fca0  .github/FUNDING.yml
@@ -228,7 +228,7 @@ be4ea6910419024c0955fa894d0671de  classes/statistics/cjwnewsletterabtest.php
 98b98ed04135f0a3be978ff8dd13adb2  classes/statistics/cjwnewsletterstattotal.php
 70933d7ea8411d3736c863ea2cfe8d18  classes/statistics/cjwnewslettertracking.php
 ec8f312bcc0262b60f28314e7f85f139  collaboration/cjwnewsletterapproval/cjwnewsletterapprovalcollaborationhandler.php
-34af344a704bfd95a90176ad81d5e085  composer.json
+9c416befe2b9a8556191449917017fd1  composer.json
 5c451134d999f3e9716952c1176eca90  cronjobs/cjw_newsletter_mailbox.php
 537fa66840c93f484ffe5d88b090586d  cronjobs/cjw_newsletter_mailqueue_create.php
 76e51b294161f5fbbf061ddd09525f88  cronjobs/cjw_newsletter_mailqueue_process.php
@@ -749,8 +749,8 @@ f90eec2d1f019a7db9a9dfb9d9632d42  doc/upgrade-4.2.md
 4984b46c94c5ee9d73876b49a2f0d31c  doc/upgrade-4.3.md
 fc0b891ae50b0fdf6ee85a11071ef97e  extendedattributefilter/cjwnewslettereditionfilter.php
 782edd7ce72084d23e44e94ae248d722  extendedattributefilter/cjwnewsletterlistfilter.php
-d2b8832120a6dcd99ee0f50dbf4e385e  extension.xml
-4b2fb8d2675855d28c4640aa8b6966ab  ezinfo.php
+35857b4cbfb1907b95d14a80ecd8debd  extension.xml
+bbeac49618a5883d88de297511a730b2  ezinfo.php
 08e5a5193934b13ce28e2ce77edb9c1a  modules/newsletter/ab_test.php
 995f483df1f8211f99619bef0f674aa2  modules/newsletter/approval.php
 5a19f1678c242997decc7aefbe11490b  modules/newsletter/archive.php
