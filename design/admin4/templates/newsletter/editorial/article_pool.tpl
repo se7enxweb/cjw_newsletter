@@ -10,7 +10,7 @@
             <h1 class="a4-pagehead-title">{'Pick articles for "%name"'|i18n( 'cjw_newsletter/editorial',, hash( '%name', $edition.name ) )|wash}</h1>
         </div>
         <div class="a4-pagehead-actions">
-            <a class="a4-btn" href={$node.url_alias|ezurl}>{'Back to the edition'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <a class="a4-btn" href={$node.url_alias|ezurl}><span class="a4-icon a4-bi-arrow-left" aria-hidden="true"></span>{'Back to the edition'|i18n( 'cjw_newsletter/editorial' )}</a>
             {if $approval_state}<a class="a4-btn" href={concat( 'newsletter/approval/', $edition.id, '/', $edition.current_version )|ezurl}>{'Approval'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
         </div>
     </div>
@@ -36,7 +36,7 @@
                 <span class="cjwnl-a4-pick-title">{if $pick.article_node}<a href={$pick.article_node.url_alias|ezurl}>{$pick.article_node.name|wash}</a>{else}<span class="a4-muted">{'removed content %id'|i18n( 'cjw_newsletter/editorial',, hash( '%id', $pick.contentobject_id ) )}</span>{/if}</span>
                 <span class="a4-badge">{$pick.added_by_name|wash}</span>
                 {if $pick.copy_node}<a href={concat( 'content/edit/', $pick.copy_node.contentobject_id )|ezurl} title="{'Edit the text the edition shows'|i18n( 'cjw_newsletter/editorial' )|wash}">{'Edit the text'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
-                {if $locked|not}<input class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$pick.contentobject_id}]" value="{'Take out'|i18n( 'cjw_newsletter/editorial' )|wash}" />{/if}
+                {if $locked|not}<button class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$pick.contentobject_id}]" value="{'Take out'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Take out'|i18n( 'cjw_newsletter/editorial' )|wash}</button>{/if}
             </li>
             {/foreach}
         </ul>
@@ -77,8 +77,8 @@
                 <select id="nl-ed-filter-state" name="FilterState"><option value="0">{'any'|i18n( 'cjw_newsletter/editorial' )}</option>{foreach $states as $id => $name}<option value="{$id}"{if eq( $id, $filters.state )} selected="selected"{/if}>{$name|wash}</option>{/foreach}</select>
             </div>
             <div class="a4-actions">
-                <input class="a4-btn a4-btn-primary" type="submit" name="FilterButton" value="{'Filter'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-                <input class="a4-btn" type="submit" name="ResetButton" value="{'Reset'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+                <button class="a4-btn a4-btn-primary" type="submit" name="FilterButton" value="{'Filter'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-search" aria-hidden="true"></span>{'Filter'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+                <button class="a4-btn" type="submit" name="ResetButton" value="{'Reset'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-arrow-counterclockwise" aria-hidden="true"></span>{'Reset'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
             </div>
         </form>
 
@@ -108,14 +108,14 @@
             </tbody>
         </table>
         </div>
-        {if $locked|not}<div class="a4-actions"><input class="a4-btn a4-btn-primary" type="submit" name="AddButton" value="{'Take the chosen articles into the edition'|i18n( 'cjw_newsletter/editorial' )|wash}" /></div>{/if}
+        {if $locked|not}<div class="a4-actions"><button class="a4-btn a4-btn-primary" type="submit" name="AddButton" value="{'Take the chosen articles into the edition'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Take the chosen articles into the edition'|i18n( 'cjw_newsletter/editorial' )|wash}</button></div>{/if}
         </form>
         {if $total|gt( $page_size )}
         <nav class="a4-pager cjwnl-a4-pager">
             <span>{'%from to %to of %total'|i18n( 'cjw_newsletter/editorial',, hash( '%from', sum( $filters.offset, 1 ), '%to', min( sum( $filters.offset, $page_size ), $total ), '%total', $total ) )}</span>
             <span>
                 {if $filters.offset|gt( 0 )}<a class="a4-btn a4-btn-small" href={concat( $base, $filter_url, '/(offset)/', max( 0, sub( $filters.offset, $page_size ) ) )|ezurl}>{'Previous'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
-                {if sum( $filters.offset, $page_size )|lt( $total )}<a class="a4-btn a4-btn-small" href={concat( $base, $filter_url, '/(offset)/', sum( $filters.offset, $page_size ) )|ezurl}>{'Next'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
+                {if sum( $filters.offset, $page_size )|lt( $total )}<a class="a4-btn a4-btn-small" href={concat( $base, $filter_url, '/(offset)/', sum( $filters.offset, $page_size ) )|ezurl}><span class="a4-icon a4-bi-chevron-right" aria-hidden="true"></span>{'Next'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
             </span>
         </nav>
         {/if}

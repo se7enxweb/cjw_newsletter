@@ -7,7 +7,7 @@
             <h1 class="a4-pagehead-title">{'Article pools'|i18n( 'cjw_newsletter/editorial' )} [{$pools|count}]</h1>
         </div>
         <div class="a4-pagehead-actions">
-            <a class="a4-btn a4-btn-primary" href={'newsletter/article_pool_edit/0'|ezurl}>{'New article pool'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <a class="a4-btn a4-btn-primary" href={'newsletter/article_pool_edit/0'|ezurl}><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'New article pool'|i18n( 'cjw_newsletter/editorial' )}</a>
         </div>
     </div>
 
@@ -18,8 +18,8 @@
         <h2 class="a4-notice-title">{'Remove the article pool "%name"?'|i18n( 'cjw_newsletter/editorial',, hash( '%name', $confirm_remove.label ) )|wash}</h2>
         <p>{'The lists and recurring sends that use it fall back to the default pool. The articles taken into editions stay.'|i18n( 'cjw_newsletter/editorial' )}</p>
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton[{$confirm_remove.id}]" value="{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-            <a class="a4-btn" href={'newsletter/article_pool_list'|ezurl}>{'Cancel'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton[{$confirm_remove.id}]" value="{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+            <a class="a4-btn" href={'newsletter/article_pool_list'|ezurl}><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/editorial' )}</a>
         </div>
     </form>
     {/if}
@@ -66,8 +66,8 @@
             <td class="a4-num">{$p.max_items}</td>
             <td>
                 <div class="a4-actions">
-                    <a class="a4-btn a4-btn-small" href={concat( 'newsletter/article_pool_edit/', $p.id )|ezurl}>{'Edit'|i18n( 'cjw_newsletter/editorial' )}</a>
-                    <input class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$p.id}]" value="{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+                    <a class="a4-btn a4-btn-small" href={concat( 'newsletter/article_pool_edit/', $p.id )|ezurl}><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'cjw_newsletter/editorial' )}</a>
+                    <button class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$p.id}]" value="{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
                 </div>
             </td>
         </tr>

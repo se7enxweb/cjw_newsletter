@@ -37,7 +37,7 @@
     {undef $list_contentobject}
 
     <form class="a4-toolbar" action={concat( 'newsletter/import_view/', $import_object.id )|ezurl} method="post">
-        <input class="a4-btn a4-btn-danger" type="submit" name="RemoveSubsciptionsByAdminButton" value="{'Remove %count_active_subscriptions active subscriptions by admin'|i18n( 'cjw_newsletter/import_view', ,hash( '%count_active_subscriptions', $imported_subscription_count_live_approved))}" data-nl-confirm-button="{'Do you really want to set status removed by admin to all active subscriptions (%count_active_subscriptions)?'|i18n( 'cjw_newsletter/import_view', ,hash( '%count_active_subscriptions', $imported_subscription_count_live_approved ) )|wash}" />
+        <button class="a4-btn a4-btn-danger" type="submit" name="RemoveSubsciptionsByAdminButton" value="{'Remove %count_active_subscriptions active subscriptions by admin'|i18n( 'cjw_newsletter/import_view', ,hash( '%count_active_subscriptions', $imported_subscription_count_live_approved))}" data-nl-confirm-button="{'Do you really want to set status removed by admin to all active subscriptions (%count_active_subscriptions)?'|i18n( 'cjw_newsletter/import_view', ,hash( '%count_active_subscriptions', $imported_subscription_count_live_approved ) )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove %count_active_subscriptions active subscriptions by admin'|i18n( 'cjw_newsletter/import_view', ,hash( '%count_active_subscriptions', $imported_subscription_count_live_approved))}</button>
     </form>
     {include uri='design:parts/newsletter/script.tpl'}
 

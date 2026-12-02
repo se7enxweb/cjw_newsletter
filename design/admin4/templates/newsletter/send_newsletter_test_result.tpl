@@ -58,7 +58,7 @@
     {/if}
 
     <div class="a4-actions">
-        <a class="a4-btn" href={$node_url|ezurl}>{"Back"|i18n("cjw_newsletter/send")}</a>
+        <a class="a4-btn" href={$node_url|ezurl}><span class="a4-icon a4-bi-arrow-left" aria-hidden="true"></span>{"Back"|i18n("cjw_newsletter/send")}</a>
     </div>
 
 </div>

@@ -48,7 +48,7 @@
 
     {if fetch( 'user', 'has_access_to', hash( 'module', 'newsletter', 'function', 'import_export' ) )}
     <p class="a4-help">{'This import reads the columns in a fixed order. To choose which column fills which field, with a preview, a dry run and a consent source:'|i18n( 'cjw_newsletter/importexport' )}
-        <a class="a4-btn" href={concat( 'newsletter/import_mapping/0/(list)/', $list_node.node_id )|ezurl}>{'CSV import with column mapping'|i18n( 'cjw_newsletter/importexport' )}</a></p>
+        <a class="a4-btn" href={concat( 'newsletter/import_mapping/0/(list)/', $list_node.node_id )|ezurl}><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'CSV import with column mapping'|i18n( 'cjw_newsletter/importexport' )}</a></p>
     {/if}
 
     <div class="a4-form is-wide">
@@ -151,7 +151,7 @@
     <div class="a4-toolbar">
         {if $import_object.is_imported|not()}
         <button class="a4-btn a4-btn-primary" type="submit" name="Update" value="{'Update'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Update'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}"><span class="a4-icon a4-bi-arrow-clockwise" aria-hidden="true"></span> {'Update'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
-        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Cancel subscription import.'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}">{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Cancel subscription import.'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span> {'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
         {/if}
     </div>
 
@@ -317,13 +317,13 @@
 
     <div class="a4-toolbar">
         {if and( is_object( $import_object ), $import_object.is_imported|not() )}
-        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Cancel subscription import.'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}">{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Cancel subscription import.'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span> {'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
         {def $access = fetch( 'user', 'has_access_to', hash( 'module',   'newsletter',
                                                               'function', 'subscription_list_csvimport_import' ) )}
         {if $access}
-            {* Access is allowed. *}<button class="a4-btn a4-btn-primary" type="submit" name="ImportButton" value="{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}">{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
+            {* Access is allowed. *}<button class="a4-btn a4-btn-primary" type="submit" name="ImportButton" value="{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}" title="{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}"><span class="a4-icon a4-bi-upload" aria-hidden="true"></span> {'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
         {else}
-            {* Access is denied. *}<button class="a4-btn" type="button" disabled="disabled" title="{'Import all - disabled'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}">{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
+            {* Access is denied. *}<button class="a4-btn" type="button" disabled="disabled" title="{'Import all - disabled'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}"><span class="a4-icon a4-bi-upload" aria-hidden="true"></span> {'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}</button>
         {/if}
         {/if}
     </div>

@@ -39,15 +39,15 @@
     <div class="a4-toolbar cjwnl-a4-forms">
         {* only can approve if status not approve and not remove_self or blacklisted *}
         {if or( $subscription.status|eq(2), $subscription.status|eq(3), $subscription.status|eq(8) )}
-            <button class="a4-btn" type="button" name="SubscriptionApproveButton" disabled="disabled">{'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>
+            <button class="a4-btn" type="button" name="SubscriptionApproveButton" disabled="disabled"><span class="a4-icon a4-bi-person-check" aria-hidden="true"></span> {'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>
         {else}
         <form name="ApproveForm" method="post" action="">
-            <button class="a4-btn a4-btn-primary" type="submit" name="SubscriptionApproveButton" value="{'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span> {'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>
+            <button class="a4-btn a4-btn-primary" type="submit" name="SubscriptionApproveButton" value="{'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}"><span class="a4-icon a4-bi-person-check" aria-hidden="true"></span> {'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>
         </form>
         {/if}
         {* only can remove if status not remove self / admin 3 our 4, or blacklisted 8 *}
         {if or( $subscription.status|eq(3), $subscription.status|eq(4), $subscription.status|eq(8) )}
-            <button class="a4-btn" type="button" name="SubscriptionRemoveButton" disabled="disabled">{'Remove subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>
+            <button class="a4-btn" type="button" name="SubscriptionRemoveButton" disabled="disabled"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>
         {else}
         <form name="RemoveForm" method="post" action="">
             <button class="a4-btn a4-btn-danger" type="submit" name="SubscriptionRemoveButton" value="{'Remove subscription'|i18n( 'cjw_newsletter/subscription_view' )}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span> {'Remove subscription'|i18n( 'cjw_newsletter/subscription_view' )}</button>

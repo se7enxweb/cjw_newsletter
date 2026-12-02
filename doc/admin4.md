@@ -31,6 +31,8 @@ preference parts.
 - **Components:** `a4-page`, `a4-pagehead`, `a4-card`, `a4-table`, `a4-btn`, `a4-notice`, `a4-badge`, `a4-facts`,
   `a4-figures`, `a4-filterbar`, `a4-meter`, `a4-field`, `a4-check` and `a4-help`
   (`design/admin4/stylesheets/components.css` of the kernel).
+- **Buttons:** every button is a `<button class="a4-btn">`. An action button has the icon of its function in front of
+  the label (save, delete, send, import, and so on), the same icon on every page.
 - **Icons:** the kernel's Bootstrap icons (`<span class="a4-icon a4-bi-NAME" aria-hidden="true"></span>`) in the
   colour of the text, in place of the Crystal images. Each function uses the same icon everywhere:
 
@@ -84,6 +86,11 @@ php vendor/bin/phpunit extension/cjw_newsletter/tests/cjwNewsletterAdmin4Test.ph
 | A4-04 | The stylesheet is registered, takes every colour and radius from a token and defines no token |
 | A4-05 | Every rule of the stylesheet is used by a template |
 | A4-06 | Inside an installation, every icon is one the kernel's `components.css` defines |
+| A4-07 | A button is a `<button>`: no `<input>` with the class `a4-btn` |
+
+`tests/cjwNewsletterAdmin4SubmitFieldsTest.php` checks that a form posts the same fields whichever element draws the
+button. It compares the submit controls of every admin4 template with `tests/fixtures/admin4-submit-fields.json`.
+Re-record the fixture only when a form really changes (see `AGENTS.md`).
 
 When you add an administration template, add its admin4 copy too, or A4-02 fails.
 

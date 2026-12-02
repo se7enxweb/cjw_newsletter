@@ -50,28 +50,28 @@
     {* Edit button. *}
     {if $node.can_edit}
         <input name="ContentObjectLanguageCode" value="{$node.object.current_language}" type="hidden" />
-        <input class="a4-btn a4-btn-primary" type="submit" name="EditButton" value="{'Edit'|i18n( 'design/admin/node/view/full' )}" title="{'Edit the contents of this item.'|i18n( 'design/admin/node/view/full' )}" />
+        <button class="a4-btn a4-btn-primary" type="submit" name="EditButton" value="{'Edit'|i18n( 'design/admin/node/view/full' )}" title="{'Edit the contents of this item.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'design/admin/node/view/full' )}</button>
     {else}
-        <input class="a4-btn" type="submit" name="EditButton" value="{'Edit'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to edit this item.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+        <button class="a4-btn" type="submit" name="EditButton" value="{'Edit'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to edit this item.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'design/admin/node/view/full' )}</button>
     {/if}
 
     {* Move button. *}
     {if $node.can_move}
-        <input class="a4-btn" type="submit" name="MoveNodeButton" value="{'Move'|i18n( 'design/admin/node/view/full' )}" title="{'Move this item to another location.'|i18n( 'design/admin/node/view/full' )}" />
+        <button class="a4-btn" type="submit" name="MoveNodeButton" value="{'Move'|i18n( 'design/admin/node/view/full' )}" title="{'Move this item to another location.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move'|i18n( 'design/admin/node/view/full' )}</button>
     {else}
-        <input class="a4-btn" type="submit" name="MoveNodeButton" value="{'Move'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to move this item to another location.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+        <button class="a4-btn" type="submit" name="MoveNodeButton" value="{'Move'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to move this item to another location.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move'|i18n( 'design/admin/node/view/full' )}</button>
     {/if}
 
     {* Remove button. *}
     {if $node.can_remove}
-        <input class="a4-btn a4-btn-danger" type="submit" name="ActionRemove" value="{'Remove'|i18n( 'design/admin/node/view/full' )}" title="{'Remove this item.'|i18n( 'design/admin/node/view/full' )}" />
+        <button class="a4-btn a4-btn-danger" type="submit" name="ActionRemove" value="{'Remove'|i18n( 'design/admin/node/view/full' )}" title="{'Remove this item.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'design/admin/node/view/full' )}</button>
     {else}
-        <input class="a4-btn" type="submit" name="ActionRemove" value="{'Remove'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to remove this item.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled" />
+        <button class="a4-btn" type="submit" name="ActionRemove" value="{'Remove'|i18n( 'design/admin/node/view/full' )}" title="{'You do not have permission to remove this item.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'design/admin/node/view/full' )}</button>
     {/if}
 
     {* Custom content action buttons. *}
     {section var=ContentActions loop=$node.object.content_action_list}
-        <input class="a4-btn" type="submit" name="{$ContentActions.item.action}" value="{$ContentActions.item.name}" />
+        <button class="a4-btn" type="submit" name="{$ContentActions.item.action}" value="{$ContentActions.item.name}">{$ContentActions.item.name}</button>
     {/section}
 
     {* Link to manage versions *}
@@ -89,10 +89,10 @@
         <input type="hidden" value="{$node.node_id}" name="ContentNodeID"/>
         <input type="hidden" value="{$node.node_id}" name="NodeID"/>
         <input type="hidden" value="cjw_newsletter_edition" name="ClassIdentifier"/>
-        <input class="a4-btn a4-btn-primary" type="submit" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}" />
+        <button class="a4-btn a4-btn-primary" type="submit" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}</button>
     </form>
     {else}
-    <input class="a4-btn" type="button" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}" disabled="disabled" />
+    <button class="a4-btn" type="button" name="NewButton" value="{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}" disabled="disabled"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}</button>
     {/if}
 </div>
 
