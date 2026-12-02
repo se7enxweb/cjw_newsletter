@@ -29,7 +29,7 @@
             <option value="{$filtertype.identifier|wash}">{$filtertype.name|wash}</option>
             {/foreach}
         </select>
-        <button class="a4-btn a4-btn-small" type="submit" name="CustomActionButton[{$attribute.id}_new_filter]" value="+" aria-label="{concat( 'Filter'|i18n( 'cjw_newsletter/datatype/cjwnewsletterlistvirtual' ), ' +' )|wash}">+</button>
+        <button class="a4-btn a4-btn-small" type="submit" name="CustomActionButton[{$attribute.id}_new_filter]" value="+" aria-label="{concat( 'Filter'|i18n( 'cjw_newsletter/datatype/cjwnewsletterlistvirtual' ), ' +' )|wash}" title="{'Filter'|i18n( 'cjw_newsletter/datatype/cjwnewsletterlistvirtual' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span></button>
     </div>
 
     {include uri='design:newsletter/filtertype/formbuilder.tpl'

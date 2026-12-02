@@ -74,7 +74,7 @@
     <form class="a4-form" action={concat( 'newsletter/send_abort/', $edition_send_id)|ezurl()} method="post">
         <div class="a4-actions">
             {if $has_message|not}
-            <button class="a4-btn a4-btn-danger" type="submit" name="AbortSendOutButton" value="{"Abort send out process"|i18n("cjw_newsletter/send_abort")}">{"Abort send out process"|i18n("cjw_newsletter/send_abort")}</button>
+            <button class="a4-btn a4-btn-danger" type="submit" name="AbortSendOutButton" value="{"Abort send out process"|i18n("cjw_newsletter/send_abort")}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{"Abort send out process"|i18n("cjw_newsletter/send_abort")}</button>
             <button class="a4-btn" type="submit" name="CancelButton" value="{"Cancel"|i18n("cjw_newsletter/send_abort")}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{"Cancel"|i18n("cjw_newsletter/send_abort")}</button>
             {else}
             <button class="a4-btn" type="submit" name="CancelButton" value="{"Back"|i18n("cjw_newsletter/send_abort")}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{"Back"|i18n("cjw_newsletter/send_abort")}</button>

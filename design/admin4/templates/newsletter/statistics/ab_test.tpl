@@ -19,7 +19,7 @@
 
     {if and( $test.open, $can_send )}
     <form action={concat( 'newsletter/ab_test/', $test.edition_send_id )|ezurl} method="post" class="a4-actions" data-nl-confirm="{'Change the test now?'|i18n( $i18n )|wash}">
-        <button class="a4-btn a4-btn-primary" type="submit" name="ChooseWinnerButton" value="{'Choose the winner now'|i18n( $i18n )|wash}">{'Choose the winner now'|i18n( $i18n )|wash}</button>
+        <button class="a4-btn a4-btn-primary" type="submit" name="ChooseWinnerButton" value="{'Choose the winner now'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Choose the winner now'|i18n( $i18n )|wash}</button>
         <button class="a4-btn" type="submit" name="CancelTestButton" value="{'Cancel the test'|i18n( $i18n )|wash}" data-nl-confirm-button=""><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel the test'|i18n( $i18n )|wash}</button>
     </form>
     <p class="a4-meta">{'Without you, the mail queue chooses the winner when the wait is over and then sends the rest of the list.'|i18n( $i18n )}</p>

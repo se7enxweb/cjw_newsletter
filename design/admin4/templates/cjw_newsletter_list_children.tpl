@@ -160,9 +160,9 @@
     <div class="a4-actions">
         {* Update priorities button *}
         {if $priority}
-            <button id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'Apply changes to the priorities of the items in the list above.'|i18n( 'design/admin/node/view/full' )}">{'Update priorities'|i18n( 'design/admin/node/view/full' )}</button>
+            <button id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'Apply changes to the priorities of the items in the list above.'|i18n( 'design/admin/node/view/full' )}"><span class="a4-icon a4-bi-arrow-down-up" aria-hidden="true"></span>{'Update priorities'|i18n( 'design/admin/node/view/full' )}</button>
         {else}
-            <button id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'You cannot update the priorities because you do not have permission to edit the current item or because a non-priority sorting method is used.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled">{'Update priorities'|i18n( 'design/admin/node/view/full' )}</button>
+            <button id="ezasi-update-priority" class="a4-btn" type="submit" name="UpdatePriorityButton" value="{'Update priorities'|i18n( 'design/admin/node/view/full' )}" title="{'You cannot update the priorities because you do not have permission to edit the current item or because a non-priority sorting method is used.'|i18n( 'design/admin/node/view/full' )}" disabled="disabled"><span class="a4-icon a4-bi-arrow-down-up" aria-hidden="true"></span>{'Update priorities'|i18n( 'design/admin/node/view/full' )}</button>
         {/if}
     </div>
 </div>
@@ -275,7 +275,7 @@
                 <option value="1"{if eq($node.sort_order, 1)} selected="selected"{/if}>{'Ascending'|i18n( 'design/admin/node/view/full' )}</option>
             </select>
 
-            <button id="ezasi-sort-set"{if is_set( $viewmode_newsletter )|not} data-cjwnl-sort-highlight=""{/if} class="a4-btn" type="submit" name="SetSorting" value="{'Set'|i18n( 'design/admin/node/view/full' )}" title="{$title}" {$disabled}>{'Set'|i18n( 'design/admin/node/view/full' )}</button>
+            <button id="ezasi-sort-set"{if is_set( $viewmode_newsletter )|not} data-cjwnl-sort-highlight=""{/if} class="a4-btn" type="submit" name="SetSorting" value="{'Set'|i18n( 'design/admin/node/view/full' )}" title="{$title}" {$disabled}><span class="a4-icon a4-bi-arrow-down-up" aria-hidden="true"></span>{'Set'|i18n( 'design/admin/node/view/full' )}</button>
         </div>
 
             {/let}

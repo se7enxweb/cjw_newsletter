@@ -102,7 +102,7 @@
                     <button class="a4-btn" type="submit" name="RunQueueDryButton" value="{'Count only'|i18n( 'extension/cjw_newsletter' )|wash}" data-nl-confirm-button="" title="{'Say what a run would do, change nothing'|i18n( 'extension/cjw_newsletter' )|wash}"{if $can_send|not} disabled="disabled"{/if}>{'Count only'|i18n( 'extension/cjw_newsletter' )|wash}</button>
                 </form>
                 <form action={'newsletter/index'|ezurl} method="post" data-nl-confirm="{'Read the mail accounts and parse the mails now?'|i18n( 'extension/cjw_newsletter' )|wash}">
-                    <button class="a4-btn" type="submit" name="RunMailboxButton" value="{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}"{if or( $can_mailbox|not, $summary.mailboxes.active|eq( 0 ) )} disabled="disabled"{/if}>{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}</button>
+                    <button class="a4-btn" type="submit" name="RunMailboxButton" value="{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}"{if or( $can_mailbox|not, $summary.mailboxes.active|eq( 0 ) )} disabled="disabled"{/if}><span class="a4-icon a4-bi-arrow-clockwise" aria-hidden="true"></span>{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}</button>
                 </form>
             </div>
             <p class="a4-meta">{'In cron:'|i18n( 'extension/cjw_newsletter' )} <code>php runcronjobs.php cjw_newsletter</code> &middot; <code>php runcronjobs.php cjw_newsletter_mailbox</code></p>
