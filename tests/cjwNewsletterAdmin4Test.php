@@ -17,6 +17,8 @@
  *  A4-06 - Inside an installation: every a4-bi-* icon the templates use is defined by the kernel's components.css
  *  A4-07 - No <input ... a4-btn ...> in admin4 templates: a button is a <button>. The files listed in INPUT_BUTTONS_LEFT
  *          still have one; the list only shrinks.
+ *  A4-08 - The queue delivery parts (the delivery state of a send, the dashboard block) use the shared admin4
+ *          components only: a4-* classes and their is-* modifiers
  *
  * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
@@ -208,5 +210,22 @@ class cjwNewsletterAdmin4Test extends TestCase
                     $used[] = "$path: $icon";
         }
         $this->assertSame( array(), $used, 'icons the kernel does not define' );
+    }
+
+    /** A4-08 */
+    public function testQueueDeliveryPartsUseSharedComponentsOnly()
+    {
+        $admin4 = self::design( 'admin4' );
+        foreach ( array( 'templates/newsletter/queue/send_state.tpl', 'templates/newsletter/dashboard/queue_delivery.tpl' ) as $path )
+        {
+            $this->assertArrayHasKey( $path, $admin4 );
+            preg_match_all( '/class="([^"]+)"/', $admin4[$path], $m );
+            $this->assertNotEmpty( $m[1], $path );
+            foreach ( $m[1] as $classes )
+                foreach ( preg_split( '/\s+/', trim( (string)preg_replace( '/\{[^}]*\}/', '', $classes ) ) ) as $class )
+                    if ( $class !== '' )
+                        $this->assertMatchesRegularExpression( '/^(a4-[a-z0-9-]+|is-[a-z]+)$/', $class, "$path: $class" );
+        }
+        $this->assertStringContainsString( "design:newsletter/queue/send_state.tpl", $admin4['templates/cjw_newsletter_edition_send_statistic.tpl'] );
     }
 }

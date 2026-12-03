@@ -11,6 +11,9 @@ namespace Exponential\Command\Extension\CjwNewsletter
 /**
  * ext:cjw_newsletter:queue - create the mail queue and send the mails (the cronjob parts cjw_newsletter_mailqueue_create and
  * cjw_newsletter_mailqueue_process, by hand). With the file transport nothing leaves the server.
+ *
+ * Items of unknown outcome (queue delivery): --unknown lists the sends that have them, --resolve-unknown=<send id>
+ * --action=resend|close sends them again or closes them, as the send statistic in the admin does.
  */
 class Queue extends \Exponential\Runnable\Command
 {
@@ -36,11 +39,21 @@ class Queue extends \Exponential\Runnable\Command
     {
         $this->script( array( 'description' => 'Create the newsletter mail queue and send the mails of the queue',
                               'use-session' => false, 'use-modules' => true, 'use-extensions' => true ) );
-        $options = $this->startup( '[dry-run][create-only][send-only][job:]', '',
+        $options = $this->startup( '[dry-run][create-only][send-only][job:][unknown][resolve-unknown:][action:]', '',
             array( 'dry-run' => 'Count what would be done, change nothing',
                    'create-only' => 'Only create the queue (the part cjw_newsletter_mailqueue_create)',
                    'send-only' => 'Only send the mails of the queue (the part cjw_newsletter_mailqueue_process)',
-                   'job' => 'The ID of a background job (set by the admin)' ) );
+                   'job' => 'The ID of a background job (set by the admin)',
+                   'unknown' => 'List the sends with items of unknown outcome (queue delivery), change nothing',
+                   'resolve-unknown' => 'The send whose items of unknown outcome are resolved: --resolve-unknown=<send id> --action=resend|close',
+                   'action' => 'With --resolve-unknown: resend (send them again) or close (abort them)' ) );
+        $request = \CjwNewsletterQueueDelivery::unknownRequest( $options );
+        if ( $request['mode'] !== 'none' )
+        {
+            $code = $this->unknownItems( $request );
+            $this->shutdown( $code );
+            return $code;
+        }
         list( $jobID, $out ) = $this->setup( $options );
         $by = $jobID ? 'job' : 'console';
         $dry = (bool)$options['dry-run'];
@@ -73,6 +86,39 @@ class Queue extends \Exponential\Runnable\Command
         $this->finish( $jobID, 'queue', $code ? 'failed' : 'done', $flat + ( $code ? array( 'error' => 'The run failed or another run is active.' ) : array() ) );
         $this->shutdown( $code );
         return $code;
+    }
+
+    /**
+     * --unknown and --resolve-unknown=<send id> --action=resend|close.
+     *
+     * @param array $request CjwNewsletterQueueDelivery::unknownRequest()
+     * @return int the exit code
+     */
+    protected function unknownItems( array $request )
+    {
+        $cli = $this->cli();
+        if ( $request['mode'] === 'error' )
+        {
+            $cli->error( $request['error'] );
+            return 1;
+        }
+        if ( $request['mode'] === 'list' )
+        {
+            $rows = \CjwNewsletterDeliverability::unknownSends();
+            if ( !$rows )
+                $cli->output( 'No items of unknown outcome.' );
+            foreach ( $rows as $row )
+                $cli->output( 'Send ' . $row['send_id'] . ': ' . $row['count'] . ' items of unknown outcome' );
+            return 0;
+        }
+        if ( !\CjwNewsletterEditionSend::fetch( $request['send_id'] ) )
+        {
+            $cli->error( 'There is no send ' . $request['send_id'] . '.' );
+            return 1;
+        }
+        $count = \CjwNewsletterQueueDelivery::resolveUnknown( $request['send_id'], $request['action'] );
+        $cli->output( 'Send ' . $request['send_id'] . ': ' . $count . ' items of unknown outcome ' . ( $request['action'] === 'resend' ? 'sent again.' : 'closed.' ) );
+        return 0;
     }
 }
 

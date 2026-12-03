@@ -148,7 +148,8 @@ class CjwNewsletterEditionSend extends eZPersistentObject
                       'keys' => array( 'id' ),
                       'increment_key' => 'id',
                       'function_attributes' => array( 'send_items_statistic' => 'getSendItemsStatistic',
-                                                      'output_format_array' => 'getOutputFormatArray' ),
+                                                      'output_format_array' => 'getOutputFormatArray',
+                                                      'queue_state' => 'getQueueState' ),
                       'class_name' => 'CjwNewsletterEditionSend',
                       'name' => 'cjwnl_edition_send' );
     }
@@ -429,23 +430,58 @@ class CjwNewsletterEditionSend extends eZPersistentObject
         $itemsCount = CjwNewsletterEditionSendItem::fetchListBySendIdAndStatusCount( $editionSendId, false );
         $itemsNotSend = CjwNewsletterEditionSendItem::fetchListBySendIdAndStatusCount( $editionSendId, CjwNewsletterEditionSendItem::STATUS_NEW );
         $itemsSend = CjwNewsletterEditionSendItem::fetchListBySendIdAndStatusCount( $editionSendId, CjwNewsletterEditionSendItem::STATUS_SEND  );
-        $itemsAborted = $itemsCount - $itemsNotSend - $itemsSend;
+        $itemsSending = CjwNewsletterEditionSendItem::fetchListBySendIdAndStatusCount( $editionSendId, CjwNewsletterEditionSendItem::STATUS_SENDING );
+        $itemsUnknown = CjwNewsletterEditionSendItem::fetchListBySendIdAndStatusCount( $editionSendId, CjwNewsletterEditionSendItem::STATUS_UNKNOWN );
         $itemsBounced = CjwNewsletterEditionSendItem::fetchBounceCountByEditionSendId ( $editionSendId );
 
-        $itemsSendInPersent = 0;
-        // catch division by zero
-        if( $itemsCount > 0 )
-        {
-            $itemsSendInPersent = round( $itemsSend / $itemsCount * 100, 1 );
-        }
+        return self::statisticFrom( $itemsCount, $itemsNotSend, $itemsSend, $itemsSending, $itemsUnknown, $itemsBounced );
+    }
 
-        return array( 'items_count' => $itemsCount,
-                      'items_not_send' => $itemsNotSend,
-                      'items_send' => $itemsSend,
-                      'items_abort' => $itemsAborted,
-                      'items_send_in_percent' => $itemsSendInPersent,
-                      'items_bounced' => $itemsBounced
-                    );
+    /**
+     * The figures of a send from its item counts. Items being sent (claimed by a batch) and items of unknown outcome
+     * are counted on their own; everything else that is neither new nor sent is aborted.
+     *
+     * @return array items_count, items_not_send, items_send, items_abort, items_send_in_percent, items_bounced,
+     *         items_sending, items_unknown
+     */
+    static function statisticFrom( $count, $new, $sent, $sending, $unknown, $bounced )
+    {
+        $count = (int)$count;
+        $sent = (int)$sent;
+        return array( 'items_count' => $count,
+                      'items_not_send' => (int)$new,
+                      'items_send' => $sent,
+                      'items_abort' => $count - (int)$new - $sent - (int)$sending - (int)$unknown,
+                      // catch division by zero
+                      'items_send_in_percent' => $count > 0 ? round( $sent / $count * 100, 1 ) : 0,
+                      'items_bounced' => (int)$bounced,
+                      'items_sending' => (int)$sending,
+                      'items_unknown' => (int)$unknown );
+    }
+
+    /**
+     * @param array $statistic statisticFrom()
+     * @return bool no item is new or being sent: every item is sent, aborted or of unknown outcome
+     */
+    static function completeFrom( array $statistic )
+    {
+        return $statistic['items_count'] == $statistic['items_send'] + $statistic['items_abort'] + $statistic['items_unknown'];
+    }
+
+    /**
+     * @return bool the send has nothing left to send (see completeFrom())
+     */
+    function isComplete()
+    {
+        return self::completeFrom( $this->getSendItemsStatistic() );
+    }
+
+    /**
+     * @return array the queue state of the send for the statistic templates (CjwNewsletterQueueDelivery::sendState())
+     */
+    function getQueueState()
+    {
+        return CjwNewsletterQueueDelivery::sendState( $this );
     }
 
     /**

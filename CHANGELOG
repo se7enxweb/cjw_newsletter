@@ -1,7 +1,6 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
 Unreleased
-==========
 
 Release note: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` once before the new files are used (two
 new columns of `cjwnl_subscription`). The shipped settings switch a consent box on the subscribe form on, with the
@@ -33,6 +32,41 @@ consent text has changed".
 - Updated: The subscribe form checks every field before it looks the address up and answers the same for a known and
   a new address: a known address no longer skips the checks, and the form no longer tells templates that the address
   exists (`user_email_already_exists` is always false). A blacklisted or suppressed address gets no mail.
+- Added: Queue delivery through the job queue expqueue, off by default (`[QueueDeliverySettings] QueueDelivery`). The
+  queue of a send is created by a job as soon as it is due, each send is delivered batch by batch by one job (the
+  next run when the rate limit, a pause or a retry lets the next batch go), and sends of different transports run
+  side by side. Without expqueue, or switched off, the cronjob parts send as before. See doc/queue-delivery.md.
+- Added: Every item is claimed by its batch before its mail is sent (item status 2, "being sent"), so it is sent at
+  most once, also when two workers, a retried job and the cron meet on one send. An item whose batch never recorded
+  a result becomes "unknown outcome" (status 3) after `ClaimTimeout` and is never sent again by itself.
+- Added: "Send again" and "Close" for items of unknown outcome in the send statistic (view `newsletter/send_unknown`,
+  policy `newsletter/send`) and in `ext:cjw_newsletter:queue --unknown` / `--resolve-unknown=<send> --action=resend|close`;
+  each decision is an audit event `system.cjw_newsletter.unknown_items`.
+- Added: The send statistic (standard and admin4 designs) shows how a send is delivered (the cron, or the job queue
+  with the state of its delivery job) and its items waiting, being sent, sent, waiting for a retry, closed and of
+  unknown outcome; the dashboard has a block "Queue delivery".
+- Added: With queue delivery, a confirmation or information mail that fails for a temporary reason is sent again by
+  a job instead of being lost.
+- Updated: With queue delivery in effect the send part of the cron sends nothing; it makes sure every open send has
+  its delivery job and still runs the hooks of the run (the SMS queue, the A/B winner).
+- Updated: The send figures count items being sent and of unknown outcome on their own (`items_sending`,
+  `items_unknown`); a send without them shows the figures it always showed.
+- Updated: composer.json suggests se7enxweb/expqueue.
+- Added: The newsletter tables on Oracle (sql/oracle/schema.sql), SQL Server and Azure SQL (sql/sqlserver/schema.sql)
+  and MongoDB (sql/mongodb/schema.json), written from share/db_schema.dba with the kernel's schema handlers, and the
+  update directories update/database/{oracle,sqlserver,mongodb}/, which start at 4.3.3 (doc/databases.md).
+- Added: ext:cjw_newsletter:dbschema (bin/php/dbschema.php): writes and checks the generated schema files, creates
+  missing tables, compares a database with share/db_schema.dba, lists and runs the update files of the database's
+  engine, and proves that an older release's schema plus the update files equals a new installation.
+- Added: The workflow .github/workflows/engines.yml installs a site with the newsletter on SQLite, PostgreSQL,
+  MongoDB, MariaDB, MySQL, Oracle and SQL Server and runs the package tests, the kernel's live suite, the schema check
+  and the upgrade check on each.
+- Fixed: The mailbox item view shows the lists of a parse result (the bounce classification and its addresses) as
+  text instead of a PHP warning "Array to string conversion".
+- Fixed: The bounce count of a send is a number on every database.
+- Fixed: The user and blacklist lists of the administration count their rows on MongoDB.
+- Fixed: A send whose edition renders nothing stops with queue delivery and claims as it does without them (4.3.6):
+  nobody is bounced and the claimed items are given back.
 
 4.3.6
 =====

@@ -544,288 +544,379 @@ class CjwNewsletterRunner
         // - count all + how much should send?
         // - if send = 0 at first element status == STATUS_MALQUEUE_STARTED
         // - if send = count all => status == PROCESS_FINISHED
+        // with queue delivery in effect the cron sends nothing: every open send gets its delivery job. Switched on
+        // but not in effect (expqueue gone for this process), it sends with claims, so a worker that still runs
+        // elsewhere never sends the same item
+        $inEffect = class_exists( '\CjwNewsletterQueueDelivery' ) && \CjwNewsletterQueueDelivery::inEffect();
+        $claim = !$inEffect && class_exists( '\CjwNewsletterQueueDelivery' ) && \CjwNewsletterQueueDelivery::switchedOn();
         foreach ( $sendObjectList as $sendObject )
         {
-            // extension point: a send a handler holds back (a pause, an A/B wait, another channel) waits for a later run
-            if ( !\CjwNewsletterExtensionPoints::allows( 'sendProcessAllowed', array( $sendObject ) ) )
+            $sendId = (int)$sendObject->attribute( 'id' );
+            if ( $inEffect )
             {
-                $cli->output( 'Send ' . $sendObject->attribute( 'id' ) . ' held back for a later run.' );
+                $state = \CjwNewsletterQueueDelivery::dispatch( $sendObject, time() );
+                $totals['jobs_' . $state] = ( isset( $totals['jobs_' . $state] ) ? $totals['jobs_' . $state] : 0 ) + 1;
+                $cli->output( 'Send ' . $sendId . ': delivered by the job queue (' . $state . ').' );
                 continue;
             }
-
-            // 4.2.0 N1: the batch of this run (rate limits of the transport, pause between batches); false = the
-            // send waits for a later run, null = no batches (CjwNewsletterDeliverability)
-            $deliverability = class_exists( '\CjwNewsletterDeliverability' );
-            if ( $deliverability && \CjwNewsletterDeliverability::startBatch( $sendObject, $cli ) === false )
+            // claims of a batch that never recorded a result become "unknown outcome" (also after the queue delivery
+            // was switched off): they are never sent again without an administrator's decision
+            if ( class_exists( '\CjwNewsletterQueueDelivery' ) )
+                \CjwNewsletterDeliverability::markStaleClaims( $sendId, time(), \CjwNewsletterQueueDelivery::claimTimeout() );
+            // with claims and no throttle, batch after batch until nothing is due (without claims one pass sends all)
+            for ( $round = 0; $round < 1000; $round++ )
             {
-                $totals['waiting'] += \CjwNewsletterDeliverability::dueItemCount( $sendObject->attribute( 'id' ) );
-                continue;
+                $result = self::processSend( $sendObject, $cli, $totals, $claim );
+                if ( !$claim || !$result['batch'] || $result['held'] || $result['throttled'] || $result['deferred'] || $result['finished']
+                     || \CjwNewsletterThrottle::enabled() || \CjwNewsletterDeliverability::dueItemCount( $sendId ) === 0 )
+                    break;
+                $sendObject = \CjwNewsletterEditionSend::fetch( $sendId );
+                if ( !$sendObject )
+                    break;
             }
-
-            // set startdate only at the first time
-            if ( $sendObject->attribute( 'status' ) == \CjwNewsletterEditionSend::STATUS_MAILQUEUE_CREATED )
-            {
-                // if ok, set status == STATUS_MAILQUEUE_PROCESS_STARTED
-                $sendObject->setAttribute('status', \CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_STARTED );
-                $sendObject->store();
-                $message = "Status set: editonSend  STATUS_MAILQUEUE_PROCESS_STARTED";
-                $cli->output( $message );
-            }
-
-            $editionSendId = (int) $sendObject->attribute('id');
-            $sendItemsStatistic = $sendObject->attribute('send_items_statistic');
-
-            $itemsCountAll = $sendItemsStatistic['items_count'];
-            $itemsSend = $sendItemsStatistic['items_send'];
-            $itemsNotSend = $sendItemsStatistic['items_not_send'];
-
-            // ### sendObject Data
-            $outputFormatStringArray = $sendObject->getParsedOutputXml( );
-
-            // embed images
-            foreach( $outputFormatStringArray as $outputFormatId => $outputFormatNewsletterContentArray )
-            {
-               if( $outputFormatNewsletterContentArray['html_mail_image_include'] == 1 )
-               {
-                   $outputFormatStringArray[ $outputFormatId ] = \CjwNewsletterEdition::prepareImageInclude( $outputFormatNewsletterContentArray );
-               }
-            }
-            // embed images ends
-
-            $emailSender = $sendObject->attribute( 'email_sender' );
-            $emailSenderName = $sendObject->attribute( 'email_sender_name' );
-            $personalizeContent = (int) $sendObject->attribute( 'personalize_content' );
-
-            $emailReplyTo = $sendObject->attribute( 'email_reply_to' );
-            $emailReturnPath = $sendObject->attribute( 'email_return_path' );
-
-            $limit = 50;
-            $offset = 0;
-
-            $itemCounter = 1;
-            $progressMonitor = new CjwNewsletterProgress( $cli );
-
-            $cjwMail = new \CjwNewsletterMail();
-            $cjwMail->setTransportMethodCronjobFromIni();
-            // the editions go through the mail gate of the e-mail preferences (Exponential 6.0.15 and later)
-            $cjwMail->setMailCategory( 'newsletter' );
-
-            // process every send_item of current sendobject
-            for( $i = 0; $i < $itemsNotSend; $i += $limit)
-            {
-              //  $progressBar->advance();
-                // 4.2.0 N1: items that wait for a soft-bounce retry are left out
-                $sendItemList = $deliverability ? \CjwNewsletterDeliverability::dueItems( $editionSendId, $limit )
-                                                : \CjwNewsletterEditionSendItem::fetchListSendIdAndStatus( $editionSendId, \CjwNewsletterEditionSendItem::STATUS_NEW, $limit, $offset );
-                $count = count( $sendItemList );
-
-                foreach ( $sendItemList as $sendItem )
-                {
-                    $id = $sendItem->attribute('id');
-                    $outputFormatId = $sendItem->attribute('output_format_id');
-
-                    // ### subscription data
-                    $newsletterSubscriptionObject = $sendItem->attribute('newsletter_subscription_object');
-
-                    if ( is_object( $newsletterSubscriptionObject ) )
-                    {
-                        $newsletterUnsubscribeHash = $newsletterSubscriptionObject->attribute('hash');
-
-                        // ### get newsletter user data through send_item_object
-                        $newsletterUserObject = $sendItem->attribute( 'newsletter_user_object' );
-
-                        if ( is_object( $newsletterUserObject ) )
-                        {
-                            $emailReceiver = $newsletterUserObject->attribute( 'email' );
-                            $emailReceiverName = $newsletterUserObject->attribute( 'email_name' );
-
-                            // ### configure hash
-                            $newsletterConfigureHash = $newsletterUserObject->attribute( 'hash' );
-
-                            // fetch html & text content of parsed outputxml from senmdobject
-                            // data of outputformate
-                            $outputStringArray = $outputFormatStringArray[$outputFormatId]['body'];
-                            $emailSubject = $outputFormatStringArray[$outputFormatId]['subject'];
-
-                            // the placeholders of this recipient: escaped in the HTML part, raw in the text part and the subject
-                            $placeholderValues = \CjwNewsletterPlaceholders::valuesForRecipient( $sendItem, $sendObject,
-                                $newsletterUnsubscribeHash, $newsletterUserObject, $personalizeContent === 1 );
-
-                            // extension point: a handler may change the subject, the bodies and the placeholder values
-                            // of this recipient, defer the item (rate limit) or close it
-                            $message = new \ArrayObject( array( 'subject' => $emailSubject, 'bodies' => $outputStringArray,
-                                'values' => $placeholderValues, 'defer' => false, 'abort' => '' ) );
-                            \CjwNewsletterExtensionPoints::call( 'itemBeforeSend', array( $message, $sendItem, $sendObject, $newsletterUserObject ) );
-                            if ( $message['defer'] )
-                            {
-                                $progressMonitor->addEntry( "[DEFERRED] $itemCounter/$itemsNotSend", "Newsletter send item {$id} left for a later run." );
-                                $totals['deferred'] = ( isset( $totals['deferred'] ) ? $totals['deferred'] : 0 ) + 1;
-                                break 2;
-                            }
-                            if ( $message['abort'] !== '' )
-                            {
-                                $progressMonitor->addEntry( "[ABORT] $itemCounter/$itemsNotSend", "Newsletter send item {$id} closed: " . $message['abort'] );
-                                $sendItem->setAttribute( 'status', \CjwNewsletterEditionSendItem::STATUS_ABORT );
-                                $sendItem->store();
-                                $itemCounter++;
-                                continue;
-                            }
-                            $outputStringArrayNew = \CjwNewsletterPlaceholders::replaceInBodies( $message['bodies'], $message['values'] );
-                            $emailSubject = \CjwNewsletterPlaceholders::replaceInSubject( $message['subject'], $message['values'] );
-
-                            // set x-cjwnl header
-                            $cjwMail->resetExtraMailHeaders();
-                            $cjwMail->setExtraMailHeadersByNewsletterSendItem( $sendItem );
-
-                            $resultArray = $cjwMail->sendEmail( $emailSender,
-                                $emailSenderName,
-                                $emailReceiver,
-                                $emailReceiverName,
-                                $emailSubject,
-                                $outputStringArrayNew,
-                                false,
-                                'utf-8',
-                                $emailReplyTo,
-                                $emailReturnPath );
-
-                            $sendResult = $resultArray['send_result'];
-
-                            if ( !empty( $resultArray['empty_body'] ) )
-                            {
-                                // the edition rendered nothing (the output is fixed when the send is made): a fault of
-                                // the list, not of the address; nobody is bounced, the items stay open until the send is aborted
-                                $progressMonitor->addEntry( "[EMPTY] $itemCounter/$itemsNotSend",
-                                    "Newsletter send item {$id} not sent: the edition has no content; send stopped. Abort the send, check the main siteaccess of the list and send the edition again." );
-                                $totals['failed']++;
-                                break 2;
-                            }
-                            if ( !empty( $resultArray['blocked'] ) )
-                            {
-                                // the person's e-mail preferences refuse it (all optional e-mail off, the
-                                // newsletters off, a suppressed address): the item is closed, the user is not bounced
-                                $progressMonitor->addEntry( "[BLOCKED] $itemCounter/$itemsNotSend",
-                                    "Newsletter send item {$id} not sent: refused by the e-mail preferences." );
-                                $totals['blocked'] = ( isset( $totals['blocked'] ) ? $totals['blocked'] : 0 ) + 1;
-                                $sendItem->setAttribute( 'status',
-                                    \CjwNewsletterEditionSendItem::STATUS_ABORT );
-                                $sendItem->store();
-                            }
-                            else if ( $sendResult === true )
-                            {
-                                // emal was send
-                                $progressMonitor->addEntry( "[SEND] $itemCounter/$itemsNotSend",
-                                    "Newsletter send item {$id} processed. " );
-
-                                // wenn ok als versendet markieren
-                                $totals['sent']++;
-                                $sendItem->setAttribute( 'status',
-                                    \CjwNewsletterEditionSendItem::STATUS_SEND );
-                                $sendItem->store();
-                            }
-                            else if ( $deliverability && \CjwNewsletterBounce::sendFailed( $sendItem, $resultArray ) )
-                            {
-                                // 4.2.0 N1: a temporary refusal waits for its retry, a permanent one is a hard bounce
-                                $progressMonitor->addEntry( "[RETRY] $itemCounter/$itemsNotSend",
-                                    "Newsletter send item {$id} refused: " . ( (int)$sendItem->attribute( 'status' ) === \CjwNewsletterEditionSendItem::STATUS_NEW
-                                        ? 'sent again after ' . date( 'Y-m-d H:i', (int)$sendItem->attribute( 'next_retry' ) ) : 'hard bounce' ) . '.' );
-                                $totals['failed']++;
-                            }
-                            else
-                            {
-                                // error execption
-                                $exception = $resultArray['send_result'];
-                                $progressMonitor->addEntry( "[FAILED] $itemCounter/$itemsNotSend",
-                                    "Newsletter send item {$id} failed, abort and bounce newsletter user." );
-                                // abort item if mail returns directly e.g. mailbox not found
-                                $totals['failed']++;
-                                $sendItem->setAttribute( 'status',
-                                    \CjwNewsletterEditionSendItem::STATUS_ABORT );
-                                $sendItem->store();
-
-                                // bounce send Item
-                                $sendItem->setBounced();
-
-                                // bounc nl user
-                                $newsletterUser = $sendItem->attribute( 'newsletter_user_object' );
-                                if ( is_object( $newsletterUser ) )
-                                {
-                                    $isHardBounce = false;
-                                    // bounce nl user
-                                    $newsletterUser->setBounced( $isHardBounce );
-                                }
-                            }
-
-                            // extension point: e.g. the rate counters, the A/B counts
-                            \CjwNewsletterExtensionPoints::call( 'itemSent', array( $sendItem, $sendObject, $resultArray ) );
-                        }
-
-                        // newsletter user object not available anymore => abort
-                        else
-                        {
-                            // if object is not available anymore because of removal got to next item
-                            $progressMonitor->addEntry( "[FAILED] $itemCounter/$itemsNotSend", "Newsletter send item {$id} failed - newsletter_user_object not available aborting. " );
-                            // abort item if mail returns directly e.g. mailbox not found
-                            $totals['failed']++;
-                            $sendItem->setAttribute( 'status', \CjwNewsletterEditionSendItem::STATUS_ABORT );
-                            $sendItem->store();
-                        }
-
-                    }
-                    else
-                    {
-                        // if object is not available anymore because of removal got to next item
-                        $progressMonitor->addEntry( "[FAILED] $itemCounter/$itemsNotSend", "Newsletter send item {$id} failed - newsletter_subscription_object not available. " );
-                        // abort item if mail returns directly e.g. mailbox not found
-                        $totals['failed']++;
-                            $sendItem->setAttribute( 'status', \CjwNewsletterEditionSendItem::STATUS_ABORT );
-                        $sendItem->store();
-                    }
-
-                    // parse output_xml with user_content, normal or personalizied?
-                    // create email
-                    // send email
-
-                    $itemCounter++;
-
-                    // wait for 2/10 seconds
-                    // no, we do not sleep - we do work
-                    // usleep( 200000 );
-                }
-            }
-
-            // 4.2.0 N1: the batch is closed (done, or paused to be resumed by the next run) and counted against the rate limits
-            if ( $deliverability )
-            {
-                \CjwNewsletterDeliverability::endBatch( $sendObject );
-            }
-
-            // all send_items of sendobject are send? if yes set status == PROCESS_FINISHED
-            $sendObject->sync();
-            $sendItemsStatistic = $sendObject->attribute('send_items_statistic');
-
-            $itemsCountAll = $sendItemsStatistic['items_count'];
-            $itemsSend = $sendItemsStatistic['items_send'];
-            $itemsNotSend = $sendItemsStatistic['items_not_send'];
-            $itemsAbort = $sendItemsStatistic['items_abort'];
-
-            // if all objects send or abort than finish processing an archive
-            if ( $itemsCountAll == ( $itemsSend + $itemsAbort ) )
-            {
-                // if ok, set status == STATUS_MAILQUEUE_PROCESS_FINISHED
-                $totals['finished']++;
-                $sendObject->setAttribute('status', \CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED  );
-                $sendObject->store();
-
-                $message = "Status set: editonSend  STATUS_MAILQUEUE_PROCESS_FINISHED";
-                $cli->output( $message );
-            }
-
-            // var_dump( $sendItemsStatistic );
         }
 
         $message = "END: cjw_newsletter_mailqueue_process";
         $cli->output( $message );
     }
+
+    /**
+     * The work on one send in a queue run: the hooks that may hold it back, the batch, the items, the result per
+     * item, the end of the batch and the finishing of the send. The cronjob part and the delivery job of the queue
+     * delivery run the same code.
+     *
+     * With $claim the run takes a batch whatever [ThrottleSettings] Throttle says, claims its items in the database
+     * (CjwNewsletterDeliverability::claimItems()) and writes each result only while the item is still its own; items
+     * it did not get to are given back. Without, it is the queue run as it always was.
+     *
+     * @param CjwNewsletterEditionSend $sendObject
+     * @param object $cli the output of the run
+     * @param array $totals the run's totals (sent, failed, waiting, finished, ...), added to
+     * @param bool $claim
+     * @param callable|null $onItem called with the number of items handled so far, after each item
+     * @return array batch (CjwNewsletterSendBatch|null), held, throttled, deferred, finished (bool), sent (int)
+     */
+    static function processSend( $sendObject, $cli, array &$totals, $claim = false, $onItem = null )
+    {
+        $result = array( 'batch' => null, 'held' => false, 'throttled' => false, 'deferred' => false, 'finished' => false, 'sent' => 0 );
+        foreach ( array( 'sent', 'failed', 'finished', 'waiting' ) as $key )
+            if ( !isset( $totals[$key] ) )
+                $totals[$key] = 0;
+
+        // extension point: a send a handler holds back (a pause, an A/B wait, another channel) waits for a later run
+        if ( !\CjwNewsletterExtensionPoints::allows( 'sendProcessAllowed', array( $sendObject ) ) )
+        {
+            $cli->output( 'Send ' . $sendObject->attribute( 'id' ) . ' held back for a later run.' );
+            $result['held'] = true;
+            return $result;
+        }
+
+        // 4.2.0 N1: the batch of this run (rate limits of the transport, pause between batches); false = the
+        // send waits for a later run, null = no batches (CjwNewsletterDeliverability)
+        // with claims every run is a batch of its own (the claim needs the batch id)
+        $deliverability = class_exists( '\CjwNewsletterDeliverability' );
+        $batch = $deliverability ? \CjwNewsletterDeliverability::startBatch( $sendObject, $cli, $claim ) : null;
+        if ( $deliverability && $batch === false )
+        {
+            $totals['waiting'] += \CjwNewsletterDeliverability::dueItemCount( $sendObject->attribute( 'id' ) );
+            $result['throttled'] = true;
+            return $result;
+        }
+        $result['batch'] = $batch ? $batch : null;
+
+        // set startdate only at the first time
+        if ( $sendObject->attribute( 'status' ) == \CjwNewsletterEditionSend::STATUS_MAILQUEUE_CREATED )
+        {
+            // if ok, set status == STATUS_MAILQUEUE_PROCESS_STARTED
+            $sendObject->setAttribute('status', \CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_STARTED );
+            $sendObject->store();
+            $message = "Status set: editonSend  STATUS_MAILQUEUE_PROCESS_STARTED";
+            $cli->output( $message );
+        }
+
+        $editionSendId = (int) $sendObject->attribute('id');
+        $sendItemsStatistic = $sendObject->attribute('send_items_statistic');
+
+        $itemsCountAll = $sendItemsStatistic['items_count'];
+        $itemsSend = $sendItemsStatistic['items_send'];
+        $itemsNotSend = $sendItemsStatistic['items_not_send'];
+
+        // with claims: the items of this batch, claimed in one statement; nothing else is sent by this run
+        $claimed = array();
+        if ( $claim )
+        {
+            $claimed = $batch ? \CjwNewsletterDeliverability::claimItems( $editionSendId, (int)$batch->attribute( 'id' ), (int)$batch->attribute( 'item_count' ) ) : array();
+            $itemsNotSend = count( $claimed );
+        }
+        $handled = array();
+
+        // ### sendObject Data
+        $outputFormatStringArray = $sendObject->getParsedOutputXml( );
+
+        // embed images
+        foreach( $outputFormatStringArray as $outputFormatId => $outputFormatNewsletterContentArray )
+        {
+           if( $outputFormatNewsletterContentArray['html_mail_image_include'] == 1 )
+           {
+               $outputFormatStringArray[ $outputFormatId ] = \CjwNewsletterEdition::prepareImageInclude( $outputFormatNewsletterContentArray );
+           }
+        }
+        // embed images ends
+
+        $emailSender = $sendObject->attribute( 'email_sender' );
+        $emailSenderName = $sendObject->attribute( 'email_sender_name' );
+        $personalizeContent = (int) $sendObject->attribute( 'personalize_content' );
+
+        $emailReplyTo = $sendObject->attribute( 'email_reply_to' );
+        $emailReturnPath = $sendObject->attribute( 'email_return_path' );
+
+        $limit = 50;
+        $offset = 0;
+
+        $itemCounter = 1;
+        $progressMonitor = new CjwNewsletterProgress( $cli );
+
+        $cjwMail = new \CjwNewsletterMail();
+        $cjwMail->setTransportMethodCronjobFromIni();
+        // the editions go through the mail gate of the e-mail preferences (Exponential 6.0.15 and later)
+        $cjwMail->setMailCategory( 'newsletter' );
+
+        // process every send_item of current sendobject
+        for( $i = 0; $i < $itemsNotSend; $i += $limit)
+        {
+          //  $progressBar->advance();
+            // 4.2.0 N1: items that wait for a soft-bounce retry are left out
+            if ( $claim )
+                $sendItemList = $i === 0 ? $claimed : array();
+            else
+                $sendItemList = $deliverability ? \CjwNewsletterDeliverability::dueItems( $editionSendId, $limit )
+                                                : \CjwNewsletterEditionSendItem::fetchListSendIdAndStatus( $editionSendId, \CjwNewsletterEditionSendItem::STATUS_NEW, $limit, $offset );
+            $count = count( $sendItemList );
+
+            foreach ( $sendItemList as $sendItem )
+            {
+                $id = $sendItem->attribute('id');
+                $outputFormatId = $sendItem->attribute('output_format_id');
+                $handled[(int)$id] = true;
+
+                // ### subscription data
+                $newsletterSubscriptionObject = $sendItem->attribute('newsletter_subscription_object');
+
+                if ( is_object( $newsletterSubscriptionObject ) )
+                {
+                    $newsletterUnsubscribeHash = $newsletterSubscriptionObject->attribute('hash');
+
+                    // ### get newsletter user data through send_item_object
+                    $newsletterUserObject = $sendItem->attribute( 'newsletter_user_object' );
+
+                    if ( is_object( $newsletterUserObject ) )
+                    {
+                        $emailReceiver = $newsletterUserObject->attribute( 'email' );
+                        $emailReceiverName = $newsletterUserObject->attribute( 'email_name' );
+
+                        // ### configure hash
+                        $newsletterConfigureHash = $newsletterUserObject->attribute( 'hash' );
+
+                        // fetch html & text content of parsed outputxml from senmdobject
+                        // data of outputformate
+                        $outputStringArray = $outputFormatStringArray[$outputFormatId]['body'];
+                        $emailSubject = $outputFormatStringArray[$outputFormatId]['subject'];
+
+                        // the placeholders of this recipient: escaped in the HTML part, raw in the text part and the subject
+                        $placeholderValues = \CjwNewsletterPlaceholders::valuesForRecipient( $sendItem, $sendObject,
+                            $newsletterUnsubscribeHash, $newsletterUserObject, $personalizeContent === 1 );
+
+                        // extension point: a handler may change the subject, the bodies and the placeholder values
+                        // of this recipient, defer the item (rate limit) or close it
+                        $message = new \ArrayObject( array( 'subject' => $emailSubject, 'bodies' => $outputStringArray,
+                            'values' => $placeholderValues, 'defer' => false, 'abort' => '' ) );
+                        \CjwNewsletterExtensionPoints::call( 'itemBeforeSend', array( $message, $sendItem, $sendObject, $newsletterUserObject ) );
+                        if ( $message['defer'] )
+                        {
+                            $progressMonitor->addEntry( "[DEFERRED] $itemCounter/$itemsNotSend", "Newsletter send item {$id} left for a later run." );
+                            $totals['deferred'] = ( isset( $totals['deferred'] ) ? $totals['deferred'] : 0 ) + 1;
+                            unset( $handled[(int)$id] );
+                            $result['deferred'] = true;
+                            break 2;
+                        }
+                        if ( $message['abort'] !== '' )
+                        {
+                            $progressMonitor->addEntry( "[ABORT] $itemCounter/$itemsNotSend", "Newsletter send item {$id} closed: " . $message['abort'] );
+                            $sendItem->setAttribute( 'status', \CjwNewsletterEditionSendItem::STATUS_ABORT );
+                            $sendItem->store();
+                            $itemCounter++;
+                            continue;
+                        }
+                        $outputStringArrayNew = \CjwNewsletterPlaceholders::replaceInBodies( $message['bodies'], $message['values'] );
+                        $emailSubject = \CjwNewsletterPlaceholders::replaceInSubject( $message['subject'], $message['values'] );
+
+                        // set x-cjwnl header
+                        $cjwMail->resetExtraMailHeaders();
+                        $cjwMail->setExtraMailHeadersByNewsletterSendItem( $sendItem );
+
+                        $resultArray = $cjwMail->sendEmail( $emailSender,
+                            $emailSenderName,
+                            $emailReceiver,
+                            $emailReceiverName,
+                            $emailSubject,
+                            $outputStringArrayNew,
+                            false,
+                            'utf-8',
+                            $emailReplyTo,
+                            $emailReturnPath );
+
+                        $sendResult = $resultArray['send_result'];
+
+                        if ( !empty( $resultArray['empty_body'] ) )
+                        {
+                            // the edition rendered nothing (the output is fixed when the send is made): a fault of
+                            // the list, not of the address; nobody is bounced, the items stay open until the send is aborted
+                            $progressMonitor->addEntry( "[EMPTY] $itemCounter/$itemsNotSend",
+                                "Newsletter send item {$id} not sent: the edition has no content; send stopped. Abort the send, check the main siteaccess of the list and send the edition again." );
+                            $totals['failed']++;
+                            unset( $handled[(int)$id] );
+                            $result['held'] = true;
+                            break 2;
+                        }
+                        if ( !empty( $resultArray['blocked'] ) )
+                        {
+                            // the person's e-mail preferences refuse it (all optional e-mail off, the
+                            // newsletters off, a suppressed address): the item is closed, the user is not bounced
+                            $progressMonitor->addEntry( "[BLOCKED] $itemCounter/$itemsNotSend",
+                                "Newsletter send item {$id} not sent: refused by the e-mail preferences." );
+                            $totals['blocked'] = ( isset( $totals['blocked'] ) ? $totals['blocked'] : 0 ) + 1;
+                            $sendItem->setAttribute( 'status',
+                                \CjwNewsletterEditionSendItem::STATUS_ABORT );
+                            $sendItem->store();
+                        }
+                        else if ( $sendResult === true )
+                        {
+                            // emal was send
+                            $progressMonitor->addEntry( "[SEND] $itemCounter/$itemsNotSend",
+                                "Newsletter send item {$id} processed. " );
+
+                            // wenn ok als versendet markieren
+                            $totals['sent']++;
+                            $result['sent']++;
+                            $sendItem->setAttribute( 'status',
+                                \CjwNewsletterEditionSendItem::STATUS_SEND );
+                            $sendItem->store();
+                        }
+                        else if ( $deliverability && \CjwNewsletterBounce::sendFailed( $sendItem, $resultArray ) )
+                        {
+                            // 4.2.0 N1: a temporary refusal waits for its retry, a permanent one is a hard bounce
+                            $progressMonitor->addEntry( "[RETRY] $itemCounter/$itemsNotSend",
+                                "Newsletter send item {$id} refused: " . ( (int)$sendItem->attribute( 'status' ) === \CjwNewsletterEditionSendItem::STATUS_NEW
+                                    ? 'sent again after ' . date( 'Y-m-d H:i', (int)$sendItem->attribute( 'next_retry' ) ) : 'hard bounce' ) . '.' );
+                            $totals['failed']++;
+                        }
+                        else
+                        {
+                            // error execption
+                            $exception = $resultArray['send_result'];
+                            $progressMonitor->addEntry( "[FAILED] $itemCounter/$itemsNotSend",
+                                "Newsletter send item {$id} failed, abort and bounce newsletter user." );
+                            // abort item if mail returns directly e.g. mailbox not found
+                            $totals['failed']++;
+                            $sendItem->setAttribute( 'status',
+                                \CjwNewsletterEditionSendItem::STATUS_ABORT );
+                            $sendItem->store();
+
+                            // bounce send Item
+                            $sendItem->setBounced();
+
+                            // bounc nl user
+                            $newsletterUser = $sendItem->attribute( 'newsletter_user_object' );
+                            if ( is_object( $newsletterUser ) )
+                            {
+                                $isHardBounce = false;
+                                // bounce nl user
+                                $newsletterUser->setBounced( $isHardBounce );
+                            }
+                        }
+
+                        // extension point: e.g. the rate counters, the A/B counts
+                        \CjwNewsletterExtensionPoints::call( 'itemSent', array( $sendItem, $sendObject, $resultArray ) );
+                    }
+
+                    // newsletter user object not available anymore => abort
+                    else
+                    {
+                        // if object is not available anymore because of removal got to next item
+                        $progressMonitor->addEntry( "[FAILED] $itemCounter/$itemsNotSend", "Newsletter send item {$id} failed - newsletter_user_object not available aborting. " );
+                        // abort item if mail returns directly e.g. mailbox not found
+                        $totals['failed']++;
+                        $sendItem->setAttribute( 'status', \CjwNewsletterEditionSendItem::STATUS_ABORT );
+                        $sendItem->store();
+                    }
+
+                }
+                else
+                {
+                    // if object is not available anymore because of removal got to next item
+                    $progressMonitor->addEntry( "[FAILED] $itemCounter/$itemsNotSend", "Newsletter send item {$id} failed - newsletter_subscription_object not available. " );
+                    // abort item if mail returns directly e.g. mailbox not found
+                    $totals['failed']++;
+                        $sendItem->setAttribute( 'status', \CjwNewsletterEditionSendItem::STATUS_ABORT );
+                    $sendItem->store();
+                }
+
+                // parse output_xml with user_content, normal or personalizied?
+                // create email
+                // send email
+
+                $itemCounter++;
+                if ( $onItem !== null )
+                    call_user_func( $onItem, $itemCounter - 1 );
+
+                // wait for 2/10 seconds
+                // no, we do not sleep - we do work
+                // usleep( 200000 );
+            }
+        }
+
+        // claimed items this run did not get to (a handler deferred) are given back
+        if ( $claim && $batch && $claimed )
+        {
+            $left = array();
+            foreach ( $claimed as $item )
+                if ( !isset( $handled[(int)$item->attribute( 'id' )] ) )
+                    $left[] = (int)$item->attribute( 'id' );
+            \CjwNewsletterDeliverability::releaseItems( $editionSendId, (int)$batch->attribute( 'id' ), $left );
+        }
+
+        // 4.2.0 N1: the batch is closed (done, or paused to be resumed by the next run) and counted against the rate limits
+        if ( $deliverability )
+        {
+            \CjwNewsletterDeliverability::endBatch( $sendObject );
+        }
+
+        // all send_items of sendobject are send? if yes set status == PROCESS_FINISHED
+        $sendObject->sync();
+        $sendItemsStatistic = $sendObject->attribute('send_items_statistic');
+
+        $itemsCountAll = $sendItemsStatistic['items_count'];
+        $itemsSend = $sendItemsStatistic['items_send'];
+        $itemsNotSend = $sendItemsStatistic['items_not_send'];
+        $itemsAbort = $sendItemsStatistic['items_abort'];
+
+        // if all objects send or abort than finish processing an archive (items of unknown outcome count as done,
+        // items still being sent by another batch do not)
+        if ( \CjwNewsletterEditionSend::completeFrom( $sendItemsStatistic ) )
+        {
+            // if ok, set status == STATUS_MAILQUEUE_PROCESS_FINISHED
+            $totals['finished']++;
+            $result['finished'] = true;
+            $sendObject->setAttribute('status', \CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED  );
+            $sendObject->store();
+
+            $message = "Status set: editonSend  STATUS_MAILQUEUE_PROCESS_FINISHED";
+            $cli->output( $message );
+        }
+
+        return $result;
+    }
+
 }
 
 ?>

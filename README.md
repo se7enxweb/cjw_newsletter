@@ -365,6 +365,22 @@ also run on their own. A crontab that sends every five minutes:
 The [welcome series](doc/series.md) need no cron part of their own: the due steps are sent at the start of
 `cjw_newsletter_mailqueue_create`, and their mails go out in the next send run.
 
+### Sending through the job queue
+
+With the job queue `expqueue` (package `se7enxweb/expqueue`, optional) the sends can be delivered by its workers
+instead of the cron: the queue of a send is created as soon as it is due, each send is sent batch by batch by one
+job, sends of different transports run side by side, and every mail is sent at most once (an item whose worker
+stopped is shown as "unknown outcome" and waits for an administrator's "Send again" or "Close"). Off by default:
+
+```ini
+[QueueDeliverySettings]
+QueueDelivery=enabled
+```
+
+It takes effect only where `expqueue` is active and its tables exist; otherwise the cron parts send as before. Keep
+the cron parts: with queue delivery the send part sends nothing and makes sure every open send has its job. Details:
+[doc/queue-delivery.md](doc/queue-delivery.md).
+
 ## Console commands
 
 Every command shows its options with `--help`; most have `--dry-run`.
@@ -372,6 +388,7 @@ Every command shows its options with `--help`; most have `--dry-run`.
 ```bash
 ./console ext:cjw_newsletter:status                         # lists, subscribers, sends, outbox, problems
 ./console ext:cjw_newsletter:queue --dry-run                # the two cron parts by hand (--create-only, --send-only)
+./console ext:cjw_newsletter:queue --unknown                # items of unknown outcome (--resolve-unknown=<send> --action=resend|close)
 ./console ext:cjw_newsletter:mailbox                        # collect and parse the mail accounts
 ./console ext:cjw_newsletter:repair --dry-run               # orphaned subscriptions and mails
 ./console ext:cjw_newsletter:import                         # a CSV import uploaded in the admin
@@ -394,7 +411,7 @@ The module `newsletter` has these policy functions (`modules/newsletter/module.p
 | `admin` | Shows the admin menu of the newsletter |
 | `index` | The dashboard |
 | `subscribe`, `configure`, `unsubscribe`, `archive` | The public pages (for the Anonymous role) |
-| `preview`, `send`, `settings` | Previewing and sending editions, the settings view |
+| `preview`, `send`, `settings` | Previewing and sending editions (also "Send again" and "Close" for items of unknown outcome, `send_unknown`), the settings view |
 | `subscription_list`, `subscription_view`, `subscription_list_csvimport`, `subscription_list_csvimport_import`, `subscription_list_csvexport` | Subscriptions, their import and export |
 | `user_list`, `user_view`, `user_create`, `user_edit`, `user_remove` | Newsletter users |
 | `mailbox_list`, `mailbox_edit`, `mailbox_item_list`, `mailbox_item_view` | Mail accounts and their messages (bounces) |

@@ -596,9 +596,10 @@ class CjwNewsletterUser extends eZPersistentObject
      *
      * @param $mailTemplate
      * @param array $extraVariables more template variables, e.g. confirm_url (the link of a sign-up through the API)
+     * @param bool $retry hand a temporary failure to the job queue (queue delivery); false for the job's own send
      * @return unknown_type
      */
-    function sendSubcriptionMail( $mailTemplate, array $extraVariables = array() )
+    function sendSubcriptionMail( $mailTemplate, array $extraVariables = array(), $retry = true )
     {
         $tplResource = eZTemplateDesignResource::instance();
         $ini = eZINI::instance( 'site.ini' );
@@ -650,6 +651,13 @@ class CjwNewsletterUser extends eZPersistentObject
                                           'utf-8',
                                           $emailReplyTo,
                                           $emailReturnPath );
+        // with queue delivery a temporary failure is not lost: a job sends the mail again (ids only in the job)
+        if ( $retry && is_array( $sendResult ) && class_exists( 'CjwNewsletterQueueDelivery' ) )
+        {
+            $mail = CjwNewsletterQueueDelivery::mailOfTemplate( $mailTemplate );
+            if ( $mail !== null )
+                CjwNewsletterQueueDelivery::retrySubscriptionMail( (int)$this->attribute( 'id' ), $mail, $sendResult );
+        }
         return $sendResult;
     }
 
@@ -1056,18 +1064,19 @@ class CjwNewsletterUser extends eZPersistentObject
     {
         $db = eZDB::instance();
         $conds = array();
-        $search = CjwNewsletterUI::searchCondition( $q, array( 'cjwnl_user.email', 'cjwnl_user.first_name', 'cjwnl_user.last_name', 'cjwnl_user.organisation' ) );
+        // one table: the columns without it (MongoDB matches nothing for table.column in these conditions)
+        $search = CjwNewsletterUI::searchCondition( $q, array( 'email', 'first_name', 'last_name', 'organisation' ) );
         if ( $search !== '' )
         {
             $conds[] = $search;
         }
         if ( $statusArray )
         {
-            $conds[] = 'cjwnl_user.status IN ( ' . implode( ',', array_map( 'intval', $statusArray ) ) . ' )';
+            $conds[] = 'status IN ( ' . implode( ',', array_map( 'intval', $statusArray ) ) . ' )';
         }
         if ( (int)$listContentObjectId )
         {
-            $conds[] = 'cjwnl_user.id IN ( SELECT newsletter_user_id FROM cjwnl_subscription WHERE list_contentobject_id = ' . (int)$listContentObjectId . ' )';
+            $conds[] = 'id IN ( SELECT newsletter_user_id FROM cjwnl_subscription WHERE list_contentobject_id = ' . (int)$listContentObjectId . ' )';
         }
         $where = $conds ? ' AND ' . implode( ' AND ', $conds ) : null;
 
