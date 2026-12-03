@@ -61,6 +61,12 @@ consent text has changed".
 - Added: The workflow .github/workflows/engines.yml installs a site with the newsletter on SQLite, PostgreSQL,
   MongoDB, MariaDB, MySQL, Oracle and SQL Server and runs the package tests, the kernel's live suite, the schema check
   and the upgrade check on each.
+- Fixed: The mailbox item view shows the lists of a parse result (the bounce classification and its addresses) as
+  text instead of a PHP warning "Array to string conversion".
+- Fixed: The bounce count of a send is a number on every database.
+- Fixed: The user and blacklist lists of the administration count their rows on MongoDB.
+- Fixed: A send whose edition renders nothing stops with queue delivery and claims as it does without them (4.3.6):
+  nobody is bounced and the claimed items are given back.
 
 4.3.6
 =====
