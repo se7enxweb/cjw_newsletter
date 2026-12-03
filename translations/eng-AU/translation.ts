@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</translatio
         <translation>This link is not valid (any more).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>The AI service is not available.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>You may not use the AI service.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>You may not use the model of the AI service.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>The AI service is not configured correctly.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>The AI service may not be used for this edition: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>The AI service gave no answer.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>The AI service gave no usable proposals. Try again.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>The answer of the AI service could not be read.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>The request to the AI service failed.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>The AI review found nothing.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>The edition is longer than the review limit: only the first %count characters were reviewed.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>The edition could not be found.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>The edition could not be rendered.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>This is not a newsletter edition.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Only POST requests are accepted.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Unknown command.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>You may not send newsletters.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Copy check: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>unknown</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>The subject has %length characters; more than %limit are often cut off on phones.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>The preheader (class %class) has %length characters; recommended are at most %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>The skin has no preheader (an element with the class %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>No unsubscribe link.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>The required text "%text" is missing (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>An image has no alternative text.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>A link has no target.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>The link check found this address not valid (last checked: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>The link check has not checked this address yet.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>The subject is mostly in capitals, which spam filters often punish.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>The subject has %count exclamation marks; more than %limit often trigger spam filters.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>The HTML version has images but only %count characters of text (at least %limit recommended).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>The field "%field" of "%object" still holds AI text nobody has checked.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Copy check</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>The copy check found nothing.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Finding</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Output format</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Where</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>blocks the send</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>note</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>warning</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>the edition</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — check</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Use</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Asking the AI service …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>spelling</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>grammar</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tone</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam filter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>unclear</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Subject proposals</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>The AI service proposes subjects for the A/B test from the edition's content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Propose subjects</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Every subject variant holds text: empty one to use a proposal.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI review</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Language</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Review the text</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Only the edition's own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI proposal</translation>
+    </message>
+</context>
 </TS>

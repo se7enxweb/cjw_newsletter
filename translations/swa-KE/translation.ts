@@ -7772,4 +7772,251 @@ Ikiwa hukutuma ombi hili, puuza barua hii: hakuna kinachobadilika.</translation>
         <translation>Kiungo hiki si halali (tena).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Huduma ya AI haipatikani.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Huruhusiwi kutumia huduma ya AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Huruhusiwi kutumia modeli ya huduma ya AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Huduma ya AI haijasanidiwa ipasavyo.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Huduma ya AI haiwezi kutumika kwa toleo hili: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Huduma ya AI haikutoa jibu.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Huduma ya AI haikutoa mapendekezo yanayofaa. Jaribu tena.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Jibu la huduma ya AI halikuweza kusomwa.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ombi kwa huduma ya AI limeshindwa.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ukaguzi wa AI haukupata chochote.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Toleo ni refu kuliko kikomo cha ukaguzi: ni herufi %count za kwanza tu zilizokaguliwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Toleo halikupatikana.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Toleo halikuweza kuonyeshwa.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Hili si toleo la jarida.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Maombi ya POST pekee ndiyo yanakubaliwa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Amri isiyojulikana.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Huruhusiwi kutuma majarida.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Ukaguzi wa maandishi: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>haijulikani</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mada ina herufi %length; zaidi ya %limit mara nyingi hukatwa kwenye simu.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Kichwa cha awali (darasa %class) kina herufi %length; zinapendekezwa zisizidi %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Mandhari haina kichwa cha awali (kipengele chenye darasa %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Hakuna kiungo cha kujiondoa.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Maandishi yanayohitajika "%text" hayapo (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Picha moja haina maandishi mbadala.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Kiungo kimoja hakina lengo.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Ukaguzi wa viungo umeona anwani hii si halali (ilikaguliwa mwisho: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Ukaguzi wa viungo bado haujakagua anwani hii.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mada imeandikwa zaidi kwa herufi kubwa, jambo ambalo vichujio vya barua taka huadhibu mara nyingi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mada ina alama za mshangao %count; zaidi ya %limit mara nyingi huamsha vichujio vya barua taka.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Toleo la HTML lina picha lakini lina herufi %count tu za maandishi (zinapendekezwa angalau %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Sehemu "%field" ya "%object" bado ina maandishi ya AI ambayo hakuna aliyeyakagua.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Ukaguzi wa maandishi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Sawa</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ukaguzi wa maandishi haukupata chochote.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Matokeo ni maonyo na hayazuii utumaji, isipokuwa msimamizi amefanya ukaguzi fulani kuwa wa kuzuia. Utumaji wa majaribio hauzuiwi kamwe.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Tokeo</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Umbizo la towe</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wapi</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>huzuia utumaji</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>dokezo</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>onyo</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>toleo</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kagua</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Tumia</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Inauliza huduma ya AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>tahajia</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>sarufi</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>mtindo</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>kichujio cha barua taka</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>haieleweki</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mapendekezo ya mada</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Huduma ya AI hupendekeza mada kwa jaribio la A/B kutokana na maudhui ya toleo. Tumia huweka pendekezo katika kibadala cha kwanza cha mada kilicho tupu; hakuna ulichoandika kinachobadilishwa. Kagua kila pendekezo kabla ya kutuma.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Pendekeza mada</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Kila kibadala cha mada kina maandishi: futa kimoja ili kutumia pendekezo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Ukaguzi wa AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Huduma ya AI hukagua maandishi kwa tahajia, sarufi, mtindo na maneno yasiyopendwa na vichujio vya barua taka. Matokeo ni vidokezo; hakuna kinachobadilishwa katika toleo.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Lugha</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Kagua maandishi</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ni maudhui ya toleo lenyewe pekee yanayotumwa kwa huduma ya AI, pamoja na vishika nafasi ambavyo havijatatuliwa; hakuna data ya wanaojisajili.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Pendekezo la AI</translation>
+    </message>
+</context>
 </TS>

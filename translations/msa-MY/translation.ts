@@ -7772,4 +7772,251 @@ Jika anda tidak menghantar permintaan ini, abaikan mel ini: tiada apa-apa yang b
         <translation>Pautan ini tidak (lagi) sah.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Perkhidmatan AI tidak tersedia.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Anda tidak dibenarkan menggunakan perkhidmatan AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Anda tidak dibenarkan menggunakan model perkhidmatan AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Perkhidmatan AI tidak dikonfigurasikan dengan betul.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Perkhidmatan AI tidak boleh digunakan untuk edisi ini: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Perkhidmatan AI tidak memberikan jawapan.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Perkhidmatan AI tidak memberikan cadangan yang boleh digunakan. Cuba lagi.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Jawapan perkhidmatan AI tidak dapat dibaca.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Permintaan kepada perkhidmatan AI gagal.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Semakan AI tidak menemui apa-apa.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Edisi lebih panjang daripada had semakan: hanya %count aksara pertama disemak.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Edisi tidak ditemui.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Edisi tidak dapat dipaparkan.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ini bukan edisi surat berita.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Hanya permintaan POST diterima.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Arahan tidak diketahui.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Anda tidak dibenarkan menghantar surat berita.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Semakan teks: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>tidak diketahui</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Subjek mempunyai %length aksara; lebih daripada %limit sering dipotong pada telefon.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Prapengepala (kelas %class) mempunyai %length aksara; disyorkan paling banyak %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Kulit tiada prapengepala (elemen dengan kelas %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Tiada pautan nyahlanggan.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Teks wajib "%text" tiada (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Satu imej tiada teks alternatif.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Satu pautan tiada sasaran.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Semakan pautan mendapati alamat ini tidak sah (kali terakhir disemak: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Semakan pautan belum menyemak alamat ini.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Subjek kebanyakannya dalam huruf besar, yang sering dihukum oleh penapis spam.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Subjek mempunyai %count tanda seru; lebih daripada %limit sering mencetuskan penapis spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Versi HTML mempunyai imej tetapi hanya %count aksara teks (disyorkan sekurang-kurangnya %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Medan "%field" bagi "%object" masih mengandungi teks AI yang belum disemak sesiapa.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Semakan teks</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Semakan teks tidak menemui apa-apa.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Penemuan ialah amaran dan tidak menghentikan penghantaran, melainkan pentadbir menjadikan sesuatu semakan menyekat. Penghantaran ujian tidak pernah dihentikan.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Penemuan</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format output</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Di mana</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>menyekat penghantaran</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nota</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>amaran</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>edisi</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — semak</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Guna</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Bertanya kepada perkhidmatan AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>ejaan</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>tatabahasa</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>nada</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>penapis spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>tidak jelas</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Cadangan subjek</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Perkhidmatan AI mencadangkan subjek untuk ujian A/B daripada kandungan edisi. Guna meletakkan cadangan ke dalam varian subjek kosong yang pertama; tiada apa-apa yang anda taip diganti. Semak setiap cadangan sebelum menghantar.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Cadangkan subjek</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Setiap varian subjek mengandungi teks: kosongkan satu untuk menggunakan cadangan.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Semakan AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Perkhidmatan AI menyemak teks untuk ejaan, tatabahasa, nada dan perkataan yang tidak disukai penapis spam. Penemuan hanyalah petunjuk; tiada apa-apa diubah dalam edisi.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Bahasa</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Semak teks</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Hanya kandungan edisi itu sendiri dihantar kepada perkhidmatan AI, dengan pemegang tempat yang belum diselesaikan; tiada data pelanggan.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Cadangan AI</translation>
+    </message>
+</context>
 </TS>

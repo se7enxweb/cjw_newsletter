@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>此連結無效（或已失效）。</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI 服務無法使用。</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>您無權使用 AI 服務。</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>您無權使用 AI 服務的模型。</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI 服務設定不正確。</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>此期次不得使用 AI 服務：%reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI 服務沒有回答。</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI 服務沒有提供可用的建議。請再試一次。</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>無法讀取 AI 服務的回答。</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>對 AI 服務的請求失敗。</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI 審閱沒有發現任何問題。</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>期次超過審閱長度上限：只審閱了前 %count 個字元。</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>找不到該期次。</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>無法轉譯該期次。</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>這不是電子報期次。</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>只接受 POST 請求。</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>未知的指令。</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>您無權傳送電子報。</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>文字檢查：%finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>不明</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>主旨有 %length 個字元；超過 %limit 個在手機上常被截斷。</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>預覽文字（類別 %class）有 %length 個字元；建議最多 %limit 個。</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>版面樣式沒有預覽文字（類別為 %class 的元素）。</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>沒有取消訂閱連結。</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>缺少必要文字「%text」（%part）。</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>有圖片沒有替代文字。</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>有連結沒有目標。</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>連結檢查發現此位址無效（上次檢查：%checked）。</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>連結檢查尚未檢查此位址。</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>主旨大多為大寫字母，垃圾郵件篩選器常會因此扣分。</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>主旨有 %count 個驚嘆號；超過 %limit 個常會觸發垃圾郵件篩選器。</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML 版本有圖片，但只有 %count 個字元的文字（建議至少 %limit 個）。</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>「%object」的欄位「%field」仍含有無人檢查過的 AI 文字。</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>文字檢查</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>確定</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>文字檢查沒有發現任何問題。</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>檢查結果屬於警告，不會阻止傳送，除非管理員將某項檢查設為封鎖。測試傳送永遠不會被阻止。</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>檢查結果</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>輸出格式</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>阻止傳送</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>提示</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>期次</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — 檢查</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>使用</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>正在詢問 AI 服務…</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>拼字</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>文法</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>語氣</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>垃圾郵件篩選器</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>不清楚</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>主旨建議</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI 服務根據期次內容為 A/B 測試建議主旨。「使用」會將建議放入第一個空白的主旨變體；您輸入的內容不會被取代。傳送前請檢查每一則建議。</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>建議主旨</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>每個主旨變體都有文字：請清空其中一個以使用建議。</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI 審閱</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI 服務審閱文字的拼字、文法、語氣，以及垃圾郵件篩選器不喜歡的用語。檢查結果僅為提示；期次中不會變更任何內容。</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>語言</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>審閱文字</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>只有期次本身的內容（預留位置未解析）會傳送給 AI 服務；不傳送任何訂閱者資料。</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI 建議</translation>
+    </message>
+</context>
 </TS>

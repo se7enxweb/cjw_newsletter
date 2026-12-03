@@ -7772,4 +7772,251 @@ Bw&apos;obadde totuweerezza kusaba kuno, tossaayo mwoyo ku bubaka buno: tewali k
         <translation>Enkolagana eno tekyakola.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Empeereza ya AI tefunika.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Tokkirizibwa kukozesa mpeereza ya AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Tokkirizibwa kukozesa ngeri ya mpeereza ya AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Empeereza ya AI tetegekeddwa bulungi.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Empeereza ya AI teyinza kukozesebwa ku kifulumizibwa kino: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Empeereza ya AI teyazzeemu.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Empeereza ya AI teyawadde birowoozo bikozesebwa. Gezaako nate.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Okuddamu kw'empeereza ya AI tekwasobodde kusomebwa.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Okusaba eri empeereza ya AI kulemye.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Okwekenneenya kwa AI tekwazudde kintu.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Ekifulumizibwa kiwanvuye okusinga ekkomo ly'okwekenneenya: ennukuta %count ezisooka zokka ze zeekenneenyezeddwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Ekifulumizibwa tekizuuliddwa.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Ekifulumizibwa tekyasobodde kulagibwa.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Kino si kifulumizibwa kya bbaluwa ya mawulire.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Okusaba kwa POST kwokka kwe kukkirizibwa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Ekiragiro ekitamanyiddwa.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Tokkirizibwa kuweereza bbaluwa za mawulire.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Okukebera ebiwandiiko: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>tekimanyiddwa</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Omutwe gulina ennukuta %length; ezisukka %limit zitera okusalibwako ku masimu.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Omutwe ogusooka (kiraasi %class) gulina ennukuta %length; kiweebwa amagezi obutasukka %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Endabika terina mutwe gusooka (ekitundu ekirina kiraasi %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Tewali nkolagana ya kweggyamu.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Ebiwandiiko ebyetaagisa "%text" tebiriiwo (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Ekifaananyi kimu tekirina biwandiiko bikifaanana.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Enkolagana emu terina gy'egenda.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Okukebera enkolagana kuzudde nti endagiriro eno tekola (okukebera okusembayo: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Okukebera enkolagana tekunnakebera ndagiriro eno.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Omutwe guwandiikiddwa nnyo mu nnukuta ennene, ekintu ebisengejja bya spam kye bitera okubonereza.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Omutwe gulina obubonero bw'okwewuunya %count; obusukka %limit butera okuzuukusa ebisengejja bya spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Enkyusa ya HTML erina ebifaananyi naye ennukuta %count zokka ez'ebiwandiiko (kiweebwa amagezi waakiri %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Ekifo "%field" eky'"%object" kikyalimu ebiwandiiko bya AI ebitannakeberwa muntu.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Okukebera ebiwandiiko</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Kale</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Okukebera ebiwandiiko tekwazudde kintu.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Ebizuuliddwa kulabula era tebiyimiriza kuweereza, okuggyako nga omuddukanya akoze okukebera okumu okuziyiza. Okuweereza okw'okugezesa tekuyimirizibwa n'akatono.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Ekizuuliddwa</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Engeri ya kufulumya</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wa</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>kiziyiza okuweereza</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ekijjukizo</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>okulabula</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ekifulumizibwa</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — kebera</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Kozesa</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Tubuuza empeereza ya AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>empandiika</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ensengeka y'olulimi</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>eddoboozi</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ekisengejja kya spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>tekitegeerekeka</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Ebirowoozo by'omutwe</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Empeereza ya AI eteesa emitwe egy'okugezesa A/B okuva mu bikirimu by'ekifulumizibwa. Kozesa eteeka ekirowoozo mu ngeri y'omutwe esooka etaliiko kintu; tewali kye wawandiise kikyusibwa. Kebera buli kirowoozo nga tonnaweereza.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Teesa emitwe</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Buli ngeri y'omutwe erimu ebiwandiiko: ggyamu emu okukozesa ekirowoozo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Okwekenneenya kwa AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Empeereza ya AI yeekenneenya ebiwandiiko ku mpandiika, ensengeka y'olulimi, eddoboozi n'ebigambo ebisengejja bya spam bye bitaagala. Ebizuuliddwa magezi bugezi; tewali kikyusibwa mu kifulumizibwa.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Olulimi</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Ekenneenya ebiwandiiko</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ebiri mu kifulumizibwa kyokka bye biweerezebwa eri empeereza ya AI, n'ebifo ebikuumiddwa nga tebinnagonjoolwa; tewali bikwata ku bewandiisa.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Ekirowoozo kya AI</translation>
+    </message>
+</context>
 </TS>

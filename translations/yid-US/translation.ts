@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>דער לינק איז ניט (מער) גילטיק.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>די קי־סערוויס איז ניט פֿאַראַן.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>איר טאָרט ניט נוצן די קי־סערוויס.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>איר טאָרט ניט נוצן דעם מאָדעל פֿון דער קי־סערוויס.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>די קי־סערוויס איז ניט ריכטיק אײַנגעשטעלט.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>די קי־סערוויס טאָר מען ניט נוצן פֿאַר דער אויסגאַבע: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>די קי־סערוויס האָט ניט געגעבן קיין ענטפֿער.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>די קי־סערוויס האָט ניט געגעבן קיין ניצלעכע פֿאָרשלאָגן. פּרוּווט ווידער.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>מען האָט ניט געקענט לייענען דעם ענטפֿער פֿון דער קי־סערוויס.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>די בקשה צו דער קי־סערוויס איז דורכגעפֿאַלן.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>די קי־דורכקוק האָט גאָרנישט געפֿונען.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>די אויסגאַבע איז לענגער ווי די דורכקוק־גרענעץ: נאָר די ערשטע %count אותיות זענען דורכגעקוקט געוואָרן.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>מען האָט ניט געפֿונען די אויסגאַבע.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>מען האָט ניט געקענט אויסשטעלן די אויסגאַבע.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>דאָס איז ניט קיין נײַעס־בריוו־אויסגאַבע.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>מען נעמט אָן נאָר POST־בקשות.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>אומבאַקאַנטער באַפֿעל.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>איר טאָרט ניט שיקן נײַעס־בריוו.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>טעקסט־קאָנטראָל: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>אומבאַקאַנט</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>די טעמע האָט %length אותיות; מער ווי %limit ווערן אויף טעלעפֿאָנען אָפֿט אָפּגעשניטן.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>דער פֿאָרקאָפּ (קלאַס %class) האָט %length אותיות; מען רעקאָמענדירט ניט מער ווי %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>דאָס אויסזען האָט ניט קיין פֿאָרקאָפּ (אַן עלעמענט מיט דעם קלאַס %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>קיין אָפּשרײַב־לינק.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>דער נייטיקער טעקסט „%text“ פֿעלט (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>אַ בילד האָט ניט קיין אַלטערנאַטיוון טעקסט.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>אַ לינק האָט ניט קיין ציל.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>די לינק־קאָנטראָל האָט געפֿונען אַז דער אַדרעס איז ניט גילטיק (לעצטע קאָנטראָל: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>די לינק־קאָנטראָל האָט נאָך ניט קאָנטראָלירט דעם אַדרעס.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>די טעמע איז מערסטנס אין גרויסע אותיות, וואָס ספּאַם־פֿילטערס באַשטראָפֿן אָפֿט.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>די טעמע האָט %count אויסרוף־צייכנס; מער ווי %limit צינדן אָפֿט אָן ספּאַם־פֿילטערס.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>די HTML־ווערסיע האָט בילדער, אָבער נאָר %count אותיות טעקסט (מען רעקאָמענדירט כאָטש %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>דאָס פֿעלד „%field“ פֿון „%object“ האָט נאָך אַלץ קי־טעקסט וואָס קיינער האָט ניט קאָנטראָלירט.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>טעקסט־קאָנטראָל</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>גוט</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>די טעקסט־קאָנטראָל האָט גאָרנישט געפֿונען.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>געפֿינסן זענען וואָרנונגען און שטעלן ניט אָפּ דאָס שיקן, סײַדן דער אַדמיניסטראַטאָר האָט געמאַכט אַ קאָנטראָל בלאָקירנדיק. אַ פּרוּוו־שיקונג ווערט קיין מאָל ניט אָפּגעשטעלט.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>געפֿינס</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>אויסגאַבע־פֿאָרמאַט</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>וווּ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>בלאָקירט דאָס שיקן</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>באַמערקונג</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>וואָרנונג</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>די אויסגאַבע</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>קי — קאָנטראָלירן</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>נוצן</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>מען פֿרעגט די קי־סערוויס …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>אויסלייג</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>גראַמאַטיק</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>טאָן</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>ספּאַם־פֿילטער</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ניט קלאָר</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>טעמע־פֿאָרשלאָגן</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>די קי־סערוויס שלאָגט פֿאָר טעמעס פֿאַרן A/B־פּרוּוו פֿון דעם אינהאַלט פֿון דער אויסגאַבע. נוצן שטעלט אַ פֿאָרשלאָג אין דעם ערשטן ליידיקן טעמע־וואַריאַנט; גאָרנישט וואָס איר האָט אַרײַנגעשריבן ווערט פֿאַרביטן. קאָנטראָלירט יעדן פֿאָרשלאָג איידער איר שיקט.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>פֿאָרשלאָגן טעמעס</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>יעדער טעמע־וואַריאַנט האָט טעקסט: מאַכט איינעם ליידיק כּדי צו נוצן אַ פֿאָרשלאָג.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>קי־דורכקוק</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>די קי־סערוויס קוקט דורך דעם טעקסט אויף אויסלייג, גראַמאַטיק, טאָן און פֿאָרמולירונגען וואָס ספּאַם־פֿילטערס האָבן ניט ליב. די געפֿינסן זענען אָנווײַזונגען; גאָרנישט ווערט געביטן אין דער אויסגאַבע.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>שפּראַך</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>דורכקוקן דעם טעקסט</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>נאָר דער אייגענער אינהאַלט פֿון דער אויסגאַבע ווערט געשיקט צו דער קי־סערוויס, מיט די פּלאַצהאַלטערס ניט אויפֿגעלייזט; קיין דאַטן פֿון אַבאָנענטן.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>קי־פֿאָרשלאָג</translation>
+    </message>
+</context>
 </TS>

@@ -7772,4 +7772,251 @@ Kung hindi ikaw ang nagpadala ng kahilingang ito, huwag pansinin ang mail na ito
         <translation>Hindi (na) wasto ang link na ito.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Hindi magagamit ang serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Hindi ka pinapayagang gamitin ang serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Hindi ka pinapayagang gamitin ang modelo ng serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Hindi tama ang pagka-configure ng serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Hindi maaaring gamitin ang serbisyo ng AI para sa edisyong ito: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Walang ibinigay na sagot ang serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Walang magagamit na mungkahi ang serbisyo ng AI. Subukang muli.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Hindi mabasa ang sagot ng serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Nabigo ang kahilingan sa serbisyo ng AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Walang nakita ang pagsusuri ng AI.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Mas mahaba ang edisyon kaysa sa limitasyon ng pagsusuri: ang unang %count na karakter lamang ang nasuri.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Hindi makita ang edisyon.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Hindi ma-render ang edisyon.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Hindi ito edisyon ng newsletter.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Mga kahilingang POST lamang ang tinatanggap.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Hindi kilalang utos.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Hindi ka pinapayagang magpadala ng mga newsletter.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Pagsusuri ng teksto: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>hindi alam</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>May %length na karakter ang paksa; madalas naputol sa mga telepono ang higit sa %limit.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>May %length na karakter ang preheader (class %class); inirerekomenda ang hanggang %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Walang preheader ang skin (isang element na may class na %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Walang unsubscribe link.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Kulang ang kinakailangang tekstong "%text" (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>May larawang walang alternatibong teksto.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>May link na walang target.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Nakita ng pagsusuri ng link na hindi wasto ang address na ito (huling sinuri: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Hindi pa nasusuri ng pagsusuri ng link ang address na ito.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Halos puro malalaking titik ang paksa, na madalas pinaparusahan ng mga spam filter.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>May %count tandang padamdam ang paksa; madalas nagpapagana ng mga spam filter ang higit sa %limit.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>May mga larawan ang bersyong HTML pero %count na karakter lamang ng teksto (inirerekomenda ang hindi bababa sa %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Ang field na "%field" ng "%object" ay may laman pang tekstong AI na wala pang nagsusuri.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Pagsusuri ng teksto</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Walang nakita ang pagsusuri ng teksto.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Mga babala ang mga natuklasan at hindi nito pinipigilan ang pagpapadala, maliban kung ginawang humaharang ng administrator ang isang pagsusuri. Hindi kailanman pinipigilan ang test na padala.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Natuklasan</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Format ng output</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Saan</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>hinaharang ang pagpapadala</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>tala</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>babala</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ang edisyon</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — suriin</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Gamitin</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Tinatanong ang serbisyo ng AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>baybay</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramatika</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tono</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam filter</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>malabo</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Mga mungkahing paksa</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Nagmumungkahi ang serbisyo ng AI ng mga paksa para sa A/B test mula sa nilalaman ng edisyon. Inilalagay ng Gamitin ang mungkahi sa unang bakanteng bersyon ng paksa; walang papalitan sa iyong tinype. Suriin ang bawat mungkahi bago magpadala.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Magmungkahi ng mga paksa</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>May teksto ang bawat bersyon ng paksa: bakantehin ang isa para gumamit ng mungkahi.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Pagsusuri ng AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Sinusuri ng serbisyo ng AI ang teksto para sa baybay, gramatika, tono at mga salitang ayaw ng mga spam filter. Mga pahiwatig lamang ang mga natuklasan; walang binabago sa edisyon.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Wika</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Suriin ang teksto</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ang sariling nilalaman lamang ng edisyon ang ipinapadala sa serbisyo ng AI, na hindi pinapalitan ang mga placeholder; walang data ng mga subscriber.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Mungkahi ng AI</translation>
+    </message>
+</context>
 </TS>

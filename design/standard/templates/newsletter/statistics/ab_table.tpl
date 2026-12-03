@@ -14,7 +14,7 @@
     {foreach $test.variants as $v sequence array( 'bglight', 'bgdark' ) as $seq}
     <tr class="{$seq} nl-stat-variant{if $v.winner} is-winner{/if}">
         <td>{$v.key|wash}{if $v.winner} <span class="nl-pill is-ok">{'winner'|i18n( $cjwnl_ab_i18n )}</span>{/if}</td>
-        <td class="nl-wrap">{$v.subject|wash}{if $v.own_subject} <span class="nl-muted">({"the edition's subject"|i18n( $cjwnl_ab_i18n )})</span>{/if}</td>
+        <td class="nl-wrap">{$v.subject|wash}{if $v.own_subject} <span class="nl-muted">({"the edition's subject"|i18n( $cjwnl_ab_i18n )})</span>{/if}{if eq( $v.origin, 'ai' )} <span class="nl-pill is-info">{'AI proposal'|i18n( 'cjw_newsletter/aiassist' )}</span>{/if}</td>
         <td class="nl-num">{$v.sent}</td>
         <td class="nl-num">{$v.opens}</td>
         <td class="nl-num">{$v.clicks}</td>

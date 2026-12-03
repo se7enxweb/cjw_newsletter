@@ -26,7 +26,8 @@ CREATE TABLE cjwnl_ab_variant (
   item_count INTEGER(11) NOT NULL DEFAULT '0',
   open_count INTEGER(11) NOT NULL DEFAULT '0',
   click_count INTEGER(11) NOT NULL DEFAULT '0',
-  created INTEGER(11) NOT NULL DEFAULT '0'
+  created INTEGER(11) NOT NULL DEFAULT '0',
+  origin varchar(10) NOT NULL DEFAULT 'person'
 );
 CREATE  UNIQUE INDEX cjwnl_ab_variant_test ON cjwnl_ab_variant  ( ab_test_id, variant_key );
 

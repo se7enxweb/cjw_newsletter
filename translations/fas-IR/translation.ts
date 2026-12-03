@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>این پیوند (دیگر) معتبر نیست.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>سرویس هوش مصنوعی در دسترس نیست.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>شما مجاز به استفاده از سرویس هوش مصنوعی نیستید.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>شما مجاز به استفاده از مدل سرویس هوش مصنوعی نیستید.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>سرویس هوش مصنوعی به‌درستی پیکربندی نشده است.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>سرویس هوش مصنوعی را نمی‌توان برای این شماره استفاده کرد: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>سرویس هوش مصنوعی پاسخی نداد.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>سرویس هوش مصنوعی پیشنهاد قابل استفاده‌ای نداد. دوباره تلاش کنید.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>پاسخ سرویس هوش مصنوعی خوانده نشد.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>درخواست به سرویس هوش مصنوعی ناموفق بود.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>بازبینی هوش مصنوعی چیزی پیدا نکرد.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>این شماره از حد بازبینی طولانی‌تر است: فقط %count نویسهٔ نخست بازبینی شد.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>شماره پیدا نشد.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>شماره نمایش داده نشد.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>این یک شمارهٔ خبرنامه نیست.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>فقط درخواست‌های POST پذیرفته می‌شوند.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>فرمان ناشناخته.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>شما مجاز به ارسال خبرنامه نیستید.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>بررسی متن: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>نامعلوم</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>موضوع %length نویسه دارد؛ بیش از %limit نویسه در تلفن‌ها اغلب بریده می‌شود.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>پیش‌سرصفحه (کلاس %class) %length نویسه دارد؛ حداکثر %limit توصیه می‌شود.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>پوسته پیش‌سرصفحه ندارد (عنصری با کلاس %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>پیوند لغو اشتراک وجود ندارد.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>متن الزامی «%text» وجود ندارد (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>یک تصویر متن جایگزین ندارد.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>یک پیوند مقصد ندارد.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>بررسی پیوندها این نشانی را نامعتبر یافت (آخرین بررسی: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>بررسی پیوندها هنوز این نشانی را بررسی نکرده است.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>موضوع بیشتر با حروف بزرگ نوشته شده است، که فیلترهای هرزنامه اغلب آن را جریمه می‌کنند.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>موضوع %count علامت تعجب دارد؛ بیش از %limit اغلب فیلترهای هرزنامه را فعال می‌کند.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>نسخهٔ HTML تصویر دارد اما فقط %count نویسه متن (دست‌کم %limit توصیه می‌شود).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>فیلد «%field» در «%object» هنوز متن هوش مصنوعی دارد که کسی آن را بررسی نکرده است.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>بررسی متن</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>تأیید</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>بررسی متن چیزی پیدا نکرد.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>یافته‌ها هشدار هستند و ارسال را متوقف نمی‌کنند، مگر اینکه مدیر یک بررسی را مسدودکننده کرده باشد. ارسال آزمایشی هرگز متوقف نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>یافته</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>قالب خروجی</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>کجا</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ارسال را مسدود می‌کند</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>یادداشت</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>هشدار</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>شماره</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>هوش مصنوعی — بررسی</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>استفاده</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>در حال پرسش از سرویس هوش مصنوعی …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>املا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>دستور زبان</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>لحن</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>فیلتر هرزنامه</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>نامشخص</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>پیشنهادهای موضوع</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>سرویس هوش مصنوعی از محتوای شماره، موضوع‌هایی برای آزمون A/B پیشنهاد می‌دهد. «استفاده» یک پیشنهاد را در نخستین گونهٔ خالی موضوع قرار می‌دهد؛ چیزی از آنچه تایپ کرده‌اید جایگزین نمی‌شود. پیش از ارسال هر پیشنهاد را بررسی کنید.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>پیشنهاد موضوع</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>همهٔ گونه‌های موضوع متن دارند: یکی را خالی کنید تا از پیشنهاد استفاده کنید.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>بازبینی هوش مصنوعی</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>سرویس هوش مصنوعی متن را از نظر املا، دستور زبان، لحن و عبارت‌هایی که فیلترهای هرزنامه نمی‌پسندند بازبینی می‌کند. یافته‌ها راهنمایی هستند؛ چیزی در شماره تغییر نمی‌کند.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>زبان</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>بازبینی متن</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>فقط محتوای خود شماره، با جای‌نگهدارهای حل‌نشده، به سرویس هوش مصنوعی فرستاده می‌شود؛ هیچ دادهٔ مشترکی فرستاده نمی‌شود.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>پیشنهاد هوش مصنوعی</translation>
+    </message>
+</context>
 </TS>

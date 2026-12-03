@@ -64,6 +64,7 @@ CREATE TABLE cjwnl_ab_variant (
   open_count INTEGER DEFAULT 0 NOT NULL,
   click_count INTEGER DEFAULT 0 NOT NULL,
   created INTEGER DEFAULT 0 NOT NULL,
+  origin VARCHAR2(10) DEFAULT 'person',
   PRIMARY KEY ( id )
 );
 

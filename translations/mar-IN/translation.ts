@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>हा दुवा वैध नाही (आता).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>एआय सेवा उपलब्ध नाही.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>तुम्हाला एआय सेवा वापरण्याची परवानगी नाही.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>तुम्हाला एआय सेवेचे मॉडेल वापरण्याची परवानगी नाही.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>एआय सेवा योग्यरित्या कॉन्फिगर केलेली नाही.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>या आवृत्तीसाठी एआय सेवा वापरता येत नाही: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>एआय सेवेने कोणतेही उत्तर दिले नाही.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>एआय सेवेने वापरण्याजोगे प्रस्ताव दिले नाहीत. पुन्हा प्रयत्न करा.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>एआय सेवेचे उत्तर वाचता आले नाही.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>एआय सेवेकडे केलेली विनंती अयशस्वी झाली.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>एआय पुनरावलोकनाला काहीही आढळले नाही.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>आवृत्ती पुनरावलोकन मर्यादेपेक्षा लांब आहे: फक्त पहिल्या %count वर्णांचे पुनरावलोकन झाले.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>आवृत्ती सापडली नाही.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>आवृत्ती रेंडर करता आली नाही.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ही वृत्तपत्रिकेची आवृत्ती नाही.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>फक्त POST विनंत्या स्वीकारल्या जातात.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>अज्ञात आदेश.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>तुम्हाला वृत्तपत्रिका पाठवण्याची परवानगी नाही.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>मजकूर तपासणी: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>अज्ञात</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>विषयात %length वर्ण आहेत; %limit पेक्षा जास्त अनेकदा फोनवर कापले जातात.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>प्रीहेडरमध्ये (क्लास %class) %length वर्ण आहेत; जास्तीत जास्त %limit ची शिफारस आहे.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>स्किनमध्ये प्रीहेडर नाही (क्लास %class असलेला घटक).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>सदस्यत्व रद्द करण्याचा दुवा नाही.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>आवश्यक मजकूर "%text" नाही (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>एका प्रतिमेला पर्यायी मजकूर नाही.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>एका दुव्याला लक्ष्य नाही.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>दुवा तपासणीला हा पत्ता अवैध आढळला (शेवटची तपासणी: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>दुवा तपासणीने अद्याप हा पत्ता तपासलेला नाही.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>विषय बहुतांश मोठ्या अक्षरांत आहे, ज्याबद्दल स्पॅम फिल्टर अनेकदा दंड करतात.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>विषयात %count उद्गारचिन्हे आहेत; %limit पेक्षा जास्त अनेकदा स्पॅम फिल्टर सुरू करतात.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML आवृत्तीत प्रतिमा आहेत पण फक्त %count वर्णांचा मजकूर आहे (किमान %limit ची शिफारस).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" च्या "%field" फील्डमध्ये अजूनही एआयचा मजकूर आहे जो कोणीही तपासलेला नाही.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>मजकूर तपासणी</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ठीक आहे</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>मजकूर तपासणीला काहीही आढळले नाही.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>निष्कर्ष हे इशारे आहेत आणि पाठवणी थांबवत नाहीत, जोपर्यंत प्रशासकाने एखादी तपासणी अडवणारी केलेली नाही. चाचणी पाठवणी कधीही थांबवली जात नाही.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>निष्कर्ष</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>आउटपुट स्वरूप</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>कुठे</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>पाठवणी अडवते</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>टीप</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>इशारा</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>आवृत्ती</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>एआय — तपासा</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>वापरा</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>एआय सेवेला विचारले जात आहे …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>शुद्धलेखन</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>व्याकरण</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>सूर</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>स्पॅम फिल्टर</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>अस्पष्ट</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>विषयाचे प्रस्ताव</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>एआय सेवा आवृत्तीच्या आशयावरून A/B चाचणीसाठी विषय सुचवते. वापरा प्रस्ताव पहिल्या रिकाम्या विषय-प्रकारात ठेवते; तुम्ही लिहिलेले काहीही बदलले जात नाही. पाठवण्यापूर्वी प्रत्येक प्रस्ताव तपासा.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>विषय सुचवा</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>प्रत्येक विषय-प्रकारात मजकूर आहे: प्रस्ताव वापरण्यासाठी एक रिकामा करा.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>एआय पुनरावलोकन</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>एआय सेवा मजकुराचे शुद्धलेखन, व्याकरण, सूर आणि स्पॅम फिल्टरना न आवडणाऱ्या शब्दरचनेसाठी पुनरावलोकन करते. निष्कर्ष हे संकेत आहेत; आवृत्तीत काहीही बदलले जात नाही.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>भाषा</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>मजकुराचे पुनरावलोकन करा</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>एआय सेवेला फक्त आवृत्तीचा स्वतःचा आशय, न सोडवलेल्या प्लेसहोल्डरसह, पाठवला जातो; सदस्यांचा कोणताही डेटा नाही.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>एआय प्रस्ताव</translation>
+    </message>
+</context>
 </TS>

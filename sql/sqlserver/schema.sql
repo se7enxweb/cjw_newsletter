@@ -36,7 +36,8 @@ CREATE TABLE cjwnl_ab_variant (
   item_count INT CONSTRAINT [DF_cjwnl_ab_variant_item_count] DEFAULT 0 NOT NULL,
   open_count INT CONSTRAINT [DF_cjwnl_ab_variant_open_count] DEFAULT 0 NOT NULL,
   click_count INT CONSTRAINT [DF_cjwnl_ab_variant_click_count] DEFAULT 0 NOT NULL,
-  created INT CONSTRAINT [DF_cjwnl_ab_variant_created] DEFAULT 0 NOT NULL
+  created INT CONSTRAINT [DF_cjwnl_ab_variant_created] DEFAULT 0 NOT NULL,
+  origin NVARCHAR(10) CONSTRAINT [DF_cjwnl_ab_variant_origin] DEFAULT N'person' NOT NULL
 );
 ALTER TABLE cjwnl_ab_variant ADD CONSTRAINT [PK_cjwnl_ab_variant] PRIMARY KEY (id);
 CREATE UNIQUE INDEX [cjwnl_ab_variant_test] ON cjwnl_ab_variant (ab_test_id, variant_key);

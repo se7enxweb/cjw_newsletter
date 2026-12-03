@@ -7772,4 +7772,251 @@ Niba mutohereje ubu busabe, mwirengagize iyi meyili: nta kintu gihinduka.</trans
         <translation>Iri huza ntirikiri ryemewe.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Serivisi ya AI ntiboneka.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ntimwemerewe gukoresha serivisi ya AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ntimwemerewe gukoresha icyitegererezo cya serivisi ya AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Serivisi ya AI ntiyateguwe neza.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Serivisi ya AI ntishobora gukoreshwa kuri iyi nimero: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Serivisi ya AI ntiyatanze igisubizo.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Serivisi ya AI ntiyatanze ibitekerezo bikoreshwa. Mwongere mugerageze.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Igisubizo cya serivisi ya AI nticyashoboye gusomwa.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Ubusabe kuri serivisi ya AI bwananiwe.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Isuzuma rya AI nta cyo ryabonye.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Nimero irarenze imbibi z'isuzuma: inyuguti %count za mbere ni zo zonyine zasuzumwe.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Nimero ntiyabonetse.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Nimero ntiyashoboye kugaragazwa.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Iyi si nimero y'ibaruwa y'amakuru.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Ubusabe bwa POST ni bwo bwonyine bwemerwa.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Itegeko ritazwi.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ntimwemerewe kohereza amabaruwa y'amakuru.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Isuzuma ry'inyandiko: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>ntibizwi</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Insanganyamatsiko ifite inyuguti %length; izirenze %limit akenshi zicibwa kuri telefoni.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Umutwe ubanza (ishuri %class) ufite inyuguti %length; birasabwa ko utarenza %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Isura nta mutwe ubanza ifite (ikintu gifite ishuri %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Nta huza ryo kwihagarika rihari.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Inyandiko ikenewe "%text" ntihari (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Ishusho imwe nta nyandiko isimbura ifite.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Ihuza rimwe nta ho rijya rifite.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Isuzuma ry'amahuza ryasanze iyi aderesi itemewe (isuzuma riheruka: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Isuzuma ry'amahuza ntiriragenzura iyi aderesi.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Insanganyamatsiko yanditse cyane mu nyuguti nkuru, ibyo akayunguruzo ka spam gakunze guhana.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Insanganyamatsiko ifite utumenyetso two gutangara %count; turenze %limit dukunze gukangura akayunguruzo ka spam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Verisiyo ya HTML ifite amashusho ariko inyuguti %count gusa z'inyandiko (birasabwa nibura %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Umwanya "%field" wa "%object" uracyafite inyandiko ya AI itarasuzumwa n'umuntu.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Isuzuma ry'inyandiko</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ni byiza</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Isuzuma ry'inyandiko nta cyo ryabonye.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Ibyabonetse ni imiburo kandi ntibihagarika kohereza, keretse umuyobozi yagize isuzuma rimwe ribuza. Ukohereza kw'igerageza ntikuzigera guhagarikwa.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Icyabonetse</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Imiterere y'ibisohoka</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hehe</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>bibuza kohereza</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>icyitonderwa</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>umuburo</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>nimero</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — suzuma</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Koresha</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Turabaza serivisi ya AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>imyandikire</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>ikibonezamvugo</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>imvugo</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>akayunguruzo ka spam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>ntibisobanutse</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Ibitekerezo by'insanganyamatsiko</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Serivisi ya AI itanga insanganyamatsiko z'igerageza rya A/B ivanye mu bikubiye muri nimero. Koresha ishyira igitekerezo mu bwoko bwa mbere bw'insanganyamatsiko burimo ubusa; nta cyo mwanditse gisimbuzwa. Musuzume buri gitekerezo mbere yo kohereza.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Tanga insanganyamatsiko</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Buri bwoko bw'insanganyamatsiko burimo inyandiko: musibe bumwe kugira ngo mukoreshe igitekerezo.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Isuzuma rya AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Serivisi ya AI isuzuma inyandiko ku myandikire, ikibonezamvugo, imvugo n'amagambo akayunguruzo ka spam kadakunda. Ibyabonetse ni inama gusa; nta cyahinduwe muri nimero.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Ururimi</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Suzuma inyandiko</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Ibikubiye muri nimero ubwayo gusa ni byo byoherezwa kuri serivisi ya AI, hamwe n'ibisimbura bitarakemurwa; nta makuru y'abiyandikishije.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Igitekerezo cya AI</translation>
+    </message>
+</context>
 </TS>

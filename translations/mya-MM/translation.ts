@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ဤလင့်ခ်သည် မမှန်ကန်ပါ (တော့ပါ)။</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>AI ဝန်ဆောင်မှု မရနိုင်ပါ။</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>AI ဝန်ဆောင်မှုကို အသုံးပြုခွင့် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>AI ဝန်ဆောင်မှု၏ မော်ဒယ်ကို အသုံးပြုခွင့် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>AI ဝန်ဆောင်မှုကို မှန်ကန်စွာ စီစဉ်သတ်မှတ်မထားပါ။</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ဤအမှတ်အတွက် AI ဝန်ဆောင်မှုကို အသုံးမပြုရပါ- %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>AI ဝန်ဆောင်မှုက အဖြေ မပေးပါ။</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>AI ဝန်ဆောင်မှုက အသုံးပြုနိုင်သော အကြံပြုချက် မပေးပါ။ ထပ်ကြိုးစားပါ။</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>AI ဝန်ဆောင်မှု၏ အဖြေကို ဖတ်၍ မရပါ။</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>AI ဝန်ဆောင်မှုသို့ တောင်းဆိုမှု မအောင်မြင်ပါ။</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>AI ပြန်လည်သုံးသပ်ချက်က ဘာမျှ မတွေ့ပါ။</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>အမှတ်သည် ပြန်လည်သုံးသပ်ရန် ကန့်သတ်ချက်ထက် ရှည်သည်- ပထမ စာလုံး %count လုံးကိုသာ သုံးသပ်ခဲ့သည်။</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>အမှတ်ကို ရှာမတွေ့ပါ။</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>အမှတ်ကို ပြသ၍ မရပါ။</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ဤအရာသည် သတင်းလွှာ အမှတ် မဟုတ်ပါ။</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>POST တောင်းဆိုမှုများကိုသာ လက်ခံသည်။</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>မသိသော အမိန့်။</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>သတင်းလွှာများ ပို့ခွင့် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>စာသား စစ်ဆေးချက်- %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>မသိ</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>ခေါင်းစဉ်တွင် စာလုံး %length လုံး ရှိသည်; %limit ထက်ပိုလျှင် ဖုန်းများတွင် မကြာခဏ ဖြတ်တောက်ခံရသည်။</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>ကြိုတင်ခေါင်းစီး (class %class) တွင် စာလုံး %length လုံး ရှိသည်; အများဆုံး %limit ကို အကြံပြုသည်။</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>အသွင်တွင် ကြိုတင်ခေါင်းစီး မရှိပါ (class %class ပါသော element)။</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>စာရင်းမှ ထွက်ရန် လင့်ခ် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>လိုအပ်သော စာသား "%text" မရှိပါ (%part)။</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>ပုံတစ်ပုံတွင် အစားထိုးစာသား မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>လင့်ခ်တစ်ခုတွင် ပစ်မှတ် မရှိပါ။</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>လင့်ခ်စစ်ဆေးမှုက ဤလိပ်စာ မမှန်ကန်ကြောင်း တွေ့ရှိသည် (နောက်ဆုံးစစ်ဆေးချိန်- %checked)။</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>လင့်ခ်စစ်ဆေးမှုက ဤလိပ်စာကို မစစ်ဆေးရသေးပါ။</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>ခေါင်းစဉ်သည် အများအားဖြင့် စာလုံးကြီးဖြစ်ပြီး spam စစ်ထုတ်ကိရိယာများက မကြာခဏ ပြစ်ဒဏ်ပေးသည်။</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>ခေါင်းစဉ်တွင် အာမေဍိတ်အမှတ် %count ခု ရှိသည်; %limit ထက်ပိုလျှင် spam စစ်ထုတ်ကိရိယာများကို မကြာခဏ နှိုးဆော်သည်။</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML ဗားရှင်းတွင် ပုံများ ရှိသော်လည်း စာသား %count လုံးသာ ရှိသည် (အနည်းဆုံး %limit ကို အကြံပြုသည်)။</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" ၏ အကွက် "%field" တွင် မည်သူမျှ မစစ်ဆေးရသေးသော AI စာသား ရှိနေဆဲ။</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>စာသား စစ်ဆေးချက်</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>အိုကေ</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>စာသား စစ်ဆေးချက်က ဘာမျှ မတွေ့ပါ။</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>တွေ့ရှိချက်များသည် သတိပေးချက်များဖြစ်ပြီး ပို့ခြင်းကို မရပ်တန့်ပါ၊ စီမံခန့်ခွဲသူက စစ်ဆေးချက်တစ်ခုကို ပိတ်ဆို့သည့်အဖြစ် သတ်မှတ်မှသာ ရပ်သည်။ စမ်းသပ်ပို့ခြင်းကို ဘယ်တော့မှ မရပ်ပါ။</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>တွေ့ရှိချက်</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>ထုတ်ပေးမည့်ပုံစံ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>နေရာ</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>ပို့ခြင်းကို ပိတ်ဆို့သည်</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>မှတ်ချက်</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>သတိပေးချက်</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>အမှတ်</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — စစ်ဆေးရန်</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>အသုံးပြုရန်</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>AI ဝန်ဆောင်မှုကို မေးနေသည် …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>စာလုံးပေါင်း</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>သဒ္ဒါ</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>လေသံ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>spam စစ်ထုတ်ကိရိယာ</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>မရှင်းလင်း</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>ခေါင်းစဉ် အကြံပြုချက်များ</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>AI ဝန်ဆောင်မှုသည် အမှတ်၏ အကြောင်းအရာမှ A/B စမ်းသပ်မှုအတွက် ခေါင်းစဉ်များ အကြံပြုသည်။ အသုံးပြုရန် သည် အကြံပြုချက်ကို ပထမဆုံး လွတ်နေသော ခေါင်းစဉ်မူကွဲထဲ ထည့်သည်; သင်ရိုက်ထားသည့်အရာ ဘာမျှ အစားထိုးမခံရပါ။ မပို့မီ အကြံပြုချက်တိုင်းကို စစ်ဆေးပါ။</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>ခေါင်းစဉ်များ အကြံပြုရန်</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ခေါင်းစဉ်မူကွဲတိုင်းတွင် စာသား ရှိသည်- အကြံပြုချက်ကို အသုံးပြုရန် တစ်ခုကို ရှင်းပါ။</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>AI ပြန်လည်သုံးသပ်ချက်</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>AI ဝန်ဆောင်မှုသည် စာသားကို စာလုံးပေါင်း၊ သဒ္ဒါ၊ လေသံနှင့် spam စစ်ထုတ်ကိရိယာများ မနှစ်သက်သော စကားလုံးများအတွက် ပြန်လည်သုံးသပ်သည်။ တွေ့ရှိချက်များသည် အရိပ်အမြွက်များသာဖြစ်ပြီး အမှတ်တွင် ဘာမျှ မပြောင်းလဲပါ။</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>ဘာသာစကား</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>စာသားကို ပြန်လည်သုံးသပ်ရန်</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>AI ဝန်ဆောင်မှုသို့ အမှတ်၏ ကိုယ်ပိုင်အကြောင်းအရာကိုသာ၊ မဖြေရှင်းရသေးသော နေရာယူစာများဖြင့် ပို့သည်; စာရင်းသွင်းသူ ဒေတာ မပို့ပါ။</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>AI အကြံပြုချက်</translation>
+    </message>
+</context>
 </TS>

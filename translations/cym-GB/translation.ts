@@ -7772,4 +7772,251 @@ Os na wnaethoch anfon y cais hwn, anwybyddwch yr e-bost hwn: ni fydd dim yn newi
         <translation>Nid yw'r ddolen hon yn ddilys (mwyach).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>Nid yw'r gwasanaeth AI ar gael.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Ni chewch ddefnyddio'r gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Ni chewch ddefnyddio model y gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>Nid yw'r gwasanaeth AI wedi'i ffurfweddu'n gywir.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>Ni chaniateir defnyddio'r gwasanaeth AI ar gyfer y rhifyn hwn: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>Ni roddodd y gwasanaeth AI ateb.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>Ni roddodd y gwasanaeth AI unrhyw gynigion defnyddiadwy. Rhowch gynnig arall.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Nid oedd modd darllen ateb y gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Methodd y cais i'r gwasanaeth AI.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>Ni chanfu'r adolygiad AI ddim.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Mae'r rhifyn yn hirach na therfyn yr adolygiad: dim ond y %count nod cyntaf a adolygwyd.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Nid oedd modd dod o hyd i'r rhifyn.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Nid oedd modd rendro'r rhifyn.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Nid rhifyn cylchlythyr yw hwn.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Dim ond ceisiadau POST a dderbynnir.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Gorchymyn anhysbys.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Ni chewch anfon cylchlythyrau.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Gwirio'r testun: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>anhysbys</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Mae gan y pwnc %length nod; mae mwy na %limit yn aml yn cael ei dorri ar ffonau.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Mae gan y rhagbennawd (dosbarth %class) %length nod; argymhellir %limit ar y mwyaf.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Nid oes gan y croen ragbennawd (elfen gyda'r dosbarth %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Dim dolen dad-danysgrifio.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Mae'r testun gofynnol "%text" ar goll (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Nid oes gan ddelwedd destun amgen.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Nid oes gan ddolen darged.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Canfu'r gwiriad dolenni fod y cyfeiriad hwn yn annilys (gwiriwyd ddiwethaf: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Nid yw'r gwiriad dolenni wedi gwirio'r cyfeiriad hwn eto.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Mae'r pwnc mewn priflythrennau gan mwyaf, rhywbeth y mae hidlwyr sbam yn aml yn ei gosbi.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Mae gan y pwnc %count ebychnod; mae mwy na %limit yn aml yn sbarduno hidlwyr sbam.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>Mae gan y fersiwn HTML ddelweddau ond dim ond %count nod o destun (argymhellir o leiaf %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Mae'r maes "%field" yn "%object" yn dal i gynnwys testun AI nad oes neb wedi'i wirio.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Gwirio'r testun</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Iawn</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Ni chanfu'r gwiriad testun ddim.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Rhybuddion yw'r canfyddiadau ac nid ydynt yn atal yr anfon, oni bai bod y gweinyddwr wedi gwneud gwiriad yn un sy'n rhwystro. Ni chaiff anfoniad prawf byth ei atal.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Canfyddiad</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Fformat allbwn</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ble</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>yn rhwystro'r anfon</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>nodyn</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rhybudd</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>y rhifyn</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>AI — gwirio</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Defnyddio</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Yn holi'r gwasanaeth AI …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>sillafu</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>gramadeg</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>tôn</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>hidlydd sbam</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>aneglur</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Cynigion pwnc</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>Mae'r gwasanaeth AI yn cynnig pynciau ar gyfer y prawf A/B o gynnwys y rhifyn. Mae Defnyddio yn rhoi cynnig yn yr amrywiad pwnc gwag cyntaf; ni chaiff dim a deipiwyd gennych ei ddisodli. Gwiriwch bob cynnig cyn anfon.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Cynnig pynciau</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Mae testun ym mhob amrywiad pwnc: gwagiwch un i ddefnyddio cynnig.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>Adolygiad AI</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>Mae'r gwasanaeth AI yn adolygu'r testun am sillafu, gramadeg, tôn a geiriad nad yw hidlwyr sbam yn ei hoffi. Awgrymiadau yw'r canfyddiadau; ni chaiff dim ei newid yn y rhifyn.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Iaith</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Adolygu'r testun</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>Dim ond cynnwys y rhifyn ei hun a anfonir i'r gwasanaeth AI, gyda'i ddalfannau heb eu datrys; dim data tanysgrifwyr.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>Cynnig AI</translation>
+    </message>
+</context>
 </TS>

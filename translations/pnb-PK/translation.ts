@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ایہہ لنک (ہݨ) ٹھیک نئیں۔</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>اے آئی سروس نئیں مل رہی۔</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>تہانوں اے آئی سروس ورتݨ دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>تہانوں اے آئی سروس دا ماڈل ورتݨ دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>اے آئی سروس ٹھیک طرحاں سیٹ نئیں۔</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ایس ایڈیشن لئی اے آئی سروس نئیں ورتی جا سکدی: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>اے آئی سروس نے کوئی جواب نئیں دتا۔</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>اے آئی سروس نے ورتݨ جوگیاں تجویزاں نئیں دتیاں۔ فیر کوشش کرو۔</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>اے آئی سروس دا جواب پڑھیا نئیں جا سکیا۔</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>اے آئی سروس نوں درخواست فیل ہو گئی۔</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>اے آئی جائزے نوں کجھ نئیں لبھیا۔</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>ایڈیشن جائزے دی حد توں لمبا اے: صرف پہلے %count اکھر ویکھے گئے۔</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>ایڈیشن نئیں لبھیا۔</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>ایڈیشن وکھایا نئیں جا سکیا۔</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>ایہہ نیوز لیٹر دا ایڈیشن نئیں۔</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>صرف POST درخواستاں منیاں جاندیاں نیں۔</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>انجان کمانڈ۔</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>تہانوں نیوز لیٹر گھلن دی اجازت نئیں۔</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>لکھت دی جانچ: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>پتہ نئیں</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>موضوع وچ %length اکھر نیں؛ %limit توں ودھ اکثر فون اتے کٹ جاندے نیں۔</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>پری ہیڈر (کلاس %class) وچ %length اکھر نیں؛ ودھ توں ودھ %limit دی صلاح اے۔</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>سکن وچ کوئی پری ہیڈر نئیں (کلاس %class والا عنصر)۔</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>رکنیت ختم کرن دا کوئی لنک نئیں۔</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>لازمی لکھت "%text" موجود نئیں (%part)۔</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>اک تصویر دی کوئی متبادل لکھت نئیں۔</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>اک لنک دا کوئی ٹکانا نئیں۔</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>لنک جانچ نے ایہہ پتہ غلط لبھیا (پچھلی جانچ: %checked)۔</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>لنک جانچ نے اجے ایہہ پتہ نئیں جانچیا۔</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>موضوع بہتا وڈے اکھراں وچ اے، جس اتے سپیم فلٹر اکثر سزا دیندے نیں۔</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>موضوع وچ %count فجائیہ نشان نیں؛ %limit توں ودھ اکثر سپیم فلٹر چلا دیندے نیں۔</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML ورژن وچ تصویراں نیں پر صرف %count اکھر لکھت اے (گھٹ توں گھٹ %limit دی صلاح)۔</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>"%object" دے فیلڈ "%field" وچ اجے وی اے آئی دی لکھت اے جیہنوں کسے نئیں جانچیا۔</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>لکھت دی جانچ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ٹھیک اے</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>لکھت دی جانچ نوں کجھ نئیں لبھیا۔</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>لبھتاں انتباہ نیں تے گھلن نوں نئیں روکدیاں، جدوں تک منتظم نے کسے جانچ نوں روکݨ والی نہ بݨایا ہووے۔ ازمائشی گھلائی کدی نئیں روکی جاندی۔</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>لبھت</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>آؤٹ پٹ فارمیٹ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>کتھے</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>گھلن نوں روکدا اے</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>نوٹ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>انتباہ</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>ایڈیشن</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>اے آئی — جانچو</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>ورتو</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>اے آئی سروس توں پچھیا جا رہیا اے …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>املا</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>گرامر</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>لہجہ</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>سپیم فلٹر</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>صاف نئیں</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>موضوع دیاں تجویزاں</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>اے آئی سروس ایڈیشن دے مواد توں A/B ٹیسٹ لئی موضوع تجویز کردی اے۔ ورتو تجویز نوں پہلی خالی موضوع شکل وچ رکھدا اے؛ تہاڈا لکھیا کجھ وی نئیں بدلدا۔ گھلن توں پہلاں ہر تجویز جانچو۔</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>موضوع تجویز کرو</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>ہر موضوع شکل وچ لکھت اے: تجویز ورتݨ لئی اک نوں خالی کرو۔</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>اے آئی جائزہ</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>اے آئی سروس لکھت دا املا، گرامر، لہجے تے اوہناں لفظاں لئی جائزہ لیندی اے جیہڑے سپیم فلٹراں نوں پسند نئیں۔ لبھتاں اشارے نیں؛ ایڈیشن وچ کجھ نئیں بدلدا۔</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>بولی</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>لکھت دا جائزہ لوو</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>اے آئی سروس نوں صرف ایڈیشن دا اپݨا مواد، حل نہ ہوئے پلیس ہولڈراں نال، گھلیا جاندا اے؛ رکناں دا کوئی ڈیٹا نئیں۔</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>اے آئی تجویز</translation>
+    </message>
+</context>
 </TS>

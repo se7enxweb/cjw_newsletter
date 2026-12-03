@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>هذا الرابط غير صالح (لم يعد صالحًا).</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>خدمة الذكاء الاصطناعي غير متاحة.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>لا يُسمح لك باستخدام خدمة الذكاء الاصطناعي.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>لا يُسمح لك باستخدام نموذج خدمة الذكاء الاصطناعي.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>خدمة الذكاء الاصطناعي غير مُعدّة بشكل صحيح.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>لا يجوز استخدام خدمة الذكاء الاصطناعي لهذا العدد: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>لم تقدّم خدمة الذكاء الاصطناعي أي إجابة.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>لم تقدّم خدمة الذكاء الاصطناعي اقتراحات قابلة للاستخدام. حاول مرة أخرى.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>تعذّرت قراءة إجابة خدمة الذكاء الاصطناعي.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>فشل الطلب إلى خدمة الذكاء الاصطناعي.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>لم تجد مراجعة الذكاء الاصطناعي شيئًا.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>العدد أطول من حد المراجعة: رُوجعت أول %count حرفًا فقط.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>تعذّر العثور على العدد.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>تعذّر عرض العدد.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>هذا ليس عددًا من نشرة إخبارية.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>تُقبل طلبات POST فقط.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>أمر غير معروف.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>لا يُسمح لك بإرسال النشرات الإخبارية.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>فحص النص: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>غير معروف</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>يحتوي الموضوع على %length حرفًا؛ ما يزيد على %limit يُقطع غالبًا على الهواتف.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>يحتوي العنوان التمهيدي (الصنف %class) على %length حرفًا؛ يُوصى بـ %limit كحد أقصى.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>المظهر لا يحتوي على عنوان تمهيدي (عنصر بالصنف %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>لا يوجد رابط لإلغاء الاشتراك.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>النص المطلوب "%text" مفقود (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>صورة ليس لها نص بديل.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>رابط ليس له وجهة.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>وجد فحص الروابط أن هذا العنوان غير صالح (آخر فحص: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>لم يفحص فحص الروابط هذا العنوان بعد.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>الموضوع مكتوب في معظمه بأحرف كبيرة، وهو ما تعاقب عليه مرشحات البريد العشوائي غالبًا.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>يحتوي الموضوع على %count علامات تعجب؛ أكثر من %limit تُفعّل مرشحات البريد العشوائي غالبًا.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>تحتوي نسخة HTML على صور لكن على %count حرفًا فقط من النص (يُوصى بـ %limit على الأقل).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>الحقل "%field" في "%object" لا يزال يحتوي على نص من الذكاء الاصطناعي لم يتحقق منه أحد.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>فحص النص</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>موافق</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>لم يجد فحص النص شيئًا.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>النتائج تحذيرات ولا توقف الإرسال، إلا إذا جعل المسؤول أحد الفحوص مانعًا. لا يُوقف الإرسال التجريبي أبدًا.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>النتيجة</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>صيغة الإخراج</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>المكان</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>يمنع الإرسال</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>ملاحظة</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>تحذير</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>العدد</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>الذكاء الاصطناعي — فحص</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>استخدام</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>جارٍ سؤال خدمة الذكاء الاصطناعي …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>الإملاء</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>القواعد</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>الأسلوب</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>مرشح البريد العشوائي</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>غير واضح</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>اقتراحات الموضوع</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>تقترح خدمة الذكاء الاصطناعي مواضيع لاختبار A/B من محتوى العدد. يضع زر استخدام اقتراحًا في أول متغير موضوع فارغ؛ لا يُستبدل شيء مما كتبته. تحقق من كل اقتراح قبل الإرسال.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>اقتراح مواضيع</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>كل متغيرات الموضوع تحتوي على نص: أفرغ واحدًا لاستخدام اقتراح.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>مراجعة الذكاء الاصطناعي</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>تراجع خدمة الذكاء الاصطناعي النص من حيث الإملاء والقواعد والأسلوب والصياغات التي لا تحبها مرشحات البريد العشوائي. النتائج تلميحات؛ لا يُغيَّر شيء في العدد.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>اللغة</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>مراجعة النص</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>يُرسل إلى خدمة الذكاء الاصطناعي محتوى العدد نفسه فقط، مع العناصر النائبة دون حل؛ ولا أي بيانات عن المشتركين.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>اقتراح الذكاء الاصطناعي</translation>
+    </message>
+</context>
 </TS>

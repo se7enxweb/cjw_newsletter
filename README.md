@@ -48,6 +48,8 @@ What you get:
   [doc/databases.md](doc/databases.md).
 - The PHP command line on the server, for the cron, the preview and background jobs.
 - A way to send mail: SMTP, sendmail, or the `file` transport for testing.
+- Optional: the extension expai, for the subject proposals, the AI review and the tone action of the send and edit
+  forms ([doc/ai-assist.md](doc/ai-assist.md)). Without it these parts are absent.
 
 ## Installation
 
@@ -228,6 +230,15 @@ shown only to users who also have `newsletter/subscription_list` ([doc/segments.
 To send an edition to a segment, choose it in the **Send to** select of the send form; "Whole list" keeps the
 send unchanged. The members are evaluated when the send is queued. Other extensions can narrow the recipients of a
 send with the `sendRecipients` extension point ([doc/segments.md](doc/segments.md#sending-to-a-segment)).
+
+### Check an edition before sending, with optional AI help
+
+The send form shows a **copy check** of the edition (unsubscribe link, required texts, subject length, images
+without alternative text, empty or broken links, spam-prone subjects): warnings that do not stop the send unless an
+administrator makes a check blocking; a test send is never stopped. With the extension expai active and switched on,
+the editor can also ask for **subject proposals** for the A/B test and an **AI review** of the text, and the edit
+form offers a **Newsletter tone** action. Only the edition's own content with unresolved placeholders is sent to the
+AI service, never subscriber data: [doc/ai-assist.md](doc/ai-assist.md).
 
 ### Greet new subscribers with a welcome series
 
@@ -415,7 +426,7 @@ The module `newsletter` has these policy functions (`modules/newsletter/module.p
 | `admin` | Shows the admin menu of the newsletter |
 | `index` | The dashboard |
 | `subscribe`, `configure`, `unsubscribe`, `archive` | The public pages (for the Anonymous role) |
-| `preview`, `send`, `settings` | Previewing and sending editions (also "Send again" and "Close" for items of unknown outcome, `send_unknown`), the settings view |
+| `preview`, `send`, `settings` | Previewing and sending editions (also "Send again" and "Close" for items of unknown outcome, `send_unknown`; the copy check and the AI requests of the send form, `newsletter/ai_assist`, whose AI requests also need expai's `expai/write`), the settings view |
 | `subscription_list`, `subscription_view`, `subscription_list_csvimport`, `subscription_list_csvimport_import`, `subscription_list_csvexport` | Subscriptions, their import and export |
 | `user_list`, `user_view`, `user_create`, `user_edit`, `user_remove` | Newsletter users |
 | `mailbox_list`, `mailbox_edit`, `mailbox_item_list`, `mailbox_item_view` | Mail accounts and their messages (bounces) |
@@ -438,7 +449,7 @@ Replace the files (or run `composer update se7enxweb/cjw_newsletter`), run the d
 between from `update/database/<engine>/` (`./console ext:cjw_newsletter:dbschema --update --from=<old release> --apply`
 lists and runs them on every engine; Oracle, SQL Server and MongoDB have files from 4.3.3 on, see
 [doc/databases.md](doc/databases.md)), regenerate the autoloads and clear the caches. From 4.1, follow
-[doc/upgrade-4.2.md](doc/upgrade-4.2.md) step by step; from 4.2, follow [doc/upgrade-4.3.md](doc/upgrade-4.3.md). Every release is described in [CHANGELOG](CHANGELOG).
+[doc/upgrade-4.2.md](doc/upgrade-4.2.md) step by step; from 4.2, follow [doc/upgrade-4.3.md](doc/upgrade-4.3.md); from 5.0, follow [doc/upgrade-5.1.md](doc/upgrade-5.1.md). Every release is described in [CHANGELOG](CHANGELOG).
 
 To 5.0: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` **once**, before the new files are used (it
 adds `cjwnl_subscription.consent_version` and `consent_channel`; the persistent class needs them). Then check the

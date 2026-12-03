@@ -7772,4 +7772,251 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Овај линк није (више) важећи.</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/aiassist</name>
+    <message>
+        <source>The AI service is not available.</source>
+        <translation>ВИ сервис није доступан.</translation>
+    </message>
+    <message>
+        <source>You may not use the AI service.</source>
+        <translation>Не смете да користите ВИ сервис.</translation>
+    </message>
+    <message>
+        <source>You may not use the model of the AI service.</source>
+        <translation>Не смете да користите модел ВИ сервиса.</translation>
+    </message>
+    <message>
+        <source>The AI service is not configured correctly.</source>
+        <translation>ВИ сервис није исправно подешен.</translation>
+    </message>
+    <message>
+        <source>The AI service may not be used for this edition: %reason</source>
+        <translation>ВИ сервис не сме да се користи за ово издање: %reason</translation>
+    </message>
+    <message>
+        <source>The AI service gave no answer.</source>
+        <translation>ВИ сервис није дао одговор.</translation>
+    </message>
+    <message>
+        <source>The AI service gave no usable proposals. Try again.</source>
+        <translation>ВИ сервис није дао употребљиве предлоге. Покушајте поново.</translation>
+    </message>
+    <message>
+        <source>The answer of the AI service could not be read.</source>
+        <translation>Одговор ВИ сервиса није могуће прочитати.</translation>
+    </message>
+    <message>
+        <source>The request to the AI service failed.</source>
+        <translation>Захтев ВИ сервису није успео.</translation>
+    </message>
+    <message>
+        <source>The AI review found nothing.</source>
+        <translation>ВИ преглед није ништа пронашао.</translation>
+    </message>
+    <message>
+        <source>The edition is longer than the review limit: only the first %count characters were reviewed.</source>
+        <translation>Издање је дуже од ограничења прегледа: прегледано је само првих %count знакова.</translation>
+    </message>
+    <message>
+        <source>The edition could not be found.</source>
+        <translation>Издање није пронађено.</translation>
+    </message>
+    <message>
+        <source>The edition could not be rendered.</source>
+        <translation>Издање није могуће приказати.</translation>
+    </message>
+    <message>
+        <source>This is not a newsletter edition.</source>
+        <translation>Ово није издање билтена.</translation>
+    </message>
+    <message>
+        <source>Only POST requests are accepted.</source>
+        <translation>Прихватају се само POST захтеви.</translation>
+    </message>
+    <message>
+        <source>Unknown command.</source>
+        <translation>Непозната команда.</translation>
+    </message>
+    <message>
+        <source>You may not send newsletters.</source>
+        <translation>Не смете да шаљете билтене.</translation>
+    </message>
+    <message>
+        <source>Copy check: %finding</source>
+        <translation>Провера текста: %finding</translation>
+    </message>
+    <message>
+        <source>unknown</source>
+        <translation>непознато</translation>
+    </message>
+    <message>
+        <source>The subject has %length characters; more than %limit are often cut off on phones.</source>
+        <translation>Наслов има %length знакова; више од %limit се на телефонима често одсече.</translation>
+    </message>
+    <message>
+        <source>The preheader (class %class) has %length characters; recommended are at most %limit.</source>
+        <translation>Предзаглавље (класа %class) има %length знакова; препоручује се највише %limit.</translation>
+    </message>
+    <message>
+        <source>The skin has no preheader (an element with the class %class).</source>
+        <translation>Изглед нема предзаглавље (елемент са класом %class).</translation>
+    </message>
+    <message>
+        <source>No unsubscribe link.</source>
+        <translation>Нема линка за одјаву.</translation>
+    </message>
+    <message>
+        <source>The required text &quot;%text&quot; is missing (%part).</source>
+        <translation>Недостаје обавезни текст „%text” (%part).</translation>
+    </message>
+    <message>
+        <source>An image has no alternative text.</source>
+        <translation>Слика нема алтернативни текст.</translation>
+    </message>
+    <message>
+        <source>A link has no target.</source>
+        <translation>Линк нема одредиште.</translation>
+    </message>
+    <message>
+        <source>The link check found this address not valid (last checked: %checked).</source>
+        <translation>Провера линкова је утврдила да ова адреса није важећа (последња провера: %checked).</translation>
+    </message>
+    <message>
+        <source>The link check has not checked this address yet.</source>
+        <translation>Провера линкова још није проверила ову адресу.</translation>
+    </message>
+    <message>
+        <source>The subject is mostly in capitals, which spam filters often punish.</source>
+        <translation>Наслов је углавном написан великим словима, што филтери за нежељену пошту често кажњавају.</translation>
+    </message>
+    <message>
+        <source>The subject has %count exclamation marks; more than %limit often trigger spam filters.</source>
+        <translation>Наслов има %count узвичника; више од %limit често активира филтере за нежељену пошту.</translation>
+    </message>
+    <message>
+        <source>The HTML version has images but only %count characters of text (at least %limit recommended).</source>
+        <translation>HTML верзија има слике, али само %count знакова текста (препоручује се најмање %limit).</translation>
+    </message>
+    <message>
+        <source>The field &quot;%field&quot; of &quot;%object&quot; still holds AI text nobody has checked.</source>
+        <translation>Поље „%field” објекта „%object” још садржи ВИ текст који нико није проверио.</translation>
+    </message>
+    <message>
+        <source>Copy check</source>
+        <translation>Провера текста</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>У реду</translation>
+    </message>
+    <message>
+        <source>The copy check found nothing.</source>
+        <translation>Провера текста није ништа пронашла.</translation>
+    </message>
+    <message>
+        <source>Findings are warnings and do not stop the send, unless the administrator made a check blocking. A test send is never stopped.</source>
+        <translation>Налази су упозорења и не заустављају слање, осим ако је администратор неку проверу учинио блокирајућом. Пробно слање се никада не зауставља.</translation>
+    </message>
+    <message>
+        <source>Finding</source>
+        <translation>Налаз</translation>
+    </message>
+    <message>
+        <source>Output format</source>
+        <translation>Излазни формат</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Где</translation>
+    </message>
+    <message>
+        <source>blocks the send</source>
+        <translation>блокира слање</translation>
+    </message>
+    <message>
+        <source>note</source>
+        <translation>напомена</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>упозорење</translation>
+    </message>
+    <message>
+        <source>the edition</source>
+        <translation>издање</translation>
+    </message>
+    <message>
+        <source>AI — check</source>
+        <translation>ВИ — провери</translation>
+    </message>
+    <message>
+        <source>Use</source>
+        <translation>Употреби</translation>
+    </message>
+    <message>
+        <source>Asking the AI service …</source>
+        <translation>Упит ВИ сервису …</translation>
+    </message>
+    <message>
+        <source>spelling</source>
+        <translation>правопис</translation>
+    </message>
+    <message>
+        <source>grammar</source>
+        <translation>граматика</translation>
+    </message>
+    <message>
+        <source>tone</source>
+        <translation>тон</translation>
+    </message>
+    <message>
+        <source>spam filter</source>
+        <translation>филтер за нежељену пошту</translation>
+    </message>
+    <message>
+        <source>unclear</source>
+        <translation>нејасно</translation>
+    </message>
+    <message>
+        <source>Subject proposals</source>
+        <translation>Предлози наслова</translation>
+    </message>
+    <message>
+        <source>The AI service proposes subjects for the A/B test from the edition&apos;s content. Use puts a proposal into the first empty subject variant; nothing you typed is replaced. Check every proposal before you send.</source>
+        <translation>ВИ сервис предлаже наслове за A/B тест на основу садржаја издања. Употреби ставља предлог у прву празну варијанту наслова; ништа што сте уписали не замењује се. Проверите сваки предлог пре слања.</translation>
+    </message>
+    <message>
+        <source>Propose subjects</source>
+        <translation>Предложи наслове</translation>
+    </message>
+    <message>
+        <source>Every subject variant holds text: empty one to use a proposal.</source>
+        <translation>Свака варијанта наслова садржи текст: испразните једну да бисте употребили предлог.</translation>
+    </message>
+    <message>
+        <source>AI review</source>
+        <translation>ВИ преглед</translation>
+    </message>
+    <message>
+        <source>The AI service reviews the text for spelling, grammar, tone and wording that spam filters dislike. The findings are hints; nothing is changed in the edition.</source>
+        <translation>ВИ сервис прегледа текст у погледу правописа, граматике, тона и израза које филтери за нежељену пошту не воле. Налази су савети; у издању се ништа не мења.</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Језик</translation>
+    </message>
+    <message>
+        <source>Review the text</source>
+        <translation>Прегледај текст</translation>
+    </message>
+    <message>
+        <source>Only the edition&apos;s own content is sent to the AI service, with its placeholders unresolved; no subscriber data.</source>
+        <translation>ВИ сервису се шаље само сопствени садржај издања, са неразрешеним чуварима места; никакви подаци претплатника.</translation>
+    </message>
+    <message>
+        <source>AI proposal</source>
+        <translation>ВИ предлог</translation>
+    </message>
+</context>
 </TS>
