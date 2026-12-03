@@ -73,6 +73,10 @@
         {*$editionSendObject|attribute(show)*}
         </table>
 
+        {if is_set( $current_edition_send_object )}
+            {include uri='design:newsletter/queue/send_state.tpl' edition_send_object=$current_edition_send_object}
+        {/if}
+
 </div>
 
 </div>

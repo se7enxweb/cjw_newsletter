@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -7564,6 +7572,125 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     </message>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

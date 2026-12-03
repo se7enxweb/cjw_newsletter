@@ -255,6 +255,13 @@ $ViewList['send_abort'] = array(
     'default_navigation_part' => 'eznewsletternavigationpart',
     'params' => array( 'EditionSendId' ) );
 
+// the items of unknown outcome of a send (queue delivery): send again or close, POST only
+$ViewList['send_unknown'] = array(
+    'script' => 'send_unknown.php',
+    'functions' => array( 'send' ),
+    'default_navigation_part' => 'eznewsletternavigationpart',
+    'params' => array( 'EditionSendId' ) );
+
 $ViewList['archive'] = array(
     'script' => 'archive.php',
     'functions' => array( 'archive' ),

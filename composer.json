@@ -27,6 +27,9 @@
         "php": ">=8.0",
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
+    "suggest": {
+        "se7enxweb/expqueue": "Delivers the newsletter sends through the job queue's workers (cjw_newsletter.ini [QueueDeliverySettings] QueueDelivery=enabled)"
+    },
     "extra": {
         "exponential-extension-name": "cjw_newsletter",
         "ezpublish-legacy-extension-name": "cjw_newsletter",
