@@ -1,6 +1,57 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
-Unreleased
+5.2.0
+=====
+
+Release note: run `update/database/<engine>/5.2/dbupdate-5.1.0-to-5.2.0.sql` once (the new table
+`cjwnl_edition_layout`); see doc/upgrade-5.2.md and doc/layout-editions.md. Layout editions need explayouts and
+explayouts_ui_api with mail layouts (explayouts 1.4.54, explayouts_ui_api 1.3.41 or later); without them nothing changes.
+
+- Added: A layout edition: "Compose with blocks" gives an edition a mail layout of Exponential Layouts and opens the
+  layout editor on it (group mail, back to the edition); one layout per edition, kept in the new table
+  cjwnl_edition_layout. "Detach layout" makes it a classic edition again until its first send.
+- Added: The mail rendering of the blocks: mail-safe HTML (tables, inline styles, images with width and alt, absolute
+  links, no script, form or media) and a text part for title, text, rich text, HTML snippet, image, button, spacer,
+  divider, card, quote, list, single content, column and two columns, declared in settings/explayouts.ini.append.php
+  ([MailBlockSettings], [MailBlock_<id>]) with the mail layout types mail_1_column and mail_header_main_footer.
+- Added: The newsletter blocks for mail layouts only: edition articles (pool picks included), articles for your
+  interests and conditional blocks with the settings of the newsletter condition tag.
+- Added: The skins frame a layout edition with outputformat/layout_html.tpl and layout_text.tpl (all four bundled
+  skins); the send form offers only such skins for it. New skin settings ContentWidth, FontFamily, TextColor,
+  LinkColor, BackgroundColor and DarkMode.
+- Added: The mail check of a layout edition (images without alternative text or given by address, blocks without a
+  mail rendering, filtered or styled free HTML, a mail above [LayoutEditionSettings] ClippingLimit, block text on a
+  list with several languages): warnings on the check page and in the send form that never stop a send.
+- Added: A send of a layout edition renders the published layout and keeps its output; a layout never published is
+  refused in the send form, unpublished changes are noted there.
+- Added: A copy of a template edition (recurring sends, new articles) gets its own published copy of the template's
+  layout; removing an edition removes its layout.
+- Added: The preview of a layout edition has the tabs Mail, Text and Check (the mail check of its blocks).
+
+
+5.1.0
+=====
+
+Release note: run `update/database/<engine>/5.1/dbupdate-5.0.0-to-5.1.0.sql` once (the new column
+`cjwnl_ab_variant.origin`); see doc/upgrade-5.1.md and doc/ai-assist.md.
+
+- Added: A copy check on the send form: unsubscribe link, required texts, subject length and capitals, exclamation
+  marks, preheader, images without alternative text, empty links, links the link check found broken or has not
+  checked, image-only mails and fields with unchecked AI text. Warnings only; [CopyCheckSettings] BlockingChecks[]
+  names checks that stop a send. A test send is never stopped.
+- Added: Subject proposals for the A/B test from the AI service (extension expai), marked "AI — check"; "Use" fills
+  the first empty subject variant and never replaces a typed subject.
+- Added: cjwnl_ab_variant.origin; a variant that is an AI proposal used unchanged is shown as "AI proposal" in the
+  A/B report.
+- Added: An AI review of the edition's text on request (spelling, grammar, tone, spam-prone and unclear wording);
+  nothing is stored.
+- Added: The expai preset "Newsletter tone" on the text fields of editions and articles; its instruction is the
+  site's tone guide for the proposals and the review as well.
+- Added: [AiAssistSettings] (Enabled=enabled: offered only where expai is active and its own switch is on). Only the
+  edition's own content with unresolved placeholders is sent to the AI service, never subscriber data.
+
+5.0.0
+=====
 
 Release note: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` once before the new files are used (two
 new columns of `cjwnl_subscription`). The shipped settings switch a consent box on the subscribe form on, with the
@@ -67,49 +118,6 @@ consent text has changed".
 - Fixed: The user and blacklist lists of the administration count their rows on MongoDB.
 - Fixed: A send whose edition renders nothing stops with queue delivery and claims as it does without them (4.3.6):
   nobody is bounced and the claimed items are given back.
-
-AI assist (planned for 5.1.0; database update `update/database/<engine>/5.1/dbupdate-5.0.0-to-5.1.0.sql`,
-doc/upgrade-5.1.md, doc/ai-assist.md):
-
-- Added: A copy check on the send form: unsubscribe link, required texts, subject length and capitals, exclamation
-  marks, preheader, images without alternative text, empty links, links the link check found broken or has not
-  checked, image-only mails and fields with unchecked AI text. Warnings only; [CopyCheckSettings] BlockingChecks[]
-  names checks that stop a send. A test send is never stopped.
-- Added: Subject proposals for the A/B test from the AI service (extension expai), marked "AI — check"; "Use" fills
-  the first empty subject variant and never replaces a typed subject.
-- Added: cjwnl_ab_variant.origin; a variant that is an AI proposal used unchanged is shown as "AI proposal" in the
-  A/B report.
-- Added: An AI review of the edition's text on request (spelling, grammar, tone, spam-prone and unclear wording);
-  nothing is stored.
-- Added: The expai preset "Newsletter tone" on the text fields of editions and articles; its instruction is the
-  site's tone guide for the proposals and the review as well.
-- Added: [AiAssistSettings] (Enabled=enabled: offered only where expai is active and its own switch is on). Only the
-  edition's own content with unresolved placeholders is sent to the AI service, never subscriber data.
-
-Layout editions (planned for 5.2.0; database update `update/database/<engine>/5.2/dbupdate-5.1.0-to-5.2.0.sql`,
-doc/upgrade-5.2.md, doc/layout-editions.md; needs explayouts and explayouts_ui_api with mail layouts, without them
-nothing changes):
-
-- Added: A layout edition: "Compose with blocks" gives an edition a mail layout of Exponential Layouts and opens the
-  layout editor on it (group mail, back to the edition); one layout per edition, kept in the new table
-  cjwnl_edition_layout. "Detach layout" makes it a classic edition again until its first send.
-- Added: The mail rendering of the blocks: mail-safe HTML (tables, inline styles, images with width and alt, absolute
-  links, no script, form or media) and a text part for title, text, rich text, HTML snippet, image, button, spacer,
-  divider, card, quote, list, single content, column and two columns, declared in settings/explayouts.ini.append.php
-  ([MailBlockSettings], [MailBlock_<id>]) with the mail layout types mail_1_column and mail_header_main_footer.
-- Added: The newsletter blocks for mail layouts only: edition articles (pool picks included), articles for your
-  interests and conditional blocks with the settings of the newsletter condition tag.
-- Added: The skins frame a layout edition with outputformat/layout_html.tpl and layout_text.tpl (all four bundled
-  skins); the send form offers only such skins for it. New skin settings ContentWidth, FontFamily, TextColor,
-  LinkColor, BackgroundColor and DarkMode.
-- Added: The mail check of a layout edition (images without alternative text or given by address, blocks without a
-  mail rendering, filtered or styled free HTML, a mail above [LayoutEditionSettings] ClippingLimit, block text on a
-  list with several languages): warnings on the check page and in the send form that never stop a send.
-- Added: A send of a layout edition renders the published layout and keeps its output; a layout never published is
-  refused in the send form, unpublished changes are noted there.
-- Added: A copy of a template edition (recurring sends, new articles) gets its own published copy of the template's
-  layout; removing an edition removes its layout.
-- Added: The preview of a layout edition has the tabs Mail, Text and Check (the mail check of its blocks).
 
 4.3.6
 =====
