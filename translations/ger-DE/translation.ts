@@ -1930,6 +1930,38 @@ Zur Bearbeitung der Newslettereinstellungen bitte auf folgenden Link klicken:
         <translation>Newslettervorschau</translation>
     </message>
     <message>
+        <source>Mail</source>
+        <translation>Mail</translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <source>Check</source>
+        <translation>Prüfung</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mail-Prüfung</translation>
+    </message>
+    <message>
+        <source>The mail check could not be made. The newsletter error log has the reason.</source>
+        <translation>Die Mail-Prüfung konnte nicht gemacht werden. Der Grund steht im Fehlerprotokoll des Newsletters.</translation>
+    </message>
+    <message>
+        <source>HTML part: %size of at most %limit bytes before mail programs cut it.</source>
+        <translation>HTML-Teil: %size von höchstens %limit Bytes, bevor Mailprogramme ihn kürzen.</translation>
+    </message>
+    <message>
+        <source>No warnings.</source>
+        <translation>Keine Warnungen.</translation>
+    </message>
+    <message>
+        <source>Warnings never stop a send.</source>
+        <translation>Warnungen halten einen Versand nie auf.</translation>
+    </message>
+    <message>
         <source>Preview of the newsletter output formats in iframe?</source>
         <translation>Vorschau der Newsletterausgabeformate im iframe?</translation>
     </message>

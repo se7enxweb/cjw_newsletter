@@ -43,8 +43,9 @@ mails still being sent nor the archive.
 
 ### Preview and test mail
 
-The HTML / Text preview of the edition and the test mail show the mail rendering: the blocks inside the skin's frame,
-and the text part below. The skin can be chosen as for a classic edition.
+The preview of the edition and the test mail show the mail rendering. The preview of a layout edition has three tabs:
+**Mail** (the HTML part: the blocks inside the skin's frame, under the subject), **Text** (the text part) and
+**Check** (the mail check below, with the size of the HTML part). The skin can be chosen as for a classic edition.
 
 ### The mail check
 

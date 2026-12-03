@@ -109,6 +109,7 @@ nothing changes):
   refused in the send form, unpublished changes are noted there.
 - Added: A copy of a template edition (recurring sends, new articles) gets its own published copy of the template's
   layout; removing an edition removes its layout.
+- Added: The preview of a layout edition has the tabs Mail, Text and Check (the mail check of its blocks).
 
 4.3.6
 =====

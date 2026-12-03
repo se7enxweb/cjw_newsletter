@@ -124,6 +124,22 @@ class Preview extends \Exponential\Runnable\ModuleView
             return $this->viewResult( isset( $Result ) ? $Result : null,  $module->handleError( \eZError::KERNEL_NOT_AVAILABLE, 'kernel' ) );
         }
 
+        // a layout edition: the preview has the tabs mail (the HTML part), text (the text part) and check (the mail
+        // check of its blocks); ?Show=text|check
+        $isLayoutEdition = class_exists( '\CjwNewsletterLayoutOutput' ) && \CjwNewsletterLayoutOutput::available()
+                           && \CjwNewsletterLayoutOutput::layoutOf( (int)$editionContentObjectId ) !== null;
+        $show = $isLayoutEdition && $http->hasGetVariable( 'Show' ) ? (string)$http->getVariable( 'Show' ) : 'mail';
+        if ( !in_array( $show, array( 'mail', 'text', 'check' ), true ) )
+            $show = 'mail';
+        if ( $isLayoutEdition && $show === 'check' && !$showRawContent )
+        {
+            $object = \eZContentObject::fetch( (int)$editionContentObjectId );
+            $check = $object ? \CjwNewsletterLayoutEditions::check( $object, (int)$versionId, (string)$skinName ) : false;
+            header( "Content-type: text/html; charset=utf-8" );
+            echo self::layoutCheckPage( $check, self::layoutTabs( 'check' ) );
+            return $this->viewResult( null, \eZExecution::cleanExit() );
+        }
+
         $newsletterContent = '';
         $newsletterContentArray = \CjwNewsletterEdition::getOutput( $editionContentObjectId, $versionId, $outputFormat, $siteAccess, $skinName, $forceSettingImageIncludeTo );
 
@@ -140,6 +156,15 @@ class Preview extends \Exponential\Runnable\ModuleView
             return $this->viewResult( null, \eZExecution::cleanExit() );
         }
 
+        if ( $isLayoutEdition && $show === 'text' && !$showRawContent && isset( $newsletterContentArray['body']['text'] ) )
+        {
+            header( "Content-type: text/html; charset=utf-8" );
+            echo '<!DOCTYPE html><html><head><meta charset="utf-8"><title>'
+                . htmlspecialchars( \ezpI18n::tr( 'cjw_newsletter/preview', 'Newsletter preview' ), ENT_QUOTES, 'UTF-8' ) . '</title></head><body>'
+                . self::layoutTabs( 'text' ) . '<pre>' . htmlspecialchars( (string)$newsletterContentArray['body']['text'], ENT_QUOTES, 'UTF-8' ) . '</pre></body></html>';
+            return $this->viewResult( null, \eZExecution::cleanExit() );
+        }
+
         if( $newsletterContentArray['content_type'] == 'text/html' )
         {
             $newsletterContent .= $newsletterContentArray['body']['html'];
@@ -148,7 +173,8 @@ class Preview extends \Exponential\Runnable\ModuleView
         elseif( $newsletterContentArray['content_type'] == 'multipart/alternative' )
         {
             $newsletterContent .= $newsletterContentArray['body']['html'];
-            if( $showRawContent === false )
+            // a layout edition shows its text part in the tab "Text"
+            if( $showRawContent === false && !$isLayoutEdition )
             {
                 $textContent = "<hr /><pre>" . $newsletterContentArray['body']['text'] . "</pre></body>";
                 $newsletterContent = str_replace( '</body>', $textContent, $newsletterContent );
@@ -198,6 +224,8 @@ class Preview extends \Exponential\Runnable\ModuleView
 
             $mailSubject = '<body${1}><!-- email subject preview start --><table width="100%" cellpadding="5" cellspacing="0" border="0" bgcolor="#dddddd" class="newsletter-skin-preview-email-subject" '. $subjectStyle .'><tr><th width="1%" nowrap>' . $mailSubjectLabel . ':</th><td width="99%">' . $newsletterContentArray['subject'] . '</td></tr></table></span><!-- email subject preview end -->';
 
+            if ( $isLayoutEdition )
+                $mailSubject = '<body${1}>' . str_replace( '$', '\\$', self::layoutTabs( 'mail' ) ) . substr( $mailSubject, strlen( '<body${1}>' ) );
             $newsletterContent = preg_replace( "%<body(.*)>%", $mailSubject, $newsletterContent );
         }
 
@@ -220,6 +248,68 @@ class Preview extends \Exponential\Runnable\ModuleView
         }
 
         return $this->viewResult( isset( $Result ) ? $Result : null, null );
+    }
+
+    /**
+     * The tabs of the preview of a layout edition: mail, text, check (links to the same preview, ?Show=...).
+     *
+     * @param string $current mail, text or check
+     * @return string HTML
+     */
+    static function layoutTabs( $current )
+    {
+        $tabs = array( 'mail' => \ezpI18n::tr( 'cjw_newsletter/preview', 'Mail' ),
+                       'text' => \ezpI18n::tr( 'cjw_newsletter/preview', 'Text' ),
+                       'check' => \ezpI18n::tr( 'cjw_newsletter/preview', 'Check' ) );
+        $out = array();
+        foreach ( $tabs as $key => $label )
+        {
+            $label = htmlspecialchars( $label, ENT_QUOTES, 'UTF-8' );
+            $out[] = $key === $current
+                ? '<strong aria-current="page">' . $label . '</strong>'
+                : '<a href="?Show=' . $key . '">' . $label . '</a>';
+        }
+        return '<nav class="newsletter-preview-tabs" aria-label="' . htmlspecialchars( \ezpI18n::tr( 'cjw_newsletter/preview', 'Newsletter preview' ), ENT_QUOTES, 'UTF-8' )
+             . '"><p>' . implode( ' | ', $out ) . '</p></nav>';
+    }
+
+    /**
+     * The page of the tab "Check": the warnings of the mail check and the size of the HTML part.
+     *
+     * @param array|false $check CjwNewsletterLayoutEditions::check()
+     * @param string $tabs the tabs (HTML)
+     * @return string HTML
+     */
+    static function layoutCheckPage( $check, $tabs )
+    {
+        $e = function ( $text ) { return htmlspecialchars( (string)$text, ENT_QUOTES, 'UTF-8' ); };
+        $body = $tabs . '<h1>' . $e( \ezpI18n::tr( 'cjw_newsletter/preview', 'Mail check' ) ) . '</h1>';
+        if ( !is_array( $check ) )
+        {
+            $body .= '<p>' . $e( \ezpI18n::tr( 'cjw_newsletter/preview', 'The mail check could not be made. The newsletter error log has the reason.' ) ) . '</p>';
+        }
+        else
+        {
+            $body .= '<p>' . $e( \ezpI18n::tr( 'cjw_newsletter/preview', 'HTML part: %size of at most %limit bytes before mail programs cut it.', null,
+                                               array( '%size' => (int)$check['size'], '%limit' => (int)\CjwNewsletterLayoutEditions::clippingLimit() ) ) ) . '</p>';
+            if ( !$check['warnings'] )
+            {
+                $body .= '<p>' . $e( \ezpI18n::tr( 'cjw_newsletter/preview', 'No warnings.' ) ) . '</p>';
+            }
+            else
+            {
+                $body .= '<ul>';
+                foreach ( $check['warnings'] as $warning )
+                {
+                    $block = !empty( $warning['block_id'] ) ? \ezpI18n::tr( 'cjw_newsletter/layout', 'Block %id', null, array( '%id' => (int)$warning['block_id'] ) ) . ': ' : '';
+                    $body .= '<li>' . $e( $block . $warning['message'] ) . '</li>';
+                }
+                $body .= '</ul>';
+            }
+            $body .= '<p>' . $e( \ezpI18n::tr( 'cjw_newsletter/preview', 'Warnings never stop a send.' ) ) . '</p>';
+        }
+        return '<!DOCTYPE html><html><head><meta charset="utf-8"><title>' . $e( \ezpI18n::tr( 'cjw_newsletter/preview', 'Mail check' ) )
+             . '</title></head><body>' . $body . '</body></html>';
     }
 }
 
