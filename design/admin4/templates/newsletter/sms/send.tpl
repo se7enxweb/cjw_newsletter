@@ -64,7 +64,7 @@
             </div>
             <p class="a4-help">{'The test goes only to this number; the placeholders stay as they are.'|i18n( $i18n )}</p>
             <div class="a4-actions">
-                <input class="a4-btn" type="submit" name="SmsTestButton" value="{'Send a test SMS'|i18n( $i18n )|wash}"{if $sms_enabled|not} disabled="disabled"{/if} />
+                <button class="a4-btn" type="submit" name="SmsTestButton" value="{'Send a test SMS'|i18n( $i18n )|wash}"{if $sms_enabled|not} disabled="disabled"{/if}><span class="a4-icon a4-bi-envelope" aria-hidden="true"></span>{'Send a test SMS'|i18n( $i18n )|wash}</button>
             </div>
         </section>
         <section class="a4-card">
@@ -103,8 +103,8 @@
 
     <div class="a4-toolbar is-bottom">
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" name="SmsSendButton" value="{'Send by SMS'|i18n( $i18n )|wash}"{if or( $sms_enabled|not, $list_sms_enabled|not )} disabled="disabled"{/if} />
-            <input class="a4-btn" type="submit" name="SmsBackButton" value="{'Back to the edition'|i18n( $i18n )|wash}" />
+            <button class="a4-btn a4-btn-primary" type="submit" name="SmsSendButton" value="{'Send by SMS'|i18n( $i18n )|wash}"{if or( $sms_enabled|not, $list_sms_enabled|not )} disabled="disabled"{/if}><span class="a4-icon a4-bi-envelope" aria-hidden="true"></span>{'Send by SMS'|i18n( $i18n )|wash}</button>
+            <button class="a4-btn" type="submit" name="SmsBackButton" value="{'Back to the edition'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-arrow-left" aria-hidden="true"></span>{'Back to the edition'|i18n( $i18n )|wash}</button>
         </div>
     </div>
     </form>

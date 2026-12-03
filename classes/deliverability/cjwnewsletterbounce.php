@@ -84,24 +84,131 @@ class CjwNewsletterBounce
      * @param string $raw the whole message
      * @param string $code the SMTP code the newsletter's parser found (CjwNewsletterMailParser), '' or '0' for none
      * @return array kind (hard, soft, delay, autoreply, complaint, none), detail (status code or feedback type), addresses (failed
-     *               recipients the kernel read, lower case), source (kernel, code or headers)
+     *               recipients the kernel read, lower case), reason (the kernel's reason, e.g. mailbox-full, else ''),
+     *               source (kernel, code or headers)
      */
     static function classify( $raw, $code = '' )
     {
-        if ( class_exists( 'expMailBounceReader' ) )
+        if ( static::kernelAvailable() )
         {
             $c = expMailBounceReader::classify( (string)$raw );
             if ( is_array( $c ) && isset( $c['kind'] ) && $c['kind'] !== self::NONE )
-                return array( 'kind' => (string)$c['kind'], 'detail' => (string)$c['detail'], 'addresses' => (array)$c['addresses'], 'source' => 'kernel' );
+                return array( 'kind' => (string)$c['kind'], 'detail' => (string)$c['detail'], 'addresses' => (array)$c['addresses'],
+                              'reason' => isset( $c['reason'] ) ? (string)$c['reason'] : '', 'source' => 'kernel' );
             // a feedback report marked not-spam is no complaint, whatever codes the text has
             if ( is_array( $c ) && isset( $c['detail'] ) && $c['detail'] === 'not-spam' )
-                return array( 'kind' => self::NONE, 'detail' => 'not-spam', 'addresses' => array(), 'source' => 'kernel' );
+                return array( 'kind' => self::NONE, 'detail' => 'not-spam', 'addresses' => array(), 'reason' => '', 'source' => 'kernel' );
         }
         // a reply marked automatic is no bounce, whatever reply codes its text quotes
         if ( self::isAutomaticReply( $raw ) )
-            return array( 'kind' => self::AUTOREPLY, 'detail' => '', 'addresses' => array(), 'source' => 'headers' );
-        $kind = self::kindOfCode( $code );
-        return array( 'kind' => $kind, 'detail' => $kind === self::NONE ? '' : trim( (string)$code ), 'addresses' => array(), 'source' => 'code' );
+            return array( 'kind' => self::AUTOREPLY, 'detail' => '', 'addresses' => array(), 'reason' => '', 'source' => 'headers' );
+        $source = 'code';
+        if ( trim( (string)$code ) === '' || trim( (string)$code ) === '0' )
+        {
+            $code = static::codeInMessage( $raw, $delayed );
+            $source = 'text';
+            // a delivery report that only announces a delay is no bounce, as in the kernel's classifier
+            if ( $code === '' && $delayed !== '' )
+                return array( 'kind' => self::DELAY, 'detail' => $delayed, 'addresses' => array(), 'reason' => 'delayed', 'source' => $source );
+        }
+        $kind = static::kindOfCode( $code );
+        return array( 'kind' => $kind, 'detail' => $kind === self::NONE ? '' : trim( (string)$code ), 'addresses' => array(), 'reason' => '', 'source' => $source );
+    }
+
+    /**
+     * @return bool the kernel's classifier is there (a seam for the tests of the fallback)
+     */
+    protected static function kernelAvailable()
+    {
+        return class_exists( 'expMailBounceReader' );
+    }
+
+    /**
+     * The code of a message the kernel could not classify: the status of any recipient of a delivery status
+     * notification (a permanent one first), else a diagnostic code, else a code in the first text part. The
+     * position of the parts does not matter. A recipient whose action is delayed gives no code.
+     *
+     * @param string $raw the whole message
+     * @param string $delayed set to the status of the first delayed recipient, '' for none
+     * @return string an enhanced status code or a basic reply code, '' for none (also when only delays are reported)
+     */
+    static function codeInMessage( $raw, &$delayed = '' )
+    {
+        $parts = self::mimeParts( (string)$raw );
+        $first = '';
+        $delayed = '';
+        foreach ( $parts as $part )
+        {
+            if ( $part['type'] !== 'message/delivery-status' )
+                continue;
+            foreach ( preg_split( "/(?>\r\n|\n|\r){2,}/", ltrim( $part['body'], "\r\n" ) ) as $block )
+            {
+                $fields = self::topHeaders( ltrim( $block, "\r\n" ) );
+                if ( !isset( $fields['status'] ) && !isset( $fields['diagnostic-code'] ) )
+                    continue;
+                $action = isset( $fields['action'] ) ? strtolower( trim( $fields['action'] ) ) : '';
+                if ( in_array( $action, array( 'delivered', 'relayed', 'expanded' ), true ) )
+                    continue;
+                $code = isset( $fields['status'] ) ? self::statusOf( $fields['status'] ) : '';
+                if ( $code === '' && isset( $fields['diagnostic-code'] ) )
+                    $code = self::statusOf( $fields['diagnostic-code'] );
+                if ( $action === 'delayed' )
+                {
+                    if ( $delayed === '' )
+                        $delayed = $code !== '' ? $code : $action;
+                    continue;
+                }
+                if ( $code === '' )
+                    continue;
+                if ( static::kindOfCode( $code ) === self::HARD )
+                    return $code;
+                if ( $first === '' )
+                    $first = $code;
+            }
+        }
+        if ( $first !== '' )
+            return $first;
+        if ( $delayed !== '' )
+            return '';
+        foreach ( $parts as $part )
+            if ( $part['type'] === 'text/plain' )
+                return self::statusOf( substr( $part['body'], 0, 20000 ) );
+        return '';
+    }
+
+    /**
+     * A light walk over the MIME structure (no mail library): every leaf part with its content type and decoded body.
+     *
+     * @param string $raw
+     * @param int $depth
+     * @return array of array( type => lower case content type, body => decoded body )
+     */
+    protected static function mimeParts( $raw, $depth = 0 )
+    {
+        $split = preg_split( "/(?>\r\n|\n|\r){2}/", $raw, 2 );
+        $headers = self::topHeaders( $split[0] );
+        $body = isset( $split[1] ) ? $split[1] : '';
+        $contentType = isset( $headers['content-type'] ) ? $headers['content-type'] : 'text/plain';
+        $type = strtolower( trim( explode( ';', $contentType, 2 )[0] ) );
+        if ( strpos( $type, 'multipart/' ) === 0 && $depth < 5
+             && preg_match( '/;\s*boundary="?([^";]+)"?/i', $contentType, $m ) )
+        {
+            $out = array();
+            foreach ( array_slice( explode( '--' . $m[1], $body ), 1, 50 ) as $chunk )
+            {
+                if ( substr( ltrim( $chunk ), 0, 2 ) === '--' )
+                    break; // closing boundary
+                foreach ( self::mimeParts( ltrim( $chunk, "\r\n" ), $depth + 1 ) as $leaf )
+                    $out[] = $leaf;
+            }
+            return $out;
+        }
+        $encoding = isset( $headers['content-transfer-encoding'] ) ? strtolower( trim( $headers['content-transfer-encoding'] ) ) : '';
+        if ( $encoding === 'quoted-printable' )
+            $body = quoted_printable_decode( $body );
+        elseif ( $encoding === 'base64' )
+            $body = (string)base64_decode( $body );
+        return array( array( 'type' => $type, 'body' => $body ) );
     }
 
     /**
@@ -193,7 +300,7 @@ class CjwNewsletterBounce
             $status = $m[1] . '.' . $m[2] . '.' . $m[3];
             if ( $m[1] === '2' )
                 return self::NONE;
-            return self::isHardStatus( $status ) ? self::HARD : self::SOFT;
+            return static::isHardStatus( $status ) ? self::HARD : self::SOFT;
         }
         if ( preg_match( '/\b([45])\d\d\b/', $code ) )
             return self::SOFT; // a basic code alone does not say that the address is gone
@@ -206,7 +313,7 @@ class CjwNewsletterBounce
      */
     static function isHardStatus( $status )
     {
-        if ( class_exists( 'expMailBounceReader' ) )
+        if ( static::kernelAvailable() )
             return expMailBounceReader::isHardStatus( (string)$status );
         foreach ( array( '5.1.', '5.2.1', '5.4.4' ) as $hard )
             if ( substr( $hard, -1 ) === '.' ? strpos( $status, $hard ) === 0 : $status === $hard )
@@ -249,13 +356,14 @@ class CjwNewsletterBounce
      * @param CjwNewsletterEditionSendItem|null $sendItem the item the mail was sent for, when known
      * @param CjwNewsletterUser|null $user the newsletter user, when known (else the one of the item)
      * @param bool $dryRun only say what would be done
-     * @return array kind, action (none, suppressed, retry, bounced, ignored), detail, retry_at
+     * @return array kind, action (none, suppressed, retry, bounced, ignored), detail, reason, retry_at
      */
     static function handle( array $classification, $sendItem = null, $user = null, $dryRun = false )
     {
         $kind = isset( $classification['kind'] ) ? (string)$classification['kind'] : self::NONE;
         $detail = isset( $classification['detail'] ) ? (string)$classification['detail'] : '';
-        $result = array( 'kind' => $kind, 'action' => 'none', 'detail' => $detail, 'retry_at' => 0 );
+        $result = array( 'kind' => $kind, 'action' => 'none', 'detail' => $detail,
+                         'reason' => isset( $classification['reason'] ) ? (string)$classification['reason'] : '', 'retry_at' => 0 );
         if ( !is_object( $user ) && is_object( $sendItem ) )
             $user = $sendItem->attribute( 'newsletter_user_object' );
         if ( $kind === self::DELAY || $kind === self::AUTOREPLY )
@@ -410,35 +518,6 @@ class CjwNewsletterBounce
             $sql .= ' AND edition_send_id = ' . (int)$editionSendId;
         $rows = $db->arrayQuery( $sql );
         return isset( $rows[0]['c'] ) ? (int)$rows[0]['c'] : 0;
-    }
-
-    /**
-     * A message of a newsletter mail account (CjwNewsletterMailboxItem) after the parser read it: the bounce is
-     * judged and acted on.
-     *
-     * @param CjwNewsletterMailboxItem $item
-     * @param array $parsed CjwNewsletterMailParser::parse()
-     * @return array handle(), plus classification
-     */
-    static function handleMailboxItem( $item, array $parsed )
-    {
-        $raw = (string)$item->getRawMailMessageContent();
-        $c = self::classify( $raw, isset( $parsed['error_code'] ) ? $parsed['error_code'] : '' );
-        $sendItem = null;
-        $user = null;
-        if ( isset( $parsed['x-cjwnl-senditem'] ) )
-            $sendItem = CjwNewsletterEditionSendItem::fetchByHash( (string)$parsed['x-cjwnl-senditem'], true );
-        if ( !is_object( $sendItem ) )
-            $sendItem = null;
-        if ( $sendItem === null && isset( $parsed['x-cjwnl-user'] ) )
-        {
-            $user = CjwNewsletterUser::fetchByHash( (string)$parsed['x-cjwnl-user'], true );
-            if ( !is_object( $user ) )
-                $user = null;
-        }
-        $result = self::handle( $c, $sendItem, $user );
-        $result['classification'] = $c;
-        return $result;
     }
 
     /**

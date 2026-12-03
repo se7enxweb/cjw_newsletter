@@ -98,11 +98,11 @@
             <p class="a4-meta">{'The cronjob parts do this on a schedule. Here you can run them by hand; the run goes on in the background.'|i18n( 'extension/cjw_newsletter' )}</p>
             <div class="a4-actions">
                 <form action={'newsletter/index'|ezurl} method="post" data-nl-confirm="{'Create the mail queue and send the mails now?'|i18n( 'extension/cjw_newsletter' )|wash}">
-                    <input class="a4-btn a4-btn-primary" type="submit" name="RunQueueButton" value="{'Send now'|i18n( 'extension/cjw_newsletter' )|wash}"{if $can_send|not} disabled="disabled"{/if} />
-                    <input class="a4-btn" type="submit" name="RunQueueDryButton" value="{'Count only'|i18n( 'extension/cjw_newsletter' )|wash}" data-nl-confirm-button="" title="{'Say what a run would do, change nothing'|i18n( 'extension/cjw_newsletter' )|wash}"{if $can_send|not} disabled="disabled"{/if} />
+                    <button class="a4-btn a4-btn-primary" type="submit" name="RunQueueButton" value="{'Send now'|i18n( 'extension/cjw_newsletter' )|wash}"{if $can_send|not} disabled="disabled"{/if}><span class="a4-icon a4-bi-envelope" aria-hidden="true"></span>{'Send now'|i18n( 'extension/cjw_newsletter' )|wash}</button>
+                    <button class="a4-btn" type="submit" name="RunQueueDryButton" value="{'Count only'|i18n( 'extension/cjw_newsletter' )|wash}" data-nl-confirm-button="" title="{'Say what a run would do, change nothing'|i18n( 'extension/cjw_newsletter' )|wash}"{if $can_send|not} disabled="disabled"{/if}>{'Count only'|i18n( 'extension/cjw_newsletter' )|wash}</button>
                 </form>
                 <form action={'newsletter/index'|ezurl} method="post" data-nl-confirm="{'Read the mail accounts and parse the mails now?'|i18n( 'extension/cjw_newsletter' )|wash}">
-                    <input class="a4-btn" type="submit" name="RunMailboxButton" value="{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}"{if or( $can_mailbox|not, $summary.mailboxes.active|eq( 0 ) )} disabled="disabled"{/if} />
+                    <button class="a4-btn" type="submit" name="RunMailboxButton" value="{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}"{if or( $can_mailbox|not, $summary.mailboxes.active|eq( 0 ) )} disabled="disabled"{/if}><span class="a4-icon a4-bi-arrow-clockwise" aria-hidden="true"></span>{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}</button>
                 </form>
             </div>
             <p class="a4-meta">{'In cron:'|i18n( 'extension/cjw_newsletter' )} <code>php runcronjobs.php cjw_newsletter</code> &middot; <code>php runcronjobs.php cjw_newsletter_mailbox</code></p>
@@ -125,7 +125,7 @@
                 <span>{$problem.text|wash}{if $problem.url} <a href={$problem.url|ezurl}>{'Open'|i18n( 'extension/cjw_newsletter' )}</a>{/if}</span>
                 {if and( is_set( $problem.action ), $problem.action|eq( 'repair' ), $can_admin )}
                 <form action={'newsletter/index'|ezurl} method="post" data-nl-confirm="{'Remove these subscriptions and mails? This cannot be undone.'|i18n( 'extension/cjw_newsletter' )|wash}">
-                    <input class="a4-btn a4-btn-danger a4-btn-small" type="submit" name="RepairButton" value="{'Remove them'|i18n( 'extension/cjw_newsletter' )|wash}" />
+                    <button class="a4-btn a4-btn-danger a4-btn-small" type="submit" name="RepairButton" value="{'Remove them'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove them'|i18n( 'extension/cjw_newsletter' )|wash}</button>
                 </form>
                 {/if}
             </li>
@@ -150,7 +150,7 @@
                         <td><a href={concat( 'newsletter/subscription_list/', $list.node_id )|ezurl}>{$list.name|wash}</a></td>
                         <td class="a4-num">{$list.approved}</td><td class="a4-num">{$list.pending}</td><td class="a4-num">{$list.total}</td>
                         <td><div class="a4-actions"><a class="a4-btn a4-btn-small" href={concat( 'newsletter/subscription_list/', $list.node_id )|ezurl}>{'Subscriptions'|i18n( 'extension/cjw_newsletter' )}</a>
-                            <a class="a4-btn a4-btn-small" href={concat( 'newsletter/subscription_list_csvimport/', $list.node_id )|ezurl}>{'Import CSV'|i18n( 'extension/cjw_newsletter' )}</a></div></td>
+                            <a class="a4-btn a4-btn-small" href={concat( 'newsletter/subscription_list_csvimport/', $list.node_id )|ezurl}><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'Import CSV'|i18n( 'extension/cjw_newsletter' )}</a></div></td>
                     </tr>
                 {/foreach}
                 </tbody>

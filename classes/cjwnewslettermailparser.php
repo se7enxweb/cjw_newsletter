@@ -193,8 +193,22 @@ class CjwNewsletterMailParser
             // return x-cwl- email headers
             $parsedCjwMailHeaderArray = $this->getCjwHeaders();
 
+            if ( !is_array( $parsedMailInfosArray ) )
+            {
+                return false;
+            }
             // merge header arrays
             $parseArray = array_merge( $parsedMailInfosArray, $parsedCjwMailHeaderArray );
+            // the message is judged once; the recorded code, the kind and the action all come from this result
+            $classification = CjwNewsletterBounce::classify( $rawMail );
+            $kind = $classification['kind'];
+            $isBounce = in_array( $kind, array( CjwNewsletterBounce::HARD, CjwNewsletterBounce::SOFT, CjwNewsletterBounce::COMPLAINT ), true );
+            $detail = $classification['detail'] !== '' ? $classification['detail'] : $kind;
+            $parseArray['classification'] = $classification;
+            $parseArray['error_code'] = $isBounce ? substr( $detail, 0, 50 ) : '0';
+            $parseArray['bounce_kind'] = $kind;
+            $parseArray['bounce_reason'] = $classification['reason'];
+            $parseArray['final_recipient'] = count( $classification['addresses'] ) > 0 ? reset( $classification['addresses'] ) : '';
             return $parseArray;
         }
         else
@@ -219,175 +233,16 @@ class CjwNewsletterMailParser
             $from      = $ezcMailObject->getHeader( 'From' );
             $to        = $ezcMailObject->getHeader( 'To' );
             $date      = $ezcMailObject->getHeader( 'Date' );
-            $errorInfo = $this->fetchErrorByStatus( $ezcMailObject );
 
             return array( 'subject'         => $subject,
                           'from'            => $from,
                           'to'              => $to,
-                          'error_code'      => $errorInfo[ 'error_code' ],
-                          'email_send_date' => $date,
-                          'final_recipient' => $errorInfo[ 'final_recipient' ] );
+                          'email_send_date' => $date );
         }
         else
         {
             return false;
         }
-    }
-
-    /**
-     * error in text or header?
-     *
-     * @todo try catch only experimentel to fetch normal mails, must be change with alternate
-     * @param object $mailObject
-     * @return string
-     */
-    private function fetchErrorByStatus( $mailObject )
-    {
-        // fetch parts of mailobject
-        $arrayPartsOfezcMailObject = $mailObject->fetchParts();
-
-        if ( isset( $arrayPartsOfezcMailObject[ 1 ] ) && is_object( $arrayPartsOfezcMailObject[ 1 ] ) && $arrayPartsOfezcMailObject[ 1 ] instanceof ezcMailDeliveryStatus )
-        {
-            $second = $arrayPartsOfezcMailObject[ 1 ]->__get( 'recipients' );
-
-            $recipient = '';
-            $errorCode = '0';
-            $diagnostic = '';
-            if( isset( $second[ 0 ] ) && is_object( $second[ 0 ] ) )
-            {
-                $recipient = $second[ 0 ]->offsetGet( 'Final-Recipient' );
-                //$action = $second[0]->offsetGet('Action');
-                //$status = $second[0]->offsetGet('Status');
-                $diagnostic = $second[ 0 ]->offsetGet( 'Diagnostic-Code' );
-            }
-            else
-            {
-                return array( 'error_code' => '0', 'final_recipient' => '' );
-            }
-
-            // error code in recipients
-            if ( !empty( $diagnostic ) )
-            {
-                $errorCode = $this->standardParser( $diagnostic );
-            }
-            // no error code in recipients => alternate error source in mail ( body text field )
-            else
-            {
-                // get parts of ezcMailMultipartReport object, e.g. 'text'
-                $ezcMailMultipartReportParts = $mailObject->body->getParts();
-
-                // check, we search an ezcMailText object, which contains the 'text' field
-                if ( isset( $ezcMailMultipartReportParts[ 0 ] ) && is_object( $ezcMailMultipartReportParts[ 0 ] ) && $ezcMailMultipartReportParts[ 0 ] instanceof ezcMailText )
-                {
-                    // parse error code from textstring
-                    $errorCode = $this->standardParser( $ezcMailMultipartReportParts[0]->__get( 'text' ) );
-                }
-            }
-
-            return array( 'error_code' => $errorCode, 'final_recipient' => $recipient );
-        }
-        elseif ( isset( $arrayPartsOfezcMailObject[ 0 ] ) && is_object( $arrayPartsOfezcMailObject[ 0 ] ) && $arrayPartsOfezcMailObject[ 0 ] instanceof ezcMailText )
-        {
-            $text = $arrayPartsOfezcMailObject[ 0 ]->__get( 'text' );
-
-            $errorCode = $this->standardParser( $text );
-
-            return array( 'error_code' => $errorCode, 'final_recipient' => '' );
-        }
-        else
-        {
-            return array( 'error_code' => '0', 'final_recipient' => '' );
-        }
-
-    }
-
-    /**
-     * returns error facts
-     *
-     * @param mixed $errorCode
-     * @return string
-     */
-    private function standardParser( $errorCode )
-    {
-        $newArray = array();
-
-        if ( is_array( $errorCode ) )
-        {
-            foreach ( $errorCode as $key => $line )
-            {
-                if ( preg_match( '( 5[0-9][0-9] )', $line, $resultForArray ) )
-                {
-                    array_push( $newArray, $errorCode[ $key ] );
-                    $errorStringForArray = $newArray[ 0 ];
-                    $errorNumForArray    = trim( $resultForArray[ 0 ] );
-                    $bounceTyp           = 'Hardbounce';
-
-                    //echo $bounceTyp."\n"."ErrorCode: ". $errorNumForArray ."\n"."ErrorDescription: ". $errorStringForArray."\n";
-                    return $errorNumForArray;
-                }
-                elseif ( preg_match( '( 4[0-9][0-9] )', $line, $resultForArray ) )
-                {
-                    array_push( $newArray, $errorCode[$key] );
-                    $errorStringForArray = $newArray[ 0 ];
-                    $errorNumForArray    = trim( $resultForArray[ 0 ] );
-                    $bounceTyp           = 'Softbounce';
-
-                    //echo $bounceTyp."\n"."ErrorCode: ". $errorNumForArray ."\n"."ErrorDescription: ". $errorStringForArray."\n";
-                    return $errorNumForArray;
-                }
-
-
-            }
-        }
-        // parse mail text
-        elseif ( is_string( $errorCode ) )
-        {
-
-            // 550 5.7.0 Blocked
-            // 511 5.1.1 unknown address or alias
-            if ( preg_match( '(5[0-9][0-9] [0-9].[0-9].[0-9])', $errorCode, $resultForString ) )
-            {
-                $errorStringForString = $errorCode;
-                $errorNumForString    = trim ( $resultForString[ 0 ] );
-                return $errorNumForString;
-            }
-            elseif ( preg_match( '(4[0-9][0-9] [0-9].[0-9].[0-9])', $errorCode, $resultForString ) )
-            {
-                return trim ( $resultForString[ 0 ] );
-            }
-            else
-            // (#4.4.1) / (#4.4.3) (#5.1.2)
-            if ( preg_match( '(\\(#[4-5].[0-9].[0-9]\\))', $errorCode, $resultForString ) )
-            {
-                $errorStringForString = $errorCode;
-                $errorNumForString    = trim ( $resultForString[ 0 ] );
-                return $errorNumForString;
-            }
-            // _550_
-            //  520 Unknown_recipient_or_domain
-            elseif ( preg_match( '( 5[0-9][0-9] )', $errorCode, $resultForString ) )
-            {
-                $errorStringForString = $errorCode;
-                $errorNumForString    = trim ( $resultForString[ 0 ] );
-                $bounceTyp            = 'Hardbounce';
-
-                //echo $bounceTyp."\n"."ErrorCode: ". $errorNumForString ."\n"."ErrorDescription: ". $errorStringForString."\n";
-                return $errorNumForString;
-            }
-            // _450_
-            elseif ( preg_match( '( 4[0-9][0-9] )', $errorCode, $resultForString ) )
-            {
-                $errorStringForString = $errorCode;
-                $errorNumForString    = trim( $resultForString[ 0 ] );
-                $bounceTyp            = 'Softbounce';
-
-                //echo $bounceTyp."\n"."ErrorCode: ". $errorNumForString ."\n"."ErrorDescription: ". $errorStringForString."\n";
-                return $errorNumForString;
-            }
-
-        }
-
-        return '0';
     }
 
     /**

@@ -64,8 +64,8 @@
                 </div>
             </div>
             <div class="a4-card-foot">
-                <input class="a4-btn" type="submit" name="CheckButton" value="{'Check (change nothing)'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
-                <input class="a4-btn a4-btn-primary" type="submit" name="ImportButton" value="{'Import'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+                <button class="a4-btn" type="submit" name="CheckButton" value="{'Check (change nothing)'|i18n( 'cjw_newsletter/deliverability' )|wash}">{'Check (change nothing)'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
+                <button class="a4-btn a4-btn-primary" type="submit" name="ImportButton" value="{'Import'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'Import'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
             </div>
         </div>
     </form>

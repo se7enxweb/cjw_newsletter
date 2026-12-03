@@ -56,8 +56,8 @@
         <input type="hidden" name="SendOutConfirmationInput" value="true" />
 
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" name="SendNewsletterButton" value="{"Send Newsletter"|i18n("cjw_newsletter/send")}" />
-            <a class="a4-btn" href={$node_url|ezurl}>{"Cancel"|i18n("cjw_newsletter/send")}</a>
+            <button class="a4-btn a4-btn-primary" type="submit" name="SendNewsletterButton" value="{"Send Newsletter"|i18n("cjw_newsletter/send")}"><span class="a4-icon a4-bi-envelope" aria-hidden="true"></span>{"Send Newsletter"|i18n("cjw_newsletter/send")}</button>
+            <a class="a4-btn" href={$node_url|ezurl}><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{"Cancel"|i18n("cjw_newsletter/send")}</a>
         </div>
     </form>
 

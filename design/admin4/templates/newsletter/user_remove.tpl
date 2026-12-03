@@ -46,7 +46,7 @@
         <input type="hidden" name="RedirectUrlActionRemove" value="{$redirect_url_action_remove}" />
         <input type="hidden" name="RedirectUrlActionCancel" value="{$redirect_url_action_cancel}" />
         <button class="a4-btn a4-btn-danger" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'cjw_newsletter/user_remove' )}" title="{'Remove'|i18n( 'cjw_newsletter/user_remove' )}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span> {'Remove'|i18n( 'cjw_newsletter/user_remove' )}</button>
-        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/user_remove' )}" title="{'Cancel'|i18n( 'cjw_newsletter/user_remove' )}">{'Cancel'|i18n( 'cjw_newsletter/user_remove' )}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/user_remove' )}" title="{'Cancel'|i18n( 'cjw_newsletter/user_remove' )}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span> {'Cancel'|i18n( 'cjw_newsletter/user_remove' )}</button>
     </div>
 </form>
 </div>

@@ -34,6 +34,45 @@ consent text has changed".
   a new address: a known address no longer skips the checks, and the form no longer tells templates that the address
   exists (`user_email_already_exists` is always false). A blacklisted or suppressed address gets no mail.
 
+4.3.6
+=====
+
+- Fixed: An edition that renders nothing is a failed test send with its reason instead of an exception (an error 500),
+  the send form does not queue it, and the cron job stops such a send without bouncing anyone: the items stay open
+  until the send is aborted (pull request #19 by ekke).
+- Fixed: An edition that is not in the database of the list's main siteaccess renders nothing instead of an empty
+  newsletter frame (`createoutput.php` went on after `shutdown()`), so the checks above see it.
+- Updated: The class installer gives a new list a siteaccess that reads the same database and has the newsletter
+  active, instead of `DefaultAccess` alone (pull request #19).
+- Updated: The dashboard and the test send form name the transport of test mails; the CSV import sample of admin4
+  keeps its line breaks (pull request #19).
+- Updated: The admin4 templates and stylesheets use the admin4 palette tokens instead of fixed colours, and the action
+  buttons carry their Bootstrap icons; `AGENTS.md` and the submit-fields test describe and check the buttons (pull
+  request #18 by ekke).
+- Updated: The action buttons that were still without an icon carry the icon of their action: abort (`x-lg`),
+  priorities and sorting (`arrow-down-up`), add filter (`plus-lg`), run now (`play-fill`), process the mail accounts
+  and collect mails (`arrow-clockwise`), preview as (`eye`), choose the winner (`check-lg`).
+
+4.3.4
+=====
+
+- Added: A mail account can name the IMAP folder it reads (empty is INBOX) and a processed folder: stored messages are
+  moved there instead of deleted, with the server's MOVE command when the mail package has it, else copy and delete. A
+  missing processed folder is created; a failed move deletes nothing. New columns `imap_folder` and `processed_folder`
+  on `cjwnl_mailbox` (update file `4.3/dbupdate-4.3.3-to-4.3.4.sql`).
+- Added: `[BounceSettings] MailboxConnectTimeout` (default 3 seconds) sets how long a mail account waits for its server.
+- Added: The parse log of a mail account item names the reason the kernel gives for a returned message (for example
+  `mailbox-full`, `unknown-address`) as `bounce_reason`; what is done with the message does not change.
+- Removed: The code-based bounce parser of the mail account (`CjwNewsletterMailParser::standardParser()` and
+  `fetchErrorByStatus()`) and `CjwNewsletterBounce::handleMailboxItem()`; each returned message is classified once and
+  that result gives the recorded code, the kind and the action.
+- Fixed: A delivery status notification whose status part is not the second part is read (the old parser assumed the
+  second part).
+- Fixed: A notification with several recipients is judged by the recipient that failed, not only the first one.
+- Fixed: Text such as `5x1y1` is no longer read as the status 5.1.1 (the dots of the pattern were not escaped).
+- Fixed: A delivery status notification that only reports delayed recipients is no bounce (kind `delay`) when the
+  kernel cannot classify it, as in the kernel's classifier.
+
 4.3.3
 =====
 

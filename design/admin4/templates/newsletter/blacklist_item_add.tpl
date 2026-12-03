@@ -26,8 +26,8 @@
     </div></div>
 
     <div class="a4-toolbar">
-        <input class="a4-btn a4-btn-primary" type="submit" name="AddButton" value="{'Add to Blacklist'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}" />
-        <input class="a4-btn" type="submit" name="DiscardButton" value="{'Discard'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}" />
+        <button class="a4-btn a4-btn-primary" type="submit" name="AddButton" value="{'Add to Blacklist'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Add to Blacklist'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}</button>
+        <button class="a4-btn" type="submit" name="DiscardButton" value="{'Discard'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Discard'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}</button>
     </div>
 </form>
 </div>

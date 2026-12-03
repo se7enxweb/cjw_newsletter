@@ -12,7 +12,7 @@
             <h3 class="a4-h3">{'Skins'|i18n( $i18n )}</h3>
             <p class="a4-badges">{foreach $r.skins as $skin}{def $skin_settings = cjwnl_rendering_data( 'skin_settings', $skin )}<span class="a4-badge is-info">{$skin_settings.description|wash}</span> {undef $skin_settings}{/foreach}</p>
             <div class="a4-actions">
-                <a class="a4-btn" href={'newsletter/skin_preview'|ezurl}>{'Preview the skins'|i18n( $i18n )}</a>
+                <a class="a4-btn" href={'newsletter/skin_preview'|ezurl}><span class="a4-icon a4-bi-eye" aria-hidden="true"></span>{'Preview the skins'|i18n( $i18n )}</a>
             </div>
         </section>
 

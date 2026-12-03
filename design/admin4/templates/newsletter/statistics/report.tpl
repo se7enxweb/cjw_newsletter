@@ -73,9 +73,9 @@
     {/if}
 
     <div class="a4-toolbar is-bottom">
-        <a class="a4-btn" href={concat( 'newsletter/statistics_export/', $r.id )|ezurl}>{'Export the send (CSV)'|i18n( $i18n )}</a>
-        <a class="a4-btn" href={concat( 'newsletter/statistics_export/', $r.id, '/(type)/links' )|ezurl}>{'Export the links (CSV)'|i18n( $i18n )}</a>
-        <a class="a4-btn" href={concat( 'newsletter/statistics_export/', $r.id, '/(type)/days' )|ezurl}>{'Export the days (CSV)'|i18n( $i18n )}</a>
+        <a class="a4-btn" href={concat( 'newsletter/statistics_export/', $r.id )|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Export the send (CSV)'|i18n( $i18n )}</a>
+        <a class="a4-btn" href={concat( 'newsletter/statistics_export/', $r.id, '/(type)/links' )|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Export the links (CSV)'|i18n( $i18n )}</a>
+        <a class="a4-btn" href={concat( 'newsletter/statistics_export/', $r.id, '/(type)/days' )|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Export the days (CSV)'|i18n( $i18n )}</a>
         <a class="a4-btn" href={'newsletter/report'|ezurl}>{'All sends'|i18n( $i18n )}</a>
         {if $r.edition.node_id}<a class="a4-btn" href={concat( 'content/view/full/', $r.edition.node_id )|ezurl}>{'The edition'|i18n( $i18n )}</a>{/if}
     </div>

@@ -45,7 +45,12 @@
             {foreach $email_test_send_result_array as $result}
                 <tr>
                     <td class="a4-num">{$i}.</td>
-                    <td>{$result.email_subject|wash}</td>
+                    <td>{$result.email_subject|wash}
+                        {if $result.send_result|ne( true() )}
+                        <br /><span class="a4-badge is-bad">{"Not sent"|i18n("cjw_newsletter/send")}</span>
+                        {if is_set( $result.send_error )}{$result.send_error|wash}{/if}
+                        {/if}
+                    </td>
                     <td>{$result.email_sender|wash}<br />{$result.email_receiver|wash}</td>
                     <td><strong>{$result.email_content_type|wash}</strong><br />{$result.email_charset|wash}<br />{$result.transport_method|wash}</td>
                 </tr>
@@ -58,7 +63,7 @@
     {/if}
 
     <div class="a4-actions">
-        <a class="a4-btn" href={$node_url|ezurl}>{"Back"|i18n("cjw_newsletter/send")}</a>
+        <a class="a4-btn" href={$node_url|ezurl}><span class="a4-icon a4-bi-arrow-left" aria-hidden="true"></span>{"Back"|i18n("cjw_newsletter/send")}</a>
     </div>
 
 </div>

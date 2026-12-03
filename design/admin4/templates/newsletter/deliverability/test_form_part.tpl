@@ -13,4 +13,7 @@
 </label>
 {/if}
 <span class="a4-help nl-hint">{'Test mails are marked as tests and are never counted.'|i18n( 'cjw_newsletter/deliverability' )}</span>
+{def $cjwnl_preview = ezini( 'NewsletterMailSettings', 'TransportMethodPreview', 'cjw_newsletter.ini' )}
+<span class="a4-help nl-hint">{'Test mails go out by %method.'|i18n( 'cjw_newsletter/deliverability',, hash( '%method', $cjwnl_preview ) )|wash}</span>
+{undef $cjwnl_preview}
 {undef $cjwnl_groups}

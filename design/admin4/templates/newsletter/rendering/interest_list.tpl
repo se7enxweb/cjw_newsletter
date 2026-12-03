@@ -8,7 +8,7 @@
             <h1 class="a4-pagehead-title">{'Interests'|i18n( $i18n )} [{$rows|count}]</h1>
         </div>
         <div class="a4-pagehead-actions">
-            <a class="a4-btn a4-btn-primary" href={'newsletter/interest_edit/0'|ezurl}>{'New interest'|i18n( $i18n )}</a>
+            <a class="a4-btn a4-btn-primary" href={'newsletter/interest_edit/0'|ezurl}><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'New interest'|i18n( $i18n )}</a>
         </div>
     </div>
 
@@ -20,8 +20,8 @@
         <p><b>{$confirm_remove.name|wash}</b> ({$confirm_remove.identifier|wash})</p>
         <p>{'%count subscribers picked it; their picks are removed with it.'|i18n( $i18n,, hash( '%count', $confirm_users ) )}</p>
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton[{$confirm_remove.id}]" value="{'Yes, remove'|i18n( $i18n )|wash}" />
-            <a class="a4-btn" href={'newsletter/interest_list'|ezurl}>{'Cancel'|i18n( $i18n )}</a>
+            <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton[{$confirm_remove.id}]" value="{'Yes, remove'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Yes, remove'|i18n( $i18n )|wash}</button>
+            <a class="a4-btn" href={'newsletter/interest_list'|ezurl}><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( $i18n )}</a>
         </div>
     </form>
     {/if}
@@ -55,8 +55,8 @@
             <td>{if $row.interest.is_active}<span class="a4-badge is-ok">{'offered'|i18n( $i18n )}</span>{else}<span class="a4-badge">{'hidden'|i18n( $i18n )}</span>{/if}</td>
             <td>
                 <div class="a4-actions">
-                    <a class="a4-btn a4-btn-small" href={concat( 'newsletter/interest_edit/', $row.interest.id )|ezurl}>{'Edit'|i18n( $i18n )}</a>
-                    <input class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$row.interest.id}]" value="{'Remove'|i18n( $i18n )|wash}" />
+                    <a class="a4-btn a4-btn-small" href={concat( 'newsletter/interest_edit/', $row.interest.id )|ezurl}><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( $i18n )}</a>
+                    <button class="a4-btn a4-btn-small" type="submit" name="RemoveButton[{$row.interest.id}]" value="{'Remove'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( $i18n )|wash}</button>
                 </div>
             </td>
         </tr>

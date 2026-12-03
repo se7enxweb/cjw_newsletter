@@ -1937,6 +1937,14 @@ Zur Bearbeitung der Newslettereinstellungen bitte auf folgenden Link klicken:
 <context>
     <name>cjw_newsletter/send</name>
     <message>
+        <source>Not sent</source>
+        <translation>Nicht versendet</translation>
+    </message>
+    <message>
+        <source>The edition has no content to send (neither HTML nor text). Check the main siteaccess of the list: it must render this edition.</source>
+        <translation>Die Ausgabe hat keinen Inhalt zum Versenden (weder HTML noch Text). Prüfen Sie den Haupt-Siteaccess der Liste: Er muss diese Ausgabe darstellen.</translation>
+    </message>
+    <message>
         <source>Send Test Newsletter</source>
         <translation>Testnewsletter versenden</translation>
     </message>
@@ -4076,6 +4084,10 @@ müssen Sie diese Seite bestätigen.</translation>
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>These mails still leave the server: %settings.</source>
+        <translation>Diese Mails verlassen den Server trotzdem: %settings.</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Ein Newsletter-Benutzer mit dieser Adresse wird auf "auf der Blacklist" gesetzt und bekommt keine Mails mehr.</translation>
     </message>
@@ -4708,6 +4720,10 @@ müssen Sie diese Seite bestätigen.</translation>
 </context>
 <context>
     <name>cjw_newsletter/deliverability</name>
+    <message>
+        <source>Test mails go out by %method.</source>
+        <translation>Testmails gehen per %method hinaus.</translation>
+    </message>
     <!-- cjw_newsletter 4.2.0, area N1: its strings only, appended here -->
     <message>
         <source>The transport &quot;%transport&quot; is paused until %time: no newsletter is sent with it.</source>

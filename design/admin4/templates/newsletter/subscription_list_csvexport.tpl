@@ -22,7 +22,7 @@
 
     {if fetch( 'user', 'has_access_to', hash( 'module', 'newsletter', 'function', 'import_export' ) )}
     <p class="a4-help">{'To choose the columns and filter by status and date:'|i18n( 'cjw_newsletter/importexport' )}
-        <a class="a4-btn" href={concat( 'newsletter/subscriber_export/', $list_node.contentobject_id )|ezurl}>{'Subscriber export'|i18n( 'cjw_newsletter/importexport' )}</a></p>
+        <a class="a4-btn" href={concat( 'newsletter/subscriber_export/', $list_node.contentobject_id )|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Subscriber export'|i18n( 'cjw_newsletter/importexport' )}</a></p>
     {/if}
 
     {* show / set csv delimiter *}
@@ -43,8 +43,8 @@
 
     <div class="a4-toolbar">
         <button class="a4-btn a4-btn-primary" type="submit" name="ExportButton" value="{'Export'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}" title="{'Export'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}"><span class="a4-icon a4-bi-download" aria-hidden="true"></span> {'Export'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}</button>
-        <button class="a4-btn" type="submit" name="PreviewButton" value="{'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}" title="{'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}">{'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}</button>
-        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}" title="{'Cancel subscription export.'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}">{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}</button>
+        <button class="a4-btn" type="submit" name="PreviewButton" value="{'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}" title="{'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}"><span class="a4-icon a4-bi-eye" aria-hidden="true"></span> {'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}" title="{'Cancel subscription export.'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span> {'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}</button>
     </div>
 </form>
 </div>

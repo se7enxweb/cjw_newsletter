@@ -17,8 +17,8 @@
             <input type="hidden" name="RedirectURI" value="{$redirect_uri|wash}" />
         </div></div>
         <div class="a4-toolbar">
-            <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton" value="{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}" />
-            <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}" />
+            <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="ConfirmRemoveButton" value="{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-check-lg" aria-hidden="true"></span>{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}</button>
+            <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}</button>
         </div>
     </form>
 </div>

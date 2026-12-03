@@ -273,6 +273,38 @@ class CjwNewsletterClassInstaller
         return $object ? $object->attribute( 'main_node' ) : false;
     }
 
+    /**
+     * The siteaccess a new list renders its editions in: DefaultAccess or else the first of AvailableSiteAccessList
+     * that reads this database and has cjw_newsletter active; failing that the running siteaccess. DefaultAccess
+     * alone is wrong where one installation serves several sites: it may read another database, and the edition
+     * then renders empty.
+     *
+     * @return string
+     */
+    static function listSiteAccess()
+    {
+        $siteIni = eZINI::instance( 'site.ini' );
+        $current = eZSiteAccess::current();
+        $currentName = is_array( $current ) && isset( $current['name'] ) ? $current['name'] : '';
+        $database = eZDB::instance()->DB;
+        $candidates = array_merge( array( $siteIni->variable( 'SiteSettings', 'DefaultAccess' ) ),
+                                   (array)$siteIni->variable( 'SiteAccessSettings', 'AvailableSiteAccessList' ) );
+        foreach ( array_unique( $candidates ) as $siteAccess )
+        {
+            if ( $siteAccess == '' )
+                continue;
+            $ini = eZSiteAccess::getIni( $siteAccess, 'site.ini' );
+            if ( !$ini || $ini->variable( 'DatabaseSettings', 'Database' ) !== $database )
+                continue;
+            $active = array_merge( (array)$ini->variable( 'ExtensionSettings', 'ActiveExtensions' ),
+                                   $ini->hasVariable( 'ExtensionSettings', 'ActiveAccessExtensions' )
+                                       ? (array)$ini->variable( 'ExtensionSettings', 'ActiveAccessExtensions' ) : array() );
+            if ( in_array( 'cjw_newsletter', $active ) )
+                return $siteAccess;
+        }
+        return $currentName != '' ? $currentName : $siteIni->variable( 'SiteSettings', 'DefaultAccess' );
+    }
+
     /** Settings of a new list from the site: siteaccess, output formats, sender from AdminEmail and SiteName. */
     static function storeListSettings( $object )
     {
@@ -290,7 +322,7 @@ class CjwNewsletterClassInstaller
 
         $siteIni = eZINI::instance( 'site.ini' );
         $nlIni = eZINI::instance( 'cjw_newsletter.ini' );
-        $access = $siteIni->variable( 'SiteSettings', 'DefaultAccess' );
+        $access = self::listSiteAccess();
         $sender = $siteIni->hasVariable( 'MailSettings', 'AdminEmail' ) ? $siteIni->variable( 'MailSettings', 'AdminEmail' ) : '';
         if ( $sender == '' )
             $sender = $nlIni->variable( 'NewsletterMailSettings', 'EmailSender' );
