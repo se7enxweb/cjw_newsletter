@@ -6,7 +6,7 @@
         </div>
         <div class="a4-pagehead-actions">
             <form action={'newsletter/test_group_edit/0'|ezurl} method="post">
-                <input class="a4-btn a4-btn-primary" type="submit" name="NewButton" value="{'New test group'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+                <button class="a4-btn a4-btn-primary" type="submit" name="NewButton" value="{'New test group'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'New test group'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
             </form>
         </div>
     </div>
@@ -33,7 +33,7 @@
                 <td class="a4-wrap">{if $group.list_id}{if $group.list_name}{$group.list_name|wash}{else}#{$group.list_id}{/if}{else}<span class="a4-muted">{'every list'|i18n( 'cjw_newsletter/deliverability' )}</span>{/if}</td>
                 <td class="a4-num">{$group.address_count} / {$max_size}</td>
                 <td>{if $group.modified}{$group.modified|l10n( 'shortdatetime' )}{/if}</td>
-                <td><a class="a4-btn a4-btn-small" href={concat( 'newsletter/test_group_edit/', $group.id )|ezurl}>{'Edit'|i18n( 'cjw_newsletter/deliverability' )}</a></td>
+                <td><a class="a4-btn a4-btn-small" href={concat( 'newsletter/test_group_edit/', $group.id )|ezurl}><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'cjw_newsletter/deliverability' )}</a></td>
             </tr>
             {/foreach}
             </tbody>

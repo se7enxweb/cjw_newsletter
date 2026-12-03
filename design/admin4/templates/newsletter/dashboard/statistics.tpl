@@ -31,8 +31,8 @@
             <p class="a4-empty">{'No send is tracked yet. A list chooses its tracking in the list attribute; a send can choose another in the send form.'|i18n( $i18n )}</p>
             {/if}
             <div class="a4-actions">
-                <a class="a4-btn" href={'newsletter/report'|ezurl}>{'All statistics'|i18n( $i18n )}</a>
-                <a class="a4-btn" href={'newsletter/statistics_export'|ezurl}>{'Export (CSV)'|i18n( $i18n )}</a>
+                <a class="a4-btn" href={'newsletter/report'|ezurl}><span class="a4-icon a4-bi-bar-chart-line" aria-hidden="true"></span>{'All statistics'|i18n( $i18n )}</a>
+                <a class="a4-btn" href={'newsletter/statistics_export'|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Export (CSV)'|i18n( $i18n )}</a>
             </div>
         </section>
         <section class="a4-card a4-stack cjwnl-a4-card">

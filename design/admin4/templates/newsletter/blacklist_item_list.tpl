@@ -18,14 +18,14 @@
             <label for="nl-blacklist-filter">{'Find an address'|i18n( 'extension/cjw_newsletter' )}</label>
             <div class="a4-searchrow">
                 <input id="nl-blacklist-filter" type="search" name="Filter" value="{$vp.q|wash}" placeholder="{'Address or note'|i18n( 'extension/cjw_newsletter' )|wash}" />
-                <input class="a4-btn a4-btn-primary" type="submit" name="FilterButton" value="{'Filter'|i18n( 'extension/cjw_newsletter' )|wash}" />
+                <button class="a4-btn a4-btn-primary" type="submit" name="FilterButton" value="{'Filter'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-search" aria-hidden="true"></span>{'Filter'|i18n( 'extension/cjw_newsletter' )|wash}</button>
                 {if $vp.q}<a class="a4-btn" href={'newsletter/blacklist_item_list'|ezurl}>{'Clear'|i18n( 'extension/cjw_newsletter' )}</a>{/if}
             </div>
         </div>
     </form>
 
     <form class="a4-toolbar" action={'newsletter/blacklist_item_add'|ezurl} method="post">
-        <input class="a4-btn a4-btn-primary" type="submit" name="CreateBlacklistEntryButton" value="{'Add email address to blacklist'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}" />
+        <button class="a4-btn a4-btn-primary" type="submit" name="CreateBlacklistEntryButton" value="{'Add email address to blacklist'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Add email address to blacklist'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}</button>
     </form>
 
     {if $blacklist_item_list|count}
@@ -60,7 +60,7 @@
     </table>
     </div>
     <div class="a4-toolbar">
-        <input class="a4-btn" type="submit" name="RemoveBlacklistedButton" value="{'Remove selected'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}" />
+        <button class="a4-btn" type="submit" name="RemoveBlacklistedButton" value="{'Remove selected'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove selected'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}</button>
     </div>
     </form>
 

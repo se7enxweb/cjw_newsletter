@@ -64,8 +64,8 @@
                 </div>
             </div>
             <div class="a4-card-foot">
-                <input class="a4-btn a4-btn-primary" type="submit" name="UploadButton" value="{'Upload and map the columns'|i18n( 'cjw_newsletter/importexport' )|wash}" />
-                <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/importexport' )|wash}" formnovalidate="formnovalidate" />
+                <button class="a4-btn a4-btn-primary" type="submit" name="UploadButton" value="{'Upload and map the columns'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'Upload and map the columns'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
+                <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/importexport' )|wash}" formnovalidate="formnovalidate"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
             </div>
         </div>
         <p class="a4-help">{'The next step shows the columns of the file: choose for each the field it fills, check the preview, make a dry run, then import. Existing subscribers are updated, never duplicated; invalid, suppressed and unsubscribed addresses are skipped and listed.'|i18n( 'cjw_newsletter/importexport' )}</p>

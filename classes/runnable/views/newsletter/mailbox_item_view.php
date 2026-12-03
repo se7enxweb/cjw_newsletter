@@ -105,6 +105,15 @@ class MailboxItemView extends \Exponential\Runnable\ModuleView
             {
                 $parseHeaderArray = $cjwNewsletterMailParserObject->parse();
             }
+            // the parse result also holds lists (the classification, its addresses): the table shows them as text
+            $parseHeaderArray = is_array( $parseHeaderArray ) ? $parseHeaderArray : array();
+            foreach ( $parseHeaderArray as $headerKey => $headerValue )
+            {
+                if ( is_array( $headerValue ) || is_object( $headerValue ) )
+                {
+                    $parseHeaderArray[$headerKey] = (string)json_encode( $headerValue, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PARTIAL_OUTPUT_ON_ERROR );
+                }
+            }
 
             $tpl = \eZTemplate::factory();
 

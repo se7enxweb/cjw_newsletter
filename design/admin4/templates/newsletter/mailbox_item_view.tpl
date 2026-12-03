@@ -49,7 +49,7 @@
         <p class="a4-wrap">{$mailbox_item.file_path|wash}</p>
         <p class="a4-actions">
             <a class="a4-btn" href="?GetRawMailContent" target="_blank">{'Full View'|i18n( 'cjw_newsletter/mailbox_item_view',, hash( ) )}</a>
-            <a class="a4-btn" href="?DownloadRawMailContent">{'Download'|i18n( 'cjw_newsletter/mailbox_item_view',, hash( ) )}</a>
+            <a class="a4-btn" href="?DownloadRawMailContent"><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Download'|i18n( 'cjw_newsletter/mailbox_item_view',, hash( ) )}</a>
             {if ezpreference( 'admin_mailbox_item_view_raw_iframe' )|eq(0)}
             <a class="a4-btn" href={'/user/preferences/set/admin_mailbox_item_view_raw_iframe/1'|ezurl} title="{'Show raw mail content inline.'|i18n( 'cjw_newsletter/mailbox_item_view' )}">{'Show inline'|i18n( 'cjw_newsletter/mailbox_item_view' )}</a>
             {else}

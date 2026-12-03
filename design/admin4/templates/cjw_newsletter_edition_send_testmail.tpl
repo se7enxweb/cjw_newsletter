@@ -15,6 +15,6 @@
     {foreach ezini( 'ExtensionPointSettings', 'TestFormParts', 'cjw_newsletter.ini' ) as $cjwnl_part}{include uri=$cjwnl_part node=$node}{/foreach}
 
     {* Newsletter test email button. *}
-    <input type="submit" class="a4-btn a4-btn-primary" name="SendNewsletterTestButton" value="{"Send Test Newsletter"|i18n("cjw_newsletter/send")}" />
+    <button type="submit" class="a4-btn a4-btn-primary" name="SendNewsletterTestButton" value="{"Send Test Newsletter"|i18n("cjw_newsletter/send")}"><span class="a4-icon a4-bi-envelope-paper" aria-hidden="true"></span>{"Send Test Newsletter"|i18n("cjw_newsletter/send")}</button>
 
 </form>

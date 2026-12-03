@@ -145,11 +145,17 @@ class CjwNewsletterEznewsletterMigration
      */
     static function previousTarget( $sourceTable, $sourceId )
     {
-        $db = eZDB::instance();
-        $rows = $db->arrayQuery( "SELECT target_id FROM cjwnl_migration_log WHERE source_table = '" . $db->escapeString( $sourceTable ) . "'"
-                                 . " AND source_id = '" . $db->escapeString( (string)$sourceId ) . "' AND is_dry_run = 0"
-                                 . " AND action IN ( 'created', 'merged', 'recorded' ) ORDER BY id DESC", array( 'limit' => 1 ) );
-        return isset( $rows[0]['target_id'] ) ? max( 1, (int)$rows[0]['target_id'] ) : 0;
+        // through the persistent object: its conditions keep the old id a text on every engine (an SQL literal such
+        // as '12' reached MongoDB as a number and matched nothing, so a second run took everything over again)
+        $rows = eZPersistentObject::fetchObjectList( CjwNewsletterMigrationLog::definition(), array( 'action', 'target_id' ),
+            array( 'source_table' => (string)$sourceTable, 'source_id' => (string)$sourceId, 'is_dry_run' => 0 ),
+            array( 'id' => 'desc' ), null, false );
+        foreach ( is_array( $rows ) ? $rows : array() as $row )
+        {
+            if ( in_array( (string)$row['action'], array( 'created', 'merged', 'recorded' ), true ) )
+                return max( 1, (int)$row['target_id'] );
+        }
+        return 0;
     }
 
     protected function skip( $reason, $sourceId, $message = '' )

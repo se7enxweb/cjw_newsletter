@@ -57,8 +57,8 @@
     </div>
     <div class="a4-toolbar is-bottom">
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( $i18n )|wash}" />
-            <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( $i18n )|wash}" />
+            <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span>{'Save'|i18n( $i18n )|wash}</button>
+            <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( $i18n )|wash}</button>
         </div>
     </div>
     </form>
