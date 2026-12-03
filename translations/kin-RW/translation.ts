@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Guhagarika</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Biroherezwa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ibyavuyemo ntibizwi</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Kugira ngo muhindure igenamiterere ry&apos;ibaruwa y&apos;amakuru yanyu, nyamune
         <source>No newsletters available.</source>
         <translation>Nta baruwa y&apos;amakuru ihari.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ndabyemera.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Kugira ngo muhindure igenamiterere ry&apos;ibaruwa y&apos;amakuru yanyu, nyamune
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeyili yamaze gukoreshwa n&apos;undi mukoresha w&apos;ibaruwa y&apos;amakuru.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Uburenganzira</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Urutonde %list ntirushobora kwiyandikishwaho hano.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Urutonde %list ntirutanga imiterere y'ibisohoka %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Intonde zatoranyijwe ntizitanga ibyo bashishikajwe %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Verisiyo y'uburenganzira si iy'ubu: verisiyo y'ubu ni %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Inyandiko y'uburenganzira yahindutse. Mwongere muyisome.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Mugomba kwemera inyandiko y'uburenganzira.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Kugira ngo muhindure igenamiterere ry&apos;ibaruwa y&apos;amakuru yanyu, nyamune
     <message>
         <source>Remove subscription</source>
         <translation>Gukuraho kwiyandikisha</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Uburenganzira</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Niba mutohereje ubu busabe, mwirengagize iyi meyili: nta kintu gihinduka.</trans
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, yoherejwe %date: imeyili %sent kuri %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Kugeza</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Byagejejwe na cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Umurongo w'imirimo: nta murimo urimo</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Umurongo w'imirimo: umurimo wo kugeza wananiwe</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Umurongo w'imirimo: biroherezwa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Umurongo w'imirimo: biragerageza ukundi</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Umurongo w'imirimo: byarangiye</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Umurongo w'imirimo: birategereje</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Imiterere y'umurimo</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Igikorwa gikurikira</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Ibigeragezo</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ikosa riheruka</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Umurimo wo kugeza w'iki cyoherezwa wananiwe muri buri kigeragezo. Nta kintu cyoherezwa kugeza cyongeye kugeragezwa mu murongo w'imirimo.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>birategereje</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>biroherezwa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>byoherejwe</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>bitegereje ikindi kigeragezo</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>byafunzwe</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ibyavuyemo ntibizwi</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Imeyili z'abakira %count zishobora kuba zarasohotse cyangwa zitarasohoka: igikorwa cyazohererezaga cyahagaze mbere yo kwandika ibyavuyemo. Ntizongera koherezwa keretse mubihisemo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Ohereza ukundi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Funga</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Kugeza binyuze mu murongo</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Ibyoherezwa binyura mu murongo w'imirimo</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Byatangijwe, ariko ntibiboneka</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Umugereka expqueue ntukora muri uku kwinjira ku rubuga: ibice bya cronjob ni byo byohereza amabaruwa y'amakuru.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Imbonerahamwe z'umurongo w'imirimo ntizihari: ibice bya cronjob ni byo byohereza amabaruwa y'amakuru.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ibintu %count bitazwi ibyavuyemo biroherezwa ukundi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ibintu %count bitazwi ibyavuyemo birafungwa.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Yego, ndashaka kwakira ibaruwa y'amakuru kuri imeyili. Aderesi yanjye ya imeyili n'amakuru nshyiramo bikoreshwa gusa mu kohereza ibaruwa y'amakuru. Nshobora gukuraho uburenganzira bwanjye igihe icyo ari cyo cyose nkoresheje ihuza ryo kwihagarika riri muri buri baruwa y'amakuru.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Ntimwemerewe gukoresha imikorere y'ibaruwa y'amakuru %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Ubusabe bw'ibaruwa y'amakuru ni bwinshi cyane: ntiburenze %limit. Mwongere mugerageze nyuma y'amasegonda %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Iri huza ntirikiri ryemewe.</translation>
     </message>
 </context>
 </TS>

@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Abortar</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>A enviar</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Resultado desconhecido</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Para editar as definições do seu boletim informativo, visite a seguinte ligaç
         <source>No newsletters available.</source>
         <translation>Não existem boletins informativos disponíveis.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Concordo.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Para editar as definições do seu boletim informativo, visite a seguinte ligaç
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>O e-mail já está a ser utilizado por outro utilizador do boletim informativo.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentimento</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Não é possível subscrever aqui a lista %list.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>A lista %list não disponibiliza o formato de saída %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>As listas escolhidas não disponibilizam o interesse %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>A versão do consentimento não é a atual: a versão atual é %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>O texto do consentimento foi alterado. Leia-o novamente, por favor.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Tem de concordar com o texto do consentimento.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Para editar as definições do seu boletim informativo, visite a seguinte ligaç
     <message>
         <source>Remove subscription</source>
         <translation>Remover subscrição</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consentimento</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Se não enviou este pedido, ignore este e-mail: nada será alterado.</translatio
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, enviado %date: %sent de %items e-mails</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Entrega</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Entregue pelo cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Fila de tarefas: ainda sem tarefa</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Fila de tarefas: a tarefa de envio falhou</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Fila de tarefas: a enviar</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Fila de tarefas: a tentar novamente</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Fila de tarefas: concluído</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Fila de tarefas: em espera</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Estado da tarefa</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Próxima execução</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Tentativas</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Último erro</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>A tarefa de entrega deste envio falhou em todas as tentativas. Nada é enviado enquanto não for repetida na fila de tarefas.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>em espera</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>a ser enviado</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>enviado</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>à espera de nova tentativa</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>encerrado</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>resultado desconhecido</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Os e-mails de %count destinatários podem ou não ter sido enviados: o processo que os enviava parou antes de registar o resultado. Não são enviados novamente, a não ser que o escolha.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Enviar novamente</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Encerrar</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Entrega pela fila</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Os envios passam pela fila de tarefas</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Ativado, mas não disponível</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>A extensão expqueue não está ativa neste acesso ao site (siteaccess): são as partes do cronjob que enviam os boletins informativos.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Faltam as tabelas da fila de tarefas: são as partes do cronjob que enviam os boletins informativos.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count itens de resultado desconhecido são enviados novamente.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count itens de resultado desconhecido são encerrados.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Sim, pretendo receber o boletim informativo por e-mail. O meu endereço de e-mail e os dados que introduzo são utilizados apenas para enviar o boletim informativo. Posso retirar o meu consentimento a qualquer momento através da ligação para cancelar a subscrição presente em cada boletim informativo.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Não pode utilizar a função de boletim informativo %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Demasiados pedidos de boletim informativo: no máximo %limit. Tente novamente dentro de %reset segundos.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Esta ligação não é (ou já não é) válida.</translation>
     </message>
 </context>
 </TS>

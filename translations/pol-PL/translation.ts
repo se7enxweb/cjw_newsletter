@@ -990,6 +990,14 @@
         <source>Abort</source>
         <translation>Przerwać</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Wysyłanie</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Wynik nieznany</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2113,6 +2121,10 @@ Aby edytować ustawienia newslettera, otwórz następujący link:
         <source>No newsletters available.</source>
         <translation>Brak dostępnych newsletterów.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Wyrażam zgodę.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2254,6 +2266,34 @@ Aby edytować ustawienia newslettera, otwórz następujący link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Ten adres e-mail jest już używany przez innego użytkownika newslettera.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Zgoda</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Listy %list nie można tutaj subskrybować.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lista %list nie oferuje formatu wyjściowego %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Wybrane listy nie oferują zainteresowania %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Wersja zgody nie jest aktualna: aktualna wersja to %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Tekst zgody się zmienił. Prosimy przeczytać go ponownie.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Musisz zaakceptować tekst zgody.</translation>
     </message>
 </context>
 <context>
@@ -2767,6 +2807,10 @@ Aby edytować ustawienia newslettera, otwórz następujący link:
     <message>
         <source>Remove subscription</source>
         <translation>Usunąć subskrypcję</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Zgoda</translation>
     </message>
     <message>
         <source>Remove subscription by admin</source>
@@ -8576,6 +8620,147 @@ Jeśli ta prośba nie została wysłana z tego adresu, wiadomość można zignor
     <message>
         <source>Taken off the newsletter blacklist</source>
         <translation>Usunięto z czarnej listy newslettera</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Dostarczanie</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dostarczane przez cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Kolejka zadań: jeszcze brak zadania</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Kolejka zadań: zadanie wysyłki nie powiodło się</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Kolejka zadań: wysyłanie</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Kolejka zadań: ponawianie</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Kolejka zadań: zakończone</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Kolejka zadań: oczekuje</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Stan zadania</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Następne uruchomienie</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Próby</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ostatni błąd</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Zadanie dostarczenia tej wysyłki nie powiodło się przy żadnej próbie. Nic nie zostanie wysłane, dopóki nie zostanie ponowione w kolejce zadań.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>oczekuje</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>w trakcie wysyłania</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>wysłano</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>oczekuje na ponowienie</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>zamknięte</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>wynik nieznany</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Wiadomości do %count odbiorców mogły zostać wysłane lub nie: proces, który je wysyłał, zatrzymał się, zanim zapisał wynik. Nie zostaną wysłane ponownie, chyba że tak wybierzesz.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Wyślij ponownie</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Zamknij</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Dostarczanie przez kolejkę</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Wysyłki przechodzą przez kolejkę zadań</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Włączone, ale niedostępne</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Rozszerzenie expqueue nie jest aktywne w tym dostępie do witryny: newslettery wysyłają części cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Brakuje tabel kolejki zadań: newslettery wysyłają części cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Elementy o nieznanym wyniku (%count) są wysyłane ponownie.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Elementy o nieznanym wyniku (%count) są zamykane.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Tak, chcę otrzymywać newsletter pocztą e-mail. Mój adres e-mail i podane przeze mnie dane są wykorzystywane wyłącznie do wysyłania newslettera. W każdej chwili mogę wycofać zgodę za pomocą linku do rezygnacji z subskrypcji, który znajduje się w każdym newsletterze.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nie możesz używać funkcji newslettera %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Zbyt wiele żądań newslettera: maksymalnie %limit. Spróbuj ponownie za %reset s.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ten link jest nieprawidłowy (lub już nieważny).</translation>
     </message>
 </context>
 </TS>

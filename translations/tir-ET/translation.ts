@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ኣቋርጽ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ይለኣኽ ኣሎ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ውጽኢት ኣይፍለጥን</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ዝርከብ ዜና ደብዳቤ የለን።</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>እሰማማዕ እየ።</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>እቲ ኢመይል ብካልእ ተጠቃሚ ዜና ደብዳቤ ድሮ ተጠቒሙሉ ኣሎ።</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ፍቓድ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ኣብዚ ናብ ዝርዝር %list ክትምዝገብ ኣይከኣልን።</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ዝርዝር %list ቅርጺ ውጽኢት %format ኣየቕርብን።</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>እቶም ዝተመርጹ ዝርዝራት ዝግደስ %interest ኣየቕርቡን።</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ስሪት ፍቓድ እቲ ናይ ሕጂ ኣይኮነን፦ ናይ ሕጂ ስሪት %version እዩ።</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ጽሑፍ ፍቓድ ተቐይሩ ኣሎ። በጃኹም እንደገና ኣንብብዎ።</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ምስ ጽሑፍ ፍቓድ ክትሰማምዑ ኣለኩም።</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ምዝገባ ኣውጽእ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ፍቓድ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;፡ ዝተላእከ %date: %sent ካብ %items ኢመይላት</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ምብጻሕ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>ብ cron ተበጺሑ</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>መስርዕ ስራሕ፦ ገና ስራሕ የለን</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>መስርዕ ስራሕ፦ ስራሕ ምብጻሕ ኣይሰለጠን</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>መስርዕ ስራሕ፦ ይለኣኽ ኣሎ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>መስርዕ ስራሕ፦ እንደገና ይፍተን ኣሎ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>መስርዕ ስራሕ፦ ተወዲኡ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>መስርዕ ስራሕ፦ ይጽበ ኣሎ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ኩነታት ስራሕ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ዝቕጽል ምንቅስቓስ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ፈተነታት</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ናይ መወዳእታ ጌጋ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ስራሕ ምብጻሕ ናይዚ ምልኣኽ ኣብ ነፍሲ ወከፍ ፈተነ ኣይሰለጠን። ኣብ መስርዕ ስራሕ እንደገና ክሳብ ዝፍተን ዋላ ሓንቲ ኣይለኣኽን።</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ይጽበ ኣሎ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ይለኣኽ ኣሎ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ተላኢኹ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ዳግማይ ፈተነ ይጽበ ኣሎ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ተዓጽዩ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ውጽኢት ኣይፍለጥን</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ኢመይላት ናይ %count ተቐበልቲ ወጺኦም ክኾኑ ይኽእሉ ወይ ከኣ ኣይወጹን፦ እቲ ዝሰደዶም መስርሕ ውጽኢት ቅድሚ ምምዝጋቡ ደው ኢሉ። ንስኹም እንተዘይመሪጽኩም እንደገና ኣይለኣኹን።</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>እንደገና ስደድ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ዕጸው</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ብመስርዕ ምብጻሕ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ምልኣኻት ብመስርዕ ስራሕ ይሓልፉ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ተወሊዑ ኣሎ፣ ግን ኣይርከብን</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>መስፋሕቲ expqueue ኣብዚ መእተዊ መርበብ ንጡፍ ኣይኮነን፦ ጋዜጣታት ዝሰዱ ክፍልታት cronjob እዮም።</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ሰንጠረዣት መስርዕ ስራሕ የለዉን፦ ጋዜጣታት ዝሰዱ ክፍልታት cronjob እዮም።</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ውጽኢቶም ዘይፍለጥ %count ኣቕሑ እንደገና ይለኣኹ።</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ውጽኢቶም ዘይፍለጥ %count ኣቕሑ ይዕጸዉ።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>እወ፣ ጋዜጣ ብኢመይል ክቕበል እደሊ። ኣድራሻ ኢመይለይን ዘእትዎ ዝርዝራትን ንምልኣኽ ጋዜጣ ጥራይ እዮም ዝጥቀሙሎም። ኣብ ነፍሲ ወከፍ ጋዜጣ ብዘሎ መላግቦ ምዝገባ ምስራዝ ኣብ ዝኾነ ይኹን እዋን ፍቓደይ ክስሕብ እኽእል እየ።</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ተግባር ጋዜጣ %function ክትጥቀሙ ኣይፍቀደልኩምን።</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ብዙሓት ሕቶታት ጋዜጣ፦ እንተበዝሐ %limit። ድሕሪ %reset ካልኢት እንደገና ፈትኑ።</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>እዚ መላግቦ (ድሕሪ ሕጂ) ቅኑዕ ኣይኮነን።</translation>
     </message>
 </context>
 </TS>

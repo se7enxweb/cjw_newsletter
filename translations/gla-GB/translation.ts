@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Sguir dheth</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ga chur</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Toradh neo-aithnichte</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Gus roghainnean ur cuairt-litir a dheasachadh, tadhlaibh air an ceangal seo:
         <source>No newsletters available.</source>
         <translation>Chan eil cuairt-litir sam bith ri fhaighinn.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Tha mi ag aontachadh.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Gus roghainnean ur cuairt-litir a dheasachadh, tadhlaibh air an ceangal seo:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Tha an post-d ga chleachdadh mu thràth le cleachdaiche cuairt-litir eile.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Cead</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Chan urrainn dhuibh fo-sgrìobhadh dhan liosta %list an-seo.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Chan eil an liosta %list a' tairgsinn fòrmat an toraidh %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Chan eil na liostaichean a thagh sibh a' tairgsinn na h-ùidhe %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Chan e tionndadh a' chead an tionndadh làithreach: 's e %version an tionndadh làithreach.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Tha teacsa a' chead air atharrachadh. Leughaibh a-rithist e, mas e ur toil e.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Feumaidh sibh aontachadh ri teacsa a' chead.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Gus roghainnean ur cuairt-litir a dheasachadh, tadhlaibh air an ceangal seo:
     <message>
         <source>Remove subscription</source>
         <translation>Thoir air falbh am fo-sgrìobhadh</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Cead</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ mur do chuir sibh an iarrtas seo, na gabhaibh dragh mun phost seo: chan atharrai
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, air a chur %date: %sent à %items post</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Lìbhrigeadh</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Air a lìbhrigeadh leis a' cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ciutha nan obraichean: chan eil obair ann fhathast</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ciutha nan obraichean: dh'fhàillig obair an lìbhrigidh</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ciutha nan obraichean: ga chur</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ciutha nan obraichean: a' feuchainn a-rithist</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ciutha nan obraichean: deiseil</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ciutha nan obraichean: a' feitheamh</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Staid na h-obrach</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>An ath ruith</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Oidhirpean</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>A' mhearachd mu dheireadh</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Dh'fhàillig obair lìbhrigidh a' chuir seo anns gach oidhirp. Cha tèid càil a chur gus am feuchar a-rithist i ann an ciutha nan obraichean.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>a' feitheamh</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ga chur</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>air a chur</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>a' feitheamh ri oidhirp eile</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>dùinte</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>toradh neo-aithnichte</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Dh'fhaodadh gun deach na puist aig %count faightear a-mach no nach deach: stad am pròiseas a bha gan cur mus do chlàraich e an toradh. Cha tèid an cur a-rithist mura tagh sibh sin.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Cuir a-rithist</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Dùin</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Lìbhrigeadh tron chiutha</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Thèid cur tro chiutha nan obraichean</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Air a chur air, ach chan eil e ri fhaighinn</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Chan eil an leudachan expqueue gnìomhach san inntrigeadh làraich seo: 's e pàirtean a' cronjob a chuireas na cuairt-litrichean.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tha clàran ciutha nan obraichean a dhìth: 's e pàirtean a' cronjob a chuireas na cuairt-litrichean.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Thèid %count nithean le toradh neo-aithnichte a chur a-rithist.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Thèid %count nithean le toradh neo-aithnichte a dhùnadh.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Tha, bu toigh leam an cuairt-litir fhaighinn air post-d. Cha chleachdar mo sheòladh puist-d agus am fiosrachadh a chuireas mi a-steach ach airson an cuairt-litir a chur. 'S urrainn dhomh mo chead a tharraing air ais uair sam bith leis a' cheangal airson crìoch a chur air an fho-sgrìobhadh anns gach cuairt-litir.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Chan fhaod sibh gleus na cuairt-litreach %function a chleachdadh.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Cus iarrtasan cuairt-litreach: %limit air a' char as motha. Feuchaibh a-rithist an ceann %reset diogan.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Chan eil an ceangal seo dligheach (tuilleadh).</translation>
     </message>
 </context>
 </TS>

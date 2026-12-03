@@ -45,7 +45,7 @@ class CjwNewsletterSystemMailHandler extends expQueueHandlerBase
         if ( $mail === 'confirmation' && (int)$user->attribute( 'status' ) !== CjwNewsletterUser::STATUS_PENDING )
             return expQueueResult::done( array( 'sent' => false, 'reason' => 'no longer pending' ) );
 
-        $result = $user->sendSubcriptionMail( $template, false );
+        $result = $user->sendSubcriptionMail( $template, array(), false );
         $result = is_array( $result ) ? $result : array( 'send_result' => false );
         if ( isset( $result['send_result'] ) && $result['send_result'] === true )
             return expQueueResult::done( array( 'sent' => true ) );

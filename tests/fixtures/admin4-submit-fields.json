@@ -1252,6 +1252,29 @@
         ],
         "buttons": []
     },
+    "templates/newsletter/queue/send_state.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "UnknownAction",
+                "value": "resend",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "UnknownAction",
+                "value": "close",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
     "templates/newsletter/rendering/interest_edit.tpl": {
         "submits": [
             {

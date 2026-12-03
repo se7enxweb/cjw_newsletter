@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Haaytu</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ina neldee</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Battane anndaaka</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Ngam wayludere teelte lettre d&apos;information maa, useni yeeso jokkorde ndee:
         <source>No newsletters available.</source>
         <translation>Alaa lettre d&apos;information.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Mi jaɓii.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Ngam wayludere teelte lettre d&apos;information maa, useni yeeso jokkorde ndee:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Iimeel ndee huutoroyaama saaya e kuutoro lettre d&apos;information feere.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Jaɓɓorgol</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Waawaa tokkitaade doggol %list ɗoo.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Doggol %list hokkataa format yaltirde %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Doggi suɓaaɗi hokkataa ɗaɓɓitaagol %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Yamre jaɓɓorgol nde wonaa nde jooni: yamre jooni ko %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Binndol jaɓɓorgol ngol waylii. Tiiɗno janngu ngol kadi.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Ina waɗi a jaɓa binndol jaɓɓorgol.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Ngam wayludere teelte lettre d&apos;information maa, useni yeeso jokkorde ndee:
     <message>
         <source>Remove subscription</source>
         <translation>Itt winndugol</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Jaɓɓorgol</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ So wanaa an nelli ɗaɓɓitgol ngoo, jaɓu iimeel ndee ko alaa: alaa ko wayloo.<
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, neldaama %date: %sent e iimeelji %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Yottingol</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron yottinii</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Toɓɓe golle: alaa golle tawo</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Toɓɓe golle: golle yottingol ngolle njaltaani</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Toɓɓe golle: ina neldee</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Toɓɓe golle: ina etee kadi</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Toɓɓe golle: gasii</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Toɓɓe golle: ina sabbii</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ngonka golle</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Doggol garowol</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Eɓɓooje</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Juumre sakkitiinde</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Golle yottingol neldagol ngol njaltaani e eɓɓoore kala. Alaa ko neldetee haa etee kadi e toɓɓe golle.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ina sabbii</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ina neldee</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>neldaama</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ina sabbii eɓɓoore goɗɗo</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>uddaama</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>battane anndaaka</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Bataake jaɓɓooɓe %count ina gasa yalti walla yaltaani: golle nelduɗe ɗe ɗee ndarii hade winndude battane. Ɗe neldetaake kadi si a suɓaani ɗum.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Neldu kadi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Uddu</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Yottingol e toɓɓe</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Neldaaɗe ina ƴawa e toɓɓe golle</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Huɓɓinaama, kono heɓaaka</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ɓeydaari expqueue golliraani e naatirde lowre ndee: pecce cronjob ngoni nelda ɓaawo-anndinol.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Taabale toɓɓe golle ngalaa: pecce cronjob ngoni nelda ɓaawo-anndinol.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Geɗe %count ɗe battane mum anndaaka ina neldee kadi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Geɗe %count ɗe battane mum anndaaka ina uddee.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Eey, mi yiɗi heɓde ɓaawo-anndinol e iimeel. Ñiiɓirde iimeel am e humpito ɗo mi naatni kuutorte tan ngam neldude ɓaawo-anndinol. Mi waawi ittude jaɓɓorgol am saa kala e jokkol acc tokkitaagol ngol woni e ɓaawo-anndinol kala.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>A yamiraaka huutoraade golle ɓaawo-anndinol %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Ɗaɓɓaanɗe ɓaawo-anndinol ɗuuɗii: ko ɓuri heewde ko %limit. Etu kadi caggal majaango %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Jokkol ngol moƴƴaani (kadi).</translation>
     </message>
 </context>
 </TS>

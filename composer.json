@@ -28,7 +28,8 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
-        "se7enxweb/expqueue": "Delivers the newsletter sends through the job queue's workers (cjw_newsletter.ini [QueueDeliverySettings] QueueDelivery=enabled)"
+        "se7enxweb/expqueue": "Delivers the newsletter sends through the job queue's workers (cjw_newsletter.ini [QueueDeliverySettings] QueueDelivery=enabled)",
+        "se7enxweb/ezoracle": "Oracle sites need ezoracle ~2.3.16 or later: earlier versions cannot store an edition's output of more than 4000 bytes, so its sends fail"
     },
     "extra": {
         "exponential-extension-name": "cjw_newsletter",

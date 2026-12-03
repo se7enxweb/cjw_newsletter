@@ -933,6 +933,14 @@
         <source>Abort</source>
         <translation>Abrumpere</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Mittitur</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Exitus ignotus</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1888,6 +1896,10 @@ Ut optiones litterarum nuntiarum tuarum recenseas, hunc nexum, quaeso, visita:
         <source>No newsletters available.</source>
         <translation>Nullae litterae nuntiae praesto sunt.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Consentio.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2029,6 +2041,34 @@ Ut optiones litterarum nuntiarum tuarum recenseas, hunc nexum, quaeso, visita:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Inscriptio electronica iam ab alio usore litterarum nuntiarum adhibetur.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consensus</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Index %list hic subscribi non potest.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Index %list formam exitus %format non praebet.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Indices electi studium %interest non praebent.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versio consensus non est hodierna: versio hodierna est %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Textus consensus mutatus est. Quaesumus, iterum lege.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Textui consensus assentiri debes.</translation>
     </message>
 </context>
 <context>
@@ -2522,6 +2562,10 @@ Ut optiones litterarum nuntiarum tuarum recenseas, hunc nexum, quaeso, visita:
     <message>
         <source>Remove subscription</source>
         <translation>Subscriptionem removere</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Consensus</translation>
     </message>
 </context>
 <context>
@@ -7588,6 +7632,147 @@ Si hanc petitionem non misisti, hanc epistulam neglege: nihil mutatur.</translat
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, missum %date: epistulae %sent ex %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Traditio</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Per cron traditum</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ordo operum: nullum adhuc opus</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ordo operum: opus mittendi defecit</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ordo operum: mittitur</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ordo operum: iterum temptatur</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ordo operum: perfectum</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ordo operum: exspectat</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Status operis</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Proximus cursus</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Conatus</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ultimus error</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Opus traditionis huius missionis in omni conatu defecit. Nihil mittitur donec in ordine operum iterum temptetur.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>exspectat</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>mittitur</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>missum</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>novum conatum exspectat</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>clausum</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>exitus ignotus</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Epistulae %count recipientium fortasse exierunt, fortasse non: processus qui eas mittebat constitit antequam exitum notavit. Iterum non mittuntur nisi tu ita eligis.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Iterum mittere</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Claudere</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Traditio per ordinem</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Missiones per ordinem operum eunt</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Activatum, sed non praesto</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Extensio expqueue in hoc aditu situs non est activa: partes cronjob litteras nuntias mittunt.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabulae ordinis operum desunt: partes cronjob litteras nuntias mittunt.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count res exitus ignoti iterum mittuntur.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count res exitus ignoti clauduntur.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ita, litteras nuntias per epistulam electronicam accipere volo. Inscriptio mea electronica et notitiae quas inscribo solum ad litteras nuntias mittendas adhibentur. Consensum meum quovis tempore revocare possum per nexum subscriptionis revocandae qui in omnibus litteris nuntiis est.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Functione litterarum nuntiarum %function uti non licet.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Nimis multae petitiones litterarum nuntiarum: summum %limit. Iterum tempta post %reset secundas.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Hic nexus non (iam) validus est.</translation>
     </message>
 </context>
 </TS>

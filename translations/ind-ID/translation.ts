@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Batalkan</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Sedang dikirim</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Hasil tidak diketahui</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Untuk menyunting pengaturan buletin Anda, silakan kunjungi tautan berikut:
         <source>No newsletters available.</source>
         <translation>Tidak ada buletin yang tersedia.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Saya setuju.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Untuk menyunting pengaturan buletin Anda, silakan kunjungi tautan berikut:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Email sudah digunakan oleh pengguna buletin lain.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Persetujuan</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Daftar %list tidak dapat dilanggani di sini.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Daftar %list tidak menyediakan format keluaran %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Daftar yang dipilih tidak menyediakan minat %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versi persetujuan bukan yang terbaru: versi terbaru adalah %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Teks persetujuan telah berubah. Silakan baca kembali.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Anda harus menyetujui teks persetujuan.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Untuk menyunting pengaturan buletin Anda, silakan kunjungi tautan berikut:
     <message>
         <source>Remove subscription</source>
         <translation>Keluarkan langganan</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Persetujuan</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Jika Anda tidak mengirim permintaan ini, abaikan email ini: tidak ada yang berub
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, dikirim %date: %sent dari %items email</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Pengiriman</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dikirim oleh cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Antrean tugas: belum ada tugas</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Antrean tugas: tugas pengiriman gagal</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Antrean tugas: sedang dikirim</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Antrean tugas: mencoba lagi</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Antrean tugas: selesai</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Antrean tugas: menunggu</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Status tugas</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Jalankan berikutnya</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Percobaan</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kesalahan terakhir</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Tugas pengiriman untuk pengiriman ini gagal pada setiap percobaan. Tidak ada yang dikirim sampai tugas dicoba lagi di antrean tugas.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>menunggu</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>sedang dikirim</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>terkirim</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>menunggu percobaan ulang</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ditutup</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>hasil tidak diketahui</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Email untuk %count penerima mungkin sudah terkirim, mungkin juga belum: proses yang mengirimnya berhenti sebelum mencatat hasilnya. Email tersebut tidak dikirim lagi kecuali Anda memilihnya.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Kirim lagi</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Pengiriman lewat antrean</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Pengiriman melalui antrean tugas</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Diaktifkan, tetapi tidak tersedia</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ekstensi expqueue tidak aktif di akses situs ini: bagian cronjob yang mengirim buletin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabel antrean tugas tidak ada: bagian cronjob yang mengirim buletin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count item dengan hasil tidak diketahui dikirim lagi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count item dengan hasil tidak diketahui ditutup.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ya, saya ingin menerima buletin melalui email. Alamat email saya dan data yang saya isi hanya digunakan untuk mengirim buletin. Saya dapat menarik persetujuan saya kapan saja melalui tautan berhenti berlangganan di setiap buletin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Anda tidak boleh menggunakan fungsi buletin %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Terlalu banyak permintaan buletin: paling banyak %limit. Coba lagi dalam %reset detik.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Tautan ini tidak (lagi) berlaku.</translation>
     </message>
 </context>
 </TS>

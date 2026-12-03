@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ýatyr</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Iberilýär</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Netijesi näbelli</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Bülleten sazlamalaryňyzy redaktirlemek üçin aşakdaky baglanyşyga giriň:
         <source>No newsletters available.</source>
         <translation>Elýeterli bülleten ýok.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Razy.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Bülleten sazlamalaryňyzy redaktirlemek üçin aşakdaky baglanyşyga giriň:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Bu e-poçtany bülleteniň başga ulanyjysy eýýäm ulanýar.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razylyk</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list sanawyna şu ýerde abuna bolup bolmaýar.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list sanawy %format çykaryş formatyny hödürlemeýär.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Saýlanan sanawlar %interest gyzyklanmasyny hödürlemeýär.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Razylygyň wersiýasy häzirki däl: häzirki wersiýa %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Razylyk teksti üýtgedi. Ony täzeden okaň.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Razylyk tekstine razy bolmaly.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Bülleten sazlamalaryňyzy redaktirlemek üçin aşakdaky baglanyşyga giriň:
     <message>
         <source>Remove subscription</source>
         <translation>Ýazylyşy aýyr</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razylyk</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Eger bu haýyşy siz ibermedik bolsaňyz, bu hata üns bermäň: hiç zat üýtg
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», %date iberildi: %items hatdan %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Eltip bermek</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron arkaly eltildi</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Işler nobaty: entek iş ýok</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Işler nobaty: eltip bermek işi şowsuz boldy</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Işler nobaty: iberilýär</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Işler nobaty: gaýtadan synanyşyk</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Işler nobaty: tamamlandy</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Işler nobaty: garaşýar</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Işiň ýagdaýy</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Indiki işledilme</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Synanyşyklar</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Soňky ýalňyşlyk</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Bu iberişiň eltip bermek işi her synanyşykda şowsuz boldy. Işler nobatynda gaýtadan synanyşylýança hiç zat iberilmeýär.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>garaşýar</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>iberilýär</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>iberildi</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>gaýtadan synanyşyga garaşýar</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ýapyldy</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>netijesi näbelli</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count alyjynyň hatlary gidip hem bilýär, gitmän hem: olary iberýän proses netijäni ýazmazdan öň durdy. Siz saýlamasaňyz, olar gaýtadan iberilmeýär.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Gaýtadan iber</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ýap</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Nobat arkaly eltip bermek</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Iberişler işler nobatyndan geçýär</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Açyk, ýöne elýeterli däl</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue giňeltmesi bu saýta giriş nokadynda işjeň däl: býulletenleri cronjob bölekleri iberýär.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Işler nobatynyň tablisalary ýok: býulletenleri cronjob bölekleri iberýär.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Netijesi näbelli %count element gaýtadan iberilýär.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Netijesi näbelli %count element ýapylýar.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Hawa, habar býulletenini e-poçta arkaly almak isleýärin. E-poçta salgym we girizýän maglumatlarym diňe býulleteni ibermek üçin ulanylýar. Razylygymy islän wagtym her býulletendäki abunadan çykmak salgylanmasy arkaly yzyna alyp bilerin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Size %function býulleten funksiýasyny ulanmaga rugsat ýok.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Býulleten haýyşlary gaty köp: iň köp %limit. %reset sekuntdan soň gaýtadan synanyşyň.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Bu salgylanma dogry däl (indi dogry däl).</translation>
     </message>
 </context>
 </TS>

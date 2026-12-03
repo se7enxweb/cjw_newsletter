@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Taxawal</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Mu ngi koy yónnee</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Njeexital xamuñu ko</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Ngir soppi sa tànneefu lëttu xibaar, ubbil lëkkalekaay bii:
         <source>No newsletters available.</source>
         <translation>Amul lëttu xibaar.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nangu naa.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Ngir soppi sa tànneefu lëttu xibaar, ubbil lëkkalekaay bii:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Jëfandikukat bu yeneen bu lëttu xibaar jëfandikoo na imeel bi ba noppi.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Nangu</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Mënuñoo abone ci lim %list fii.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lim %list joxul foormay génn %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Lim yi ñu tànn joxuñu bëgg-bëgg %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Wersioŋu nangu gi du bi fi nekk: wersioŋ bi fi nekk mooy %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Mbindum nangu gi soppiku na. Jàngaatal ko, bu la neexee.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>War nga nangu mbindum nangu gi.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Ngir soppi sa tànneefu lëttu xibaar, ubbil lëkkalekaay bii:
     <message>
         <source>Remove subscription</source>
         <translation>Dindi abonmaa bi</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Nangu</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Su ngeen yónneewul ñaan bii, bàyyil imeel bii: dara du soppiku.</translation>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>«%name», yónne nañu ko %date: %sent ci %items imeel</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Yónnent</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron moo ko yónne</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Toggu liggéey: amagul benn liggéey</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Toggu liggéey: liggéeyu yónnent bi antuwul</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Toggu liggéey: mu ngi koy yónnee</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Toggu liggéey: dañu koy jéemaat</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Toggu liggéey: jeex na</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Toggu liggéey: mu ngi xaar</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Anam liggéey bi</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Doxal bi ci topp</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Jéem yi</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Njuumte mu mujj</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Liggéeyu yónnent bu yónnent bii antuwul ci jéem bu nekk. Dara du yónnewu ba ñu jéemaat ko ci toggu liggéey bi.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>mu ngi xaar</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>mu ngi koy yónnee</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>yónne nañu ko</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>mu ngi xaar jéemaat</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>tëj nañu ko</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>njeexital xamuñu ko</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Bataaxali %count yi koy jot mën nañoo génn walla déet: liggéey bi leen doon yónne taxaw na bala muy bind njeexital li. Duñu leen yónneewaat su dul yaa ko tànn.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Yónneewaat</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tëj</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Yónnent ci toggu</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Yónnent yi ñu ngi jaar ci toggu liggéey</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Taal nañu ko, waaye amul</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Yokk expqueue doxul ci dugg bii ci sit bi: pàcci cronjob yi ñoo yónnee lëttu xibaar yi.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Taabalu toggu liggéey yi amuñu: pàcci cronjob yi ñoo yónnee lëttu xibaar yi.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count lu ñu xamul njeexitalam ñu ngi koy yónneewaat.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count lu ñu xamul njeexitalam ñu ngi koy tëj.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Waaw, bëgg naa jot lëttu xibaar bi ci imeel. Adrees imeel bu ma ak xibaar yi ma bind, ñu ngi leen di jëfandikoo rekk ngir yónnee lëttu xibaar bi. Mën naa dindi sama nangu saa su ma neexee ak lëkkalekaay bu fey abonmaa bi nekk ci lëttu xibaar bu nekk.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Joxuñu la sañ-sañ jëfandikoo liggéeyu lëttu xibaar %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Laaj yu lëttu xibaar bari na lool: lu ëpp ci %limit. Jéemaatal ginnaaw %reset saa.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Lëkkalekaay bii baaxul (ba tey).</translation>
     </message>
 </context>
 </TS>

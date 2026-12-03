@@ -990,6 +990,14 @@
         <source>Abort</source>
         <translation>Avbryt</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Sendes</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ukjent resultat</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -2113,6 +2121,10 @@ For å redigere nyhetsbrevinnstillingene dine går du til følgende lenke:
         <source>No newsletters available.</source>
         <translation>Ingen nyhetsbrev er tilgjengelige.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Jeg samtykker.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2254,6 +2266,34 @@ For å redigere nyhetsbrevinnstillingene dine går du til følgende lenke:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-postadressen brukes allerede av en annen nyhetsbrevbruker.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samtykke</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Listen %list kan ikke abonneres på her.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Listen %list tilbyr ikke utdataformatet %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>De valgte listene tilbyr ikke interessen %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Samtykkeversjonen er ikke den gjeldende: gjeldende versjon er %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Samtykketeksten er endret. Les den på nytt.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Du må godta samtykketeksten.</translation>
     </message>
 </context>
 <context>
@@ -2767,6 +2807,10 @@ For å redigere nyhetsbrevinnstillingene dine går du til følgende lenke:
     <message>
         <source>Remove subscription</source>
         <translation>Fjern abonnement</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Samtykke</translation>
     </message>
     <message>
         <source>Remove subscription by admin</source>
@@ -8576,6 +8620,147 @@ Hvis du ikke sendte denne forespørselen, kan du se bort fra denne e-posten: ing
     <message>
         <source>Taken off the newsletter blacklist</source>
         <translation>Fjernet fra nyhetsbrevets svarteliste</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Levering</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Levert av cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Jobbkø: ingen jobb ennå</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Jobbkø: leveringsjobben mislyktes</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Jobbkø: sender</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Jobbkø: prøver igjen</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Jobbkø: ferdig</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Jobbkø: venter</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Jobbstatus</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Neste kjøring</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Forsøk</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Siste feil</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Leveringsjobben for denne utsendelsen mislyktes ved hvert forsøk. Ingenting sendes før den prøves på nytt i jobbkøen.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>venter</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>sendes</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>sendt</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>venter på nytt forsøk</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>lukket</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ukjent resultat</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-postene til %count mottakere kan ha gått ut eller ikke: prosessen som sendte dem, stoppet før den registrerte resultatet. De sendes ikke på nytt med mindre du velger det.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Send på nytt</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Lukk</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Levering via køen</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Utsendelser går gjennom jobbkøen</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Slått på, men ikke tilgjengelig</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Utvidelsen expqueue er ikke aktiv i denne nettstedstilgangen: cronjob-delene sender nyhetsbrevene.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabellene til jobbkøen mangler: cronjob-delene sender nyhetsbrevene.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count elementer med ukjent resultat sendes på nytt.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count elementer med ukjent resultat lukkes.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ja, jeg vil gjerne motta nyhetsbrevet på e-post. E-postadressen min og opplysningene jeg fyller inn, brukes bare til å sende nyhetsbrevet. Jeg kan når som helst trekke tilbake samtykket mitt via avmeldingslenken i hvert nyhetsbrev.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Du har ikke lov til å bruke nyhetsbrevfunksjonen %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>For mange nyhetsbrevforespørsler: høyst %limit. Prøv igjen om %reset sekunder.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Denne lenken er ikke (lenger) gyldig.</translation>
     </message>
 </context>
 </TS>

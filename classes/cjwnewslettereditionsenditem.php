@@ -409,7 +409,7 @@ class CjwNewsletterEditionSendItem extends eZPersistentObject
                              array( 'edition_send_id' => (int) $editionSendId,
                                     'bounced' => array( '>', 0 ) ),
                              'id' );
-        return $count;
+        return (int)$count;
 
     }
 

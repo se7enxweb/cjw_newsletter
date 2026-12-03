@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>توختات</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>يوللىنىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>نەتىجىسى نامەلۇم</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ئىشلەتكىلى بولىدىغان خەۋەرنامە يوق.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>قوشۇلىمەن.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ئېلخەت باشقا بىر خەۋەرنامە ئىشلەتكۈچىسى تەرىپىدىن ئىشلىتىلگەن.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ماقۇللۇق</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>بۇ يەردە %list تىزىملىكىگە مەشتەرى بولغىلى بولمايدۇ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list تىزىملىكى %format چىقىرىش فورماتىنى تەمىنلىمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>تاللانغان تىزىملىكلەر %interest قىزىقىشىنى تەمىنلىمەيدۇ.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ماقۇللۇق نەشرى نۆۋەتتىكىسى ئەمەس: نۆۋەتتىكى نەشرى %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ماقۇللۇق تېكىستى ئۆزگەردى. قايتا ئوقۇپ چىقىڭ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ماقۇللۇق تېكىستىگە قوشۇلۇشىڭىز كېرەك.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>مۇشتەرىلىكنى چىقىرىۋەت</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ماقۇللۇق</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;، %date دا يوللانغان: %items ئېلخەتتىن %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>يەتكۈزۈش</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron ئارقىلىق يەتكۈزۈلدى</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>خىزمەت ئۆچىرىكى: تېخى خىزمەت يوق</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>خىزمەت ئۆچىرىكى: يەتكۈزۈش خىزمىتى مەغلۇپ بولدى</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>خىزمەت ئۆچىرىكى: يوللىنىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>خىزمەت ئۆچىرىكى: قايتا سىنىلىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>خىزمەت ئۆچىرىكى: تامام</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>خىزمەت ئۆچىرىكى: ساقلاۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>خىزمەت ھالىتى</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>كېيىنكى ئىجرا</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>سىناشلار</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ئاخىرقى خاتالىق</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>بۇ يوللاشنىڭ يەتكۈزۈش خىزمىتى ھەر قېتىملىق سىناشتا مەغلۇپ بولدى. خىزمەت ئۆچىرىكىدە قايتا سىنالمىغۇچە ھېچنېمە يوللانمايدۇ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ساقلاۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>يوللىنىۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>يوللاندى</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>قايتا سىناشنى ساقلاۋاتىدۇ</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>تاقالدى</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>نەتىجىسى نامەلۇم</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count تاپشۇرۇۋالغۇچىنىڭ خەتلىرى كەتكەن بولۇشىمۇ، كەتمىگەن بولۇشىمۇ مۇمكىن: ئۇلارنى يوللاۋاتقان جەريان نەتىجىنى خاتىرىلەشتىن بۇرۇن توختاپ قالدى. سىز تاللىمىسىڭىز، ئۇلار قايتا يوللانمايدۇ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>قايتا يوللا</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>تاقا</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ئۆچىرەك ئارقىلىق يەتكۈزۈش</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>يوللاشلار خىزمەت ئۆچىرىكىدىن ئۆتىدۇ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ئوچۇق، ئەمما ئىشلەتكىلى بولمايدۇ</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue كېڭەيتمىسى بۇ تور بېكەت زىيارىتىدە ئاكتىپ ئەمەس: خەۋەر خەتلىرىنى cronjob نىڭ قىسىملىرى يوللايدۇ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>خىزمەت ئۆچىرىكىنىڭ جەدۋەللىرى يوق: خەۋەر خەتلىرىنى cronjob نىڭ قىسىملىرى يوللايدۇ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>نەتىجىسى نامەلۇم %count تۈر قايتا يوللىنىدۇ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>نەتىجىسى نامەلۇم %count تۈر تاقىلىدۇ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ھەئە، خەۋەر خېتىنى ئېلخەت ئارقىلىق تاپشۇرۇۋېلىشنى خالايمەن. ئېلخەت ئادرېسىم ۋە مەن كىرگۈزگەن ئۇچۇرلار پەقەت خەۋەر خېتى يوللاش ئۈچۈنلا ئىشلىتىلىدۇ. ماقۇللۇقۇمنى ھەر قانداق ۋاقىتتا ھەر بىر خەۋەر خېتىدىكى مەشتەرىلىكتىن چىقىش ئۇلانمىسى ئارقىلىق قايتۇرۇۋالالايمەن.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>سىزنىڭ %function خەۋەر خېتى ئىقتىدارىنى ئىشلىتىش ھوقۇقىڭىز يوق.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>خەۋەر خېتى تەلەپلىرى بەك كۆپ: ئەڭ كۆپ بولغاندا %limit. %reset سېكۇنتتىن كېيىن قايتا سىناڭ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>بۇ ئۇلانما ئىناۋەتسىز (ئەمدى ئىناۋەتسىز).</translation>
     </message>
 </context>
 </TS>

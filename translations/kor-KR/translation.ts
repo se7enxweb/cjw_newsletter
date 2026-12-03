@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>중단</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>보내는 중</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>결과 알 수 없음</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>사용할 수 있는 뉴스레터가 없습니다.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>동의합니다.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>이 이메일은 이미 다른 뉴스레터 사용자가 사용하고 있습니다.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>동의</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>여기에서는 목록 %list을(를) 구독할 수 없습니다.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>목록 %list은(는) 출력 형식 %format을(를) 제공하지 않습니다.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>선택한 목록은 관심 분야 %interest을(를) 제공하지 않습니다.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>동의 버전이 최신이 아닙니다. 최신 버전은 %version입니다.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>동의 문구가 변경되었습니다. 다시 읽어 주십시오.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>동의 문구에 동의해야 합니다.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>구독 제거</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>동의</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date 발송: 메일 %items개 중 %sent개</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>배송</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron으로 배송됨</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>작업 대기열: 아직 작업 없음</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>작업 대기열: 배송 작업 실패</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>작업 대기열: 보내는 중</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>작업 대기열: 재시도 중</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>작업 대기열: 완료</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>작업 대기열: 대기 중</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>작업 상태</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>다음 실행</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>시도 횟수</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>마지막 오류</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>이 발송의 배송 작업이 모든 시도에서 실패했습니다. 작업 대기열에서 다시 시도할 때까지 아무것도 보내지 않습니다.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>대기 중</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>보내는 중</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>보냄</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>재시도 대기 중</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>닫힘</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>결과 알 수 없음</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>수신자 %count명의 메일이 발송되었는지 알 수 없습니다. 메일을 보내던 프로세스가 결과를 기록하기 전에 중지되었습니다. 직접 선택하지 않는 한 다시 보내지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>다시 보내기</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>대기열을 통한 배송</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>발송이 작업 대기열을 거칩니다</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>켜져 있지만 사용할 수 없음</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>확장 기능 expqueue가 이 사이트 접근에서 활성화되어 있지 않습니다. cronjob 파트가 뉴스레터를 보냅니다.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>작업 대기열 테이블이 없습니다. cronjob 파트가 뉴스레터를 보냅니다.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>결과를 알 수 없는 항목 %count개를 다시 보냅니다.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>결과를 알 수 없는 항목 %count개를 닫습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>예, 뉴스레터를 이메일로 받고 싶습니다. 제 이메일 주소와 제가 입력한 정보는 뉴스레터 발송에만 사용됩니다. 각 뉴스레터에 있는 구독 취소 링크로 언제든지 동의를 철회할 수 있습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>뉴스레터 기능 %function을(를) 사용할 권한이 없습니다.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>뉴스레터 요청이 너무 많습니다. 최대 %limit회입니다. %reset초 후에 다시 시도하십시오.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>이 링크는 유효하지 않습니다(더 이상).</translation>
     </message>
 </context>
 </TS>

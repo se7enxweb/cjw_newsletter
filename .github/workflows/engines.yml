@@ -1,0 +1,543 @@
+# cjw_newsletter on the seven databases that carry a whole Exponential site: SQLite, PostgreSQL, MongoDB, MariaDB,
+# MySQL, Oracle (extension ezoracle, oci8) and Microsoft SQL Server (sqlsrv, pdo_sqlsrv, PDO_ODBC).
+#
+# Each leg runs in a throwaway job container with its database as a service container (name db) on the job's own
+# network, up to three legs side by side: nothing is installed on the runner and no runner port is used.
+# Each leg checks out the kernel (se7enxweb/exponential, main) as the host, installs it with Composer, puts this
+# checkout at extension/cjw_newsletter, installs a site on the leg's database (exp:install), switches the newsletter
+# on and creates its tables the way an existing site does (exp:upgrade:database, step 6.0.15-active-extension-tables),
+# creates a newsletter list, and then runs:
+#   - the package tests (extension/cjw_newsletter/tests),
+#   - the kernel's live suite (testsuite cjw_newsletter) against the site,
+#   - the schema check: the newsletter tables of the site's database equal share/db_schema.dba,
+#   - the upgrade check: the schema of an older release plus every update file of the leg's engine equals a new
+#     installation of this checkout, from the engine's baseline (bin/php/dbschema.php --baseline) and from the
+#     newest release tag,
+#   - and that the generated schema files (sql/oracle, sql/sqlserver, sql/mongodb) are current.
+# Where the site cannot be installed, the leg writes the database settings itself and still runs the package tests,
+# the schema install and the upgrade check; the summary says which parts ran. A failing part fails the leg.
+#
+# A later release adds its update file for every engine (doc/databases.md); this matrix proves install, upgrade and
+# suite for all of them without a change here.
+name: Engines
+
+on:
+  push:
+    branches: [ master, main ]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      package_ref:
+        description: 'The ref of the package to test (a tag, branch or commit; empty: the ref the workflow runs from). The checks and helpers come from the workflow ref.'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  # a run of another package_ref (a baseline) is a group of its own, so it does not cancel the run of the branch
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ inputs.package_ref || 'branch' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  COMPOSER_ROOT_VERSION: dev-main
+  # the job network of the self-hosted runner has no IPv6 route: Packagist over IPv6 times out
+  COMPOSER_IPRESOLVE: '4'
+  CI_COMPOSER_FILE: composer.ci-engines.json
+
+jobs:
+  engine:
+    name: ${{ matrix.label }}
+    # the project's runner on the database host; the job container below keeps every step off that machine
+    runs-on: [self-hosted, 7x-db]
+    timeout-minutes: 150
+    # Every step runs in a throwaway job container and the database is a service container on the job's own network,
+    # reached by the name db: nothing is installed on the runner, no port of the runner is used and no name can collide
+    # with another job's, also on a self-hosted runner that is a shared machine.
+    container:
+      # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04
+      image: ubuntu:24.04
+    services:
+      db:
+        # empty for SQLite: no service
+        image: ${{ matrix.image }}
+        env:
+          POSTGRES_PASSWORD: ${{ matrix.password }}
+          MARIADB_ROOT_PASSWORD: ${{ matrix.engine == 'mariadb' && matrix.password || '' }}
+          MYSQL_ALLOW_EMPTY_PASSWORD: ${{ matrix.engine == 'mysql' && 'yes' || '' }}
+          ORACLE_PASSWORD: ${{ matrix.password }}
+          APP_USER: exponential
+          APP_USER_PASSWORD: ${{ matrix.password }}
+          ACCEPT_EULA: 'Y'
+          MSSQL_PID: Developer
+          MSSQL_SA_PASSWORD: ${{ matrix.password }}
+          MSSQL_MEMORY_LIMIT_MB: '2048'
+        options: ${{ matrix.service_options }}
+    # the steps use bash (PIPESTATUS, process substitution); a job container's default shell is sh
+    defaults:
+      run:
+        shell: bash
+    strategy:
+      fail-fast: false
+      # each leg has its own job network and containers, so legs can run side by side without touching each other
+      max-parallel: 3
+      matrix:
+        include:
+          - engine: sqlite
+            label: SQLite
+            php_ext: ''
+            password: ''
+            image: ''
+            service_options: ''
+          - engine: postgresql
+            label: PostgreSQL 17
+            php_ext: 'pgsql, pdo_pgsql'
+            password: CiNewsletter2026
+            image: postgres:17
+            service_options: '--memory=1g --health-cmd "pg_isready -U postgres" --health-interval=10s --health-timeout=10s --health-retries=30'
+          - engine: mongodb
+            label: MongoDB 7
+            php_ext: mongodb
+            password: ''
+            image: mongo:7
+            service_options: '--memory=1g --health-cmd "mongosh --quiet --eval ''db.runCommand({ping:1}).ok''" --health-interval=10s --health-timeout=10s --health-retries=30'
+          - engine: mariadb
+            label: MariaDB 11.8
+            php_ext: 'mysqli, pdo_mysql'
+            password: CiNewsletter2026
+            image: mariadb:11.8
+            service_options: '--memory=1g --health-cmd "healthcheck.sh --connect --innodb_initialized" --health-interval=10s --health-timeout=10s --health-retries=30'
+          # MySQL 8.0's root without a password: its default sign-in (caching_sha2_password) over a connection without
+          # TLS needs the server's key, which PHP's driver does not fetch
+          - engine: mysql
+            label: MySQL 8.0
+            php_ext: 'mysqli, pdo_mysql'
+            password: ''
+            image: mysql:8.0
+            service_options: '--memory=1g --health-cmd "mysqladmin ping -h 127.0.0.1" --health-interval=10s --health-timeout=10s --health-retries=30'
+          - engine: oracle
+            label: Oracle Free 23
+            php_ext: oci8
+            password: CiNewsletter2026
+            image: gvenzl/oracle-free:23-slim
+            service_options: '--memory=3g --health-cmd healthcheck.sh --health-interval=10s --health-timeout=10s --health-retries=60'
+          - engine: sqlserver
+            label: SQL Server 2022
+            php_ext: 'sqlsrv, pdo_sqlsrv, pdo_odbc'
+            password: Ci-Newsletter-2026!
+            image: mcr.microsoft.com/mssql/server:2022-latest
+            service_options: '--memory=3g --health-cmd "/opt/mssql-tools18/bin/sqlcmd -C -No -S localhost -U sa -P Ci-Newsletter-2026! -Q ''SELECT 1''" --health-interval=10s --health-timeout=10s --health-retries=30'
+
+    env:
+      ENGINE: ${{ matrix.engine }}
+      DB_HOST: db
+      DB_PASSWORD: ${{ matrix.password }}
+      # relative to the workspace: in a job container github.workspace is the runner's path, not the container's
+      REPORT: engine-report
+      # the job container runs as root, which the Exponential scripts refuse without this option
+      ROOT_OK: --allow-root-user
+
+    steps:
+      - name: Tools of the job container
+        run: |
+          # Canonical's main archive hosts (archive.ubuntu.com, security.ubuntu.com) are not reachable from the runner;
+          # regional mirrors are. The first mirror whose package lists load is used, three rounds, 30 s apart.
+          sources=/etc/apt/sources.list.d/ubuntu.sources
+          command cp -f "$sources" "$sources.orig"
+          ok=
+          for attempt in 1 2 3; do
+            for mirror in "${UBUNTU_MIRROR:-http://de.archive.ubuntu.com/ubuntu/}" http://ubuntu.osuosl.org/ubuntu/; do
+              sed -e "s#http://archive.ubuntu.com/ubuntu/#$mirror#g" -e "s#http://security.ubuntu.com/ubuntu/#$mirror#g" "$sources.orig" > "$sources"
+              if apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update; then ok=$mirror; break 2; fi
+              echo "::warning::the package lists of $mirror could not be loaded (round $attempt of 3)"
+            done
+            sleep 30
+          done
+          [ -n "$ok" ] || exit 1
+          echo "Ubuntu mirror: $ok"
+          for attempt in 1 2 3; do
+            DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=3 install -y --no-install-recommends \
+              git curl ca-certificates gnupg lsb-release unzip python3 sudo && break
+            [ "$attempt" = 3 ] && exit 1
+            echo "::warning::the packages of the job container could not be installed (attempt $attempt of 3)"
+            sleep 30
+          done
+          git config --global --add safe.directory '*'
+
+      - name: Check out the kernel (the host)
+        uses: actions/checkout@v4
+        with:
+          repository: se7enxweb/exponential
+          ref: main
+
+      - name: Install Microsoft ODBC Driver 18
+        if: matrix.engine == 'sqlserver'
+        run: |
+          # three attempts, 30 s apart: the runner's network to the package mirrors drops out at times
+          for attempt in 1 2 3; do
+            if ls /opt/microsoft/msodbcsql18/lib64/libmsodbcsql-18.*.so.* >/dev/null 2>&1; then
+              break
+            fi
+            if ! grep -rqs packages.microsoft.com /etc/apt/sources.list /etc/apt/sources.list.d/; then
+              curl -fsSL --retry 3 https://packages.microsoft.com/keys/microsoft.asc | sudo gpg --batch --yes --dearmor -o /usr/share/keyrings/microsoft-prod.gpg \
+                && echo "deb [arch=amd64 signed-by=/usr/share/keyrings/microsoft-prod.gpg] https://packages.microsoft.com/ubuntu/$(lsb_release -rs)/prod $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/mssql-release.list \
+                || true
+            fi
+            sudo apt-get -o Acquire::Retries=3 update \
+              && sudo ACCEPT_EULA=Y apt-get -o Acquire::Retries=3 install -y msodbcsql18 unixodbc-dev \
+              && break
+            [ "$attempt" = 3 ] && exit 1
+            echo "::warning::ODBC Driver 18 could not be installed (attempt $attempt of 3)"
+            sleep 30
+          done
+          ls /opt/microsoft/msodbcsql18/lib64/
+
+      # setup-php downloads from the network; a second attempt when the first fails (the runner's network drops out at
+      # times), after a pause
+      - name: Setup PHP
+        id: php1
+        continue-on-error: true
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, libxml, mbstring, pcre, json, iconv, reflection, session, spl, simplexml, gd, intl, xsl, curl, zlib, zip, pdo, pdo_sqlite, sqlite3, ${{ matrix.php_ext }}
+          ini-values: memory_limit=2G
+          coverage: none
+          tools: composer:v2
+
+      - name: Wait before the second attempt of Setup PHP
+        if: steps.php1.outcome != 'success'
+        run: sleep 30
+
+      - name: Setup PHP (second attempt)
+        if: steps.php1.outcome != 'success'
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: dom, libxml, mbstring, pcre, json, iconv, reflection, session, spl, simplexml, gd, intl, xsl, curl, zlib, zip, pdo, pdo_sqlite, sqlite3, ${{ matrix.php_ext }}
+          ini-values: memory_limit=2G
+          coverage: none
+          tools: composer:v2
+
+      - name: Install the kernel's dependencies
+        run: |
+          cp composer.json "${CI_COMPOSER_FILE}"
+          # PHP 8.3: PHPUnit 11.5 (Composer would pick PHPUnit 13, which needs 8.4)
+          COMPOSER="${CI_COMPOSER_FILE}" composer require --dev --no-update --no-interaction "phpunit/phpunit:^11.5"
+          if [ "$ENGINE" = mongodb ]; then
+            COMPOSER="${CI_COMPOSER_FILE}" composer require --no-update --no-interaction "mongodb/mongodb:^1.21 || ^2.0"
+          fi
+          for attempt in 1 2 3; do
+            COMPOSER="${CI_COMPOSER_FILE}" composer update --with-all-dependencies --prefer-dist --no-progress --no-interaction --ignore-platform-req=php --ignore-platform-req=ext-mongodb && break
+            [ "$attempt" = 3 ] && exit 1
+            echo "::warning::composer update failed (attempt $attempt of 3)"
+            sleep $((attempt * 15))
+          done
+          test -x vendor/bin/phpunit
+          test -d extension/ezoracle || echo "::warning::extension/ezoracle is missing"
+
+      - name: Check out this package at extension/cjw_newsletter
+        uses: actions/checkout@v4
+        with:
+          path: extension/cjw_newsletter
+          ref: ${{ inputs.package_ref || '' }}
+          # the tags: the upgrade check starts from released schemas
+          fetch-depth: 0
+
+      # Another ref of the package (package_ref, e.g. the previous release as a baseline): the schema tools and the CI
+      # helper come from the workflow's own ref, where the package has them; nothing else is changed
+      - name: Schema tools of the workflow ref
+        if: inputs.package_ref != ''
+        run: |
+          git -C extension/cjw_newsletter log --oneline -1
+          tools="$RUNNER_TEMP/cjwnl-tools"
+          git -C extension/cjw_newsletter worktree add --detach "$tools" "${{ github.sha }}"
+          for f in classes/cjwnewsletterdbschema.php classes/runnable/commands/php_dbschema.php bin/php/dbschema.php tests/ci/newsletter-list.php tests/ci/prepare-database.php; do
+            if [ ! -e "extension/cjw_newsletter/$f" ]; then
+              mkdir -p "extension/cjw_newsletter/$(dirname "$f")"
+              cp "$tools/$f" "extension/cjw_newsletter/$f"
+              echo "from the workflow ref: $f"
+            fi
+          done
+
+      - name: Generate autoloads
+        run: php bin/php/ezpgenerateautoloads.php -s -e
+
+      - name: Prepare the database
+        run: |
+          # the report directory: after the checkouts, which empty the workspace
+          mkdir -p "$REPORT"
+          php extension/cjw_newsletter/tests/ci/prepare-database.php "$ENGINE" "$DB_HOST" "$DB_PASSWORD"
+          if [ "$ENGINE" = oracle ]; then
+            # the site's database setting must be a test name for the kernel's live tests: a TNS alias nl_test of the
+            # service (exp:install --db-name=@nl_test keeps the alias as the Database setting); in the client's default
+            # place too, for commands the tests start without the environment (the job container is thrown away)
+            mkdir -p "$RUNNER_TEMP/tns" /lib/network/admin
+            echo "nl_test = (DESCRIPTION = (ADDRESS = (PROTOCOL = TCP)(HOST = $DB_HOST)(PORT = 1521))(CONNECT_DATA = (SERVICE_NAME = FREEPDB1)))" > "$RUNNER_TEMP/tns/tnsnames.ora"
+            cp "$RUNNER_TEMP/tns/tnsnames.ora" /lib/network/admin/tnsnames.ora
+            echo "TNS_ADMIN=$RUNNER_TEMP/tns" >> "$GITHUB_ENV"
+          fi
+
+      - name: Install a site
+        id: install
+        continue-on-error: true
+        run: |
+          mkdir -p settings/override
+          printf '<?php /* #?ini charset="utf-8"?\n[ManualSettings]\nBuildOnInstall=disabled\n*/ ?>\n' > settings/override/exphelp.ini.append.php
+          case "$ENGINE" in
+            sqlite)     set -- --db=sqlite --db-name=nl_test.db ;;
+            postgresql) set -- --db=pgsql --db-host=$DB_HOST --db-port=5432 --db-name=nl_test --db-user=postgres ;;
+            mongodb)    set -- --db=mongodb --db-host=$DB_HOST --db-port=27017 --db-name=nl_test ;;
+            mariadb)    set -- --db=mariadb --db-host=$DB_HOST --db-port=3306 --db-name=nl_test --db-user=root ;;
+            mysql)      set -- --db=mysql --db-host=$DB_HOST --db-port=3306 --db-name=nl_test --db-user=root ;;
+            oracle)     set -- --db=oracle --db-host=$DB_HOST --db-port=1521 --db-name=@nl_test --db-user=exponential ;;
+            sqlserver)  set -- --db=sqlserver --db-host=$DB_HOST --db-port=1433 --db-name=nl_test --db-user=sa --db-trust-server-certificate ;;
+          esac
+          start=$(date +%s)
+          EXP_INSTALL_DB_PASSWORD="$DB_PASSWORD" php bin/php/install.php "$@" --apply --password=Ci-Newsletter-Admin-2026 --no-crontab $ROOT_OK 2>&1 | tee "$REPORT/install.log"
+          status=${PIPESTATUS[0]}
+          echo "installed in $(( $(date +%s) - start )) s, exit $status"
+          # the kernel's live tests write only to a database named as a test one (a plain name with the word test);
+          # the SQLite installer wants a file extension, so the file is renamed afterwards
+          if [ "$ENGINE" = sqlite ] && [ "$status" = 0 ]; then
+            mv var/storage/sqlite3/nl_test.db var/storage/sqlite3/nl_test
+            sed -i 's/^Database=nl_test\.db$/Database=nl_test/' settings/override/site.ini.append.php
+            grep -q '^Database=nl_test$' settings/override/site.ini.append.php
+          fi
+          exit $status
+
+      # Without a site the package's schema tools still need the database settings and the extensions
+      - name: Database settings without a site
+        if: steps.install.outcome != 'success'
+        run: |
+          case "$ENGINE" in
+            sqlite)     impl=sqlite3;      server=;          port=;      user=;            db=nl_test ;;
+            postgresql) impl=ezpostgresql; server=$DB_HOST;   port=5432;  user=postgres;    db=nl_test ;;
+            mongodb)    impl=mongodb;      server=$DB_HOST;   port=27017; user=;            db=nl_test ;;
+            mariadb|mysql) impl=ezmysqli;  server=$DB_HOST;   port=3306;  user=root;        db=nl_test ;;
+            oracle)     impl=ezoracle;     server=$DB_HOST;   port=1521;  user=exponential; db=nl_test ;;
+            sqlserver)  impl=sqlserver;    server=$DB_HOST;   port=1433;  user=sa;          db=nl_test ;;
+          esac
+          {
+            echo '<?php /* #?ini charset="utf-8"?'
+            echo '[DatabaseSettings]'
+            echo "DatabaseImplementation=$impl"
+            echo "Server=$server"
+            echo "Port=$port"
+            echo "User=$user"
+            echo "Password=$DB_PASSWORD"
+            echo "Database=$db"
+            echo '[SQLServerSettings]'
+            echo 'Encrypt=yes'
+            echo 'TrustServerCertificate=yes'
+            echo '[ExtensionSettings]'
+            echo 'ActiveExtensions[]'
+            echo 'ActiveExtensions[]=ezoracle'
+            echo 'ActiveExtensions[]=cjw_newsletter'
+            echo '*/ ?>'
+          } > settings/override/site.ini.append.php
+          echo "NO_SITE=1" >> "$GITHUB_ENV"
+
+      - name: Switch the newsletter on and create its tables
+        id: tables
+        continue-on-error: true
+        run: |
+          f=settings/override/site.ini.append.php
+          if ! grep -q '^ActiveExtensions\[\]=cjw_newsletter$' "$f"; then
+            # before the first entry, after the list's reset line
+            sed -i '0,/^ActiveExtensions\[\]=/s//ActiveExtensions[]=cjw_newsletter\n&/' "$f"
+          fi
+          grep -q '^ActiveExtensions\[\]=cjw_newsletter$' "$f"
+          php bin/php/ezpgenerateautoloads.php -e
+          php bin/php/ezcache.php --clear-all $ROOT_OK || true
+          if [ -n "${NO_SITE:-}" ]; then
+            # no site: the tables straight from share/db_schema.dba with the engine's schema handler
+            php extension/cjw_newsletter/bin/php/dbschema.php $ROOT_OK --install 2>&1 | tee "$REPORT/tables.log"
+            test "${PIPESTATUS[0]}" = 0
+            exit 0
+          fi
+          php bin/php/console exp:upgrade:database --apply --only=6.0.15-active-extension-tables --no-backup $ROOT_OK 2>&1 | tee "$REPORT/tables.log"
+          test "${PIPESTATUS[0]}" = 0
+
+      - name: Generated schema files are current
+        id: files
+        continue-on-error: true
+        run: php extension/cjw_newsletter/bin/php/dbschema.php $ROOT_OK --check-files
+
+      - name: Schema check
+        id: schema
+        if: steps.tables.outcome == 'success'
+        continue-on-error: true
+        run: |
+          sa="-s admin"; [ -n "${NO_SITE:-}" ] && sa=
+          # tables and columns must equal share/db_schema.dba; the definitions are listed as notes, since each engine's
+          # handler reads some back in its own words (Oracle's shortened index names, MySQL 8 without display widths)
+          php extension/cjw_newsletter/bin/php/dbschema.php $ROOT_OK $sa --check --level=columns 2>&1 | tee "$REPORT/schema.log"
+          test "${PIPESTATUS[0]}" = 0
+
+      - name: Upgrade check
+        id: upgrade
+        continue-on-error: true
+        run: |
+          sa="-s admin"; [ -n "${NO_SITE:-}" ] && sa=
+          read -r engine baseline < <(php extension/cjw_newsletter/bin/php/dbschema.php $ROOT_OK $sa --baseline | tail -n 1)
+          newest=$(git -C extension/cjw_newsletter tag -l '[0-9]*' --sort=version:refname | tail -n 1)
+          echo "engine $engine, baseline $baseline, newest release $newest"
+          case "$ENGINE" in
+            sqlite) up=cjwnl_upgrade.db; fresh=cjwnl_fresh.db ;;
+            *)      up=cjwnl_upgrade;    fresh=cjwnl_fresh ;;
+          esac
+          [ "$ENGINE" = oracle ] && export CJWNL_SCRATCH_DB_PASSWORD="$DB_PASSWORD"
+          # every starting point runs, also after one failed
+          set +e +o pipefail
+          failed=0
+          for from in $(printf '%s\n' "$baseline" "$newest" | sort -uV); do
+            git -C extension/cjw_newsletter show "$from:share/db_schema.dba" > "$RUNNER_TEMP/cjwnl-$from.dba"
+            # a release that shipped its own schema file for this engine: its sites were made from that file, which
+            # can name indexes and defaults otherwise than the installer; tables and columns must match, the rest is
+            # reported as notes
+            dir=$engine; extra=()
+            if git -C extension/cjw_newsletter show "$from:sql/$dir/schema.sql" > "$RUNNER_TEMP/cjwnl-$from-$dir.sql" 2>/dev/null \
+               && ! grep -q 'Generated from share/db_schema.dba' "$RUNNER_TEMP/cjwnl-$from-$dir.sql"; then
+              extra=(--from-sql="$RUNNER_TEMP/cjwnl-$from-$dir.sql" --level=columns)
+            fi
+            echo "::group::upgrade check from $from ${extra[*]}"
+            php extension/cjw_newsletter/bin/php/dbschema.php $ROOT_OK $sa --upgrade-check --from="$from" --from-schema="$RUNNER_TEMP/cjwnl-$from.dba" \
+              --upgrade-db="$up" --fresh-db="$fresh" "${extra[@]}" 2>&1 | tee -a "$REPORT/upgrade.log"
+            [ "${PIPESTATUS[0]}" = 0 ] || failed=1
+            echo "::endgroup::"
+          done
+          exit $failed
+
+      - name: Newsletter list
+        id: list
+        if: steps.tables.outcome == 'success' && steps.install.outcome == 'success'
+        continue-on-error: true
+        run: |
+          php extension/cjw_newsletter/tests/ci/newsletter-list.php -s admin $ROOT_OK 2>&1 | tee "$REPORT/list.log"
+          id=$(sed -n 's/^CJWNL_TEST_LIST_OBJECT_ID=\([0-9][0-9]*\)$/\1/p' "$REPORT/list.log" | tail -n 1)
+          test -n "$id"
+          echo "CJWNL_TEST_LIST_OBJECT_ID=$id" >> "$GITHUB_ENV"
+
+      - name: Package tests
+        id: package
+        continue-on-error: true
+        run: vendor/bin/phpunit --colors=always --log-junit "$REPORT/package.xml" extension/cjw_newsletter/tests
+
+      - name: Live suite (testsuite cjw_newsletter)
+        id: live
+        if: steps.list.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 75
+        env:
+          EXP_TEST_SITEACCESS: admin
+        run: vendor/bin/phpunit --colors=always --log-junit "$REPORT/live.xml" --testsuite cjw_newsletter
+
+      - name: Failing tests
+        if: always()
+        run: |
+          # one line per failing or erroring test: <suite> <class>::<test> <failure|error>, for diffs between runs
+          python3 -I - "$REPORT" <<'PY'
+          import sys, os, xml.etree.ElementTree as ET
+          report = sys.argv[1]
+          lines = []
+          for suite, name in (('package', 'package.xml'), ('live', 'live.xml')):
+              path = os.path.join(report, name)
+              if not os.path.isfile(path) or os.path.getsize(path) == 0:
+                  lines.append('%s (not run)' % suite)
+                  continue
+              for case in ET.parse(path).getroot().iter('testcase'):
+                  for kind in ('failure', 'error'):
+                      if case.find(kind) is not None:
+                          cls = (case.get('class') or case.get('classname') or '').split('\\')[-1]
+                          lines.append('%s %s::%s %s' % (suite, cls, case.get('name'), kind))
+          with open(os.path.join(report, 'failing-tests.txt'), 'w') as f:
+              f.write('\n'.join(sorted(set(lines))) + '\n')
+          print('%d failing or erroring tests' % sum(1 for l in lines if not l.endswith('(not run)')))
+          PY
+          cat "$REPORT/failing-tests.txt"
+
+      # A failing test is accepted only when tests/ci/known-failures/<engine>.txt names it (seeded from the previous
+      # release's run); every other one fails the leg. A known failure that passes now is listed, so it can be removed.
+      - name: Known failures
+        id: known
+        if: always()
+        run: |
+          known="extension/cjw_newsletter/tests/ci/known-failures/$ENGINE.txt"
+          [ -f "$known" ] || known=/dev/null
+          awk '!/ \(not run\)$/ && NF >= 2 {print $1, $2}' "$REPORT/failing-tests.txt" | sort -u > "$REPORT/failing-names.txt"
+          awk '!/^#/ && NF >= 2 {print $1, $2}' "$known" | sort -u > "$REPORT/known-names.txt"
+          comm -23 "$REPORT/failing-names.txt" "$REPORT/known-names.txt" > "$REPORT/unknown-failures.txt"
+          comm -13 "$REPORT/failing-names.txt" "$REPORT/known-names.txt" > "$REPORT/known-now-passing.txt"
+          echo "known failures that pass now: $(wc -l < "$REPORT/known-now-passing.txt")"
+          cat "$REPORT/known-now-passing.txt"
+          if grep -q ' (not run)$' "$REPORT/failing-tests.txt"; then
+            echo "::error::a test suite did not run to its end: $(awk '/ \(not run\)$/' "$REPORT/failing-tests.txt" | tr '\n' ' ')"
+            exit 1
+          fi
+          if [ -s "$REPORT/unknown-failures.txt" ]; then
+            echo "::error::$(wc -l < "$REPORT/unknown-failures.txt") failing test(s) not in $known:"
+            cat "$REPORT/unknown-failures.txt"
+            exit 1
+          fi
+          echo "every failing test is a known one"
+
+      - name: Summary
+        if: always()
+        run: |
+          counts() {
+            [ -s "$1" ] || { echo "not run"; return; }
+            python3 -I - "$1" <<'PY'
+          import sys, xml.etree.ElementTree as ET
+          root = ET.parse(sys.argv[1]).getroot()
+          s = root if root.tag == 'testsuite' else root.find('testsuite')
+          a = {k: int(s.get(k, 0)) for k in ('tests', 'assertions', 'failures', 'errors', 'skipped')}
+          print('{tests} tests, {failures} failures, {errors} errors, {skipped} skipped'.format(**a))
+          PY
+          }
+          row="| ${{ matrix.label }} | ${{ steps.install.outcome }} | ${{ steps.tables.outcome }} | $(counts "$REPORT/package.xml") | $(counts "$REPORT/live.xml") | ${{ steps.schema.outcome }} | ${{ steps.upgrade.outcome }} | ${{ steps.files.outcome }} |"
+          {
+            echo "| Engine | Site install | Tables | Package tests | Live suite | Schema check | Upgrade check | Schema files |"
+            echo "|---|---|---|---|---|---|---|---|"
+            echo "$row"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "$row" > "$REPORT/row.md"
+
+      - name: Logs
+        if: always()
+        run: |
+          cp var/log/*.log "$REPORT/" 2>/dev/null || true
+          for f in var/log/error.log var/log/setup.log; do
+            [ -f "$f" ] || continue
+            echo "== $f (last 80 lines)"; tail -n 80 "$f"
+          done
+
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine-${{ matrix.engine }}
+          path: engine-report
+          if-no-files-found: ignore
+
+      - name: Fail when a part failed
+        run: |
+          for part in "install:${{ steps.install.outcome }}" "tables:${{ steps.tables.outcome }}" "files:${{ steps.files.outcome }}" \
+                      "schema:${{ steps.schema.outcome }}" "upgrade:${{ steps.upgrade.outcome }}" "list:${{ steps.list.outcome }}" \
+                      "package:${{ steps.package.outcome }}" "live:${{ steps.live.outcome }}" "known:${{ steps.known.outcome }}"; do
+            echo "$part"
+          done
+          test "${{ steps.install.outcome }}" = success
+          test "${{ steps.tables.outcome }}" = success
+          test "${{ steps.files.outcome }}" = success
+          test "${{ steps.schema.outcome }}" = success
+          test "${{ steps.upgrade.outcome }}" = success
+          test "${{ steps.list.outcome }}" = success
+          # the test suites: no failure outside the known ones, and both ran to their end
+          test "${{ steps.known.outcome }}" = success
+
+      - name: Clean up
+        if: always()
+        run: |
+          rm -f "${CI_COMPOSER_FILE}" "${CI_COMPOSER_FILE%.json}.lock"

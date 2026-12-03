@@ -247,7 +247,8 @@ class CjwNewsletterBlacklistItem extends eZPersistentObject
      */
     static public function fetchPage( $q, $sort, $order, $limit, $offset, &$total )
     {
-        $where = CjwNewsletterUI::searchCondition( $q, array( 'cjwnl_blacklist_item.email', 'cjwnl_blacklist_item.note' ) );
+        // one table: the columns without it (MongoDB matches nothing for table.column in these conditions)
+        $where = CjwNewsletterUI::searchCondition( $q, array( 'email', 'note' ) );
         $total = CjwNewsletterUI::countRows( self::definition(), 'cjwnl_blacklist_item', $where );
         $column = in_array( $sort, array( 'email', 'created', 'id' ) ) ? $sort : 'created';
         $limitArr = (int)$limit ? array( 'limit' => (int)$limit, 'offset' => max( 0, (int)$offset ) ) : null;

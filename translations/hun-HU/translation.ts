@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Megszakítás</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Küldés folyamatban</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ismeretlen eredmény</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Hírlevél-beállításai szerkesztéséhez látogasson el a következő hivatko
         <source>No newsletters available.</source>
         <translation>Nincs elérhető hírlevél.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Elfogadom.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Hírlevél-beállításai szerkesztéséhez látogasson el a következő hivatko
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Ezt az e-mail-címet már egy másik hírlevél-felhasználó használja.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Hozzájárulás</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>A(z) %list listára itt nem lehet feliratkozni.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>A(z) %list lista nem kínálja a(z) %format kimeneti formátumot.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>A kiválasztott listák nem kínálják a(z) %interest érdeklődési kört.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>A hozzájárulás verziója nem az aktuális: az aktuális verzió %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>A hozzájárulás szövege megváltozott. Kérjük, olvassa el újra.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>El kell fogadnia a hozzájárulás szövegét.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Hírlevél-beállításai szerkesztéséhez látogasson el a következő hivatko
     <message>
         <source>Remove subscription</source>
         <translation>Feliratkozás eltávolítása</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Hozzájárulás</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Ha nem Ön küldte ezt a kérést, hagyja figyelmen kívül ezt a levelet: semmi
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>„%name”, elküldve: %date: %sent / %items levél</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Kézbesítés</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>A cron kézbesíti</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Feladatsor: még nincs feladat</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Feladatsor: a kézbesítési feladat sikertelen</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Feladatsor: küldés folyamatban</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Feladatsor: újrapróbálás</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Feladatsor: kész</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Feladatsor: várakozik</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Feladat állapota</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Következő futás</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Próbálkozások</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Utolsó hiba</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>A küldés kézbesítési feladata minden próbálkozáskor sikertelen volt. Semmi sem kerül kiküldésre, amíg újra meg nem próbálják a feladatsorban.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>várakozik</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>küldés alatt</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>elküldve</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>újrapróbálásra vár</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>lezárva</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ismeretlen eredmény</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count címzett levelei lehet, hogy elmentek, lehet, hogy nem: az őket küldő folyamat leállt, mielőtt rögzítette volna az eredményt. Nem küldjük el őket újra, hacsak Ön nem így dönt.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Újraküldés</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Lezárás</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Kézbesítés a soron keresztül</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>A küldések a feladatsoron keresztül mennek</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Bekapcsolva, de nem érhető el</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Az expqueue bővítmény nem aktív ebben a webhely-hozzáférésben: a hírleveleket a cronjob részei küldik.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Hiányoznak a feladatsor táblái: a hírleveleket a cronjob részei küldik.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count ismeretlen eredményű elem újraküldésre kerül.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count ismeretlen eredményű elem lezárásra kerül.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Igen, szeretném e-mailben megkapni a hírlevelet. Az e-mail-címemet és a megadott adataimat kizárólag a hírlevél küldésére használják. A hozzájárulásomat bármikor visszavonhatom az egyes hírlevelekben található leiratkozási hivatkozással.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Nem használhatja a(z) %function hírlevélfunkciót.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Túl sok hírlevélkérés: legfeljebb %limit. Próbálja újra %reset másodperc múlva.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ez a hivatkozás nem (már nem) érvényes.</translation>
     </message>
 </context>
 </TS>

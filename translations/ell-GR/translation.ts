@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Ακύρωση</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Αποστέλλεται</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Άγνωστο αποτέλεσμα</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>Δεν υπάρχουν διαθέσιμα ενημερωτικά δελτία.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Συμφωνώ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Το e-mail χρησιμοποιείται ήδη από άλλον χρήστη ενημερωτικού δελτίου.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Συγκατάθεση</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Δεν είναι δυνατή η εγγραφή στη λίστα %list εδώ.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Η λίστα %list δεν προσφέρει τη μορφή εξόδου %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Οι επιλεγμένες λίστες δεν προσφέρουν το ενδιαφέρον %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Η έκδοση της συγκατάθεσης δεν είναι η τρέχουσα: η τρέχουσα έκδοση είναι %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Το κείμενο της συγκατάθεσης έχει αλλάξει. Διαβάστε το ξανά.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Πρέπει να αποδεχτείτε το κείμενο της συγκατάθεσης.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>Αφαίρεση συνδρομής</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Συγκατάθεση</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, στάλθηκε %date: %sent από %items μηνύματα</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Παράδοση</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Παραδόθηκε μέσω cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Ουρά εργασιών: καμία εργασία ακόμη</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Ουρά εργασιών: η εργασία αποστολής απέτυχε</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Ουρά εργασιών: αποστέλλεται</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Ουρά εργασιών: νέα προσπάθεια</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Ουρά εργασιών: ολοκληρώθηκε</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Ουρά εργασιών: σε αναμονή</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Κατάσταση εργασίας</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Επόμενη εκτέλεση</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Προσπάθειες</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Τελευταίο σφάλμα</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Η εργασία παράδοσης αυτής της αποστολής απέτυχε σε κάθε προσπάθεια. Τίποτα δεν αποστέλλεται μέχρι να επαναληφθεί στην ουρά εργασιών.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>σε αναμονή</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>αποστέλλεται</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>εστάλη</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>αναμένει νέα προσπάθεια</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>κλειστό</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>άγνωστο αποτέλεσμα</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Τα μηνύματα προς %count παραλήπτες μπορεί να έχουν φύγει ή όχι: η διεργασία που τα έστελνε σταμάτησε πριν καταγράψει το αποτέλεσμα. Δεν αποστέλλονται ξανά, εκτός αν το επιλέξετε.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Αποστολή ξανά</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Κλείσιμο</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Παράδοση μέσω ουράς</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Οι αποστολές περνούν από την ουρά εργασιών</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Ενεργοποιημένο, αλλά μη διαθέσιμο</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Η επέκταση expqueue δεν είναι ενεργή σε αυτή την πρόσβαση ιστότοπου: τα ενημερωτικά δελτία τα στέλνουν τα τμήματα του cronjob.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Λείπουν οι πίνακες της ουράς εργασιών: τα ενημερωτικά δελτία τα στέλνουν τα τμήματα του cronjob.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Τα στοιχεία με άγνωστο αποτέλεσμα (%count) αποστέλλονται ξανά.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Τα στοιχεία με άγνωστο αποτέλεσμα (%count) κλείνουν.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ναι, θέλω να λαμβάνω το ενημερωτικό δελτίο μέσω e-mail. Η διεύθυνση e-mail μου και τα στοιχεία που εισάγω χρησιμοποιούνται μόνο για την αποστολή του ενημερωτικού δελτίου. Μπορώ να ανακαλέσω τη συγκατάθεσή μου ανά πάσα στιγμή με τον σύνδεσμο κατάργησης εγγραφής σε κάθε ενημερωτικό δελτίο.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Δεν επιτρέπεται να χρησιμοποιήσετε τη λειτουργία ενημερωτικού δελτίου %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Πάρα πολλά αιτήματα ενημερωτικού δελτίου: το πολύ %limit. Δοκιμάστε ξανά σε %reset δευτερόλεπτα.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Αυτός ο σύνδεσμος δεν είναι (πλέον) έγκυρος.</translation>
     </message>
 </context>
 </TS>

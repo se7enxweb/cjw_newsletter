@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Sazaamu</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Kiweerezebwa</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Ekyavuddemu tekimanyiddwa</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Okulongoosa entegeka z&apos;ebbaluwa yo y&apos;amawulire, genda ku nkolagana eno
         <source>No newsletters available.</source>
         <translation>Tewali bbaluwa z&apos;amawulire eziriwo.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nzikiriza.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Okulongoosa entegeka z&apos;ebbaluwa yo y&apos;amawulire, genda ku nkolagana eno
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Imeeyilo eno ekozesebwa dda omukozesa omulala ow&apos;ebbaluwa y&apos;amawulire.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Olukusa</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Enkalala %list teyinza kwewandiisaamu wano.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Enkalala %list tewa ngeri ya kufulumya %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Enkalala ezalondeddwa tezaawa ebyo by'oyagala %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Enkyusa y'olukusa si ye ey'kati: enkyusa ey'kati ye %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Ebiwandiiko by'olukusa bikyuse. Mwegayiridde mubisome nate.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Olina okukkiriza ebiwandiiko by'olukusa.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Okulongoosa entegeka z&apos;ebbaluwa yo y&apos;amawulire, genda ku nkolagana eno
     <message>
         <source>Remove subscription</source>
         <translation>Ggyamu okwewandiisa</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Olukusa</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Bw&apos;obadde totuweerezza kusaba kuno, tossaayo mwoyo ku bubaka buno: tewali k
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, kyaweerezeddwa %date: %sent ku bubaka %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Okutuusa</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Byatuusiddwa cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Olunyiriri lw'emirimu: tewannabaawo mulimu</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Olunyiriri lw'emirimu: omulimu gw'okutuusa gulemye</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Olunyiriri lw'emirimu: kiweerezebwa</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Olunyiriri lw'emirimu: kigezesebwa nate</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Olunyiriri lw'emirimu: kiwedde</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Olunyiriri lw'emirimu: kirindiridde</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Embeera y'omulimu</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Okudduka okuddako</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Okugezaako</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ensobi esembayo</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Omulimu gw'okutuusa ogw'okuweereza kuno gulemye mu buli kugezaako. Tewali kiweerezebwa okutuusa nga kigezeseddwa nate mu lunyiriri lw'emirimu.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>kirindiridde</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>kiweerezebwa</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>kiweerezeddwa</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>kirindiridde okugezaako okulala</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>kiggaddwa</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ekyavuddemu tekimanyiddwa</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Obubaka bw'abafuna %count buyinza okuba nga bwafulumye oba tebwafulumye: enkola eyali ebuweereza yayimirira nga tennawandiika kyavuddemu. Tebujja kuweerezebwa nate okuggyako nga ggwe obisazeewo.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Weereza nate</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Ggalawo</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Okutuusa nga kuyita mu lunyiriri</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Okuweereza kuyita mu lunyiriri lw'emirimu</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Kikoleddwa, naye tekifunika</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ekyongerwako expqueue tekikola mu kuyingira kw'omukutu kuno: ebitundu bya cronjob bye biweereza ebbaluwa z'amawulire.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Emmeeza z'olunyiriri lw'emirimu teziriiwo: ebitundu bya cronjob bye biweereza ebbaluwa z'amawulire.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Ebintu %count ebitamanyiddwa kyavuddemu biweerezebwa nate.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Ebintu %count ebitamanyiddwa kyavuddemu biggalwawo.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Yee, njagala okufuna ebbaluwa y'amawulire ku email. Endagiriro yange eya email n'ebikwata ku nze bye nnyingiza bikozesebwa okuweereza ebbaluwa y'amawulire kyokka. Nsobola okuggyayo olukusa lwange essaawa yonna nga nkozesa enkolagana ey'okweggyamu eri mu buli bbaluwa y'amawulire.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Tokkirizibwa kukozesa mulimu gwa bbaluwa y'amawulire %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Okusaba kw'ebbaluwa y'amawulire kungi nnyo: tekusukka %limit. Gezaako nate oluvannyuma lw'obutikitiki %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Enkolagana eno tekyakola.</translation>
     </message>
 </context>
 </TS>

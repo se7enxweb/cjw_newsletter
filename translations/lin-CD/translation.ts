@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Tiká</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Ezali kotindama</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Mbano eyebani te</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Mpo na kobongisa bibongiseli ya newsletter na yo, svp kɔtá na lien oyo:
         <source>No newsletters available.</source>
         <translation>Newsletter ezali te.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Nandimi.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Mpo na kobongisa bibongiseli ya newsletter na yo, svp kɔtá na lien oyo:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-mail esalelami yambo na mosaleli mosusu ya newsletter.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Bondimi</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Bakoki te komikɔtisa na liste %list awa.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Liste %list epesaka te lolenge ya kobimisa %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Ba-liste oyo baponi epesaka te mposa %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Version ya bondimi ezali ya sikoyo te: version ya sikoyo ezali %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Makomi ya bondimi ebongwani. Tosɛngi bótánga yango lisusu.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Bosengeli kondima makomi ya bondimi.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Mpo na kobongisa bibongiseli ya newsletter na yo, svp kɔtá na lien oyo:
     <message>
         <source>Remove subscription</source>
         <translation>Longolá abonnement</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Bondimi</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Soki otindaki lisenga oyo te, tika mail oyo: eloko ekobongwana te.</translation>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, etindami %date: bamail %sent ya %items</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Bokabi</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Ekabami na cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Molɔngɔ ya misala: mosala moko te naino</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Molɔngɔ ya misala: mosala ya bokabi elongi te</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Molɔngɔ ya misala: ezali kotindama</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Molɔngɔ ya misala: bazali komeka lisusu</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Molɔngɔ ya misala: esili</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Molɔngɔ ya misala: ezali kozela</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Ezalela ya mosala</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Botamboli oyo elandi</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Bomeki</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Libunga ya nsuka</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Mosala ya bokabi ya botindi oyo elongi te na bomeki nyonso. Eloko moko te ekotindama tii bakomeka yango lisusu na molɔngɔ ya misala.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ezali kozela</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ezali kotindama</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>etindami</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ezali kozela bomeki mosusu</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ekangami</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>mbano eyebani te</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Ba-mail ya bayambi %count ekoki kozala ebimaki to te: mosala oyo ezalaki kotinda yango etɛlɛmaki liboso ya kokoma mbano. Bakotinda yango lisusu te soki bino moko boponi bongo te.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Tinda lisusu</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Kanga</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Bokabi na nzela ya molɔngɔ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Botindi ezali koleka na molɔngɔ ya misala</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Epelisami, kasi ezali te</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Bobakisi expqueue esalaka te na bokɔti oyo ya site: biteni ya cronjob nde etindaka ba-newsletter.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Ba-tableau ya molɔngɔ ya misala ezali te: biteni ya cronjob nde etindaka ba-newsletter.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Biloko %count oyo mbano na yango eyebani te bazali kotinda yango lisusu.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Biloko %count oyo mbano na yango eyebani te bazali kokanga yango.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ɛɛ, nalingi kozwa newsletter na e-mail. Adrɛsi na ngai ya e-mail mpe makambo nakokɔtisa ekosalelama kaka mpo na kotinda newsletter. Nakoki kozongisa bondimi na ngai ntango nyonso na lien ya kolongola bokɔtisi oyo ezali na newsletter nyonso.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Bopesami nzela te ya kosalela mosala ya newsletter %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Masɛngi ya newsletter eleki ndelo: koleka te %limit. Bómeka lisusu nsima ya sekunde %reset.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Lien oyo ebongi te (lisusu).</translation>
     </message>
 </context>
 </TS>

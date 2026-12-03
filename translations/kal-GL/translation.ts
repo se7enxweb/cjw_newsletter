@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Taamaatiguk</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Nassiunneqarpoq</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Inernera ilisimaneqanngilaq</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Paasissutissiamut aaqqissuussinerit aaqqissorniarukkit innersuussut una ammaruk:
         <source>No newsletters available.</source>
         <translation>Paasissutissiaqanngilaq.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Akuersivunga.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Paasissutissiamut aaqqissuussinerit aaqqissorniarukkit innersuussut una ammaruk:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-mail paasissutissiamut atuisumit allamit atorneqareerpoq.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Akuersissut</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Allattorsimaffik %list maani abonnementiginiarneqarsinnaanngilaq.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Allattorsimaffik %list takutitsinermi formatimik %format neqeroorfiginninngilaq.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Allattorsimaffiit toqqakkat soqutigisamik %interest neqeroorfiginninngillat.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Akuersissutip versionia massakkut atuuttuunngilaq: massakkut versionia %version-iuvoq.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Akuersissutip allagaa allanngorpoq. Qinnuigaagit atuaqqissaarlugu.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Akuersissutip allagaa akuerisariaqarpat.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Paasissutissiamut aaqqissuussinerit aaqqissorniarukkit innersuussut una ammaruk:
     <message>
         <source>Remove subscription</source>
         <translation>Abonnementi piiaruk</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Akuersissut</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Qinnut una nassiussimanngikkukku e-mail una sumiginnarsinnaavat: allanngortitsis
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, nassiunneqarfia %date: e-mail-it %items akornanni %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Tunniussineq</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Cron-imit tunniunneqarpoq</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Suliassat utaqqiffiat: suli suliassaqanngilaq</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Suliassat utaqqiffiat: tunniussinermi suliassaq iluatsinngilaq</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Suliassat utaqqiffiat: nassiunneqarpoq</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Suliassat utaqqiffiat: misiligaqqinneqarpoq</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Suliassat utaqqiffiat: naammassivoq</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Suliassat utaqqiffiat: utaqqisoq</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Suliassap killiffia</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Aallartitsineq tulleq</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Misiliineqarneri</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Kukkuneq kingulleq</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Nassiussinermi uani tunniussinermi suliassaq misiliinermi tamani iluatsinngilaq. Suliassat utaqqiffianni misiligaqqinneqarnissaata tungaanut nassiunneqartoqassanngilaq.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>utaqqisoq</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>nassiunneqarpoq</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>nassiunneqarpoq</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>misiligaqqinnissaq utaqqivaa</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>matuneqarpoq</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>inernera ilisimaneqanngilaq</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Tigusisut %count-it e-mail-ii nassiunneqarsimasinnaapput imaluunniit nassiunneqarsimanatik: suleriaaseq nassiussisoq inernera allanngortinnagu unikkami. Toqqaanngikkuit nassiuteqqinneqassanngillat.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Nassiuteqqiguk</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Matuguk</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Utaqqiffikkut tunniussineq</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Nassiussat suliassat utaqqiffiatigut ingerlapput</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Ikumatinneqarpoq, kisianni atorneqarsinnaanngilaq</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Ilassut expqueue nittartakkamut isaariami matumani atuutinngilaq: cronjob-ip ilai paasissutissianik nassiussisuupput.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Suliassat utaqqiffiata tabelii amigaatigineqarput: cronjob-ip ilai paasissutissianik nassiussisuupput.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Atortut %count inernerat ilisimaneqanngitsut nassiuteqqinneqarput.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Atortut %count inernerat ilisimaneqanngitsut matuneqarput.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Aap, paasissutissiaq e-mail-ikkut tigusarusuppara. E-mail-imut najugaqarfiga paasissutissallu allattukkakka paasissutissiamik nassiussinermut kisiat atorneqassapput. Akuersissutiga qaqugukkulluunniit tunuartissinnaavara paasissutissiami tamani abonnementimik atorunnaarsitsinermut innersuussutikkut.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Paasissutissiap atortuanik %function atuinissamut akuersissuteqanngilatit.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Paasissutissiamut qinnutit amerlavallaarput: annerpaamik %limit. Sekundit %reset qaangiuppata misiliqqissaarit.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Innersuussut una atuutinngilaq (atuukkunnaarpoq).</translation>
     </message>
 </context>
 </TS>

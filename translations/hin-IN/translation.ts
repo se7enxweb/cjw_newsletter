@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>रद्द करें</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>भेजा जा रहा है</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>परिणाम अज्ञात</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>कोई न्यूज़लेटर उपलब्ध नहीं है।</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>मैं सहमत हूँ।</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>यह ईमेल पहले से किसी अन्य न्यूज़लेटर उपयोगकर्ता द्वारा उपयोग किया जा रहा है।</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>सहमति</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>सूची %list की सदस्यता यहाँ नहीं ली जा सकती।</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>सूची %list आउटपुट फ़ॉर्मेट %format नहीं देती।</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>चुनी गई सूचियाँ रुचि %interest नहीं देतीं।</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>सहमति का संस्करण वर्तमान नहीं है: वर्तमान संस्करण %version है।</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>सहमति का पाठ बदल गया है। कृपया इसे फिर से पढ़ें।</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>आपको सहमति के पाठ से सहमत होना होगा।</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>सदस्यता निकालें</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>सहमति</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>“%name”, %date को भेजा गया: %items में से %sent मेल</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>डिलीवरी</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron द्वारा डिलीवर किया गया</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>जॉब कतार: अभी कोई जॉब नहीं</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>जॉब कतार: डिलीवरी जॉब विफल रहा</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>जॉब कतार: भेजा जा रहा है</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>जॉब कतार: पुनः प्रयास</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>जॉब कतार: पूर्ण</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>जॉब कतार: प्रतीक्षारत</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>जॉब की स्थिति</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>अगला रन</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>प्रयास</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>अंतिम त्रुटि</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>इस प्रेषण का डिलीवरी जॉब हर प्रयास में विफल रहा। जब तक जॉब कतार में इसे फिर से नहीं आज़माया जाता, कुछ भी नहीं भेजा जाता।</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>प्रतीक्षारत</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>भेजा जा रहा है</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>भेजा गया</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>पुनः प्रयास की प्रतीक्षा में</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>बंद</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>परिणाम अज्ञात</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>%count प्राप्तकर्ताओं के ईमेल गए भी हो सकते हैं और नहीं भी: उन्हें भेजने वाली प्रक्रिया परिणाम दर्ज करने से पहले रुक गई। जब तक आप ऐसा न चुनें, वे फिर से नहीं भेजे जाते।</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>फिर से भेजें</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>बंद करें</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>कतार से डिलीवरी</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>प्रेषण जॉब कतार से होकर जाते हैं</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>चालू है, पर उपलब्ध नहीं</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>एक्सटेंशन expqueue इस साइट एक्सेस में सक्रिय नहीं है: न्यूज़लेटर cronjob के भाग भेजते हैं।</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>जॉब कतार की तालिकाएँ मौजूद नहीं हैं: न्यूज़लेटर cronjob के भाग भेजते हैं।</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>अज्ञात परिणाम वाले %count आइटम फिर से भेजे जा रहे हैं।</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>अज्ञात परिणाम वाले %count आइटम बंद किए जा रहे हैं।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>हाँ, मैं न्यूज़लेटर ईमेल से प्राप्त करना चाहता/चाहती हूँ। मेरा ईमेल पता और मेरे द्वारा दर्ज विवरण केवल न्यूज़लेटर भेजने के लिए उपयोग किए जाते हैं। मैं हर न्यूज़लेटर में दिए गए सदस्यता समाप्त करने के लिंक से किसी भी समय अपनी सहमति वापस ले सकता/सकती हूँ।</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>आपको न्यूज़लेटर फ़ंक्शन %function का उपयोग करने की अनुमति नहीं है।</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>बहुत अधिक न्यूज़लेटर अनुरोध: अधिकतम %limit। %reset सेकंड बाद फिर से प्रयास करें।</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>यह लिंक मान्य नहीं है (अब)।</translation>
     </message>
 </context>
 </TS>

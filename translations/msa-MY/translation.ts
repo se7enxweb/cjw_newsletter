@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Henti</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Sedang dihantar</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Keputusan tidak diketahui</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Untuk mengedit tetapan surat berita anda, sila lawati pautan berikut:
         <source>No newsletters available.</source>
         <translation>Tiada surat berita tersedia.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Saya bersetuju.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Untuk mengedit tetapan surat berita anda, sila lawati pautan berikut:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-mel sudah digunakan oleh pengguna surat berita lain.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Persetujuan</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Senarai %list tidak boleh dilanggan di sini.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Senarai %list tidak menawarkan format output %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Senarai yang dipilih tidak menawarkan minat %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Versi persetujuan bukan versi semasa: versi semasa ialah %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Teks persetujuan telah berubah. Sila baca semula.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Anda mesti bersetuju dengan teks persetujuan.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Untuk mengedit tetapan surat berita anda, sila lawati pautan berikut:
     <message>
         <source>Remove subscription</source>
         <translation>Alih keluar langganan</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Persetujuan</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Jika anda tidak menghantar permintaan ini, abaikan mel ini: tiada apa-apa yang b
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, dihantar %date: %sent daripada %items mel</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Penghantaran</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Dihantar oleh cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Baris gilir tugas: belum ada tugas</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Baris gilir tugas: tugas penghantaran gagal</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Baris gilir tugas: sedang dihantar</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Baris gilir tugas: mencuba semula</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Baris gilir tugas: selesai</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Baris gilir tugas: menunggu</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Keadaan tugas</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Larian seterusnya</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Cubaan</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Ralat terakhir</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Tugas penghantaran bagi penghantaran ini gagal pada setiap cubaan. Tiada apa-apa dihantar sehingga ia dicuba semula dalam baris gilir tugas.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>menunggu</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>sedang dihantar</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>dihantar</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>menunggu cubaan semula</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ditutup</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>keputusan tidak diketahui</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>E-mel kepada %count penerima mungkin sudah keluar atau mungkin tidak: proses yang menghantarnya berhenti sebelum merekodkan keputusan. E-mel itu tidak dihantar semula melainkan anda memilihnya.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Hantar semula</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Tutup</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Penghantaran melalui baris gilir</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Penghantaran melalui baris gilir tugas</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Dihidupkan, tetapi tidak tersedia</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Sambungan expqueue tidak aktif dalam akses tapak ini: bahagian cronjob yang menghantar surat berita.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Jadual baris gilir tugas tiada: bahagian cronjob yang menghantar surat berita.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>%count item dengan keputusan tidak diketahui dihantar semula.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>%count item dengan keputusan tidak diketahui ditutup.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ya, saya ingin menerima surat berita melalui e-mel. Alamat e-mel saya dan butiran yang saya masukkan hanya digunakan untuk menghantar surat berita. Saya boleh menarik balik persetujuan saya pada bila-bila masa melalui pautan nyahlanggan dalam setiap surat berita.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Anda tidak dibenarkan menggunakan fungsi surat berita %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Terlalu banyak permintaan surat berita: paling banyak %limit. Cuba lagi dalam %reset saat.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Pautan ini tidak (lagi) sah.</translation>
     </message>
 </context>
 </TS>

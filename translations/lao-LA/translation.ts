@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>ຢຸດ</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>ກຳລັງສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ບໍ່ຮູ້ຜົນ</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>ບໍ່ມີຈົດໝາຍຂ່າວ.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>ຂ້ອຍຍິນຍອມ.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ອີເມວນີ້ຖືກໃຊ້ໂດຍຜູ້ໃຊ້ຈົດໝາຍຂ່າວຄົນອື່ນແລ້ວ.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ການຍິນຍອມ</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>ບໍ່ສາມາດສະໝັກຮັບລາຍການ %list ຢູ່ບ່ອນນີ້ໄດ້.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>ລາຍການ %list ບໍ່ມີຮູບແບບຜົນລັບ %format.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>ລາຍການທີ່ເລືອກບໍ່ມີຄວາມສົນໃຈ %interest.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>ເວີຊັນຂອງການຍິນຍອມບໍ່ແມ່ນເວີຊັນປັດຈຸບັນ: ເວີຊັນປັດຈຸບັນແມ່ນ %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>ຂໍ້ຄວາມການຍິນຍອມໄດ້ປ່ຽນແປງ. ກະລຸນາອ່ານອີກຄັ້ງ.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ທ່ານຕ້ອງຍອມຮັບຂໍ້ຄວາມການຍິນຍອມ.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>ເອົາການສະໝັກຮັບອອກ</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>ການຍິນຍອມ</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, ສົ່ງເມື່ອ %date: %sent ຈາກ %items ອີເມວ</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>ການນຳສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>ນຳສົ່ງໂດຍ cron</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>ຄິວວຽກ: ຍັງບໍ່ມີວຽກ</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>ຄິວວຽກ: ວຽກນຳສົ່ງລົ້ມເຫຼວ</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>ຄິວວຽກ: ກຳລັງສົ່ງ</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>ຄິວວຽກ: ກຳລັງລອງໃໝ່</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>ຄິວວຽກ: ສຳເລັດ</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>ຄິວວຽກ: ກຳລັງລໍຖ້າ</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>ສະຖານະວຽກ</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ການແລ່ນຄັ້ງຕໍ່ໄປ</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>ຈຳນວນຄັ້ງທີ່ລອງ</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>ຂໍ້ຜິດພາດລ່າສຸດ</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>ວຽກນຳສົ່ງຂອງການສົ່ງນີ້ລົ້ມເຫຼວທຸກຄັ້ງທີ່ລອງ. ຈະບໍ່ມີຫຍັງຖືກສົ່ງຈົນກວ່າຈະລອງໃໝ່ໃນຄິວວຽກ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>ກຳລັງລໍຖ້າ</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>ກຳລັງຖືກສົ່ງ</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>ສົ່ງແລ້ວ</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>ລໍຖ້າການລອງໃໝ່</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>ປິດແລ້ວ</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ບໍ່ຮູ້ຜົນ</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ອີເມວເຖິງຜູ້ຮັບ %count ຄົນອາດຈະອອກໄປແລ້ວ ຫຼື ບໍ່: ຂະບວນການທີ່ສົ່ງມັນໄດ້ຢຸດກ່ອນບັນທຶກຜົນ. ມັນຈະບໍ່ຖືກສົ່ງຊ້ຳ ເວັ້ນເສຍແຕ່ທ່ານເລືອກແບບນັ້ນ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>ສົ່ງອີກຄັ້ງ</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>ປິດ</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>ການນຳສົ່ງຜ່ານຄິວ</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>ການສົ່ງຜ່ານຄິວວຽກ</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>ເປີດຢູ່, ແຕ່ໃຊ້ບໍ່ໄດ້</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>ສ່ວນຂະຫຍາຍ expqueue ບໍ່ໄດ້ເປີດໃຊ້ໃນການເຂົ້າເຖິງໄຊນີ້: ສ່ວນ cronjob ເປັນຜູ້ສົ່ງຈົດໝາຍຂ່າວ.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>ບໍ່ມີຕາຕະລາງຂອງຄິວວຽກ: ສ່ວນ cronjob ເປັນຜູ້ສົ່ງຈົດໝາຍຂ່າວ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ລາຍການທີ່ບໍ່ຮູ້ຜົນ %count ລາຍການຈະຖືກສົ່ງອີກຄັ້ງ.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ລາຍການທີ່ບໍ່ຮູ້ຜົນ %count ລາຍການຈະຖືກປິດ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ແມ່ນ, ຂ້ອຍຕ້ອງການຮັບຈົດໝາຍຂ່າວທາງອີເມວ. ທີ່ຢູ່ອີເມວຂອງຂ້ອຍ ແລະ ລາຍລະອຽດທີ່ຂ້ອຍປ້ອນຈະໃຊ້ເພື່ອສົ່ງຈົດໝາຍຂ່າວເທົ່ານັ້ນ. ຂ້ອຍສາມາດຖອນການຍິນຍອມໄດ້ທຸກເວລາດ້ວຍລິ້ງຍົກເລີກການສະໝັກຮັບໃນຈົດໝາຍຂ່າວທຸກສະບັບ.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້ຟັງຊັນຈົດໝາຍຂ່າວ %function.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>ຄຳຂໍຈົດໝາຍຂ່າວຫຼາຍເກີນໄປ: ສູງສຸດ %limit. ລອງອີກຄັ້ງໃນ %reset ວິນາທີ.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>ລິ້ງນີ້ບໍ່ຖືກຕ້ອງ (ອີກຕໍ່ໄປ).</translation>
     </message>
 </context>
 </TS>

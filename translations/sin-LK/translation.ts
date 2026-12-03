@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>නවතන්න</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>යවමින්</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>ප්‍රතිඵලය නොදනී</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation>පුවත්ලිපි නොමැත.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>මම එකඟ වෙමි.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>ඊමේල් ලිපිනය වෙනත් පුවත්ලිපි පරිශීලකයෙකු විසින් දැනටමත් භාවිතා කර ඇත.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>කැමැත්ත</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>%list ලැයිස්තුවට මෙහි දායක විය නොහැක.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>%list ලැයිස්තුව %format ප්‍රතිදාන ආකෘතිය ලබා නොදේ.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>තෝරාගත් ලැයිස්තු %interest රුචිකත්වය ලබා නොදේ.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>කැමැත්තේ අනුවාදය වත්මන් එක නොවේ: වත්මන් අනුවාදය %version වේ.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>කැමැත්තේ පාඨය වෙනස් වී ඇත. කරුණාකර එය නැවත කියවන්න.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>ඔබ කැමැත්තේ පාඨයට එකඟ විය යුතුය.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ To edit your newsletter settings please visit the following link:
     <message>
         <source>Remove subscription</source>
         <translation>දායකත්වය ඉවත් කරන්න</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>කැමැත්ත</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, %date යවන ලදී: ඊමේල් %items න් %sent</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>බෙදාහැරීම</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>cron මගින් බෙදාහරින ලදී</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>කාර්ය පෝලිම: තවමත් කාර්යයක් නැත</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>කාර්ය පෝලිම: බෙදාහැරීමේ කාර්යය අසාර්ථක විය</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>කාර්ය පෝලිම: යවමින්</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>කාර්ය පෝලිම: නැවත උත්සාහ කරමින්</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>කාර්ය පෝලිම: අවසන්</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>කාර්ය පෝලිම: රැඳී සිටිමින්</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>කාර්යයේ තත්ත්වය</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>ඊළඟ ධාවනය</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>උත්සාහයන්</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>අවසාන දෝෂය</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>මෙම යැවීමේ බෙදාහැරීමේ කාර්යය සෑම උත්සාහයකදීම අසාර්ථක විය. කාර්ය පෝලිමේ එය නැවත උත්සාහ කරන තුරු කිසිවක් යවනු නොලැබේ.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>රැඳී සිටිමින්</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>යවමින් පවතී</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>යවන ලදී</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>නැවත උත්සාහයක් සඳහා රැඳී සිටිමින්</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>වසා ඇත</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>ප්‍රතිඵලය නොදනී</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>ලබන්නන් %count දෙනෙකුගේ තැපැල් ගොස් තිබිය හැක, නොගොස් ද තිබිය හැක: ඒවා යවමින් සිටි ක්‍රියාවලිය ප්‍රතිඵලය සටහන් කිරීමට පෙර නතර විය. ඔබ එසේ තෝරා නොගන්නේ නම් ඒවා නැවත යවනු නොලැබේ.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>නැවත යවන්න</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>වසන්න</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>පෝලිම හරහා බෙදාහැරීම</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>යැවීම් කාර්ය පෝලිම හරහා යයි</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>සක්‍රිය කර ඇත, නමුත් ලබා ගත නොහැක</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>expqueue දිගුව මෙම අඩවි ප්‍රවේශයේ සක්‍රිය නැත: cronjob කොටස් පුවත්පත් යවයි.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>කාර්ය පෝලිමේ වගු නොමැත: cronjob කොටස් පුවත්පත් යවයි.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>ප්‍රතිඵලය නොදන්නා අයිතම %count ක් නැවත යවමින් පවතී.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>ප්‍රතිඵලය නොදන්නා අයිතම %count ක් වසමින් පවතී.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>ඔව්, මට පුවත්පත ඊමේල් මගින් ලබා ගැනීමට අවශ්‍යයි. මගේ ඊමේල් ලිපිනය සහ මා ඇතුළත් කරන විස්තර පුවත්පත යැවීමට පමණක් භාවිත වේ. සෑම පුවත්පතකම ඇති දායකත්වය අවලංගු කිරීමේ සබැඳිය මගින් මට ඕනෑම වේලාවක මගේ කැමැත්ත ඉවත් කර ගත හැක.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>ඔබට %function පුවත්පත් ශ්‍රිතය භාවිත කිරීමට අවසර නැත.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>පුවත්පත් ඉල්ලීම් ඉතා වැඩිය: උපරිම %limit. තත්පර %reset කින් නැවත උත්සාහ කරන්න.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>මෙම සබැඳිය වලංගු නොවේ (තවදුරටත්).</translation>
     </message>
 </context>
 </TS>

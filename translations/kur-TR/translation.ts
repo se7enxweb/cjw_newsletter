@@ -930,6 +930,14 @@
         <source>Abort</source>
         <translation>Betal kirin</translation>
     </message>
+    <message>
+        <source>Sending</source>
+        <translation>Tê şandin</translation>
+    </message>
+    <message>
+        <source>Unknown outcome</source>
+        <translation>Encam nenas e</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/filtertypes</name>
@@ -1885,6 +1893,10 @@ Ji bo sererastkirina mîhengên nûçenameya xwe, ji kerema xwe serdana girêdan
         <source>No newsletters available.</source>
         <translation>Tu nûçename tune ne.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ez dipejirînim.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2026,6 +2038,34 @@ Ji bo sererastkirina mîhengên nûçenameya xwe, ji kerema xwe serdana girêdan
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>E-name jixwe ji aliyê bikarhênerekî din ê nûçenameyê ve tê bikaranîn.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razîbûn</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Li vir abonetiya lîsteya %list nabe.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Lîsteya %list formata derketinê %format pêşkêş nake.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Lîsteyên hilbijartî eleqeya %interest pêşkêş nakin.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Guhertoya razîbûnê ne ya niha ye: guhertoya niha %version e.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Nivîsa razîbûnê guherî. Ji kerema xwe dîsa bixwînin.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Divê hûn nivîsa razîbûnê bipejirînin.</translation>
     </message>
 </context>
 <context>
@@ -2519,6 +2559,10 @@ Ji bo sererastkirina mîhengên nûçenameya xwe, ji kerema xwe serdana girêdan
     <message>
         <source>Remove subscription</source>
         <translation>Abonetiyê rakirin</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Razîbûn</translation>
     </message>
 </context>
 <context>
@@ -7585,6 +7629,147 @@ Heke we ev daxwaz neşandibe, guh nedin vê nameyê: tu tişt naguhere.</transla
     <message>
         <source>&quot;%name&quot;, sent %date: %sent of %items mails</source>
         <translation>&quot;%name&quot;, di %date de hate şandin: %sent ji %items nameyan</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/queue</name>
+    <message>
+        <source>Delivery</source>
+        <translation>Gihandin</translation>
+    </message>
+    <message>
+        <source>Delivered by the cron</source>
+        <translation>Bi cron hat gihandin</translation>
+    </message>
+    <message>
+        <source>Job queue: no job yet</source>
+        <translation>Rêza karan: hêj kar tune</translation>
+    </message>
+    <message>
+        <source>Job queue: the delivery job failed</source>
+        <translation>Rêza karan: karê gihandinê bi ser neket</translation>
+    </message>
+    <message>
+        <source>Job queue: sending</source>
+        <translation>Rêza karan: tê şandin</translation>
+    </message>
+    <message>
+        <source>Job queue: retrying</source>
+        <translation>Rêza karan: dîsa tê ceribandin</translation>
+    </message>
+    <message>
+        <source>Job queue: done</source>
+        <translation>Rêza karan: qediya</translation>
+    </message>
+    <message>
+        <source>Job queue: waiting</source>
+        <translation>Rêza karan: li bendê ye</translation>
+    </message>
+    <message>
+        <source>Job state</source>
+        <translation>Rewşa karî</translation>
+    </message>
+    <message>
+        <source>Next run</source>
+        <translation>Xebitandina din</translation>
+    </message>
+    <message>
+        <source>Attempts</source>
+        <translation>Ceribandin</translation>
+    </message>
+    <message>
+        <source>Last error</source>
+        <translation>Çewtiya dawî</translation>
+    </message>
+    <message>
+        <source>The delivery job of this send failed on every attempt. Nothing is sent until it is retried in the job queue.</source>
+        <translation>Karê gihandinê yê vê şandinê di her ceribandinê de bi ser neket. Heta ku di rêza karan de dîsa neyê ceribandin, tiştek nayê şandin.</translation>
+    </message>
+    <message>
+        <source>waiting</source>
+        <translation>li bendê ye</translation>
+    </message>
+    <message>
+        <source>being sent</source>
+        <translation>tê şandin</translation>
+    </message>
+    <message>
+        <source>sent</source>
+        <translation>hat şandin</translation>
+    </message>
+    <message>
+        <source>waiting for a retry</source>
+        <translation>li benda ceribandineke din e</translation>
+    </message>
+    <message>
+        <source>closed</source>
+        <translation>girtî</translation>
+    </message>
+    <message>
+        <source>unknown outcome</source>
+        <translation>encam nenas e</translation>
+    </message>
+    <message>
+        <source>The mails of %count recipients may or may not have gone out: the process that sent them stopped before it recorded the result. They are not sent again unless you choose so.</source>
+        <translation>Dibe ku e-nameyên %count wergiran derketibin an jî ne: pêvajoya ku ew dişandin berî ku encamê tomar bike rawestiya. Heta ku hûn wisa hilnebijêrin, ew dîsa nayên şandin.</translation>
+    </message>
+    <message>
+        <source>Send again</source>
+        <translation>Dîsa bişîne</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Bigire</translation>
+    </message>
+    <message>
+        <source>Queue delivery</source>
+        <translation>Gihandin bi rêzê</translation>
+    </message>
+    <message>
+        <source>Sends go through the job queue</source>
+        <translation>Şandin di rêza karan re derbas dibin</translation>
+    </message>
+    <message>
+        <source>Switched on, but not available</source>
+        <translation>Vekirî ye, lê ne berdest e</translation>
+    </message>
+    <message>
+        <source>The extension expqueue is not active in this siteaccess: the cronjob parts send the newsletters.</source>
+        <translation>Pêveka expqueue di vê gihîştina malperê de ne çalak e: beşên cronjob nûçenameyan dişînin.</translation>
+    </message>
+    <message>
+        <source>The tables of the job queue are missing: the cronjob parts send the newsletters.</source>
+        <translation>Tabloyên rêza karan tune ne: beşên cronjob nûçenameyan dişînin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are sent again.</source>
+        <translation>Hêmanên bi encama nenas (%count) dîsa tên şandin.</translation>
+    </message>
+    <message>
+        <source>%count items of unknown outcome are closed.</source>
+        <translation>Hêmanên bi encama nenas (%count) tên girtin.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Erê, ez dixwazim nûçenameyê bi e-nameyê bistînim. Navnîşana min a e-nameyê û agahiyên ku ez dinivîsim tenê ji bo şandina nûçenameyê tên bikaranîn. Ez dikarim her gav razîbûna xwe bi girêdana betalkirina abonetiyê ya di her nûçenameyê de paşve bikişînim.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Destûra we tune ku hûn fonksiyona nûçenameyê %function bikar bînin.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Gelek daxwazên nûçenameyê: herî zêde %limit. Piştî %reset saniyeyan dîsa biceribînin.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Ev girêdan (êdî) ne derbasdar e.</translation>
     </message>
 </context>
 </TS>
