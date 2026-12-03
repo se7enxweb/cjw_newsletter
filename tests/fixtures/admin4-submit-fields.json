@@ -483,6 +483,29 @@
         ],
         "buttons": []
     },
+    "templates/newsletter/aiassist/send_form_part.tpl": {
+        "submits": [],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ]
+    },
     "templates/newsletter/blacklist_item_add.tpl": {
         "submits": [
             {
