@@ -19,7 +19,7 @@
         <td><label class="a4-sr-only" for="nl-series-ed-{$step.id}">{'Edition'|i18n( $i18n )}</label><select id="nl-series-ed-{$step.id}" name="StepEdition[{$step.id}]">{if $step.broken}<option value="{$step.edition_contentobject_id}" selected="selected">{if $step.edition_name}{$step.edition_name|wash}{else}#{$step.edition_contentobject_id}{/if}</option>{/if}{foreach $editions as $edition}<option value="{$edition.id}"{if eq( $step.edition_contentobject_id, $edition.id )} selected="selected"{/if}>{$edition.name|wash}</option>{/foreach}</select></td>
         <td><label class="a4-sr-only" for="nl-series-delay-{$step.id}">{'Delay (days)'|i18n( $i18n )}</label><input id="nl-series-delay-{$step.id}" type="number" min="0" name="StepDelay[{$step.id}]" value="{$step.delay_days}" /></td>
         <td>{$step.members}</td>
-        <td><input class="a4-btn" type="submit" name="MoveUpButton[{$step.id}]" value="{'Move up'|i18n( $i18n )|wash}" /> <input class="a4-btn" type="submit" name="MoveDownButton[{$step.id}]" value="{'Move down'|i18n( $i18n )|wash}" /> <input class="a4-btn" type="submit" name="SendTestButton[{$step.id}]" value="{'Send to me'|i18n( $i18n )|wash}" /> <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="RemoveStepButton[{$step.id}]" value="{'Remove this step'|i18n( $i18n )|wash}" /></td>
+        <td><button class="a4-btn" type="submit" name="MoveUpButton[{$step.id}]" value="{'Move up'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move up'|i18n( $i18n )|wash}</button> <button class="a4-btn" type="submit" name="MoveDownButton[{$step.id}]" value="{'Move down'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move down'|i18n( $i18n )|wash}</button> <button class="a4-btn" type="submit" name="SendTestButton[{$step.id}]" value="{'Send to me'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-envelope-paper" aria-hidden="true"></span>{'Send to me'|i18n( $i18n )|wash}</button> <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="RemoveStepButton[{$step.id}]" value="{'Remove this step'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove this step'|i18n( $i18n )|wash}</button></td>
     </tr>
     {/foreach}
     </tbody></table>
@@ -31,15 +31,15 @@
         <legend>{'Add a step'|i18n( $i18n )}</legend>
         <div class="a4-field"><label for="nl-series-new-ed">{'Edition'|i18n( $i18n )}</label><select id="nl-series-new-ed" name="NewEdition"><option value="0">{'- choose -'|i18n( $i18n )}</option>{foreach $editions as $edition}<option value="{$edition.id}">{$edition.name|wash}</option>{/foreach}</select></div>
         <div class="a4-field"><label for="nl-series-new-delay">{'Delay (days)'|i18n( $i18n )}</label><input id="nl-series-new-delay" type="number" min="0" name="NewDelay" value="0" /></div>
-        <input class="a4-btn" type="submit" name="AddStepButton" value="{'Add the step'|i18n( $i18n )|wash}" />
+        <button class="a4-btn" type="submit" name="AddStepButton" value="{'Add the step'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Add the step'|i18n( $i18n )|wash}</button>
     </fieldset>
     {else}
     <p class="a4-help">{'A series has at most %max steps.'|i18n( $i18n,, hash( '%max', $max_steps ) )}</p>
     {/if}
     <div class="a4-toolbar is-bottom">
-        <input class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( $i18n )|wash}" />
-        {if and( gt( $series.id, 0 ), $series.paused )}<input class="a4-btn" type="submit" name="ResumeButton" value="{'Resume'|i18n( $i18n )|wash}" />{/if}
-        {if and( gt( $series.id, 0 ), $series.paused|not )}<input class="a4-btn" type="submit" name="PauseButton" value="{'Pause'|i18n( $i18n )|wash}" />{/if}
+        <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span>{'Save'|i18n( $i18n )|wash}</button>
+        {if and( gt( $series.id, 0 ), $series.paused )}<button class="a4-btn" type="submit" name="ResumeButton" value="{'Resume'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-play-fill" aria-hidden="true"></span>{'Resume'|i18n( $i18n )|wash}</button>{/if}
+        {if and( gt( $series.id, 0 ), $series.paused|not )}<button class="a4-btn" type="submit" name="PauseButton" value="{'Pause'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-pause-fill" aria-hidden="true"></span>{'Pause'|i18n( $i18n )|wash}</button>{/if}
     </div>
     </form>
 </div>

@@ -215,6 +215,8 @@ CREATE TABLE cjwnl_mailbox (
   is_ssl smallint NOT NULL DEFAULT 0::smallint,
   is_activated smallint DEFAULT 1::smallint,
   last_server_connect integer,
+  imap_folder character varying(255) DEFAULT ''::character varying NOT NULL,
+  processed_folder character varying(255) DEFAULT ''::character varying NOT NULL,
   CONSTRAINT cjwnl_mailbox_pkey PRIMARY KEY (id)
 );
 

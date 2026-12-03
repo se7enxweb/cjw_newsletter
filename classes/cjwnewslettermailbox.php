@@ -80,6 +80,14 @@ class CjwNewsletterMailbox extends eZPersistentObject
                                                                               'datatype' => 'integer',
                                                                               'default'  => 0,
                                                                               'required' => true ),
+                                         'imap_folder' => array( 'name'     => 'ImapFolder',
+                                                                 'datatype' => 'string',
+                                                                 'default'  => '',
+                                                                 'required' => false ),
+                                         'processed_folder' => array( 'name'     => 'ProcessedFolder',
+                                                                      'datatype' => 'string',
+                                                                      'default'  => '',
+                                                                      'required' => false ),
                                          'last_server_connect' => array( 'name'     => 'LastServerConnect',
                                                                          'datatype' => 'integer',
                                                                          'default'  => 0,
@@ -370,23 +378,20 @@ class CjwNewsletterMailbox extends eZPersistentObject
                                'port'                     => $port,
                                'is_ssl'                   => $ssl,
                                'delete_mails_from_server' => $deleteMailsFromServer );
+        // seconds; a mailbox that does not answer must not stall the whole run
+        $timeout = 3;
+        $ini = eZINI::instance( 'cjw_newsletter.ini' );
+        if ( $ini->hasVariable( 'BounceSettings', 'MailboxConnectTimeout' ) )
+            $timeout = max( 1, (int)$ini->variable( 'BounceSettings', 'MailboxConnectTimeout' ) );
+
         try
         {
             // create transport object
             switch ( $mailboxType )
             {
                 case 'imap':
-                    $options = new ezcMailImapTransportOptions();
-                    $options->ssl = $ssl;
-                    $options->timeout = 3;
-                    $ezcTransportObject = new ezcMailImapTransport( $server, $serverPort, $options );
-                    break;
                 case 'pop3':
-                    $options = new ezcMailPop3TransportOptions();
-                    $options->ssl = $ssl;
-                    $options->timeout = 3;
-                    // $options->authenticationMethod = ezcMailPop3Transport::AUTH_APOP;
-                    $ezcTransportObject = new ezcMailPop3Transport( $server, $serverPort, $options );
+                    $ezcTransportObject = $this->createTransport( $mailboxType, $server, $serverPort, $ssl, $timeout );
                     break;
                 default:
                     $message = 'Unknown mailbox type ' . $mailboxType;
@@ -412,7 +417,11 @@ class CjwNewsletterMailbox extends eZPersistentObject
         try
         {
             // authenticate twise is not allowed
-            $ezcTransportObject->authenticate( $userName, $password );
+            list( $method, $secret ) = $this->authenticationFor( $mailboxType, $userName, $password );
+            if ( $method === null )
+                $ezcTransportObject->authenticate( $userName, $password );
+            else
+                $ezcTransportObject->authenticate( $userName, $secret, $method );
         }
         catch( Exception $e )
         {
@@ -431,7 +440,8 @@ class CjwNewsletterMailbox extends eZPersistentObject
             switch ( $mailboxType )
             {
                 case 'imap':
-                    $ezcTransportObject->selectMailbox( 'Inbox' );
+                    $folder = (string)$this->attribute( 'imap_folder' );
+                    $ezcTransportObject->selectMailbox( $folder !== '' ? $folder : 'INBOX' );
                     break;
             }
 
@@ -456,13 +466,96 @@ class CjwNewsletterMailbox extends eZPersistentObject
                                             'CjwNewsletterMailbox::connect',
                                             'mailbox',
                                             'selectBox-failed',
-                                             array( 'error-code' => $e->getMessage() ) );
+                                             array( 'error-code' => $e->getMessage(),
+                                                    'mailbox_id' => $mailboxId,
+                                                    'folder'     => (string)$this->attribute( 'imap_folder' ) ) );
 
             return $e->getMessage();
         }
 
     }
 
+    /**
+     * Creates the IMAP or POP3 transport object; a seam for tests.
+     *
+     * @param string $type 'imap' or 'pop3'
+     * @param string $server
+     * @param int|null $serverPort
+     * @param bool $ssl
+     * @param int $timeout seconds
+     * @return object
+     */
+    protected function createTransport( $type, $server, $serverPort, $ssl, $timeout )
+    {
+        if ( $type === 'imap' )
+        {
+            $options = new ezcMailImapTransportOptions();
+            $options->ssl = $ssl;
+            $options->timeout = $timeout;
+            return new ezcMailImapTransport( $server, $serverPort, $options );
+        }
+        $options = new ezcMailPop3TransportOptions();
+        $options->ssl = $ssl;
+        $options->timeout = $timeout;
+        return new ezcMailPop3Transport( $server, $serverPort, $options );
+    }
+
+
+    /** @return bool the installed mail package knows XOAUTH2 for POP3 */
+    protected function pop3HasXoauth2()
+    {
+        return defined( 'ezcMailPop3Transport::AUTH_XOAUTH2' );
+    }
+
+    /**
+     * The login method and secret for an account, from [MailboxAuthSettings] of cjw_newsletter.ini
+     * (AuthMethod[<user name>], TokenSource[<user name>]). Without a setting this is the plain login
+     * with the stored password. The token is never logged or stored.
+     *
+     * @param string $type 'imap' or 'pop3'
+     * @param string $userName
+     * @param string $password
+     * @return array array( method, secret ): the transport's auth constant (null = plain login) and the password or token
+     * @throws ezcMailTransportException when the method is unusable or no token is available
+     */
+    protected function authenticationFor( $type, $userName, $password )
+    {
+        $ini = eZINI::instance( 'cjw_newsletter.ini' );
+        $methods = $ini->hasVariable( 'MailboxAuthSettings', 'AuthMethod' ) ? (array)$ini->variable( 'MailboxAuthSettings', 'AuthMethod' ) : array();
+        $method = isset( $methods[$userName] ) ? strtolower( trim( (string)$methods[$userName] ) ) : '';
+        if ( $method === '' || $method === 'login' || $method === 'plain' )
+            return array( null, $password );
+        if ( $method !== 'xoauth2' )
+            throw new ezcMailTransportException( 'unknown AuthMethod for mailbox ' . $userName );
+
+        if ( $type === 'pop3' )
+        {
+            if ( !$this->pop3HasXoauth2() )
+                throw new ezcMailTransportException( 'the mail package has no XOAUTH2 for POP3' );
+            $constant = constant( 'ezcMailPop3Transport::AUTH_XOAUTH2' );
+        }
+        else
+        {
+            $constant = ezcMailImapTransport::AUTH_XOAUTH2;
+        }
+
+        $sources = $ini->hasVariable( 'MailboxAuthSettings', 'TokenSource' ) ? (array)$ini->variable( 'MailboxAuthSettings', 'TokenSource' ) : array();
+        $source = isset( $sources[$userName] ) ? trim( (string)$sources[$userName] ) : '';
+        if ( class_exists( 'eZMailTokenSource' ) )
+        {
+            $token = eZMailTokenSource::resolve( $source, $password, $userName, 'newsletter' );
+        }
+        else
+        {
+            // Older kernel: the password field holds the token.
+            CjwNewsletterLog::writeError( 'CjwNewsletterMailbox::authenticationFor', 'mailbox', 'no-token-source',
+                                          array( 'error-code' => 'eZMailTokenSource is missing, the password field is used as the token' ) );
+            $token = $password;
+        }
+        if ( (string)$token === '' )
+            throw new ezcMailTransportException( 'no token for mailbox ' . $userName );
+        return array( $constant, $token );
+    }
 
     /**
      * disconnect connection
@@ -488,7 +581,6 @@ class CjwNewsletterMailbox extends eZPersistentObject
                               'exists' => array(),
                               'failed'  => array() );
         $mailboxId = $this->attribute( 'id' );
-        $mailboxDeleteMailsFromServer = (bool) $this->attribute( 'delete_mails_from_server' );
         // numbers of messages that are stored or already known; only these are deleted.
         $deleteNumbers = array();
 
@@ -651,20 +743,93 @@ class CjwNewsletterMailbox extends eZPersistentObject
 
             }
 
-            if ( $mailboxDeleteMailsFromServer )
-            {
-                foreach ( $deleteNumbers as $number )
-                {
-                    $transport->delete( $number );
-                }
-            }
-            // IMAP removes deleted messages on expunge, POP3 at QUIT
-            if ( $mailboxDeleteMailsFromServer && count( $deleteNumbers ) > 0 && $this->attribute( 'type' ) == 'imap' )
-            {
-                $transport->expunge();
-            }
+            $this->finishMessages( $transport, $deleteNumbers );
         }
         return $statusArray;
+    }
+
+    /**
+     * Final step of a fetch: an IMAP account with a processed folder moves the stored messages there (whether or
+     * not it deletes from the server); otherwise they are deleted when the account is set to delete.
+     */
+    protected function finishMessages( $transport, array $numbers )
+    {
+        $isImap = $this->attribute( 'type' ) == 'imap';
+        $processedFolder = trim( (string) $this->attribute( 'processed_folder' ) );
+        if ( $isImap && $processedFolder !== '' )
+        {
+            if ( count( $numbers ) > 0 )
+            {
+                $this->moveMessages( $transport, $numbers, $processedFolder );
+            }
+            return;
+        }
+        if ( !$this->attribute( 'delete_mails_from_server' ) )
+        {
+            return;
+        }
+        foreach ( $numbers as $number )
+        {
+            $transport->delete( $number );
+        }
+        // IMAP removes deleted messages on expunge, POP3 at QUIT
+        if ( count( $numbers ) > 0 && $isImap )
+        {
+            $transport->expunge();
+        }
+    }
+
+    /**
+     * Moves messages to a folder of the account. Uses the transport's moveMessages() when it has one, else copies
+     * and deletes. A failed first attempt is retried once after creating the folder; if that fails too, the error
+     * is logged and nothing is deleted, so the next run finds the messages again as known.
+     */
+    protected function moveMessages( $transport, array $numbers, $folder )
+    {
+        $set = implode( ',', $numbers );
+        $hasMove = method_exists( $transport, 'moveMessages' );
+        $attempt = function () use ( $transport, $hasMove, $set, $folder )
+        {
+            if ( $hasMove )
+            {
+                $transport->moveMessages( $set, $folder );
+            }
+            else
+            {
+                $transport->copyMessages( $set, $folder );
+            }
+        };
+
+        try
+        {
+            try
+            {
+                $attempt();
+            }
+            catch ( Exception $e )
+            {
+                $transport->createMailbox( $folder );
+                $attempt();
+            }
+        }
+        catch ( Exception $e )
+        {
+            CjwNewsletterLog::writeError( 'CjwNewsletterMailbox::moveMessages',
+                                          'mailbox',
+                                          'move-failed',
+                                          array( 'mailbox_id' => $this->attribute( 'id' ), 'folder' => $folder, 'error-code' => $e->getMessage() ) );
+            return false;
+        }
+
+        if ( !$hasMove )
+        {
+            foreach ( $numbers as $number )
+            {
+                $transport->delete( $number );
+            }
+        }
+        $transport->expunge();
+        return true;
     }
 
     /** Stores one fetched message; an object means stored, false means already known. A seam for tests. */

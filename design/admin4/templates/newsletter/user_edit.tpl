@@ -236,11 +236,11 @@
     <div class="a4-toolbar">
         {* if blacklisted - do not edit *}
         {if $newsletter_user.status|eq(8)}
-        <button class="a4-btn a4-btn-primary" type="button" disabled="disabled">{'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}</button>
+        <button class="a4-btn a4-btn-primary" type="button" disabled="disabled"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span> {'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}</button>
         {else}
-        <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}">{'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}</button>
+        <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span> {'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}</button>
         {/if}
-        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/user_edit' )}">{'Cancel'|i18n( 'cjw_newsletter/user_edit' )}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/user_edit' )}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span> {'Cancel'|i18n( 'cjw_newsletter/user_edit' )}</button>
     </div>
 </form>
 </div>

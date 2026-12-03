@@ -35,8 +35,8 @@
     </div>
 
     <div class="a4-toolbar">
-        <button class="a4-btn a4-btn-primary" type="submit" name="CreateEditButton" value="{'Create and edit'|i18n( 'cjw_newsletter/user_create' )}">{'Create and edit'|i18n( 'cjw_newsletter/user_create' )}</button>
-        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/user_create' )}">{'Cancel'|i18n( 'cjw_newsletter/user_create' )}</button>
+        <button class="a4-btn a4-btn-primary" type="submit" name="CreateEditButton" value="{'Create and edit'|i18n( 'cjw_newsletter/user_create' )}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span> {'Create and edit'|i18n( 'cjw_newsletter/user_create' )}</button>
+        <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/user_create' )}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span> {'Cancel'|i18n( 'cjw_newsletter/user_create' )}</button>
     </div>
 </form>
 </div>

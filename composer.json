@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/cjw_newsletter",
     "description": "CJW Newsletter, the newsletter system of Exponential: lists, editions and articles as content, double opt-in, sending from the cron, bounces, deliverability, statistics with consent, A/B tests, SMS and CSV import and export.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "exponential", "exponential-extension", "newsletter", "mailing-list", "email", "double-opt-in", "bounce", "sms", "cjw" ],
     "homepage": "https://github.com/se7enxweb/cjw_newsletter",
     "license": "GPL-2.0-or-later",
@@ -25,12 +25,13 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "se7enxweb/expqueue": "Delivers the newsletter sends through the job queue's workers (cjw_newsletter.ini [QueueDeliverySettings] QueueDelivery=enabled)"
     },
     "extra": {
+        "exponential-extension-name": "cjw_newsletter",
         "ezpublish-legacy-extension-name": "cjw_newsletter",
         "installer-name": "cjw_newsletter"
     }

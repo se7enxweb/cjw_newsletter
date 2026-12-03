@@ -34,9 +34,9 @@
                         {if $t.paused}<span class="a4-badge is-warn">{'paused until %time'|i18n( 'cjw_newsletter/deliverability',, hash( '%time', $t.paused_until|l10n( 'shortdatetime' ) ) )|wash}</span>{elseif eq( $t.available, 0 )}<span class="a4-badge is-info">{'limit reached'|i18n( 'cjw_newsletter/deliverability' )}</span>{else}<span class="a4-badge is-ok">{'sends'|i18n( 'cjw_newsletter/deliverability' )}</span>{/if}
                         <form class="a4-row cjwnl-a4-throttle-form" action={'newsletter/throttle'|ezurl} method="post">
                             <input type="hidden" name="Transport" value="{$t.transport|wash}" />
-                            {if $t.paused}<input class="a4-btn a4-btn-small" type="submit" name="ResumeButton" value="{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+                            {if $t.paused}<button class="a4-btn a4-btn-small" type="submit" name="ResumeButton" value="{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-play-fill" aria-hidden="true"></span>{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
                             {else}<label class="a4-inline-label">{'for'|i18n( 'cjw_newsletter/deliverability' )} <input class="cjwnl-a4-minutes" type="number" name="Minutes" value="60" min="1" max="10080" aria-label="{'Minutes'|i18n( 'cjw_newsletter/deliverability' )|wash}" /> {'min'|i18n( 'cjw_newsletter/deliverability' )}</label>
-                            <input class="a4-btn a4-btn-small" type="submit" name="PauseButton" value="{'Pause'|i18n( 'cjw_newsletter/deliverability' )|wash}" />{/if}
+                            <button class="a4-btn a4-btn-small" type="submit" name="PauseButton" value="{'Pause'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-pause-fill" aria-hidden="true"></span>{'Pause'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>{/if}
                         </form>
                     </td>
                 </tr>

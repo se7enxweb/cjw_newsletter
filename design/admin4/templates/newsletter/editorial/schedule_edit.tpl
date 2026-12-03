@@ -122,8 +122,8 @@
 
     <div class="a4-toolbar is-bottom">
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-            <input class="a4-btn" type="submit" name="DiscardButton" value="{'Cancel'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+            <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span>{'Save'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+            <button class="a4-btn" type="submit" name="DiscardButton" value="{'Cancel'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
         </div>
     </div>
     </form>

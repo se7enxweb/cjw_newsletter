@@ -3,7 +3,7 @@
 <div class="a4-page newsletter newsletter-segment_list">
     <div class="a4-pagehead">
         <div class="a4-pagehead-main"><h1 class="a4-pagehead-title"><span class="a4-icon a4-bi-signpost-split" aria-hidden="true"></span> {'Segments'|i18n( $i18n )}: {$list.name|wash} [{$segments|count}]</h1></div>
-        <div class="a4-pagehead-actions"><a class="a4-btn a4-btn-primary" href={concat( 'newsletter/segment_edit/0/', $list.id )|ezurl}>{'New segment'|i18n( $i18n )}</a></div>
+        <div class="a4-pagehead-actions"><a class="a4-btn a4-btn-primary" href={concat( 'newsletter/segment_edit/0/', $list.id )|ezurl}><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'New segment'|i18n( $i18n )}</a></div>
     </div>
     {include uri='design:parts/newsletter/notices.tpl' notices=$notices}
     <div class="a4-table-wrap">{if $segments|count}

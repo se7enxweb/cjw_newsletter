@@ -77,9 +77,9 @@
         </section>
 
         <div class="a4-toolbar">
-            <input class="a4-btn" type="submit" name="PreviewButton" value="{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}" />
-            <input class="a4-btn a4-btn-primary" type="submit" name="ExportButton" value="{'Download CSV'|i18n( 'cjw_newsletter/importexport' )|wash}"{if $count|eq( 0 )} disabled="disabled"{/if} />
-            <input class="a4-btn" type="submit" name="CancelButton" value="{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}" />
+            <button class="a4-btn" type="submit" name="PreviewButton" value="{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-eye" aria-hidden="true"></span>{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
+            <button class="a4-btn a4-btn-primary" type="submit" name="ExportButton" value="{'Download CSV'|i18n( 'cjw_newsletter/importexport' )|wash}"{if $count|eq( 0 )} disabled="disabled"{/if}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Download CSV'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
+            <button class="a4-btn" type="submit" name="CancelButton" value="{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}</button>
         </div>
     </form>
 </div>

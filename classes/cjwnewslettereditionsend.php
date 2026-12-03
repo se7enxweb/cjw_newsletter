@@ -537,6 +537,22 @@ class CjwNewsletterEditionSend extends eZPersistentObject
     }
 
     /**
+     * Whether the rendered edition of this send has content in any output format. A list whose main siteaccess
+     * renders nothing (one that reads another database) gives a send without content.
+     *
+     * @return bool
+     */
+    function hasContent()
+    {
+        foreach ( self::parseOutputXmlString( $this->attribute( 'output_xml' ) ) as $format )
+        {
+            if ( isset( $format['body'] ) && ( trim( (string)$format['body']['html'] ) !== '' || trim( (string)$format['body']['text'] ) !== '' ) )
+                return true;
+        }
+        return false;
+    }
+
+    /**
      * The output formats of an output XML (output_xml of a send, or of an output in another language).
      *
      * @param string $xmlString

@@ -327,6 +327,24 @@ class CjwNewsletterMail
             $emailContentType = 'text/plain';
         }
 
+        // Neither part has content (the edition rendered nothing, e.g. the list's main siteaccess reads another
+        // database): zetacomponents/mail refuses an empty body with an exception, so report it as a failed send.
+        if ( $emailContentType === '' )
+        {
+            $emailResult = array( 'send_result' => false,
+                                  'send_error' => ezpI18n::tr( 'cjw_newsletter/send', 'The edition has no content to send (neither HTML nor text). Check the main siteaccess of the list: it must render this edition.' ),
+                                  'empty_body' => true,
+                                  'email_sender' => $emailSender,
+                                  'email_receiver' => $emailReceiver,
+                                  'email_subject' => $emailSubject,
+                                  'email_content_type' => '',
+                                  'email_charset' => $emailCharset,
+                                  'transport_method' => $transportMethod );
+            CjwNewsletterLog::writeError( 'email not sent: the body is empty', 'CjwNewsletterMail', 'sendEmail',
+                                          array( 'email_subject' => $emailSubject, 'transport_method' => $transportMethod ) );
+            return $emailResult;
+        }
+
 
         // http://ezcomponents.org/docs/api/latest/introduction_Mail.html#mta-qmail
         // HeaderLineEnding=auto
