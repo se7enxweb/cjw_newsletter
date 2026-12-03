@@ -2283,6 +2283,10 @@ Zur Bearbeitung der Newslettereinstellungen bitte auf folgenden Link klicken:
         <source>No newsletters available.</source>
         <translation>Zur Zeit ist kein Newsletter zur Anmeldung verfügbar.</translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation>Ich stimme zu.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2424,6 +2428,34 @@ Zur Bearbeitung der Newslettereinstellungen bitte auf folgenden Link klicken:
     <message>
         <source>Email is already used by an other newsletter user.</source>
         <translation>Die E-Mail wird bereits von einem anderen Newsletter Benutzer genutzt.</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Einwilligung</translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation>Die Liste %list kann hier nicht abonniert werden.</translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation>Die Liste %list bietet das Ausgabeformat %format nicht an.</translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation>Die gewählten Listen bieten das Interesse %interest nicht an.</translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation>Die Version der Einwilligung ist nicht die aktuelle: Die aktuelle Version ist %version.</translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation>Der Einwilligungstext hat sich geändert. Bitte lesen Sie ihn noch einmal.</translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
+        <translation>Sie müssen dem Einwilligungstext zustimmen.</translation>
     </message>
 </context>
 <context>
@@ -2993,6 +3025,10 @@ Zur Bearbeitung der Newslettereinstellungen bitte auf folgenden Link klicken:
     <message>
         <source>Remove subscription</source>
         <translation>Anmeldung deaktivieren</translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation>Einwilligung</translation>
     </message>
 </context>
 <context>
@@ -9040,6 +9076,28 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
     <message>
         <source>%count items of unknown outcome are closed.</source>
         <translation>%count Einträge mit unbekanntem Ergebnis sind geschlossen.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation>Ja, ich möchte den Newsletter per E-Mail erhalten. Meine E-Mail-Adresse und meine Angaben werden nur für den Versand des Newsletters verwendet. Ich kann meine Einwilligung jederzeit über den Abmeldelink in jedem Newsletter widerrufen.</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation>Sie dürfen die Newsletter-Funktion %function nicht verwenden.</translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation>Zu viele Newsletter-Anfragen: höchstens %limit. Versuchen Sie es in %reset Sekunden noch einmal.</translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
+        <translation>Dieser Link ist nicht (mehr) gültig.</translation>
     </message>
 </context>
 </TS>

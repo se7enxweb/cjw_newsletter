@@ -32,6 +32,9 @@
             <tr><th scope="row">{'Hash'|i18n( 'cjw_newsletter/subscription_view',, hash() )}</th><td>{$subscription.hash|wash}</td></tr>
             <tr><th scope="row">{'Remote id'|i18n( 'cjw_newsletter/subscription_view',, hash() )}</th><td>{$subscription.remote_id|wash}</td></tr>
             <tr><th scope="row">{'Import id'|i18n( 'cjw_newsletter/subscription_view',, hash() )}</th><td>{if $subscription.import_id|ne(0)}<a href={concat( 'newsletter/import_view/', $subscription.import_id )|ezurl}>{$subscription.import_id|wash}</a>{/if}</td></tr>
+            {if and( is_set( $subscription.consent_version ), $subscription.consent_version|ne( '' ) )}
+            <tr><th scope="row">{'Consent'|i18n( 'cjw_newsletter/subscription_view',, hash() )}</th><td>{$subscription.consent_version|wash} ({$subscription.consent_channel|wash})</td></tr>
+            {/if}
             </tbody>
         </table>
     </div>

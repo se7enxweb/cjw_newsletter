@@ -18,7 +18,10 @@ class cjwNewsletterAuditBranch implements expAuditTaxonomyBranch
             'system.cjw_newsletter.queue_process' => array( 'label' => 'Newsletter mails sent', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' ),
             'system.cjw_newsletter.mailbox'       => array( 'label' => 'Newsletter mail accounts read', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' ),
             'system.cjw_newsletter.import'        => array( 'label' => 'Newsletter CSV import', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' ),
-            'system.cjw_newsletter.repair'        => array( 'label' => 'Newsletter orphans removed', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' )
+            'system.cjw_newsletter.repair'        => array( 'label' => 'Newsletter orphans removed', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' ),
+            // sign-up, confirm and unsubscribe through the GraphQL API: the mutation, how the caller signed in, the lists, the answer; never the address
+            'system.cjw_newsletter.graphql.mutation'        => array( 'label' => 'Newsletter GraphQL mutation', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' ),
+            'system.cjw_newsletter.graphql.mutation.failed' => array( 'label' => 'Newsletter GraphQL mutation refused or failed', 'severity' => 'notice', 'channel' => 'system', 'default' => 'on' )
         );
     }
 }

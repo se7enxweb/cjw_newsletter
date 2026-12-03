@@ -1879,6 +1879,10 @@ To edit your newsletter settings please visit the following link:
         <source>No newsletters available.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>I agree.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/subscribe_info</name>
@@ -2019,6 +2023,34 @@ To edit your newsletter settings please visit the following link:
     </message>
     <message>
         <source>Email is already used by an other newsletter user.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Consent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The list %list cannot be subscribed to here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The list %list does not offer the output format %format.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The chosen lists do not offer the interest %interest.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The consent version is not the current one: the current version is %version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The consent text has changed. Please read it again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You must agree to the consent text.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -2512,6 +2544,10 @@ To edit your newsletter settings please visit the following link:
     </message>
     <message>
         <source>Remove subscription</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Consent</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7691,6 +7727,28 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     </message>
     <message>
         <source>%count items of unknown outcome are closed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/consent</name>
+    <message>
+        <source>Yes, I would like to receive the newsletter by e-mail. My e-mail address and the details I enter are used only to send the newsletter. I can withdraw my consent at any time with the unsubscribe link in every newsletter.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/graphql</name>
+    <message>
+        <source>You may not use the newsletter function %function.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Too many newsletter requests: at most %limit. Try again in %reset seconds.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This link is not valid (any more).</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
