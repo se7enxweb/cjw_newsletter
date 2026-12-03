@@ -45,9 +45,9 @@
             <h3 class="a4-h3">{'Cronjob status'|i18n( 'cjw_newsletter/cjw_newsletter_edition_send_statistic' )}</h3>
             {* only show abort button if not  finished (3) or aborted (9) *}
             {if or( $current_edition_send_object.status|eq(3), $current_edition_send_object.status|eq(9) )}
-                <button type="button" class="a4-btn" disabled="disabled">{'Abort cronjob'|i18n( 'cjw_newsletter/cjw_newsletter_edition_send_statistic' )}</button>
+                <button type="button" class="a4-btn" disabled="disabled"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Abort cronjob'|i18n( 'cjw_newsletter/cjw_newsletter_edition_send_statistic' )}</button>
             {else}
-                <a class="a4-btn a4-btn-danger" href={concat('newsletter/send_abort/',$current_edition_send_object.id)|ezurl}>{'Abort cronjob'|i18n( 'cjw_newsletter/cjw_newsletter_edition_send_statistic' )}</a>
+                <a class="a4-btn a4-btn-danger" href={concat('newsletter/send_abort/',$current_edition_send_object.id)|ezurl}><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Abort cronjob'|i18n( 'cjw_newsletter/cjw_newsletter_edition_send_statistic' )}</a>
             {/if}
         </div>
 

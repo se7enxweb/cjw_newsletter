@@ -6,7 +6,7 @@
         </div>
         <div class="a4-pagehead-actions">
             <form action={'newsletter/mailin_address_edit/0'|ezurl} method="post">
-                <input class="a4-btn a4-btn-primary" type="submit" name="NewButton" value="{'New mail-in address'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+                <button class="a4-btn a4-btn-primary" type="submit" name="NewButton" value="{'New mail-in address'|i18n( 'cjw_newsletter/deliverability' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'New mail-in address'|i18n( 'cjw_newsletter/deliverability' )|wash}</button>
             </form>
         </div>
     </div>
@@ -40,7 +40,7 @@
                 <td>{cond( eq( $a.action, 'subscribe' ), 'subscribe'|i18n( 'cjw_newsletter/deliverability' ), eq( $a.action, 'unsubscribe' ), 'unsubscribe'|i18n( 'cjw_newsletter/deliverability' ), 'both, by keyword'|i18n( 'cjw_newsletter/deliverability' ) )}</td>
                 <td>{if $a.mailbox_id}<a href={concat( 'newsletter/mailbox_edit/', $a.mailbox_id )|ezurl}>#{$a.mailbox_id}</a>{else}{'bounce mailbox'|i18n( 'cjw_newsletter/deliverability' )}{/if}</td>
                 <td>{if $a.is_active}<span class="a4-badge is-ok">{'yes'|i18n( 'cjw_newsletter/deliverability' )}</span>{else}<span class="a4-badge">{'no'|i18n( 'cjw_newsletter/deliverability' )}</span>{/if}</td>
-                <td><a class="a4-btn a4-btn-small" href={concat( 'newsletter/mailin_address_edit/', $a.id )|ezurl}>{'Edit'|i18n( 'cjw_newsletter/deliverability' )}</a></td>
+                <td><a class="a4-btn a4-btn-small" href={concat( 'newsletter/mailin_address_edit/', $a.id )|ezurl}><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'cjw_newsletter/deliverability' )}</a></td>
             </tr>
             {/foreach}
             </tbody>

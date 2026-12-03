@@ -75,7 +75,9 @@
                                             <td>{$i}.</td>
 
                                             {*<td>{$result.email_result|cond('failed','ok')}</td>*}
-                                            <td>{$result.email_subject|wash}</td>
+                                            <td>{$result.email_subject|wash}
+                                                {if $result.send_result|ne( true() )}<br /><strong>{"Not sent"|i18n("cjw_newsletter/send")}:</strong> {if is_set( $result.send_error )}{$result.send_error|wash}{/if}{/if}
+                                            </td>
                                             <td>{$result.email_sender|wash}<br />{$result.email_receiver|wash}</td>
                                             <td><b>{$result.email_content_type|wash}</b><br />{$result.email_charset|wash}<br />{$result.transport_method|wash}</td>
 

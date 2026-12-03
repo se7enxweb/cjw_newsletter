@@ -17,6 +17,8 @@
  *          parameter carries a line break or a quote, and lets a clean inline image through
  *  MS-07 - secureMail() takes line breaks out of the headers of a body part
  *  MS-08 - the bounce parser parses nothing when its temporary directory is not writable
+ *  MS-09 - a mail without HTML and text is a failed send with a reason, not an exception of zetacomponents/mail
+ *  MS-10 - a send knows whether its edition rendered anything (the send form refuses a send without content)
  *
  * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
@@ -193,6 +195,38 @@ class cjwNewsletterMailSafetyTest extends TestCase
         };
         $this->assertFalse( $parser->tmpDirIsWritable() );
         $this->assertFalse( $parser->parse(), 'returns before reading the message (there is no mailbox item here)' );
+    }
+
+    /** MS-09 */
+    public function testAnEmptyBodyIsAFailedSendNotAnException()
+    {
+        require_once dirname( __DIR__ ) . '/classes/cjwnewslettermail.php';
+        require_once dirname( __DIR__ ) . '/classes/cjwnewslettermailcomposer.php';
+        $mail = new CjwNewsletterMail();
+        $mail->setTransportMethodPreviewFromIni();
+        $result = $mail->sendEmail( 'news@example.com', 'News', 'reader@example.com', 'Reader', 'Subject',
+                                    array( 'html' => '', 'text' => '' ), true );
+        $this->assertFalse( $result['send_result'] );
+        $this->assertTrue( $result['empty_body'] );
+        $this->assertSame( '', $result['email_content_type'] );
+        $this->assertNotSame( '', (string)$result['send_error'] );
+    }
+
+    /** MS-10 */
+    public function testASendKnowsWhetherItsEditionRenderedAnything()
+    {
+        require_once dirname( __DIR__ ) . '/classes/cjwnewslettereditionsend.php';
+        $xml = function ( $html, $text )
+        {
+            return '<?xml version="1.0" encoding="utf-8"?><newsletter_edition_send xml_version="2"><output_formats>'
+                 . '<output_format id="0" content_type="multipart/alternative" subject="s" site_url="" ez_url="" ez_root="" html_mail_image_include="0">'
+                 . '<main_template><type name="html"><![CDATA[' . $html . ']]></type><type name="text"><![CDATA[' . $text . ']]></type></main_template>'
+                 . '</output_format></output_formats></newsletter_edition_send>';
+        };
+        $this->assertFalse( ( new CjwNewsletterEditionSend( array( 'output_xml' => $xml( '', '' ) ) ) )->hasContent() );
+        $this->assertFalse( ( new CjwNewsletterEditionSend( array( 'output_xml' => '' ) ) )->hasContent() );
+        $this->assertTrue( ( new CjwNewsletterEditionSend( array( 'output_xml' => $xml( '<p>Hi</p>', '' ) ) ) )->hasContent() );
+        $this->assertTrue( ( new CjwNewsletterEditionSend( array( 'output_xml' => $xml( '', 'Hi' ) ) ) )->hasContent() );
     }
 
     /** A one-message SMTP server: argv[1] port, argv[2] file for what came after DATA */

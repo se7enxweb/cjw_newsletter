@@ -160,10 +160,10 @@
                                 <button class="a4-btn a4-btn-small" type="submit" name="SubscriptionDetails" value="{'Details'|i18n( 'cjw_newsletter/user_list' )}" title="{'Subscription details'|i18n( 'cjw_newsletter/user_list' )}">{'Details'|i18n( 'cjw_newsletter/user_list' )}</button>
                             </form>
                             <form action="{concat( '/newsletter/subscription_view/', $subscription.id )|ezurl( 'no' )}" method="post">
-                                <button class="a4-btn a4-btn-small" type="submit" name="SubscriptionApproveButton" value="{'Approve'|i18n( 'cjw_newsletter/subscription_list' )}" title="{'Approve subscription'|i18n( 'cjw_newsletter/subscription_list' )}"{if or( $subscription.status|eq(2), $subscription.status|eq(3), $subscription.status|eq(8) )} disabled="disabled"{/if}>{'Approve'|i18n( 'cjw_newsletter/subscription_list' )}</button>
+                                <button class="a4-btn a4-btn-small" type="submit" name="SubscriptionApproveButton" value="{'Approve'|i18n( 'cjw_newsletter/subscription_list' )}" title="{'Approve subscription'|i18n( 'cjw_newsletter/subscription_list' )}"{if or( $subscription.status|eq(2), $subscription.status|eq(3), $subscription.status|eq(8) )} disabled="disabled"{/if}><span class="a4-icon a4-bi-person-check" aria-hidden="true"></span> {'Approve'|i18n( 'cjw_newsletter/subscription_list' )}</button>
                             </form>
                             <form action="{concat( 'newsletter/user_edit/', $subscription.newsletter_user.id, '?RedirectUrl=', $base_uri, '/(offset)/', $view_parameters.offset )|ezurl( 'no' )}" method="post">
-                                <button class="a4-btn a4-btn-small" type="submit" name="EditNewsletterUser" value="{'Edit'|i18n( 'cjw_newsletter/user_list' )}" title="{'Edit newsletter user'|i18n( 'cjw_newsletter/user_list' )}">{'Edit'|i18n( 'cjw_newsletter/user_list' )}</button>
+                                <button class="a4-btn a4-btn-small" type="submit" name="EditNewsletterUser" value="{'Edit'|i18n( 'cjw_newsletter/user_list' )}" title="{'Edit newsletter user'|i18n( 'cjw_newsletter/user_list' )}"><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span> {'Edit'|i18n( 'cjw_newsletter/user_list' )}</button>
                             </form>
                         </div>
                     </td>

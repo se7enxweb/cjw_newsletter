@@ -46,7 +46,7 @@
                     {else}<span class="a4-badge">{'off'|i18n( 'cjw_newsletter/deliverability' )}</span>{/if}{/if}
             </p>
             <div class="a4-actions">
-                {if $d.suppressed.available}<a class="a4-btn" href={'newsletter/suppression_import'|ezurl}>{'Import into the suppression list'|i18n( 'cjw_newsletter/deliverability' )}</a>{/if}
+                {if $d.suppressed.available}<a class="a4-btn" href={'newsletter/suppression_import'|ezurl}><span class="a4-icon a4-bi-upload" aria-hidden="true"></span>{'Import into the suppression list'|i18n( 'cjw_newsletter/deliverability' )}</a>{/if}
                 <a class="a4-btn" href={'newsletter/mailbox_item_list'|ezurl}><span class="a4-icon a4-bi-exclamation-triangle" aria-hidden="true"></span>{'Bounces'|i18n( 'cjw_newsletter/deliverability' )}</a>
             </div>
         </section>

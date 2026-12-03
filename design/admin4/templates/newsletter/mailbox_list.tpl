@@ -11,7 +11,7 @@
     <p class="a4-intro">{'The newsletter reads these accounts for bounces and replies. Only active accounts are read.'|i18n( 'extension/cjw_newsletter' )}</p>
 
     <form class="a4-toolbar" action={'newsletter/mailbox_edit/0'|ezurl} method="get">
-        <input class="a4-btn a4-btn-primary" type="submit" name="AddMailbox" value="{'Add mail account'|i18n( 'cjw_newsletter/mailbox_list' )|wash}" title="{'Add new mailbox.'|i18n( 'cjw_newsletter/mailbox_list' )|wash}" />
+        <button class="a4-btn a4-btn-primary" type="submit" name="AddMailbox" value="{'Add mail account'|i18n( 'cjw_newsletter/mailbox_list' )|wash}" title="{'Add new mailbox.'|i18n( 'cjw_newsletter/mailbox_list' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Add mail account'|i18n( 'cjw_newsletter/mailbox_list' )|wash}</button>
     </form>
 
     {if $mailbox_list|count}
@@ -41,8 +41,8 @@
             <td>{if eq( $mailbox_item.last_server_connect, 0 )}{'n/a'|i18n( 'cjw_newsletter/mailbox_list' )}{else}{$mailbox_item.last_server_connect|l10n( 'shortdatetime' )}{/if}</td>
             <td class="a4-nowrap">
                 <div class="a4-actions">
-                    <a class="a4-btn a4-btn-small" href={concat( '/newsletter/mailbox_edit/', $mailbox_item.id )|ezurl} title="{'Edit mailbox.'|i18n( 'cjw_newsletter/mailbox_list' )|wash}">{'Edit'|i18n( 'extension/cjw_newsletter' )}</a>
-                    <form action={concat( '/newsletter/mailbox_edit/', $mailbox_item.id )|ezurl} method="post"><input class="a4-btn a4-btn-small a4-btn-outline-danger" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}" /></form>
+                    <a class="a4-btn a4-btn-small" href={concat( '/newsletter/mailbox_edit/', $mailbox_item.id )|ezurl} title="{'Edit mailbox.'|i18n( 'cjw_newsletter/mailbox_list' )|wash}"><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'extension/cjw_newsletter' )}</a>
+                    <form action={concat( '/newsletter/mailbox_edit/', $mailbox_item.id )|ezurl} method="post"><button class="a4-btn a4-btn-small a4-btn-outline-danger" type="submit" name="RemoveButton" value="{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}</button></form>
                 </div>
             </td>
         </tr>

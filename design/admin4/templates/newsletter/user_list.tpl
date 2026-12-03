@@ -39,7 +39,7 @@
         </div>
         {/if}
         <div class="a4-actions">
-            <button class="a4-btn a4-btn-primary" type="submit" name="SubmitUserSearch" value="{'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}">{'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}</button>
+            <button class="a4-btn a4-btn-primary" type="submit" name="SubmitUserSearch" value="{'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}"><span class="a4-icon a4-bi-search" aria-hidden="true"></span> {'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}</button>
             {if or( $vp.q, $vp.status, $vp.list )}<a class="a4-btn" href={'newsletter/user_list'|ezurl}>{'Clear'|i18n( 'extension/cjw_newsletter' )}</a>{/if}
         </div>
     </form>
@@ -75,7 +75,7 @@
                 <td>
                     <div class="a4-actions">
                         <a class="a4-btn a4-btn-small" href={concat( 'newsletter/user_view/', $newsletter_user.id )|ezurl}>{'Details'|i18n( 'extension/cjw_newsletter' )}</a>
-                        <a class="a4-btn a4-btn-small" href={concat( 'newsletter/user_edit/', $newsletter_user.id, '?RedirectUrl=', $urls.base )|ezurl}>{'Edit'|i18n( 'extension/cjw_newsletter' )}</a>
+                        <a class="a4-btn a4-btn-small" href={concat( 'newsletter/user_edit/', $newsletter_user.id, '?RedirectUrl=', $urls.base )|ezurl}><span class="a4-icon a4-bi-pencil" aria-hidden="true"></span>{'Edit'|i18n( 'extension/cjw_newsletter' )}</a>
                     </div>
                 </td>
             </tr>

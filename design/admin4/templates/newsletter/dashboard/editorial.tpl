@@ -30,7 +30,7 @@
             {if $can_editorial}
             <div class="a4-actions">
                 <a class="a4-btn" href={'newsletter/schedule_list'|ezurl}>{'Recurring sends'|i18n( 'cjw_newsletter/editorial' )}</a>
-                <a class="a4-btn" href={'newsletter/schedule_edit/0'|ezurl}>{'New recurring send'|i18n( 'cjw_newsletter/editorial' )}</a>
+                <a class="a4-btn" href={'newsletter/schedule_edit/0'|ezurl}><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'New recurring send'|i18n( 'cjw_newsletter/editorial' )}</a>
             </div>
             {/if}
         </section>

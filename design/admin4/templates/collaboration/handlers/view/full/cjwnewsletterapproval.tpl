@@ -41,7 +41,7 @@
         {if $edition}
         <p>
             <a class="a4-btn" href={concat( 'content/view/full/', $edition.main_node_id )|ezurl}>{'Open the edition'|i18n( 'cjw_newsletter/editorial' )}</a>
-            <a class="a4-btn" href={concat( 'newsletter/preview/', $edition.id, '/', $version, '/0' )|ezurl} target="_blank">{'Preview'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <a class="a4-btn" href={concat( 'newsletter/preview/', $edition.id, '/', $version, '/0' )|ezurl} target="_blank"><span class="a4-icon a4-bi-eye" aria-hidden="true"></span>{'Preview'|i18n( 'cjw_newsletter/editorial' )}</a>
             <a class="a4-btn" href={concat( 'newsletter/approval/', $edition.id, '/', $version )|ezurl}>{'Approval page'|i18n( 'cjw_newsletter/editorial' )}</a>
         </p>
         {else}
@@ -65,12 +65,12 @@
             <input type="hidden" name="CollaborationTypeIdentifier" value="cjwnewsletterapproval" />
             <input type="hidden" name="CollaborationItemID" value="{$collab_item.id}" />
             <div class="a4-actions">
-                <input class="a4-btn" type="submit" name="CollaborationAction_Comment" value="{'Add comment'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+                <button class="a4-btn" type="submit" name="CollaborationAction_Comment" value="{'Add comment'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Add comment'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
     {if $collab_item.is_creator|not}
-                <input class="a4-btn a4-btn-primary" type="submit" name="CollaborationAction_Accept" value="{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}"
-                       data-cb-confirm="{'Approve "%title"? It can be sent then.'|i18n( 'cjw_newsletter/editorial',, hash( '%title', $title ) )|wash}" />
-                <input class="a4-btn a4-btn-outline-danger" type="submit" name="CollaborationAction_Deny" value="{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}"
-                       data-cb-confirm="{'Reject "%title"?'|i18n( 'cjw_newsletter/editorial',, hash( '%title', $title ) )|wash}" />
+                <button class="a4-btn a4-btn-primary" type="submit" name="CollaborationAction_Accept" value="{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}"
+                       data-cb-confirm="{'Approve "%title"? It can be sent then.'|i18n( 'cjw_newsletter/editorial',, hash( '%title', $title ) )|wash}"><span class="a4-icon a4-bi-person-check" aria-hidden="true"></span>{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+                <button class="a4-btn a4-btn-outline-danger" type="submit" name="CollaborationAction_Deny" value="{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}"
+                       data-cb-confirm="{'Reject "%title"?'|i18n( 'cjw_newsletter/editorial',, hash( '%title', $title ) )|wash}"><span class="a4-icon a4-bi-x-circle-fill" aria-hidden="true"></span>{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
     {/if}
             </div>
     {if $collab_item.is_creator}
