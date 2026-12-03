@@ -124,18 +124,21 @@ class cjwNewsletterLayoutBlocksLiveTest extends cjwNewsletterLayoutLiveTestCase
     public function testTwoLanguages()
     {
         $main = CjwNewsletterRendering::mainLanguage( CjwNewsletterList::fetchByListObjectVersion( self::listObjectId(), 0 ) );
+        CjwNewsletterTranslatableFields::apply();
+        $edition = $this->newEdition( null, false );
+        $article = $this->newArticle( $edition, 'NLTEST main language text' );
+        // the other language: neither the main language of the list nor the language the objects were made in (the
+        // administration's, which can differ from the list's main language on a new installation)
+        $made = (string)$article->attribute( 'initial_language_code' );
         $other = null;
         foreach ( array( 'ger-DE', 'eng-GB', 'eng-US' ) as $locale )
-            if ( $locale !== $main && eZContentLanguage::fetchByLocale( $locale ) )
+            if ( $other === null && $locale !== $main && $locale !== $made && eZContentLanguage::fetchByLocale( $locale ) )
                 $other = $locale;
         if ( $other === null )
-            $this->markTestSkipped( 'The site has only one language' );
-        CjwNewsletterTranslatableFields::apply();
+            $this->markTestSkipped( 'The site has no third language' );
         eZDB::instance()->query( "UPDATE cjwnl_list SET language_array_string = ';" . $main . ';' . $other . ";' WHERE contentobject_id = " . self::listObjectId() );
         CjwNewsletterRendering::clearCache();
 
-        $edition = $this->newEdition( null, false );
-        $article = $this->newArticle( $edition, 'NLTEST main language text' );
         $this->translate( $edition, $other, array( 'title' => 'NLTEST other edition', 'short_title' => 'NLTEST other' ) );
         $this->translate( $article, $other, array( 'title' => 'NLTEST other title', 'short_description' => '<?xml version="1.0" encoding="utf-8"?><section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>NLTEST other language text</paragraph></section>' ) );
         $row = $this->compose( $edition );

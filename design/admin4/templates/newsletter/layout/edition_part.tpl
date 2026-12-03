@@ -17,7 +17,7 @@
         <a class="a4-btn a4-btn-small" href={concat( 'newsletter/layout/check/', $info.object_id )|ezurl}>{'Mail check'|i18n( $i18n )}</a>
         {if $info.has_send|not}
         <form class="cjwnl-a4-inline-form" method="post" action={concat( 'newsletter/layout/detach/', $info.object_id )|ezurl}>
-            <input class="a4-btn a4-btn-small a4-btn-ghost" type="submit" name="DetachButton" value="{'Detach layout'|i18n( $i18n )|wash}" />
+            <button class="a4-btn a4-btn-small a4-btn-ghost" type="submit" name="DetachButton" value="{'Detach layout'|i18n( $i18n )|wash}">{'Detach layout'|i18n( $i18n )|wash}</button>
         </form>
         {/if}
         {/if}
@@ -25,7 +25,7 @@
         <span class="a4-badge">{'Rendered by the skin'|i18n( $i18n )}</span>
         {if $info.can_edit}
         <form class="cjwnl-a4-inline-form" method="post" action={concat( 'newsletter/layout/compose/', $info.object_id )|ezurl}>
-            <input class="a4-btn a4-btn-small a4-btn-primary" type="submit" name="ComposeButton" value="{'Compose with blocks'|i18n( $i18n )|wash}" />
+            <button class="a4-btn a4-btn-small a4-btn-primary" type="submit" name="ComposeButton" value="{'Compose with blocks'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Compose with blocks'|i18n( $i18n )|wash}</button>
         </form>
         {/if}
     {/if}
