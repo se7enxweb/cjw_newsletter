@@ -44,5 +44,22 @@ if ( !$rootID || !$listID )
     $cli->error( 'FAIL no newsletter list' );
     $script->shutdown( 1 );
 }
+// the tests run the views on the siteaccess of this script (admin): the list is offered there as well, next to the
+// siteaccess the installer gave it (a front siteaccess of the same database)
+$access = eZSiteAccess::current();
+$accessName = is_array( $access ) && isset( $access['name'] ) ? (string)$access['name'] : '';
+$object = eZContentObject::fetch( $listID );
+$list = $object ? CjwNewsletterList::fetchByListObjectVersion( $listID, (int)$object->attribute( 'current_version' ) ) : false;
+if ( $list && $accessName !== '' )
+{
+    $names = $list->attribute( 'siteaccess_array' );
+    if ( !in_array( $accessName, $names, true ) )
+    {
+        $names[] = $accessName;
+        $list->setAttribute( 'siteaccess_array_string', CjwNewsletterList::arrayToString( $names ) );
+        $list->store();
+    }
+    $cli->output( 'list siteaccesses: ' . implode( ', ', $list->attribute( 'siteaccess_array' ) ) . ' (main ' . $list->attribute( 'main_siteaccess' ) . ')' );
+}
 $cli->output( "CJWNL_TEST_LIST_OBJECT_ID=$listID" );
 $script->shutdown( 0 );
