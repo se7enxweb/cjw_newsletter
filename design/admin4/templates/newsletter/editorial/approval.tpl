@@ -41,8 +41,8 @@
             <textarea id="nl-ed-comment" name="Comment" rows="3"></textarea>
         </div>
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" name="ApproveButton" value="{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}" data-nl-confirm-button="{'Approve this edition? It can be sent then.'|i18n( 'cjw_newsletter/editorial' )|wash}" />
-            <input class="a4-btn a4-btn-danger nl-danger" type="submit" name="RejectButton" value="{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+            <button class="a4-btn a4-btn-primary" type="submit" name="ApproveButton" value="{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}" data-nl-confirm-button="{'Approve this edition? It can be sent then.'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-person-check" aria-hidden="true"></span>{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
+            <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="RejectButton" value="{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}"><span class="a4-icon a4-bi-x-circle-fill" aria-hidden="true"></span>{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
         </div>
     </form>
     {elseif and( $can_request, $required, or( eq( $state, 'none' ), eq( $state, 'rejected' ) ) )}
@@ -55,7 +55,7 @@
             <textarea id="nl-ed-request" name="Comment" rows="3"></textarea>
         </div>
         <div class="a4-actions">
-            <input class="a4-btn a4-btn-primary" type="submit" name="RequestButton" value="{'Ask for approval'|i18n( 'cjw_newsletter/editorial' )|wash}" />
+            <button class="a4-btn a4-btn-primary" type="submit" name="RequestButton" value="{'Ask for approval'|i18n( 'cjw_newsletter/editorial' )|wash}">{'Ask for approval'|i18n( 'cjw_newsletter/editorial' )|wash}</button>
         </div>
     </form>
     {elseif and( $approval, eq( $state, 'pending' ) )}

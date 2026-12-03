@@ -393,7 +393,26 @@ class Createoutput extends \Exponential\Runnable\Command
 
         if( !is_object( $contentObject ) )
         {
+            // The edition is not in the database of this siteaccess (a list whose main siteaccess reads another
+            // database). shutdown() does not end the script, so the skin used to be rendered around nothing and the
+            // send went out as an empty newsletter frame. Nothing is rendered: the send sees an edition without
+            // content (CjwNewsletterEditionSend::hasContent(), CjwNewsletterMail::sendEmail()) and stops.
+            $outputArray = array_merge( array( 'contentobject_id' => $objectId,
+                                               'contentobject_version' => $objectVersion,
+                                               'output_format' => $outputFormatId,
+                                               'content_type' => '',
+                                               'subject' => '',
+                                               'body' => array( 'html' => '', 'text' => '' ),
+                                               'error' => 'edition_not_found',
+                                               'site_url' => $siteUrl,
+                                               'locale' => $locale,
+                                               'language' => $renderLanguage,
+                                               'skin_name' => $skinName,
+                                               'html_mail_image_include' => 0 ),
+                                        getUrlArray( $siteUrl, $currentHostName, $wwwDir ) );
+            $cli->output( serialize( $outputArray ) );
             $script->shutdown();
+            return;
         }
 
         $contentType = 'text/html';

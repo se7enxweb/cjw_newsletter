@@ -69,8 +69,9 @@ class CjwNewsletterDashboard
 
     /*!
      \static
-     \return array( 'method', 'real', 'dir', 'files', 'last', 'sender', 'prefix' ): how the mails of the cronjob leave the
-             server, and for the file transport what is in the outbox
+     \return array( 'method', 'real', 'dir', 'files', 'last', 'sender', 'prefix', 'preview', 'directly' ): how the mails of
+             the cronjob leave the server, and for the file transport what is in the outbox; 'preview' and 'directly' are
+             the transports of test mails and of the mails to one person (confirmation, unsubscribe)
     */
     static function transport()
     {
@@ -79,7 +80,9 @@ class CjwNewsletterDashboard
         $dir = trim( (string)$ini->variable( 'NewsletterMailSettings', 'FileTransportMailDir' ) );
         $info = array( 'method' => $method, 'real' => $method != 'file', 'dir' => $dir, 'files' => 0, 'last' => 0, 'writable' => null,
                        'sender' => (string)$ini->variable( 'NewsletterMailSettings', 'EmailSender' ),
-                       'smtp_server' => (string)$ini->variable( 'NewsletterMailSettings', 'SmtpTransportServer' ) );
+                       'smtp_server' => (string)$ini->variable( 'NewsletterMailSettings', 'SmtpTransportServer' ),
+                       'preview' => (string)$ini->variable( 'NewsletterMailSettings', 'TransportMethodPreview' ),
+                       'directly' => (string)$ini->variable( 'NewsletterMailSettings', 'TransportMethodDirectly' ) );
         if ( $method == 'file' && $dir !== '' )
         {
             $path = ( $dir[0] == '/' ? '' : eZSys::rootDir() . '/' ) . $dir;
@@ -245,6 +248,17 @@ class CjwNewsletterDashboard
             {
                 $problems[] = array( 'level' => 'error', 'code' => 'outbox_not_writable',
                                      'text' => ezpI18n::tr( $i18n, 'The outbox %dir is not writable by the web server.', null, array( '%dir' => $transport['dir'] ) ), 'url' => false );
+            }
+            $leaving = array();
+            foreach ( array( 'TransportMethodPreview' => $transport['preview'], 'TransportMethodDirectly' => $transport['directly'] ) as $setting => $method )
+            {
+                if ( $method !== '' && $method != 'file' )
+                    $leaving[] = $setting . '=' . $method;
+            }
+            if ( $leaving )
+            {
+                $problems[] = array( 'level' => 'info', 'code' => 'transport_mixed',
+                                     'text' => ezpI18n::tr( $i18n, 'These mails still leave the server: %settings.', null, array( '%settings' => implode( ', ', $leaving ) ) ), 'url' => false );
             }
         }
         elseif ( $transport['method'] == 'smtp' && $transport['smtp_server'] === '' )

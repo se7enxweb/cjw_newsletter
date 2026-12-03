@@ -61,7 +61,26 @@ consent text has changed".
 - Added: The workflow .github/workflows/engines.yml installs a site with the newsletter on SQLite, PostgreSQL,
   MongoDB, MariaDB, MySQL, Oracle and SQL Server and runs the package tests, the kernel's live suite, the schema check
   and the upgrade check on each.
-=======
+
+4.3.6
+=====
+
+- Fixed: An edition that renders nothing is a failed test send with its reason instead of an exception (an error 500),
+  the send form does not queue it, and the cron job stops such a send without bouncing anyone: the items stay open
+  until the send is aborted (pull request #19 by ekke).
+- Fixed: An edition that is not in the database of the list's main siteaccess renders nothing instead of an empty
+  newsletter frame (`createoutput.php` went on after `shutdown()`), so the checks above see it.
+- Updated: The class installer gives a new list a siteaccess that reads the same database and has the newsletter
+  active, instead of `DefaultAccess` alone (pull request #19).
+- Updated: The dashboard and the test send form name the transport of test mails; the CSV import sample of admin4
+  keeps its line breaks (pull request #19).
+- Updated: The admin4 templates and stylesheets use the admin4 palette tokens instead of fixed colours, and the action
+  buttons carry their Bootstrap icons; `AGENTS.md` and the submit-fields test describe and check the buttons (pull
+  request #18 by ekke).
+- Updated: The action buttons that were still without an icon carry the icon of their action: abort (`x-lg`),
+  priorities and sorting (`arrow-down-up`), add filter (`plus-lg`), run now (`play-fill`), process the mail accounts
+  and collect mails (`arrow-clockwise`), preview as (`eye`), choose the winner (`check-lg`).
+
 4.3.4
 =====
 

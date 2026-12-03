@@ -40,8 +40,8 @@
     </section>
 
     <div class="a4-toolbar is-bottom">
-        <a class="a4-btn" href={'newsletter/statistics_export'|ezurl}>{'Export every send (CSV)'|i18n( $i18n )}</a>
-        <a class="a4-btn" href={'newsletter/statistics_export/0/(type)/days'|ezurl}>{'Export the days (CSV)'|i18n( $i18n )}</a>
+        <a class="a4-btn" href={'newsletter/statistics_export'|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Export every send (CSV)'|i18n( $i18n )}</a>
+        <a class="a4-btn" href={'newsletter/statistics_export/0/(type)/days'|ezurl}><span class="a4-icon a4-bi-download" aria-hidden="true"></span>{'Export the days (CSV)'|i18n( $i18n )}</a>
         <a class="a4-btn" href={'newsletter/index'|ezurl}><span class="a4-icon a4-bi-speedometer2" aria-hidden="true"></span>{'Dashboard'|i18n( $i18n )}</a>
     </div>
 </div>

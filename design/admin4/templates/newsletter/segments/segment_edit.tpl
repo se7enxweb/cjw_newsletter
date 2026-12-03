@@ -83,11 +83,11 @@
 <p class="a4-help">{'Choose a type and press "Show size"; the parameters of the type then appear.'|i18n( 'cjw_newsletter/segments' )}</p>
 {/case}
 {/switch}
-            <input class="a4-btn" type="submit" name="RemoveConditionButton[{$r}]" value="{'Remove this condition'|i18n( 'cjw_newsletter/segments' )|wash}" />
+            <button class="a4-btn" type="submit" name="RemoveConditionButton[{$r}]" value="{'Remove this condition'|i18n( 'cjw_newsletter/segments' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove this condition'|i18n( 'cjw_newsletter/segments' )|wash}</button>
         </fieldset>
         {/foreach}
     </div>
-    <p><input class="a4-btn" type="submit" name="AddConditionButton" value="{'Add a condition'|i18n( 'cjw_newsletter/segments' )|wash}" /></p>
+    <p><button class="a4-btn" type="submit" name="AddConditionButton" value="{'Add a condition'|i18n( 'cjw_newsletter/segments' )|wash}"><span class="a4-icon a4-bi-plus-lg" aria-hidden="true"></span>{'Add a condition'|i18n( 'cjw_newsletter/segments' )|wash}</button></p>
     {if $preview}
     <div class="a4-notice is-ok" role="status">
         <h2 class="a4-notice-title">{'Size'|i18n( 'cjw_newsletter/segments' )}</h2>
@@ -101,7 +101,7 @@
     </div>
     {/if}
     <div class="a4-toolbar is-bottom">
-        <input class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( 'cjw_newsletter/segments' )|wash}" /> <input class="a4-btn" type="submit" name="ShowSizeButton" value="{'Show size'|i18n( 'cjw_newsletter/segments' )|wash}" /> <input class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/segments' )|wash}" /> {if gt( $segment.id, 0 )}<input class="a4-btn a4-btn-danger nl-danger" type="submit" name="DeleteButton" value="{'Remove the segment'|i18n( 'cjw_newsletter/segments' )|wash}" />{/if}
+        <button class="a4-btn a4-btn-primary" type="submit" name="StoreButton" value="{'Save'|i18n( 'cjw_newsletter/segments' )|wash}"><span class="a4-icon a4-bi-floppy" aria-hidden="true"></span>{'Save'|i18n( 'cjw_newsletter/segments' )|wash}</button> <button class="a4-btn" type="submit" name="ShowSizeButton" value="{'Show size'|i18n( 'cjw_newsletter/segments' )|wash}">{'Show size'|i18n( 'cjw_newsletter/segments' )|wash}</button> <button class="a4-btn" type="submit" name="CancelButton" value="{'Cancel'|i18n( 'cjw_newsletter/segments' )|wash}"><span class="a4-icon a4-bi-x-lg" aria-hidden="true"></span>{'Cancel'|i18n( 'cjw_newsletter/segments' )|wash}</button> {if gt( $segment.id, 0 )}<button class="a4-btn a4-btn-danger nl-danger" type="submit" name="DeleteButton" value="{'Remove the segment'|i18n( 'cjw_newsletter/segments' )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove the segment'|i18n( 'cjw_newsletter/segments' )|wash}</button>{/if}
     </div>
     </form>
 </div>

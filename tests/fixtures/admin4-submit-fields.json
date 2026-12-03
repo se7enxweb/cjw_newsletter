@@ -1,0 +1,1941 @@
+{
+    "override/templates/node/view/full/cjw_newsletter_edition.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveNodeButton",
+                "value": "{'Move'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveNodeButton",
+                "value": "{'Move'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ActionRemove",
+                "value": "{'Remove'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ActionRemove",
+                "value": "{'Remove'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "{$ContentActions.item.action}",
+                "value": "{$ContentActions.item.name}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SendNewsletterButton",
+                "value": "{\"Send Newsletter\"|i18n(\"cjw_newsletter/send\")}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "override/templates/node/view/full/cjw_newsletter_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveNodeButton",
+                "value": "{'Move'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveNodeButton",
+                "value": "{'Move'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ActionRemove",
+                "value": "{'Remove'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ActionRemove",
+                "value": "{'Remove'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "{$ContentActions.item.action}",
+                "value": "{$ContentActions.item.name}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewSubscriptionButton",
+                "value": "{'Create new Subscription'|i18n( 'cjw_newsletter/subscription_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Create filter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": [
+            {
+                "tag": "input",
+                "type": "button",
+                "name": "NewButton",
+                "value": "{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "button",
+                "name": "NewButton",
+                "value": "{'Create filter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    },
+    "override/templates/node/view/full/cjw_newsletter_list_virtual.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveNodeButton",
+                "value": "{'Move'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveNodeButton",
+                "value": "{'Move'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ActionRemove",
+                "value": "{'Remove'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ActionRemove",
+                "value": "{'Remove'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "{$ContentActions.item.action}",
+                "value": "{$ContentActions.item.name}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": [
+            {
+                "tag": "input",
+                "type": "button",
+                "name": "NewButton",
+                "value": "{'Create newsletter here'|i18n( 'cjw_newsletter/cjw_newsletter_list' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    },
+    "templates/cjw_newsletter_edition_send_statistic.tpl": {
+        "submits": [],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    },
+    "templates/cjw_newsletter_edition_send_testmail.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SendNewsletterTestButton",
+                "value": "{\"Send Test Newsletter\"|i18n(\"cjw_newsletter/send\")}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/cjw_newsletter_list_children.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove selected'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove selected'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveButton",
+                "value": "{'Move selected'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveButton",
+                "value": "{'Move selected'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "UpdatePriorityButton",
+                "value": "{'Update priorities'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "UpdatePriorityButton",
+                "value": "{'Update priorities'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Here'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Here'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SetSorting",
+                "value": "{'Set'|i18n( 'design/admin/node/view/full' )}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-cjwnl-sort-highlight"
+                ]
+            }
+        ],
+        "buttons": []
+    },
+    "templates/cjw_newsletter_list_children_list.tpl": {
+        "submits": [],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-cjwnl-toggle-checkboxes",
+                    "data-cjwnl-form"
+                ]
+            }
+        ]
+    },
+    "templates/collaboration/handlers/view/full/cjwnewsletterapproval.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CollaborationAction_Comment",
+                "value": "{'Add comment'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CollaborationAction_Accept",
+                "value": "{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-cb-confirm"
+                ]
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CollaborationAction_Deny",
+                "value": "{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-cb-confirm"
+                ]
+            }
+        ],
+        "buttons": []
+    },
+    "templates/content/datatype/edit/cjwnewsletterlistvirtual.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CustomActionButton[{$attribute.id}_new_filter]",
+                "value": "+",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CustomActionButton[{$attribute.id}_remove_selected]",
+                "value": "{'Remove selected'|i18n( 'design/standard/content/datatype' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/includes/cjwnewsletteredition_statistic_list.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "EditButton",
+                "value": null,
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/blacklist_item_add.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "AddButton",
+                "value": "{'Add to Blacklist'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DiscardButton",
+                "value": "{'Discard'|i18n( 'cjw_newsletter/blacklist_item_add' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/blacklist_item_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "FilterButton",
+                "value": "{'Filter'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CreateBlacklistEntryButton",
+                "value": "{'Add email address to blacklist'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveBlacklistedButton",
+                "value": "{'Remove selected'|i18n( 'cjw_newsletter/blacklist_item_list' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/blacklist_item_remove.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton",
+                "value": "{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/deliverability/mailin_address_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton",
+                "value": "{'Yes, remove'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Store'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/deliverability/mailin_address_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'New mail-in address'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/deliverability/suppression_import.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CheckButton",
+                "value": "{'Check (change nothing)'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ImportButton",
+                "value": "{'Import'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/deliverability/test_group_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton",
+                "value": "{'Yes, remove'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Store'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/deliverability/test_group_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'New test group'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/deliverability/throttle.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ResumeButton",
+                "value": "{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PauseButton",
+                "value": "{'Pause'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/editorial/approval.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ApproveButton",
+                "value": "{'Approve'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-nl-confirm-button"
+                ]
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RejectButton",
+                "value": "{'Reject'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RequestButton",
+                "value": "{'Ask for approval'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/editorial/article_pool.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton[{$pick.contentobject_id}]",
+                "value": "{'Take out'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "FilterButton",
+                "value": "{'Filter'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ResetButton",
+                "value": "{'Reset'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "AddButton",
+                "value": "{'Take the chosen articles into the edition'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/editorial/article_pool_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PreviewButton",
+                "value": "{'Show the articles'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DiscardButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/editorial/article_pool_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton[{$confirm_remove.id}]",
+                "value": "{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton[{$p.id}]",
+                "value": "{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/editorial/schedule_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DiscardButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/editorial/schedule_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton[{$confirm_remove.id}]",
+                "value": "{'Yes, remove'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PauseButton[{$s.id}]",
+                "value": "{'Pause'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ResumeButton[{$s.id}]",
+                "value": "{'Resume'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DryRunButton[{$s.id}]",
+                "value": "{'Try'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RunButton[{$s.id}]",
+                "value": "{'Run now'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-nl-confirm-button"
+                ]
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton[{$s.id}]",
+                "value": "{'Remove'|i18n( 'cjw_newsletter/editorial' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/import_view.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveSubsciptionsByAdminButton",
+                "value": "{'Remove %count_active_subscriptions active subscriptions by admin'|i18n( 'cjw_newsletter/import_view', ,hash( '%count_active_subscriptions', $imported_subscription_count_live_approved))}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-nl-confirm-button"
+                ]
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/importexport/import_mapping.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PreviewButton",
+                "value": "{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DryRunButton",
+                "value": "{'Dry run'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ImportButton",
+                "value": "{'Import %count rows'|i18n( 'cjw_newsletter/importexport',, hash( '%count', $row_count ) )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-nl-confirm-button"
+                ]
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SaveMappingButton",
+                "value": "{'Save mapping'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/importexport/import_upload.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "UploadButton",
+                "value": "{'Upload and map the columns'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/importexport/subscriber_export.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PreviewButton",
+                "value": "{'Update the preview'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ExportButton",
+                "value": "{'Download CSV'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Back to the list'|i18n( 'cjw_newsletter/importexport' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/index.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RunQueueButton",
+                "value": "{'Send now'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RunQueueDryButton",
+                "value": "{'Count only'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": [
+                    "data-nl-confirm-button"
+                ]
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RunMailboxButton",
+                "value": "{'Process the mail accounts'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RepairButton",
+                "value": "{'Remove them'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/index_newsletter_system_info_box.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'cjw_newsletter/index' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "NewButton",
+                "value": "{'Create newsletter here'|i18n( 'cjw_newsletter/index' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "EditButton",
+                "value": "{'Edit'|i18n( 'cjw_newsletter/index' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/mailbox_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton",
+                "value": "{'Yes, remove'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PublishButton",
+                "value": "{'Store Changes'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DiscardButton",
+                "value": "{'Discard'|i18n( 'cjw_newsletter/mailbox_edit' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/mailbox_item_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConnectMailboxButton",
+                "value": "{'Collect all mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "BounceMailItemButton",
+                "value": "{'Parse mails'|i18n( 'cjw_newsletter/mailbox_item_list' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/mailbox_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "AddMailbox",
+                "value": "{'Add mail account'|i18n( 'cjw_newsletter/mailbox_list' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove'|i18n( 'extension/cjw_newsletter' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/rendering/interest_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/rendering/interest_list.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ConfirmRemoveButton[{$confirm_remove.id}]",
+                "value": "{'Yes, remove'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveButton[{$row.interest.id}]",
+                "value": "{'Remove'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/rendering/preview_as.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": null,
+                "value": "{'Show'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/segments/segment_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveConditionButton[{$r}]",
+                "value": "{'Remove this condition'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "AddConditionButton",
+                "value": "{'Add a condition'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ShowSizeButton",
+                "value": "{'Show size'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "DeleteButton",
+                "value": "{'Remove the segment'|i18n( 'cjw_newsletter/segments' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/send.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SendNewsletterButton",
+                "value": "{\"Send Newsletter\"|i18n(\"cjw_newsletter/send\")}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/send_abort.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "AbortSendOutButton",
+                "value": "{\"Abort send out process\"|i18n(\"cjw_newsletter/send_abort\")}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{\"Cancel\"|i18n(\"cjw_newsletter/send_abort\")}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{\"Back\"|i18n(\"cjw_newsletter/send_abort\")}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/series/series_edit.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveUpButton[{$step.id}]",
+                "value": "{'Move up'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "MoveDownButton[{$step.id}]",
+                "value": "{'Move down'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SendTestButton[{$step.id}]",
+                "value": "{'Send to me'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "RemoveStepButton[{$step.id}]",
+                "value": "{'Remove this step'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "AddStepButton",
+                "value": "{'Add the step'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Save'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ResumeButton",
+                "value": "{'Resume'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "PauseButton",
+                "value": "{'Pause'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/sms/send.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SmsTestButton",
+                "value": "{'Send a test SMS'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SmsSendButton",
+                "value": "{'Send by SMS'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "SmsBackButton",
+                "value": "{'Back to the edition'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/statistics/ab_test.tpl": {
+        "submits": [
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "ChooseWinnerButton",
+                "value": "{'Choose the winner now'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "input",
+                "type": "submit",
+                "name": "CancelTestButton",
+                "value": "{'Cancel the test'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": [
+                    "data-nl-confirm-button"
+                ]
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/subscription_list.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "NewSubscriptionButton",
+                "value": "{'Create new Subscription'|i18n( 'cjw_newsletter/subscription_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "importcsv",
+                "value": "{'Import CSV'|i18n( 'cjw_newsletter/subscription_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "importcsv",
+                "value": "{'Export CSV'|i18n( 'cjw_newsletter/subscription_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "SubscriptionDetails",
+                "value": "{'Details'|i18n( 'cjw_newsletter/user_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "SubscriptionApproveButton",
+                "value": "{'Approve'|i18n( 'cjw_newsletter/subscription_list' )}",
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "EditNewsletterUser",
+                "value": "{'Edit'|i18n( 'cjw_newsletter/user_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/subscription_list_csvexport.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "ExportButton",
+                "value": "{'Export'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "PreviewButton",
+                "value": "{'Preview'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvexport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/subscription_list_csvimport.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": null,
+                "value": "{'Upload file'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "Update",
+                "value": "{'Update'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "ImportButton",
+                "value": "{'Import all'|i18n( 'cjw_newsletter/subscription_list_csvimport' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    },
+    "templates/newsletter/subscription_list_virtual.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "SubscriptionDetails",
+                "value": "{'Details'|i18n( 'cjw_newsletter/user_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "EditNewsletterUser",
+                "value": "{'Edit'|i18n( 'cjw_newsletter/user_list' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/subscription_view.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "SubscriptionApproveButton",
+                "value": "{'Approve subscription'|i18n( 'cjw_newsletter/subscription_view' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "SubscriptionRemoveButton",
+                "value": "{'Remove subscription'|i18n( 'cjw_newsletter/subscription_view' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": "SubscriptionApproveButton",
+                "value": null,
+                "form": null,
+                "disabled": true,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "button",
+                "name": "SubscriptionRemoveButton",
+                "value": null,
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    },
+    "templates/newsletter/user_create.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CreateEditButton",
+                "value": "{'Create and edit'|i18n( 'cjw_newsletter/user_create' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/user_create' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/user_edit.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "StoreButton",
+                "value": "{'Store and exit'|i18n( 'cjw_newsletter/user_edit' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/user_edit' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    },
+    "templates/newsletter/user_list.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CreateNewsletterUserButton",
+                "value": "{'Create Newsletter user'|i18n( 'cjw_newsletter/user_list' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "SubmitUserSearch",
+                "value": "{'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/user_remove.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "RemoveButton",
+                "value": "{'Remove'|i18n( 'cjw_newsletter/user_remove' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CancelButton",
+                "value": "{'Cancel'|i18n( 'cjw_newsletter/user_remove' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
+    "templates/newsletter/user_view.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "EditUserButton",
+                "value": "{'Edit'|i18n( 'cjw_newsletter/user_view' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "DeleteUserButton",
+                "value": "{'Remove'|i18n( 'cjw_newsletter/user_view' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "CreateBlacklistEntryButton",
+                "value": "{'Add to blacklist'|i18n( 'cjw_newsletter/user_view' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "RemoveBlacklistEntryButton",
+                "value": "{'Remove from blacklist'|i18n( 'cjw_newsletter/user_view' )}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": [
+            {
+                "tag": "button",
+                "type": "button",
+                "name": null,
+                "value": null,
+                "form": null,
+                "disabled": true,
+                "data": []
+            }
+        ]
+    }
+}
