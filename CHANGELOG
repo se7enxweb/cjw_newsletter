@@ -1,6 +1,7 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
-Unreleased
+5.0.0
+=====
 
 Release note: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` once before the new files are used (two
 new columns of `cjwnl_subscription`). The shipped settings switch a consent box on the subscribe form on, with the
