@@ -15,6 +15,8 @@ namespace Exponential\Command\Extension\CjwNewsletter
  *   suppression-import     a CSV file (--file) into the kernel suppression list with --reason [--note] [--dry-run]
  *   pause                  pause --transport for --minutes [--dry-run]
  *   resume                 lift the pause of --transport [--dry-run]
+ *   brakes                 the sends the deliverability brake has paused [--json]
+ *   resume-send            resume the paused send --send with an optional --note [--dry-run]
  *   read                   saved messages (--file: an .eml file or a directory of them): bounces of newsletter mails
  *                          and mails to the mail-in addresses, as the mailbox readers would handle them [--mailbox] [--dry-run]
  */
@@ -29,19 +31,22 @@ class Deliverability extends \Exponential\Runnable\Command
                              "  suppression-import   --file=<csv> --reason=<legal|admin|bounce|complaint|unsubscribe_all> [--note=] [--dry-run]\n" .
                              "  pause                --transport=<name> --minutes=<n> [--dry-run]\n" .
                              "  resume               --transport=<name> [--dry-run]\n" .
+                             "  brakes               [--json]\n" .
+                             "  resume-send          --send=<id> [--note=] [--dry-run]\n" .
                              "  read                 --file=<eml or directory> [--mailbox=<id>] [--dry-run]\n" .
                              "\n" .
                              "./console ext:cjw_newsletter:deliverability status\n" .
                              "./console ext:cjw_newsletter:deliverability suppression-import --file=donotcontact.csv --reason=legal --dry-run\n" .
                              "./console ext:cjw_newsletter:deliverability pause --transport=smtp --minutes=30",
             'use-session' => false, 'use-modules' => true, 'use-extensions' => true ) );
-        $options = $this->startup( '[file:][reason:][note:][transport:][minutes:][mailbox:][dry-run][json]', '',
+        $options = $this->startup( '[file:][reason:][note:][transport:][minutes:][mailbox:][send:][dry-run][json]', '',
             array( 'file' => 'suppression-import: the CSV file; read: an .eml file or a directory',
                    'reason' => 'suppression-import: the reason of the entries',
-                   'note' => 'suppression-import: a note for the administrators',
+                   'note' => 'suppression-import, resume-send: a note for the administrators',
                    'transport' => 'pause, resume: the transport (smtp, sendmail, file, sms, ...); empty = the newsletter transport',
                    'minutes' => 'pause: how long (1 to 10080)',
                    'mailbox' => 'read: the newsletter mail account the messages came from (0 = the kernel bounce mailbox)',
+                   'send' => 'resume-send: the id of the paused send',
                    'dry-run' => 'say what would be done, change nothing',
                    'json' => 'status: JSON' ) );
         $args = isset( $options['arguments'] ) ? array_values( $options['arguments'] ) : array();
@@ -87,11 +92,18 @@ class Deliverability extends \Exponential\Runnable\Command
                         $cli->output( ( $dry ? 'Would resume' : 'Resumed' ) . " \"$transport\"." );
                     }
                     break;
+                case 'brakes':
+                    $cli->output( \CjwNewsletterBrakeConsole::brakes( !empty( $options['json'] ) ) );
+                    break;
+                case 'resume-send':
+                    $p = \CjwNewsletterBrakeConsole::parse( $action, $options );
+                    $cli->output( \CjwNewsletterBrakeConsole::resumeSend( $p['send'], $p['note'], $p['dry'] ) );
+                    break;
                 case 'read':
                     $this->read( $cli, isset( $options['file'] ) ? (string)$options['file'] : '', isset( $options['mailbox'] ) ? (int)$options['mailbox'] : 0, $dry );
                     break;
                 default:
-                    throw new \InvalidArgumentException( "unknown action '$action' (status, suppression-import, pause, resume, read)" );
+                    throw new \InvalidArgumentException( "unknown action '$action' (status, suppression-import, pause, resume, brakes, resume-send, read)" );
             }
         }
         catch ( \Throwable $e )
