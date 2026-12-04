@@ -56,6 +56,7 @@ CREATE TABLE cjwnl_edition_send (
   throttle_transport varchar(50) NOT NULL DEFAULT '',
   segment_id int(11) NOT NULL DEFAULT '0',
   series_step_id int(11) NOT NULL DEFAULT '0',
+  report_sent int(11) NOT NULL DEFAULT '0',
   PRIMARY KEY (id),
   KEY edition_contentobject_id (edition_contentobject_id),
   KEY edition_contentobject_version (edition_contentobject_version),

@@ -112,6 +112,7 @@ CREATE TABLE cjwnl_edition_send (
   throttle_transport character varying(50) DEFAULT ''::character varying NOT NULL,
   segment_id integer DEFAULT 0 NOT NULL,
   series_step_id integer DEFAULT 0 NOT NULL,
+  report_sent integer DEFAULT 0 NOT NULL,
   CONSTRAINT cjwnl_edition_send_pkey PRIMARY KEY (id)
 );
 

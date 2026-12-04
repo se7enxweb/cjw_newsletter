@@ -622,6 +622,7 @@ Indexes: `cjwnl_series_member_sub` (series_id, subscription_id, unique); `cjwnl_
 | `cjwnl_edition_send_item` | `person_tracking` | tinyint, default `0` | Bit field: 1 = links tracked per person, 2 = open pixel tracked per person. |
 | `cjwnl_edition_send_item` | `bounce_kind` | varchar(16), default '' | Kind of the bounce of the item: `hard`, `soft` or `complaint`; empty = none. |
 | `cjwnl_edition_send` | `series_step_id` | int, default `0` | Series step the send belongs to; 0 = not a series send. |
+| `cjwnl_edition_send` | `report_sent` | int, default `0` | Claim of the report mail after a send: 0 = not reported, otherwise the timestamp of the claim. |
 
 ## 5.2.0: layout editions
 

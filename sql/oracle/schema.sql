@@ -313,6 +313,7 @@ CREATE TABLE cjwnl_edition_send (
   throttle_transport VARCHAR2(50),
   segment_id INTEGER DEFAULT 0 NOT NULL,
   series_step_id INTEGER DEFAULT 0 NOT NULL,
+  report_sent INTEGER DEFAULT 0 NOT NULL,
   PRIMARY KEY ( id )
 );
 
