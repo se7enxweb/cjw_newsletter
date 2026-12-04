@@ -311,3 +311,5 @@ A send that bounces a lot harms the sender's reputation, so the brake stops it b
   mails, window start, times of the pause, the alert and the resume, who resumed and the note). A database of 4.3.3 gets
   both from `update/database/<engine>/5.3/dbupdate-5.2.0-to-5.3.0.sql` (`.json` on MongoDB). Run it once. A new
   installation has them in `sql/<engine>/schema.sql` and `share/db_schema.dba`.
+
+- **Notifications.** With the notification service the pause alert and the resume are sent as notifications; the alert mail is the fallback. See `doc/notifications.md`, section "Brake".

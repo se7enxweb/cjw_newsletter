@@ -32,6 +32,13 @@ class CjwNewsletterApprovalFlow
     public static $modeProvider = null;
 
     /**
+     * Test seam: a callable( eZCollaborationItem $item ) replaces the creation of the collaboration notification event.
+     *
+     * @var callable|null
+     */
+    public static $eventSink = null;
+
+    /**
      * @param int $listObjectId
      * @return int the approval mode of the list: CjwNewsletterApprovalMode::NONE, SINGLE or WORKFLOW
      */
@@ -241,7 +248,62 @@ class CjwNewsletterApprovalFlow
             $approval->store();
         }
         $db->commit();
+        self::announce( $approval, $item, (int)$userId );
         return $approval;
+    }
+
+    /**
+     * Tells the approvers about a new request, after the request was stored. In single-step mode the notification
+     * service is asked first; the collaboration notification event is created when the service did not handle the
+     * event, and in the other modes as before. Notification=disabled suppresses both. Never throws.
+     *
+     * @param CjwNewsletterApproval $approval
+     * @param eZCollaborationItem|null $item the inbox item, null when it has none
+     * @param int $requesterId
+     */
+    protected static function announce( $approval, $item, $requesterId )
+    {
+        try
+        {
+            if ( self::setting( 'Notification', 'enabled' ) !== 'enabled' )
+                return;
+            if ( self::mode( (int)$approval->attribute( 'list_contentobject_id' ) ) === CjwNewsletterApprovalMode::SINGLE
+                && CjwNewsletterNotificationHooks::approvalNeeded( $approval, self::approversFor( $requesterId ), $requesterId ) )
+            {
+                CjwNewsletterNotifications::logLine( 'notifications: approval request handled by the notification service, collaboration event skipped' );
+                return;
+            }
+            if ( $item )
+            {
+                if ( self::$eventSink !== null )
+                    call_user_func( self::$eventSink, $item );
+                else
+                    $item->createNotificationEvent();
+            }
+        }
+        catch ( Throwable $e )
+        {
+            try
+            {
+                CjwNewsletterNotifications::logLine( 'notifications: approval request announcement failed: ' . get_class( $e ) );
+            }
+            catch ( Throwable $ignored )
+            {
+            }
+        }
+    }
+
+    /**
+     * @param int $authorId who asked
+     * @return int[] the approvers of a request of the user: the configured ones without him, or only him when
+     *         AllowSelfApproval is enabled and nobody else is left
+     */
+    protected static function approversFor( $authorId )
+    {
+        $approvers = array_values( array_diff( self::approverUserIds(), array( (int)$authorId ) ) );
+        if ( !$approvers && self::setting( 'AllowSelfApproval', 'disabled' ) === 'enabled' )
+            $approvers = array( (int)$authorId );
+        return $approvers;
     }
 
     /**
@@ -339,9 +401,7 @@ class CjwNewsletterApprovalFlow
      */
     protected static function createCollaborationItem( $approval, $authorId )
     {
-        $approvers = array_values( array_diff( self::approverUserIds(), array( (int)$authorId ) ) );
-        if ( !$approvers && self::setting( 'AllowSelfApproval', 'disabled' ) === 'enabled' )
-            $approvers = array( (int)$authorId );
+        $approvers = self::approversFor( $authorId );
         if ( !$approvers || (int)$authorId <= 0 )
             return null;
         $item = eZCollaborationItem::create( self::COLLABORATION_TYPE, (int)$authorId );
@@ -365,8 +425,6 @@ class CjwNewsletterApprovalFlow
         }
         if ( trim( (string)$approval->attribute( 'comment' ) ) !== '' )
             self::addMessage( $item, (string)$approval->attribute( 'comment' ), (int)$authorId );
-        if ( self::setting( 'Notification', 'enabled' ) === 'enabled' )
-            $item->createNotificationEvent();
         return $item;
     }
 

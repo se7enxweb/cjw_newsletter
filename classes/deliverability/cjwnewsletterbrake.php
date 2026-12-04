@@ -35,6 +35,13 @@ class CjwNewsletterBrake
     public static $now = null;
 
     /**
+     * Test seam: callable( int $sendId ): object|null, the open pause row of a send, replacing the database lookup.
+     *
+     * @var callable|null
+     */
+    public static $openRow = null;
+
+    /**
      * The brake settings, with defaults for missing or invalid values (a bad number is logged).
      *
      * @return array enabled, minSent, minEvents, hardRate, complaintRate, checkEvery, alertUserIds, alertGroupIds,
@@ -123,13 +130,16 @@ class CjwNewsletterBrake
      */
     public static function resume( $sendId, $userId, $note )
     {
-        $row = CjwNewsletterSendBrake::fetchOpen( (int)$sendId );
+        $row = self::$openRow !== null ? call_user_func( self::$openRow, (int)$sendId ) : CjwNewsletterSendBrake::fetchOpen( (int)$sendId );
         if ( $row === null )
             return false;
         $row->setAttribute( 'resumed', self::$now !== null ? (int)self::$now : time() );
         $row->setAttribute( 'resumed_by', (int)$userId );
         $row->setAttribute( 'note', mb_substr( trim( (string)$note ), 0, 255 ) );
         $row->store();
+        // Telling the editors must never undo or fail the resume.
+        if ( class_exists( 'CjwNewsletterNotificationHooks' ) )
+            CjwNewsletterNotificationHooks::sendResumed( (int)$sendId, (int)$userId );
         return true;
     }
 

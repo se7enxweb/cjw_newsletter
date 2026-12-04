@@ -133,7 +133,7 @@ class CjwNewsletterBrakeGuard
     /**
      * Tells the editors that the send was paused.
      *
-     * @return int how many mails went out
+     * @return int how many people were told: mails sent, or recipients of the notification
      */
     protected static function alert( $sendObject, array $trip, array $settings )
     {
@@ -145,6 +145,10 @@ class CjwNewsletterBrakeGuard
             self::log( 'brake: no alert recipient for send ' . $sendId );
             return 0;
         }
+
+        // The notification service takes the event when it can; the mail is the way without it.
+        if ( class_exists( 'CjwNewsletterNotificationHooks' ) && CjwNewsletterNotificationHooks::sendPaused( $sendObject, $trip + array( 'tripped' => self::now() ), $recipients ) )
+            return count( $recipients );
 
         $vars = array(
             'edition_name' => self::nameOf( (int)$sendObject->attribute( 'edition_contentobject_id' ) ),

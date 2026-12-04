@@ -3,6 +3,17 @@
 Unreleased
 ==========
 
+- Added: Notifications through the kernel's notification service when it is present (`expUserNotificationService`;
+  without it nothing changes, and `[NotificationSettings] Notifications=disabled` switches it off): a finished send, a tripped brake, a resumed send, a due send report and an approval
+  request are stored as notifications of five types (`newsletter.send_finished`, `newsletter.send_paused`,
+  `newsletter.send_resumed`, `newsletter.send_report`, `newsletter.approval_needed`) with texts without personal data
+  (the pause kind is limited to hard bounces and complaints). A caller that handed the message to the service sends no
+  mail and no collaboration event; if the service refuses or fails it falls back to today's mail, so a recipient is
+  not told twice. Outward channels get one line without personal data and only while the kernel switch and
+  the extension's guard allow it. Types and default subscriptions are shipped in `settings/usernotification.ini.append.php`;
+  mail categories `newsletter_alerts` (essential) and `newsletter_reports`; new extension point `sendFinished`.
+  Note: the kernel default `AllowDefaultOn=disabled` makes `newsletter_reports` an opt-in mail category.
+
 - Added: Report mail after a send (`[SendReportSettings] Report`, off by default): once the figures of a finished
   send have settled (DelayHours, WindowHours) the editors get one mail without personal data with sent, delivered,
   bounced, unsubscribes, opens and clicks by tracking mode and the most clicked links, sent once per send; recipients

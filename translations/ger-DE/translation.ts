@@ -9202,6 +9202,144 @@ Es gehen keine weiteren Mails hinaus, bis die Pause aufgehoben wird. Prüfen Sie
     </message>
 </context>
 <context>
+    <name>cjw_newsletter/notifications</name>
+    <message>
+        <source>Newsletter notification</source>
+        <translation>Newsletter-Benachrichtigung</translation>
+    </message>
+    <message>
+        <source>deleted</source>
+        <translation>gelöscht</translation>
+    </message>
+    <message>
+        <source>The newsletter content of this notification was deleted.</source>
+        <translation>Der Newsletter-Inhalt zu dieser Benachrichtigung wurde gelöscht.</translation>
+    </message>
+    <message>
+        <source>Sent to %list: %sent sent, %failed failed.</source>
+        <translation>An %list versandt: %sent gesendet, %failed fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>Report for %list: %sent sent, %delivered delivered, %bounced bounced, %unsubscribes unsubscribes.</source>
+        <translation>Bericht für %list: %sent gesendet, %delivered zugestellt, %bounced abgewiesen, %unsubscribes Abmeldungen.</translation>
+    </message>
+    <message>
+        <source>%opens unique opens, %clicks unique clicks.</source>
+        <translation>%opens eindeutige Öffnungen, %clicks eindeutige Klicks.</translation>
+    </message>
+    <message>
+        <source>The send to %list was paused: %kind %rate% is above the threshold of %threshold% after %sent mails (%events events).</source>
+        <translation>Der Versand an %list wurde angehalten: %kind von %rate% liegt über der Schwelle von %threshold% nach %sent Mails (%events Ereignisse).</translation>
+    </message>
+    <message>
+        <source>The send to %list was resumed.</source>
+        <translation>Der Versand an %list wurde fortgesetzt.</translation>
+    </message>
+    <message>
+        <source>The send to %list was resumed from the console.</source>
+        <translation>Der Versand an %list wurde über die Konsole fortgesetzt.</translation>
+    </message>
+    <message>
+        <source>Version %version of %edition for %list waits for approval, requested by %requester.</source>
+        <translation>Version %version von %edition für %list wartet auf Freigabe, angefordert von %requester.</translation>
+    </message>
+    <message>
+        <source>Version %version of %edition for %list waits for approval.</source>
+        <translation>Version %version von %edition für %list wartet auf Freigabe.</translation>
+    </message>
+    <message>
+        <source>Newsletter send %id finished: %sent sent, %failed failed.</source>
+        <translation>Newsletter-Versand %id beendet: %sent gesendet, %failed fehlgeschlagen.</translation>
+    </message>
+    <message>
+        <source>Newsletter send %id report: %sent sent, %delivered delivered, %bounced bounced, %unsubscribes unsubscribes.</source>
+        <translation>Newsletter-Versand %id, Bericht: %sent gesendet, %delivered zugestellt, %bounced abgewiesen, %unsubscribes Abmeldungen.</translation>
+    </message>
+    <message>
+        <source>Newsletter send %id paused: %kind rate %rate% (threshold %threshold%), %sent sent.</source>
+        <translation>Newsletter-Versand %id angehalten: Rate (%kind) %rate% (Schwelle %threshold%), %sent gesendet.</translation>
+    </message>
+    <message>
+        <source>Newsletter send %id resumed.</source>
+        <translation>Newsletter-Versand %id fortgesetzt.</translation>
+    </message>
+    <message>
+        <source>Newsletter approval %approval needed for edition %edition, version %version.</source>
+        <translation>Newsletter-Freigabe %approval erforderlich für Ausgabe %edition, Version %version.</translation>
+    </message>
+    <message>
+        <source>Newsletter send finished: %edition</source>
+        <translation>Newsletter-Versand beendet: %edition</translation>
+    </message>
+    <message>
+        <source>Send report: %edition</source>
+        <translation>Versandbericht: %edition</translation>
+    </message>
+    <message>
+        <source>Newsletter send paused: %edition</source>
+        <translation>Newsletter-Versand angehalten: %edition</translation>
+    </message>
+    <message>
+        <source>Newsletter send resumed: %edition</source>
+        <translation>Newsletter-Versand fortgesetzt: %edition</translation>
+    </message>
+    <message>
+        <source>Approval needed: %edition</source>
+        <translation>Freigabe erforderlich: %edition</translation>
+    </message>
+    <message>
+        <source>hard bounce rate</source>
+        <translation>Hard-Bounce-Rate</translation>
+    </message>
+    <message>
+        <source>complaint rate</source>
+        <translation>Beschwerderate</translation>
+    </message>
+    <message>
+        <source>rate</source>
+        <translation>Rate</translation>
+    </message>
+    <message>
+        <source>Newsletter send finished</source>
+        <translation>Newsletter-Versand abgeschlossen</translation>
+    </message>
+    <message>
+        <source>Newsletter send report</source>
+        <translation>Newsletter-Versandbericht</translation>
+    </message>
+    <message>
+        <source>Newsletter send paused</source>
+        <translation>Newsletter-Versand angehalten</translation>
+    </message>
+    <message>
+        <source>Newsletter send resumed</source>
+        <translation>Newsletter-Versand fortgesetzt</translation>
+    </message>
+    <message>
+        <source>Newsletter approval needed</source>
+        <translation>Newsletter-Freigabe erforderlich</translation>
+    </message>
+</context>
+<context>
+    <name>kernel/mailpreferences/categories</name>
+    <message>
+        <source>Newsletter alerts</source>
+        <translation>Newsletter-Warnungen</translation>
+    </message>
+    <message>
+        <source>A send was paused or resumed, or an edition waits for your approval.</source>
+        <translation>Ein Versand wurde angehalten oder fortgesetzt, oder eine Ausgabe wartet auf Ihre Freigabe.</translation>
+    </message>
+    <message>
+        <source>Newsletter reports</source>
+        <translation>Newsletter-Berichte</translation>
+    </message>
+    <message>
+        <source>A newsletter send is finished, and the report of a send.</source>
+        <translation>Ein Newsletter-Versand ist abgeschlossen, und der Bericht zu einem Versand.</translation>
+    </message>
+</context>
+<context>
     <name>cjw_newsletter/queue</name>
     <message>
         <source>Delivery</source>

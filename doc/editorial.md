@@ -164,7 +164,9 @@ The flow:
    - the members of the user groups `ApproverGroupIds[]` (by default 12, the Administrator users of a standard
      installation);
    - never the one who asked.
-   With `Notification=enabled`, approvers who subscribed to collaboration notifications get a mail.
+   With `Notification=enabled`, the approvers with the policy `newsletter/approve` are notified through the
+   notification service when the site has it (single-step mode, see `doc/notifications.md`); otherwise approvers who
+   subscribed to collaboration notifications get a mail. `Notification=disabled` sends neither.
 3. A user with the policy `newsletter/approve` approves or rejects it, with a comment. He can do that in the inbox
    (admin4 and the classic admin have their own item page) or on the approval page. Nobody decides his own request
    unless `AllowSelfApproval=enabled`.
