@@ -5471,6 +5471,80 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
         <source>Suppression import</source>
         <translation>Sperrlisten-Import</translation>
     </message>
+    <message>
+        <source>Paused sends</source>
+        <translation>Pausierte Sendungen</translation>
+    </message>
+    <message>
+        <source>The sending brake stopped these sends because of too many hard bounces or spam reports. A send continues only when a person resumes it; mails sent before that no longer count.</source>
+        <translation>Die Versandbremse hat diese Sendungen wegen zu vieler Hard Bounces oder Spam-Meldungen angehalten. Eine Sendung läuft erst weiter, wenn eine Person sie fortsetzt; davor verschickte Mails zählen dann nicht mehr.</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>Pausiert</translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation>Quote</translation>
+    </message>
+    <message>
+        <source>Sending paused</source>
+        <translation>Versand pausiert</translation>
+    </message>
+    <message>
+        <source>Mails counted</source>
+        <translation>Gezählte Mails</translation>
+    </message>
+    <message>
+        <source>Resumed</source>
+        <translation>Fortgesetzt</translation>
+    </message>
+    <message>
+        <source>hard bounces</source>
+        <translation>Hard Bounces</translation>
+    </message>
+    <message>
+        <source>spam reports</source>
+        <translation>Spam-Meldungen</translation>
+    </message>
+    <message>
+        <source>spam complaints</source>
+        <translation>Spam-Beschwerden</translation>
+    </message>
+    <message>
+        <source>still paused</source>
+        <translation>weiterhin pausiert</translation>
+    </message>
+    <message>
+        <source>Send paused: %edition</source>
+        <translation>Versand pausiert: %edition</translation>
+    </message>
+    <message>
+        <source>The send of the edition &quot;%edition&quot; to the list &quot;%list&quot; was paused: %rate percent of the %sent mails counted ended as %what, the limit is %threshold percent.
+
+No more mails go out until the pause is resumed. Check the list for bad addresses, then resume the send on the rate limits page:
+%link</source>
+        <translation>Der Versand der Ausgabe &quot;%edition&quot; an die Liste &quot;%list&quot; wurde pausiert: %rate Prozent der %sent gezählten Mails endeten als %what, die Grenze liegt bei %threshold Prozent.
+
+Es gehen keine weiteren Mails hinaus, bis die Pause aufgehoben wird. Prüfen Sie die Liste auf fehlerhafte Adressen und setzen Sie den Versand dann auf der Seite der Versandgrenzen fort:
+%link</translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) bounced hard.</source>
+        <translation>Sendung %send ist pausiert: %events von %sent Mails (%rate %) wurden als Hard Bounce zurückgewiesen.</translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) were reported as spam.</source>
+        <translation>Sendung %send ist pausiert: %events von %sent Mails (%rate %) wurden als Spam gemeldet.</translation>
+    </message>
+    <message>
+        <source>Send %send is resumed.</source>
+        <translation>Sendung %send wird fortgesetzt.</translation>
+    </message>
+    <message>
+        <source>Send %send is not paused.</source>
+        <translation>Sendung %send ist nicht pausiert.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/editorial</name>

@@ -23,6 +23,8 @@ What you get:
   handling from mail accounts.
 - Deliverability: suppression of hard bounces and complaints, retries of soft bounces, rate limits and batches,
   test groups, subscribe and unsubscribe by e-mail.
+  A sending brake (off by default) pauses a send whose hard bounces or complaints pass a threshold, alerts the editors
+  and waits until a person resumes it.
 - Editorial tools: recurring sends, article pools and an article picker, approval of editions through the
   collaboration inbox or, as a further mode, through a workflow.
 - Personalization: placeholders, a "newsletter condition" tag for parts only some subscribers get, interests, one
