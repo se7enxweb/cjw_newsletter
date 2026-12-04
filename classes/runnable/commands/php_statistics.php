@@ -15,8 +15,10 @@ namespace Exponential\Command\Extension\CjwNewsletter
  *   --cleanup     remove the per-person rows older than [TrackingSettings] PersonRetentionMonths and those of people
  *                 whose consent is not on any more (the totals stay); the mail queue does this once a day by itself
  *   --decide      choose the winners of the A/B tests whose wait is over
+ *   --reports     send the report mails of the sends that are due (with --dry-run: list them and the number of
+ *                 recipients, send and mark nothing); the mail queue does this by itself
  *   --at=<time>   act as if it were then (a date strtotime() reads, or a Unix time)
- *   --dry-run     with --cleanup: count only
+ *   --dry-run     with --cleanup or --reports: count/list only
  */
 class Statistics extends \Exponential\Runnable\Command
 {
@@ -38,10 +40,11 @@ class Statistics extends \Exponential\Runnable\Command
     {
         $this->script( array( 'description' => 'Newsletter statistics: retention cleanup, A/B winners, summary',
                               'use-session' => false, 'use-modules' => true, 'use-extensions' => true ) );
-        $options = $this->startup( '[cleanup][decide][dry-run][at:]', '',
+        $options = $this->startup( '[cleanup][decide][reports][dry-run][at:]', '',
             array( 'cleanup' => 'Remove expired per-person rows and those of people without consent (the totals stay)',
                    'decide' => 'Choose the winners of the A/B tests whose wait is over',
-                   'dry-run' => 'With --cleanup: count, remove nothing',
+                   'reports' => 'Send the report mails of the sends that are due',
+                   'dry-run' => 'With --cleanup or --reports: count and list, change nothing',
                    'at' => 'Act as if it were this time (a date or a Unix time)' ) );
         $cli = $this->cli();
         $now = self::parseAt( isset( $options['at'] ) ? $options['at'] : '' );
@@ -71,7 +74,12 @@ class Statistics extends \Exponential\Runnable\Command
             }
             $cli->output( "PASS  A/B tests moved on: $n" );
         }
-        if ( !$options['cleanup'] && !$options['decide'] )
+        if ( $options['reports'] )
+        {
+            $r = \CjwNewsletterSendReport::runDue( $cli, (bool)$options['dry-run'], $now );
+            $cli->output( ( $options['dry-run'] ? 'DRY RUN  ' : 'PASS  ' ) . "send reports: {$r['due']} due, {$r['sent']} sent, {$r['no_recipient']} without recipient, {$r['failed']} failed" );
+        }
+        if ( !$options['cleanup'] && !$options['decide'] && !$options['reports'] )
         {
             $d = \CjwNewsletterStatisticsReport::dashboard( $now );
             $cli->output( 'Tracking (site switch): ' . ( $d['enabled'] ? 'enabled' : 'disabled' ) );

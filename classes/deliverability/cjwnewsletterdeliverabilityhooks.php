@@ -12,8 +12,9 @@
  * The extension point handler of the area "deliverability" (cjw_newsletter.ini [ExtensionPointSettings]
  * Handlers[]=CjwNewsletterDeliverabilityHooks, see CjwNewsletterExtensionPoints):
  *
- *  - sendProcessAllowed: a send whose transport is paused waits;
- *  - itemBeforeSend: a batch that has taken what the rate limits allow stops the send for this run (defer);
+ *  - sendProcessAllowed: a send whose transport is paused, or that the sending brake holds, waits;
+ *  - itemBeforeSend: a batch that has taken what the rate limits allow, or a send the sending brake stops, stops
+ *    for this run (defer);
  *  - itemSent: the counts of the batch, and the soft-bounce count of a user who got a mail again is reset;
  *  - testSendRecipients: the addresses of the chosen test group;
  *  - sendFormStored: the transport whose limits apply is kept on the send;
@@ -27,12 +28,14 @@ class CjwNewsletterDeliverabilityHooks
     static function sendProcessAllowed( $sendObject )
     {
         $transport = CjwNewsletterDeliverability::transportOf( $sendObject );
-        return CjwNewsletterThrottle::pausedUntil( $transport ) <= CjwNewsletterThrottle::now();
+        if ( CjwNewsletterThrottle::pausedUntil( $transport ) > CjwNewsletterThrottle::now() )
+            return false;
+        return CjwNewsletterBrakeGuard::sendProcessAllowed( $sendObject );
     }
 
     static function itemBeforeSend( $message, $sendItem, $sendObject, $user )
     {
-        if ( CjwNewsletterDeliverability::batchFull( $sendObject ) )
+        if ( CjwNewsletterDeliverability::batchFull( $sendObject ) || CjwNewsletterBrakeGuard::itemBeforeSend( $sendObject ) )
             $message['defer'] = true;
     }
 

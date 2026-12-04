@@ -1,5 +1,27 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
+Unreleased
+==========
+
+- Added: Report mail after a send (`[SendReportSettings] Report`, off by default): once the figures of a finished
+  send have settled (DelayHours, WindowHours) the editors get one mail without personal data with sent, delivered,
+  bounced, unsubscribes, opens and clicks by tracking mode and the most clicked links, sent once per send; recipients
+  are RecipientUserIds, RecipientGroupIds and the creator, limited to users with the policy newsletter/statistics.
+  Console: `statistics --reports [--dry-run]`. New column `report_sent` on `cjwnl_edition_send` (update files
+  `update/database/<engine>/5.3/dbupdate-5.2.0-to-5.3.0.*`, every engine).
+
+- Added: Sending brake (`[DeliverabilitySettings] Brake`, off by default): a running send is paused when its hard
+  bounces or complaints pass a rate in percent of the mails of the current window (BrakeHardBounceRate,
+  BrakeComplaintRate, BrakeMinSent, BrakeMinEvents, BrakeCheckEvery); soft bounces do not count. The creator and the
+  configured users and groups get an alert mail without personal data; a person resumes the send on the rate limits
+  page (policy newsletter/deliverability) or with the console actions `brakes` and `resume-send`, and the window
+  starts again. Paused sends show on the dashboard and in the statistics report. New column `bounce_kind` on
+  `cjwnl_edition_send_item` and table `cjwnl_send_brake` (update files `update/database/<engine>/5.3/dbupdate-5.2.0-to-5.3.0.*`, every engine).
+- Added: Approval through a workflow as a third approval mode of a list (`approval_required` = 2): an edition is sent
+  only after the workflow of its version has approved it. It fails closed when the workflow extension is not active,
+  no workflow is bound, or the workflow did not approve; the extension still runs without the workflow extension. A
+  package version without this mode reads such a list as "no approval", so switch the lists back before a downgrade.
+
 5.2.0
 =====
 

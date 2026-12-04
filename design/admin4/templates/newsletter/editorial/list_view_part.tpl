@@ -3,7 +3,7 @@
      $schedules = fetch( 'newsletter', 'schedule_list', hash( 'list_contentobject_id', $attribute.contentobject_id ) )}
 <dl class="a4-facts is-rows">
     <div><dt>{'Approval'|i18n( 'cjw_newsletter/editorial' )}:</dt>
-    <dd>{if $list_object.approval_required}{'an edition is sent only after its approval'|i18n( 'cjw_newsletter/editorial' )}{else}{'no'|i18n( 'cjw_newsletter/editorial' )}{/if}</dd></div>
+    <dd>{if eq( $list_object.approval_required, 0 )}{'no'|i18n( 'cjw_newsletter/editorial' )}{elseif eq( $list_object.approval_required, 2 )}{'an edition is sent only after its workflow has approved it'|i18n( 'cjw_newsletter/editorial' )}{else}{'an edition is sent only after its approval'|i18n( 'cjw_newsletter/editorial' )}{/if}</dd></div>
     <div><dt>{'Article pool'|i18n( 'cjw_newsletter/editorial' )}:</dt>
     <dd>{$pool.label|wash}{if $pool.is_stored|not} ({'from the settings'|i18n( 'cjw_newsletter/editorial' )}){/if}</dd></div>
     <div><dt>{'Recurring sends'|i18n( 'cjw_newsletter/editorial' )}:</dt>

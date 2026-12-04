@@ -120,6 +120,28 @@ Area N1 Deliverability, class `CjwNewsletterSendBatch` (`classes/deliverability/
 
 Indexes: `cjwnl_send_batch_send` (edition_send_id, status).
 
+### cjwnl_send_brake
+
+Area N1 Deliverability, class `CjwNewsletterSendBrake` (`classes/deliverability/cjwnewslettersendbrake.php`). One row per pause of a send by the deliverability brake; a send is paused while a row with `resumed = 0` exists.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `id` | int, auto increment | Key (auto increment). |
+| `edition_send_id` | int, default `0` | `cjwnl_edition_send.id` of the paused send. |
+| `kind` | varchar(16), default '' | What tripped the brake: `hard` or `complaint`. |
+| `rate_text` | varchar(16), default '' | Measured rate in percent, as text (for example `6.0`). |
+| `threshold_text` | varchar(16), default '' | Threshold the rate was compared to, as text. |
+| `sent_count` | int, default `0` | Items counted as sent when the brake tripped. |
+| `event_count` | int, default `0` | Bounces or complaints counted when the brake tripped. |
+| `window_start` | int, default `0` | Start of the counted window (Unix time). |
+| `tripped` | int, default `0` | When the brake tripped (Unix time). |
+| `alerted` | int, default `0` | Alert mails sent. |
+| `resumed` | int, default `0` | 0 = still paused, otherwise when the send was resumed (Unix time). |
+| `resumed_by` | int, default `0` | User id who resumed the send; 0 = the console. |
+| `note` | varchar(255), default '' | Free text. |
+
+Indexes: `cjwnl_send_brake__edition_send_id` (edition_send_id).
+
 ### cjwnl_mailin_address
 
 Area N1 Deliverability, class `CjwNewsletterMailinAddress` (`classes/deliverability/cjwnewslettermailinaddress.php`). An address that takes subscribe/unsubscribe mails for a list. The kernel IMAP/POP3 reader reads the mailbox together with the bounces and routes by recipient address; a subscribe only starts the double opt-in.
@@ -598,7 +620,9 @@ Indexes: `cjwnl_series_member_sub` (series_id, subscription_id, unique); `cjwnl_
 |---|---|---|---|
 | `cjwnl_edition_send` | `segment_id` | int, default `0` | Segment the send goes to; 0 = the whole list. |
 | `cjwnl_edition_send_item` | `person_tracking` | tinyint, default `0` | Bit field: 1 = links tracked per person, 2 = open pixel tracked per person. |
+| `cjwnl_edition_send_item` | `bounce_kind` | varchar(16), default '' | Kind of the bounce of the item: `hard`, `soft` or `complaint`; empty = none. |
 | `cjwnl_edition_send` | `series_step_id` | int, default `0` | Series step the send belongs to; 0 = not a series send. |
+| `cjwnl_edition_send` | `report_sent` | int, default `0` | Claim of the report mail after a send: 0 = not reported, otherwise the timestamp of the claim. |
 
 ## 5.2.0: layout editions
 

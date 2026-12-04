@@ -5471,6 +5471,80 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
         <source>Suppression import</source>
         <translation>Sperrlisten-Import</translation>
     </message>
+    <message>
+        <source>Paused sends</source>
+        <translation>Pausierte Sendungen</translation>
+    </message>
+    <message>
+        <source>The sending brake stopped these sends because of too many hard bounces or spam reports. A send continues only when a person resumes it; mails sent before that no longer count.</source>
+        <translation>Die Versandbremse hat diese Sendungen wegen zu vieler Hard Bounces oder Spam-Meldungen angehalten. Eine Sendung läuft erst weiter, wenn eine Person sie fortsetzt; davor verschickte Mails zählen dann nicht mehr.</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation>Pausiert</translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation>Quote</translation>
+    </message>
+    <message>
+        <source>Sending paused</source>
+        <translation>Versand pausiert</translation>
+    </message>
+    <message>
+        <source>Mails counted</source>
+        <translation>Gezählte Mails</translation>
+    </message>
+    <message>
+        <source>Resumed</source>
+        <translation>Fortgesetzt</translation>
+    </message>
+    <message>
+        <source>hard bounces</source>
+        <translation>Hard Bounces</translation>
+    </message>
+    <message>
+        <source>spam reports</source>
+        <translation>Spam-Meldungen</translation>
+    </message>
+    <message>
+        <source>spam complaints</source>
+        <translation>Spam-Beschwerden</translation>
+    </message>
+    <message>
+        <source>still paused</source>
+        <translation>weiterhin pausiert</translation>
+    </message>
+    <message>
+        <source>Send paused: %edition</source>
+        <translation>Versand pausiert: %edition</translation>
+    </message>
+    <message>
+        <source>The send of the edition &quot;%edition&quot; to the list &quot;%list&quot; was paused: %rate percent of the %sent mails counted ended as %what, the limit is %threshold percent.
+
+No more mails go out until the pause is resumed. Check the list for bad addresses, then resume the send on the rate limits page:
+%link</source>
+        <translation>Der Versand der Ausgabe &quot;%edition&quot; an die Liste &quot;%list&quot; wurde pausiert: %rate Prozent der %sent gezählten Mails endeten als %what, die Grenze liegt bei %threshold Prozent.
+
+Es gehen keine weiteren Mails hinaus, bis die Pause aufgehoben wird. Prüfen Sie die Liste auf fehlerhafte Adressen und setzen Sie den Versand dann auf der Seite der Versandgrenzen fort:
+%link</translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) bounced hard.</source>
+        <translation>Sendung %send ist pausiert: %events von %sent Mails (%rate %) wurden als Hard Bounce zurückgewiesen.</translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) were reported as spam.</source>
+        <translation>Sendung %send ist pausiert: %events von %sent Mails (%rate %) wurden als Spam gemeldet.</translation>
+    </message>
+    <message>
+        <source>Send %send is resumed.</source>
+        <translation>Sendung %send wird fortgesetzt.</translation>
+    </message>
+    <message>
+        <source>Send %send is not paused.</source>
+        <translation>Sendung %send ist nicht pausiert.</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/editorial</name>
@@ -6647,6 +6721,70 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
         <source>The approval of the newsletter edition &quot;%name&quot; at %sitename has changed. See the request:</source>
         <translation>Die Freigabe der Newsletter-Ausgabe „%name“ auf %sitename hat sich geändert. Zur Anfrage:</translation>
     </message>
+    <message>
+        <source>The workflow &quot;%workflow&quot; holds this version in the stage &quot;%stage&quot;. It can be sent when the workflow has approved it.</source>
+        <translation>Der Workflow „%workflow“ hält diese Version in der Stufe „%stage“. Sie kann versendet werden, sobald der Workflow sie freigegeben hat.</translation>
+    </message>
+    <message>
+        <source>The workflow closed this version without approving it.</source>
+        <translation>Der Workflow hat diese Version abgeschlossen, ohne sie freizugeben.</translation>
+    </message>
+    <message>
+        <source>The workflow of this version was cancelled, so it is not approved.</source>
+        <translation>Der Workflow dieser Version wurde abgebrochen, sie ist daher nicht freigegeben.</translation>
+    </message>
+    <message>
+        <source>No workflow approved this version. Bind a workflow to the edition class or subtree.</source>
+        <translation>Kein Workflow hat diese Version freigegeben. Binden Sie einen Workflow an die Ausgabenklasse oder den Teilbaum.</translation>
+    </message>
+    <message>
+        <source>Workflow approval is not available in this siteaccess: the workflow extension is not active.</source>
+        <translation>Die Freigabe per Workflow ist in diesem Siteaccess nicht verfügbar: Die Workflow-Erweiterung ist nicht aktiv.</translation>
+    </message>
+    <message>
+        <source>The workflow state of this version could not be read, so it is not approved.</source>
+        <translation>Der Workflow-Zustand dieser Version konnte nicht gelesen werden, sie ist daher nicht freigegeben.</translation>
+    </message>
+    <message>
+        <source>Workflow approval needs the workflow extension in this siteaccess.</source>
+        <translation>Die Freigabe per Workflow braucht die Workflow-Erweiterung in diesem Siteaccess.</translation>
+    </message>
+    <message>
+        <source>yes, an edition is sent only after the workflow of the edition has approved it</source>
+        <translation>ja, eine Ausgabe wird erst versendet, nachdem der Workflow der Ausgabe sie freigegeben hat</translation>
+    </message>
+    <message>
+        <source>an edition is sent only after its workflow has approved it</source>
+        <translation>eine Ausgabe wird erst versendet, nachdem ihr Workflow sie freigegeben hat</translation>
+    </message>
+    <message>
+        <source>%count lists need workflow approval, but the workflow extension is not active in this siteaccess.</source>
+        <translation>%count Listen brauchen die Freigabe per Workflow, aber die Workflow-Erweiterung ist in diesem Siteaccess nicht aktiv.</translation>
+    </message>
+    <message>
+        <source>Workflow</source>
+        <translation>Workflow</translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation>Stufe</translation>
+    </message>
+    <message>
+        <source>approved by workflow</source>
+        <translation>vom Workflow freigegeben</translation>
+    </message>
+    <message>
+        <source>Approved by workflow</source>
+        <translation>Vom Workflow freigegeben</translation>
+    </message>
+    <message>
+        <source>waiting for the workflow</source>
+        <translation>wartet auf den Workflow</translation>
+    </message>
+    <message>
+        <source>not approved by a workflow</source>
+        <translation>nicht per Workflow freigegeben</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/rendering</name>
@@ -7686,6 +7824,78 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
     <message>
         <source>cancelled</source>
         <translation>abgebrochen</translation>
+    </message>
+    <message>
+        <source>Edition: %edition</source>
+        <translation>Ausgabe: %edition</translation>
+    </message>
+    <message>
+        <source>List: %list</source>
+        <translation>Liste: %list</translation>
+    </message>
+    <message>
+        <source>Send finished: %time</source>
+        <translation>Versand beendet: %time</translation>
+    </message>
+    <message>
+        <source>These figures are as of this report and can still change. The live report page shows the current state.</source>
+        <translation>Diese Zahlen gelten zum Zeitpunkt dieses Berichts und können sich noch ändern. Die Berichtsseite zeigt den aktuellen Stand.</translation>
+    </message>
+    <message>
+        <source>Sent: %count</source>
+        <translation>Gesendet: %count</translation>
+    </message>
+    <message>
+        <source>Delivered: %count</source>
+        <translation>Zugestellt: %count</translation>
+    </message>
+    <message>
+        <source>Bounced: %count (%rate%)</source>
+        <translation>Zurückgewiesen: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Unsubscribes since the send: %count (%rate%)</source>
+        <translation>Abmeldungen seit dem Versand: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Unique opens: %count (%rate%)</source>
+        <translation>Einzelne Öffnungen: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Unique clicks: %count (%rate%)</source>
+        <translation>Einzelne Klicks: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Opens: %count</source>
+        <translation>Öffnungen: %count</translation>
+    </message>
+    <message>
+        <source>Clicks: %count</source>
+        <translation>Klicks: %count</translation>
+    </message>
+    <message>
+        <source>Unique opens and clicks are counted only for subscribers who agreed to statistics.</source>
+        <translation>Einzelne Öffnungen und Klicks werden nur für Abonnenten gezählt, die der Statistik zugestimmt haben.</translation>
+    </message>
+    <message>
+        <source>Opens and clicks were not counted for this send.</source>
+        <translation>Öffnungen und Klicks wurden für diesen Versand nicht gezählt.</translation>
+    </message>
+    <message>
+        <source>%url: %clicks clicks</source>
+        <translation>%url: %clicks Klicks</translation>
+    </message>
+    <message>
+        <source>Top links</source>
+        <translation>Meistgeklickte Links</translation>
+    </message>
+    <message>
+        <source>Report: %url</source>
+        <translation>Bericht: %url</translation>
+    </message>
+    <message>
+        <source>Report: %edition (%list)</source>
+        <translation>Bericht: %edition (%list)</translation>
     </message>
 </context>
 <context>
