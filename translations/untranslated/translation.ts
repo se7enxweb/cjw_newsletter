@@ -4102,6 +4102,77 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <source>Suppression import</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Paused sends</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The sending brake stopped these sends because of too many hard bounces or spam reports. A send continues only when a person resumes it; mails sent before that no longer count.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sending paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mails counted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resumed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hard bounces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>spam reports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>spam complaints</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>still paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send paused: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send of the edition &quot;%edition&quot; to the list &quot;%list&quot; was paused: %rate percent of the %sent mails counted ended as %what, the limit is %threshold percent.
+
+No more mails go out until the pause is resumed. Check the list for bad addresses, then resume the send on the rate limits page:
+%link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) bounced hard.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) were reported as spam.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is not paused.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/editorial</name>
@@ -5278,6 +5349,70 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <source>The approval of the newsletter edition &quot;%name&quot; at %sitename has changed. See the request:</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>The workflow &quot;%workflow&quot; holds this version in the stage &quot;%stage&quot;. It can be sent when the workflow has approved it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow closed this version without approving it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow of this version was cancelled, so it is not approved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No workflow approved this version. Bind a workflow to the edition class or subtree.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow approval is not available in this siteaccess: the workflow extension is not active.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow state of this version could not be read, so it is not approved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow approval needs the workflow extension in this siteaccess.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>yes, an edition is sent only after the workflow of the edition has approved it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>an edition is sent only after its workflow has approved it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%count lists need workflow approval, but the workflow extension is not active in this siteaccess.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>approved by workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Approved by workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>waiting for the workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>not approved by a workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/rendering</name>
@@ -6316,6 +6451,78 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     </message>
     <message>
         <source>cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edition: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>List: %list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send finished: %time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>These figures are as of this report and can still change. The live report page shows the current state.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sent: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delivered: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bounced: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsubscribes since the send: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unique opens: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unique clicks: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Opens: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clicks: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unique opens and clicks are counted only for subscribers who agreed to statistics.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Opens and clicks were not counted for this send.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%url: %clicks clicks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top links</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Report: %url</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Report: %edition (%list)</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8185,6 +8392,144 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     </message>
     <message>
         <source>Shown only to subscribers who match: %condition</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/notifications</name>
+    <message>
+        <source>Newsletter notification</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>deleted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The newsletter content of this notification was deleted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sent to %list: %sent sent, %failed failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Report for %list: %sent sent, %delivered delivered, %bounced bounced, %unsubscribes unsubscribes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%opens unique opens, %clicks unique clicks.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send to %list was paused: %kind %rate% is above the threshold of %threshold% after %sent mails (%events events).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send to %list was resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send to %list was resumed from the console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version %version of %edition for %list waits for approval, requested by %requester.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version %version of %edition for %list waits for approval.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id finished: %sent sent, %failed failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id report: %sent sent, %delivered delivered, %bounced bounced, %unsubscribes unsubscribes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id paused: %kind rate %rate% (threshold %threshold%), %sent sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter approval %approval needed for edition %edition, version %version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send finished: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send report: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send paused: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send resumed: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Approval needed: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hard bounce rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>complaint rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send finished</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send report</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send resumed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter approval needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>kernel/mailpreferences/categories</name>
+    <message>
+        <source>Newsletter alerts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A send was paused or resumed, or an edition waits for your approval.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter reports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A newsletter send is finished, and the report of a send.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

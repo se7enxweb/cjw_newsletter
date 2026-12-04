@@ -164,7 +164,9 @@ The flow:
    - the members of the user groups `ApproverGroupIds[]` (by default 12, the Administrator users of a standard
      installation);
    - never the one who asked.
-   With `Notification=enabled`, approvers who subscribed to collaboration notifications get a mail.
+   With `Notification=enabled`, the approvers with the policy `newsletter/approve` are notified through the
+   notification service when the site has it (single-step mode, see `doc/notifications.md`); otherwise approvers who
+   subscribed to collaboration notifications get a mail. `Notification=disabled` sends neither.
 3. A user with the policy `newsletter/approve` approves or rejects it, with a comment. He can do that in the inbox
    (admin4 and the classic admin have their own item page) or on the approval page. Nobody decides his own request
    unless `AllowSelfApproval=enabled`.
@@ -172,6 +174,29 @@ The flow:
    replaces the earlier one (state "replaced").
 
 The approval is per **version**: a new version of the edition needs its own approval.
+
+### Approval through a workflow
+
+The list attribute has a third choice next to "no" and "yes": **an edition is sent only after the workflow of the
+edition has approved it** (`approval_required` = 2). The single-step approval above stays as it is; this is an
+additional mode, and the extension keeps running without the workflow extension.
+
+- Nothing in the newsletter starts a workflow. A workflow instance starts through the publish gate of the workflow
+  extension when a binding rule matches the edition version. The newsletter only reads the state of the instance of
+  that version.
+- A version may be sent when its workflow instance has reached a stage of kind published (running or finished),
+  or has finished in a closed stage after one. A running instance elsewhere, or one that finished without a
+  publishing stage, holds the send; the send form and the approval page name the workflow and its stage. The
+  approval page has no request or decision buttons in this mode.
+- **It fails closed.** When the workflow extension is not active in the siteaccess that runs the check, when no
+  workflow is bound to the version, when the instance was cancelled or closed without approving, or when its state
+  cannot be read, nothing has approved the version: the send form refuses and the queue holds the send. When the
+  workflow extension is not active, the dashboard also reports how many lists are affected. Once the cause is repaired, a held send resumes on the next queue run.
+- The mode cannot be chosen in the list form while the workflow extension is not active in that siteaccess.
+- The queue is run by the cron. Run the newsletter cron in a siteaccess where the workflow extension is active;
+  otherwise every send of such a list is held.
+- Downgrade: a package version without this mode reads a list stored with the value 2 as "no approval" and sends
+  without waiting. Switch such lists back to "yes" or "no" before going back to an older package.
 
 ## 4. Settings
 

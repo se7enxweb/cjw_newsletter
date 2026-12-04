@@ -44,6 +44,9 @@
  *                                                               (CjwNewsletterSubscription::store()); $oldStatus is the
  *                                                               stored status before, null for a new subscription; $bulk
  *                                                               is true inside an import (see beginBulk())
+ *   sendFinished( $sendObject, $cli )                           the send was stored with status MAILQUEUE_PROCESS_FINISHED
+ *                                                               (CjwNewsletterRunner::doQueueProcess()); every delivery
+ *                                                               path added later has to call this point as well
  *
  * Template parts are listed in [ExtensionPointSettings] as design: template names, each area appending its own:
  * DashboardBlocks[] (dashboard, gets summary), SendFormParts[] (inside the send form, gets node, object_version),

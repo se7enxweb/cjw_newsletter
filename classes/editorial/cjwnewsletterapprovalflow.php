@@ -25,13 +25,38 @@ class CjwNewsletterApprovalFlow
     const COLLABORATION_TYPE = 'cjwnewsletterapproval';
 
     /**
+     * Test seam: a callable( int $listObjectId ) returning the stored approval value replaces the read of the list.
+     *
+     * @var callable|null
+     */
+    public static $modeProvider = null;
+
+    /**
+     * Test seam: a callable( eZCollaborationItem $item ) replaces the creation of the collaboration notification event.
+     *
+     * @var callable|null
+     */
+    public static $eventSink = null;
+
+    /**
      * @param int $listObjectId
-     * @return bool true when the list wants an approval before a send
+     * @return int the approval mode of the list: CjwNewsletterApprovalMode::NONE, SINGLE or WORKFLOW
+     */
+    static function mode( $listObjectId )
+    {
+        if ( self::$modeProvider !== null )
+            return CjwNewsletterApprovalMode::normalize( call_user_func( self::$modeProvider, (int)$listObjectId ) );
+        $list = CjwNewsletterList::fetchByListObjectVersion( (int)$listObjectId, 0 );
+        return is_object( $list ) ? CjwNewsletterApprovalMode::normalize( $list->attribute( 'approval_required' ) ) : CjwNewsletterApprovalMode::NONE;
+    }
+
+    /**
+     * @param int $listObjectId
+     * @return bool true when the list wants an approval before a send (either mode)
      */
     static function isRequired( $listObjectId )
     {
-        $list = CjwNewsletterList::fetchByListObjectVersion( (int)$listObjectId, 0 );
-        return is_object( $list ) && (int)$list->attribute( 'approval_required' ) === 1;
+        return self::mode( $listObjectId ) !== CjwNewsletterApprovalMode::NONE;
     }
 
     /**
@@ -52,7 +77,7 @@ class CjwNewsletterApprovalFlow
     {
         $rows = CjwNewsletterApproval::fetchList( array( 'edition_contentobject_id' => (int)$editionObjectId,
                                                         'edition_contentobject_version' => (int)$version,
-                                                        'status' => array( '<', CjwNewsletterApproval::STATUS_WITHDRAWN ) ),
+                                                        'status' => array( '<>', CjwNewsletterApproval::STATUS_WITHDRAWN ) ),
                                                  1, 0, array( 'id' => 'desc' ) );
         return $rows ? $rows[0] : null;
     }
@@ -65,23 +90,55 @@ class CjwNewsletterApprovalFlow
     }
 
     /**
-     * @return string none, pending, approved or rejected
+     * @return string none, pending, approved, rejected or approved_workflow: what the record of the version says,
+     *         whatever the mode of the list
      */
-    static function state( $editionObjectId, $version )
+    static function recordState( $editionObjectId, $version )
     {
         $row = self::current( $editionObjectId, $version );
         return $row ? $row->statusIdentifier() : 'none';
     }
 
     /**
-     * May the version be sent? True when its list needs no approval or when the version is approved.
+     * The decision of the approval mode of the list for the version.
+     *
+     * @return array may_send, state and reason of CjwNewsletterApprovalMode::decide(), plus workflow (the state of
+     *         CjwNewsletterWorkflowApproval::state(); only asked in workflow mode)
+     */
+    static function decision( $editionObjectId, $version, $listObjectId = 0 )
+    {
+        $listObjectId = (int)$listObjectId > 0 ? (int)$listObjectId : self::listOfEdition( $editionObjectId );
+        $mode = self::mode( $listObjectId );
+        $workflow = array( 'state' => 'none', 'workflow' => '', 'stage' => '', 'instance' => '' );
+        if ( $mode === CjwNewsletterApprovalMode::WORKFLOW )
+            $workflow = CjwNewsletterWorkflowApproval::state( $editionObjectId, $version );
+        $decision = CjwNewsletterApprovalMode::decide( $mode, self::recordState( $editionObjectId, $version ), $workflow );
+        $decision['workflow'] = $workflow;
+        return $decision;
+    }
+
+    /** @return bool true when the approval mode of the list lets the version be sent */
+    static function isApprovedForMode( $editionObjectId, $version, $listObjectId = 0 )
+    {
+        $decision = self::decision( $editionObjectId, $version, $listObjectId );
+        return $decision['may_send'];
+    }
+
+    /**
+     * @return string the state the pill shows (none, pending, approved, rejected, approved_workflow or workflow_*)
+     */
+    static function state( $editionObjectId, $version, $listObjectId = 0 )
+    {
+        $decision = self::decision( $editionObjectId, $version, $listObjectId );
+        return $decision['state'];
+    }
+
+    /**
+     * May the version be sent? True when its list needs no approval or when its approval mode is satisfied.
      */
     static function maySend( $editionObjectId, $version, $listObjectId = 0 )
     {
-        $listObjectId = (int)$listObjectId > 0 ? (int)$listObjectId : self::listOfEdition( $editionObjectId );
-        if ( !self::isRequired( $listObjectId ) )
-            return true;
-        return self::isApproved( $editionObjectId, $version );
+        return self::isApprovedForMode( $editionObjectId, $version, $listObjectId );
     }
 
     /**
@@ -191,6 +248,97 @@ class CjwNewsletterApprovalFlow
             $approval->store();
         }
         $db->commit();
+        self::announce( $approval, $item, (int)$userId );
+        return $approval;
+    }
+
+    /**
+     * Tells the approvers about a new request, after the request was stored. In single-step mode the notification
+     * service is asked first; the collaboration notification event is created when the service did not handle the
+     * event, and in the other modes as before. Notification=disabled suppresses both. Never throws.
+     *
+     * @param CjwNewsletterApproval $approval
+     * @param eZCollaborationItem|null $item the inbox item, null when it has none
+     * @param int $requesterId
+     */
+    protected static function announce( $approval, $item, $requesterId )
+    {
+        try
+        {
+            if ( self::setting( 'Notification', 'enabled' ) !== 'enabled' )
+                return;
+            if ( self::mode( (int)$approval->attribute( 'list_contentobject_id' ) ) === CjwNewsletterApprovalMode::SINGLE
+                && CjwNewsletterNotificationHooks::approvalNeeded( $approval, self::approversFor( $requesterId ), $requesterId ) )
+            {
+                CjwNewsletterNotifications::logLine( 'notifications: approval request handled by the notification service, collaboration event skipped' );
+                return;
+            }
+            if ( $item )
+            {
+                if ( self::$eventSink !== null )
+                    call_user_func( self::$eventSink, $item );
+                else
+                    $item->createNotificationEvent();
+            }
+        }
+        catch ( Throwable $e )
+        {
+            try
+            {
+                CjwNewsletterNotifications::logLine( 'notifications: approval request announcement failed: ' . get_class( $e ) );
+            }
+            catch ( Throwable $ignored )
+            {
+            }
+        }
+    }
+
+    /**
+     * @param int $authorId who asked
+     * @return int[] the approvers of a request of the user: the configured ones without him, or only him when
+     *         AllowSelfApproval is enabled and nobody else is left
+     */
+    protected static function approversFor( $authorId )
+    {
+        $approvers = array_values( array_diff( self::approverUserIds(), array( (int)$authorId ) ) );
+        if ( !$approvers && self::setting( 'AllowSelfApproval', 'disabled' ) === 'enabled' )
+            $approvers = array( (int)$authorId );
+        return $approvers;
+    }
+
+    /**
+     * Records that a workflow approved a version: no request, no inbox item. The other open requests of the edition
+     * are replaced, as request() does.
+     *
+     * @param eZContentObject $edition
+     * @param int $version
+     * @param int $userId who the approval is recorded for
+     * @param string $comment
+     * @return CjwNewsletterApproval|false
+     */
+    static function approveByWorkflow( $edition, $version, $userId, $comment = '' )
+    {
+        if ( !$edition instanceof eZContentObject || $edition->attribute( 'class_identifier' ) !== 'cjw_newsletter_edition' )
+            return false;
+        $editionId = (int)$edition->attribute( 'id' );
+        $version = (int)$version > 0 ? (int)$version : (int)$edition->attribute( 'current_version' );
+        $now = time();
+
+        $db = eZDB::instance();
+        $db->begin();
+        self::withdraw( $editionId, 0 );
+        $approval = CjwNewsletterApproval::create( array(
+            'edition_contentobject_id' => $editionId,
+            'edition_contentobject_version' => $version,
+            'list_contentobject_id' => self::listOfEdition( $editionId ),
+            'status' => CjwNewsletterApproval::STATUS_APPROVED_BY_WORKFLOW,
+            'requested_by' => (int)$userId,
+            'requested' => $now,
+            'decided_by' => (int)$userId,
+            'decided' => $now,
+            'comment' => mb_substr( trim( (string)$comment ), 0, 2000 ) ) );
+        $approval->store();
+        $db->commit();
         return $approval;
     }
 
@@ -225,7 +373,7 @@ class CjwNewsletterApprovalFlow
     }
 
     /**
-     * Replaces the waiting and approved requests of an edition (a version changed, the picks changed).
+     * Replaces the waiting and approved requests (also those approved by a workflow) of an edition (a version changed, the picks changed).
      *
      * @param int $exceptVersion a version to leave alone, 0 = none
      * @return int how many requests were replaced
@@ -234,7 +382,7 @@ class CjwNewsletterApprovalFlow
     {
         $count = 0;
         foreach ( CjwNewsletterApproval::fetchList( array( 'edition_contentobject_id' => (int)$editionObjectId,
-                                                          'status' => array( array( CjwNewsletterApproval::STATUS_PENDING, CjwNewsletterApproval::STATUS_APPROVED ) ) ) ) as $row )
+                                                          'status' => array( array( CjwNewsletterApproval::STATUS_PENDING, CjwNewsletterApproval::STATUS_APPROVED, CjwNewsletterApproval::STATUS_APPROVED_BY_WORKFLOW ) ) ) ) as $row )
         {
             if ( (int)$exceptVersion > 0 && (int)$row->attribute( 'edition_contentobject_version' ) === (int)$exceptVersion )
                 continue;
@@ -253,9 +401,7 @@ class CjwNewsletterApprovalFlow
      */
     protected static function createCollaborationItem( $approval, $authorId )
     {
-        $approvers = array_values( array_diff( self::approverUserIds(), array( (int)$authorId ) ) );
-        if ( !$approvers && self::setting( 'AllowSelfApproval', 'disabled' ) === 'enabled' )
-            $approvers = array( (int)$authorId );
+        $approvers = self::approversFor( $authorId );
         if ( !$approvers || (int)$authorId <= 0 )
             return null;
         $item = eZCollaborationItem::create( self::COLLABORATION_TYPE, (int)$authorId );
@@ -279,8 +425,6 @@ class CjwNewsletterApprovalFlow
         }
         if ( trim( (string)$approval->attribute( 'comment' ) ) !== '' )
             self::addMessage( $item, (string)$approval->attribute( 'comment' ), (int)$authorId );
-        if ( self::setting( 'Notification', 'enabled' ) === 'enabled' )
-            $item->createNotificationEvent();
         return $item;
     }
 

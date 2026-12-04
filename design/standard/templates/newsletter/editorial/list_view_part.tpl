@@ -7,7 +7,7 @@
      $schedules = fetch( 'newsletter', 'schedule_list', hash( 'list_contentobject_id', $attribute.contentobject_id ) )}
 <div class="block">
     <label>{'Approval'|i18n( 'cjw_newsletter/editorial' )}:</label>
-    {if $list_object.approval_required}{'an edition is sent only after its approval'|i18n( 'cjw_newsletter/editorial' )}{else}{'no'|i18n( 'cjw_newsletter/editorial' )}{/if}
+    {if eq( $list_object.approval_required, 0 )}{'no'|i18n( 'cjw_newsletter/editorial' )}{elseif eq( $list_object.approval_required, 2 )}{'an edition is sent only after its workflow has approved it'|i18n( 'cjw_newsletter/editorial' )}{else}{'an edition is sent only after its approval'|i18n( 'cjw_newsletter/editorial' )}{/if}
 </div>
 <div class="block">
     <label>{'Article pool'|i18n( 'cjw_newsletter/editorial' )}:</label>

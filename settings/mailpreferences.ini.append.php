@@ -48,4 +48,27 @@ DefaultOn=false
 DoubleOptIn=false
 HandlerClass=CjwNewsletterSmsCategoryHandler
 
+# Notifications (doc/notifications.md): the e-mail form of a notification type goes through one of these two
+# categories (usernotification.ini.append.php, MailCategory=). Alerts about a send or an approval are essential: they
+# are not switchable. Reports are optional; DefaultOn=true (on until the person turns it off) takes effect only where
+# the site sets [CategorySettings] AllowDefaultOn=enabled in mailpreferences.ini, else the person opts in.
+[CategorySettings]
+Categories[]=newsletter_alerts
+Categories[]=newsletter_reports
+[Category_newsletter_alerts]
+Name=Newsletter alerts
+Description=A send was paused or resumed, or an edition waits for your approval.
+Essential=true
+Frequencies[]
+DoubleOptIn=false
+HandlerClass=
+[Category_newsletter_reports]
+Name=Newsletter reports
+Description=A newsletter send is finished, and the report of a send.
+Essential=false
+DefaultOn=true
+Frequencies[]
+DoubleOptIn=false
+HandlerClass=
+
 */ ?>

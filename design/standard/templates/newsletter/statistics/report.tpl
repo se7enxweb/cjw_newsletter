@@ -67,6 +67,24 @@
             {/if}
         </section>
 
+        {if $r.brakes|count}
+        <section>
+            <h2>{'Sending paused'|i18n( 'cjw_newsletter/deliverability' )}</h2>
+            <div class="nl-table-wrap"><table class="list nl-table">
+                <tr><th>{'Reason'|i18n( 'cjw_newsletter/deliverability' )}</th><th class="nl-num">{'Rate'|i18n( 'cjw_newsletter/deliverability' )}</th><th class="nl-num">{'Mails counted'|i18n( 'cjw_newsletter/deliverability' )}</th><th>{'Paused'|i18n( 'cjw_newsletter/deliverability' )}</th><th>{'Resumed'|i18n( 'cjw_newsletter/deliverability' )}</th></tr>
+                {foreach $r.brakes as $b sequence array( 'bglight', 'bgdark' ) as $seq}
+                <tr class="{$seq}">
+                    <td>{if eq( $b.kind, 'complaint' )}{'spam reports'|i18n( 'cjw_newsletter/deliverability' )}{else}{'hard bounces'|i18n( 'cjw_newsletter/deliverability' )}{/if}</td>
+                    <td class="nl-num">{$b.rate|wash} % ({$b.events})</td>
+                    <td class="nl-num">{$b.sent}</td>
+                    <td>{$b.tripped|l10n( 'shortdatetime' )}</td>
+                    <td>{if $b.resumed}{$b.resumed|l10n( 'shortdatetime' )}{if $b.resumed_by} - {$b.resumed_by|wash}{/if}{if $b.note}<br /><span class="nl-muted">{$b.note|wash}</span>{/if}{else}<span class="nl-pill is-warn">{'still paused'|i18n( 'cjw_newsletter/deliverability' )}</span>{/if}</td>
+                </tr>
+                {/foreach}
+            </table></div>
+        </section>
+        {/if}
+
         {if $r.ab_test}
         <section>
             <h2>{'A/B subject test'|i18n( $i18n )}</h2>
