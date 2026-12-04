@@ -1,5 +1,23 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
+5.2.1
+=====
+
+Release note: on an Exponential kernel with the API contract's operation catalogue (a kernel whose
+expApiOperationCall has $context), the newsletter's GraphQL fields are the feature set newsletter of the contract;
+nothing changes for clients. On other kernels nothing changes at all. See doc/newsletter-api.md.
+
+- Added: The feature set newsletter (CjwNewsletterApiOperations, settings/rest.ini.append.php): newsletterLists,
+  newsletterSubscribe, newsletterConfirm and newsletterUnsubscribe on the operation catalogue under the same names,
+  with the same arguments, types, nullability, answers and error codes, so GraphQL, REST
+  (/api/content/v1/newsletter/lists, subscribe, confirm, unsubscribe), the OpenAPI document, the SDL and the schema
+  hash come from one definition. The set follows the newsletter's own switch: nothing is served until
+  [GraphQLSettings] PublicListList[] names a list.
+- Updated: CjwNewsletterGraphQLExtension steps aside on such a kernel (isAvailable() is false), so no field is defined
+  twice; its resolvers, guard, limits and audit serve both. Kept for kernels without the catalogue.
+- Added: tests/cjwNewsletterApiOperationsTest.php compares both definitions field by field and type by type, and sends
+  the same requests to both (the same JSON and audit); doc/newsletter-api.md (EN) and doc/newsletter-api.ger-DE.md (DE).
+
 5.2.0
 =====
 

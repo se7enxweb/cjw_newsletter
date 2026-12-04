@@ -17,6 +17,12 @@
  * The newsletter's event kinds are declared by a schema extension of their own (CjwNewsletterGraphQLEventKinds),
  * which loads on kernels without event kinds of packages too.
  *
+ * On a kernel with the API contract's operation catalogue (CjwNewsletterApiOperations::kernelServes()) these fields
+ * are the feature set newsletter (CjwNewsletterApiOperations, doc/newsletter-api.md), with the same names, arguments,
+ * types and codes, and this schema extension steps aside (isAvailable() is false), so nothing is defined twice. Its
+ * resolvers serve both; the hand-written fields remain for kernels without the catalogue and are removed once the
+ * extension requires such a kernel.
+ *
  * @copyright Copyright CJW Network and Exponential Foundation. All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package cjw_newsletter
@@ -49,6 +55,12 @@ class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGra
     public static $readChecker = null;
 
     /**
+     * @var bool|null whether the hand-written fields serve: null as the kernel decides (not where the operation catalogue
+     *      serves the set newsletter), true always (the tests of the resolvers), false never
+     */
+    public static $handWritten = null;
+
+    /**
      * @param CjwNewsletterSignupLimits|null $limits
      * @param int[]|null $publicListIds
      */
@@ -59,6 +71,17 @@ class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGra
     }
 
     public function isAvailable()
+    {
+        $handWritten = self::$handWritten !== null ? self::$handWritten
+                       : !( class_exists( 'CjwNewsletterApiOperations' ) && CjwNewsletterApiOperations::kernelServes() );
+        return $handWritten && $this->listsConfigured();
+    }
+
+    /**
+     * @return bool the newsletter has something to offer here: a list named public (for the hand-written fields and
+     *         for the feature set newsletter alike)
+     */
+    public function listsConfigured()
     {
         return class_exists( 'CjwNewsletterList' ) && count( $this->configuredListIds() ) > 0;
     }
