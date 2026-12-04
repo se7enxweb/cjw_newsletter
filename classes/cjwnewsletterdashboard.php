@@ -30,7 +30,9 @@ class CjwNewsletterDashboard
                       'cjwnl_sms_code', 'cjwnl_sms_message', 'cjwnl_sms_inbound',
                       'cjwnl_import_mapping', 'cjwnl_migration_log',
                       // 4.3.0 (doc/upgrade-4.3.md): segments, welcome series
-                      'cjwnl_segment', 'cjwnl_series', 'cjwnl_series_step', 'cjwnl_series_member' );
+                      'cjwnl_segment', 'cjwnl_series', 'cjwnl_series_step', 'cjwnl_series_member',
+                      // 5.2.0 (doc/upgrade-5.2.md): layout editions
+                      'cjwnl_edition_layout' );
     }
 
     /*!

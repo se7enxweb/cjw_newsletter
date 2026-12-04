@@ -8019,4 +8019,191 @@ Wann Dir dës Ufro net geschéckt hutt, ignoréiert dës E-Mail: et ännert sech
         <translation>KI-Virschlag</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Mat Bléck zesummesetzen</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Mise en page änneren</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Mise en page lassen</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mail-Préiwung</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Mail-Préiwung vu „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Mise en page</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Mise-en-page-Ausgab</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Aus Bléck zesummegesat</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Vum Ausgesinn duergestallt</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>verëffentlecht</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ni verëffentlecht</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>net verëffentlechten Ännerungen</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>D'Ausgab</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Warnungen</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wou</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>de ganze Mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Block %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Weiderliesen</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Gréisst vum HTML-Deel</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size vu %limit Bytes</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Gréisst vum HTML-Deel: %size vu %limit Bytes.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>D'Mail-Préiwung huet näischt fonnt.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>D'Mail-Préiwung huet Warnungen. Si halen de Versand net op.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>D'Préiwung liest d'Mail esou, wéi se erstallt gëtt (am Ausgesinn an an der Haaptsprooch vun der Lëscht); si mécht se net a Mailprogrammer op. Warnungen halen e Versand net op.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>D'Mise en page gouf ni verëffentlecht: e Versand gëtt refuséiert, bis se verëffentlecht ass.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>D'Mise en page huet net verëffentlechten Ännerungen: de verëffentlechte Stand gëtt gepréift a verschéckt.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>D'Mise en page huet net verëffentlechten Ännerungen: de verëffentlechte Stand gëtt verschéckt.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>D'Mise en page vun dëser Ausgab gouf ni verëffentlecht. Verëffentlecht se fir d'éischt am Mise-en-page-Editor.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>D'Ausgesinn %skin kann keng Mise-en-page-Ausgab ëmrummen. Wielt en anert Ausgesinn.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>D'Mise en page vun der Ausgab konnt net ugeluecht ginn.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Dës Ausgab huet keng Mise en page. Wielt fir d'éischt „Mat Bléck zesummesetzen“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>D'Ausgab gëtt erëm vun hirem Ausgesinn duergestallt. Hir Mise en page bleift als net benotzt Mail-Mise-en-page erhalen.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Dës Ausgab gouf mat hirer Mise en page verschéckt: eng verschéckt Ausgab behält hir Mise en page.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Den HTML-Deel huet %size Bytes, méi wéi %limit: verschidde Mailprogrammer kierzen d'Mail a weisen de Rescht nëmmen hannert engem Link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Dëse Block huet keng Mail-Duerstellung a gëtt an der Mail net gewisen.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>E Bild vun dësem Block huet keen alternativen Text: wien Biller blockéiert a wien e Screenreader benotzt, kritt op senger Plaz näischt.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>D'Bild ass iwwer seng Adress uginn a seng Gréisst ass onbekannt: d'Mail weist et an der Breet vu senger Plaz, an de Mailprogramm skaléiert et.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Aus dem HTML vun dësem Block ewechgeholl, well Mailprogrammer et net ausféieren oder weisen: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Den HTML vun dësem Block huet style-Elementer oder Klassen: e puer Mailprogrammer ignoréieren se. Inline-Styles funktionéieren.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Den Text vun dësem Block ass an all Sprooch vun der Lëscht gläich: Blocktext huet keng Iwwersetzung.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>D'Artikele vun der Ausgab an hirer Reiefolleg (Artikelen aus Poolen abegraff).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>D'Artikelen zu den Interessen vun all Abonnent, beim Versand agefüllt.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Nëmme fir Abonnenten, déi passen: %condition</translation>
+    </message>
+</context>
 </TS>

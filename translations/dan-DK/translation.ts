@@ -9010,4 +9010,191 @@ Hvis du ikke har sendt denne anmodning, kan du se bort fra denne mail: intet æn
         <translation>AI-forslag</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Sammensæt med blokke</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Rediger layout</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Frakobl layout</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mailkontrol</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Mailkontrol af "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Layout-udgave</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Sammensat af blokke</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Gengivet af temaet</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>udgivet</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>aldrig udgivet</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ikke-udgivne ændringer</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Udgaven</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>advarsel</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Advarsel</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Advarsler</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hvor</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>hele mailen</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Læs mere</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Størrelse på HTML-delen</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size af %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Størrelse på HTML-delen: %size af %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Mailkontrollen fandt intet.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Mailkontrollen har advarsler. De stopper ikke udsendelsen.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Kontrollen læser mailen, som den gengives (i listens tema og hovedsprog); den åbner den ikke i mailprogrammer. Advarsler stopper ikke en udsendelse.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Layoutet er aldrig udgivet: en udsendelse afvises, indtil det er.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Layoutet har ændringer, der ikke er udgivet: den udgivne tilstand kontrolleres og sendes.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Layoutet har ændringer, der ikke er udgivet: den udgivne tilstand sendes.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Layoutet for denne udgave er aldrig udgivet. Udgiv det først i layout-editoren.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Temaet %skin kan ikke indramme en layout-udgave. Vælg et andet tema.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Udgavens layout kunne ikke oprettes.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Denne udgave har intet layout. Vælg først "Sammensæt med blokke".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Udgaven gengives igen af sit tema. Dens layout beholdes som et ubrugt mail-layout.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Denne udgave blev sendt med sit layout: en sendt udgave beholder sit layout.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-delen er på %size byte, mere end %limit: nogle mailprogrammer afkorter mailen og viser kun resten bag et link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Denne blok har ingen mailgengivelse og vises ikke i mailen.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Et billede i denne blok har ingen alternativ tekst: læsere, der blokerer billeder, og skærmlæsere får intet i stedet.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Billedet er angivet ved sin adresse, og dets størrelse kendes ikke: mailen viser det i bredden af dets plads, og mailprogrammet skalerer det.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Fjernet fra HTML'en i denne blok, da mailprogrammer hverken kører eller viser det: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML'en i denne blok har style-elementer eller klasser: flere mailprogrammer ignorerer dem. Inline-styles virker.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Teksten i denne blok er den samme på alle listens sprog: bloktekst har ingen oversættelse.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Udgavens artikler i dens rækkefølge (artikler fra puljer medregnet).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Artiklerne til hver abonnents interesser, indsat når mailen sendes.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Vises kun for abonnenter, der passer: %condition</translation>
+    </message>
+</context>
 </TS>

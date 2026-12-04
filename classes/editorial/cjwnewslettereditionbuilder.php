@@ -110,6 +110,9 @@ class CjwNewsletterEditionBuilder
         $copy = eZContentObject::fetch( $copy->attribute( 'id' ) );
         if ( !self::editionContent( $copy ) )
             self::ensureEditionRow( $copy );
+        // a template composed of blocks gives the copy a layout of its own (5.2.0, layout editions)
+        if ( class_exists( 'CjwNewsletterLayoutOutput' ) && CjwNewsletterLayoutOutput::available() )
+            CjwNewsletterLayoutEditions::copyLayout( (int)$template->attribute( 'id' ), $copy );
         return eZContentObject::fetch( $copy->attribute( 'id' ) );
     }
 

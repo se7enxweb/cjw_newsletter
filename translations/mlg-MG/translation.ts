@@ -8019,4 +8019,191 @@ Raha tsy ianao no nandefa ity fangatahana ity, ariaro ity mailaka ity: tsy misy 
         <translation>Soso-kevitry ny AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Ataovy amin'ny bloka</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Ovay ny firafitry ny pejy</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Esory ny firafitry ny pejy</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Fanamarinana mailaka</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Fanamarinana ny mailaka "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Firafitry ny pejy</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Fanontana misy firafitra</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Natao tamin'ny bloka</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Asehon'ny hoditra</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>navoaka</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>mbola tsy navoaka mihitsy</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>fanovana tsy mbola navoaka</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ny fanontana</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Eny</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>fampitandremana</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Fampitandremana</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Fampitandremana</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Aiza</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ny mailaka manontolo</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloka %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Vakio bebe kokoa</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Haben'ny ampahany HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size amin'ny %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Haben'ny ampahany HTML: %size amin'ny %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Tsy nahita na inona na inona ny fanamarinana mailaka.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Misy fampitandremana ny fanamarinana mailaka. Tsy manakana ny fandefasana izy ireo.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Vakian'ny fanamarinana ny mailaka araka ny fisehony (amin'ny hoditra sy ny fiteny lehiben'ny lisitra); tsy sokafany ao amin'ny rindrambaiko mailaka izy. Tsy manakana ny fandefasana ny fampitandremana.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Mbola tsy navoaka mihitsy ny firafitry ny pejy: lavina ny fandefasana mandra-pivoakany.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Misy fanovana tsy mbola navoaka ny firafitry ny pejy: ny toetra navoaka no hamarinina sy alefa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Misy fanovana tsy mbola navoaka ny firafitry ny pejy: ny toetra navoaka no alefa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Mbola tsy navoaka mihitsy ny firafitry ny fanontana ity. Avoahy aloha ao amin'ny fanovana firafitra izy.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Tsy afaka manodidina fanontana misy firafitra ny hoditra %skin. Misafidiana hoditra hafa.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Tsy azo natao ny firafitry ny fanontana.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Tsy misy firafitra ity fanontana ity. Safidio aloha ny "Ataovy amin'ny bloka".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Asehon'ny hodiny indray ny fanontana. Tehirizina ho firafitra mailaka tsy ampiasaina ny firafiny.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Nalefa niaraka tamin'ny firafiny ity fanontana ity: mitazona ny firafiny ny fanontana efa nalefa.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>%size byte ny ampahany HTML, mihoatra ny %limit: misy rindrambaiko mailaka manapaka ny mailaka ka ny sisa tsy asehony afa-tsy ao ambadiky ny rohy.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Tsy manana endrika ho an'ny mailaka ity bloka ity ka tsy aseho ao amin'ny mailaka.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Misy sary ao amin'ity bloka ity tsy manana lahatsoratra solony: tsy mahazo na inona na inona ho solony ireo manakana sary sy ireo mpamaky efijery.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Omena amin'ny adiresiny ny sary ary tsy fantatra ny habeny: asehon'ny mailaka araka ny sakan'ny toerany izy ary ovain'ny rindrambaiko mailaka ny habeny.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Nesorina tamin'ny HTML-n'ity bloka ity, satria tsy alefan'ny rindrambaiko mailaka na asehony: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Misy singa style na kilasy ny HTML-n'ity bloka ity: rindrambaiko mailaka maro no tsy miraharaha azy. Mandeha ny endrika ao anaty andalana.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Mitovy amin'ny fiteny rehetran'ny lisitra ny lahatsoratr'ity bloka ity: tsy misy fandikana ny lahatsoratry ny bloka.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Ny lahatsoratry ny fanontana, araka ny filaharany (anisan'izany ny lahatsoratra avy amin'ny vondrona).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Ny lahatsoratra araka ny zavatra lian'ny mpanoratra anarana tsirairay, fenoina rehefa alefa ny mailaka.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Aseho amin'ireo mpanoratra anarana mifanaraka ihany: %condition</translation>
+    </message>
+</context>
 </TS>

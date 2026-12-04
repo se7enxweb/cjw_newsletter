@@ -674,7 +674,74 @@ $schema = array (
       ),
     ),
   ),
-  'cjwnl_edition_send' => 
+  'cjwnl_edition_layout' =>
+  array (
+    'name' => 'cjwnl_edition_layout',
+    'fields' =>
+    array (
+      'id' =>
+      array (
+        'type' => 'auto_increment',
+        'default' => false,
+      ),
+      'contentobject_id' =>
+      array (
+        'length' => 11,
+        'type' => 'int',
+        'not_null' => '1',
+        'default' => 0,
+      ),
+      'layout_id' =>
+      array (
+        'length' => 11,
+        'type' => 'int',
+        'not_null' => '1',
+        'default' => 0,
+      ),
+      'created' =>
+      array (
+        'length' => 11,
+        'type' => 'int',
+        'not_null' => '1',
+        'default' => 0,
+      ),
+      'creator_id' =>
+      array (
+        'length' => 11,
+        'type' => 'int',
+        'not_null' => '1',
+        'default' => 0,
+      ),
+    ),
+    'indexes' =>
+    array (
+      'PRIMARY' =>
+      array (
+        'type' => 'primary',
+        'fields' =>
+        array (
+          0 => 'id',
+        ),
+      ),
+      'cjwnl_edition_layout_object' =>
+      array (
+        'type' => 'unique',
+        'fields' =>
+        array (
+          0 => 'contentobject_id',
+        ),
+      ),
+      'cjwnl_edition_layout_layout' =>
+      array (
+        'type' => 'non-unique',
+        'fields' =>
+        array (
+          0 => 'layout_id',
+        ),
+      ),
+    ),
+  ),
+  'cjwnl_edition_send' =>
   array (
     'name' => 'cjwnl_edition_send',
     'fields' => 

@@ -1930,6 +1930,38 @@ Zur Bearbeitung der Newslettereinstellungen bitte auf folgenden Link klicken:
         <translation>Newslettervorschau</translation>
     </message>
     <message>
+        <source>Mail</source>
+        <translation>Mail</translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <source>Check</source>
+        <translation>Prüfung</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mail-Prüfung</translation>
+    </message>
+    <message>
+        <source>The mail check could not be made. The newsletter error log has the reason.</source>
+        <translation>Die Mail-Prüfung konnte nicht gemacht werden. Der Grund steht im Fehlerprotokoll des Newsletters.</translation>
+    </message>
+    <message>
+        <source>HTML part: %size of at most %limit bytes before mail programs cut it.</source>
+        <translation>HTML-Teil: %size von höchstens %limit Bytes, bevor Mailprogramme ihn kürzen.</translation>
+    </message>
+    <message>
+        <source>No warnings.</source>
+        <translation>Keine Warnungen.</translation>
+    </message>
+    <message>
+        <source>Warnings never stop a send.</source>
+        <translation>Warnungen halten einen Versand nie auf.</translation>
+    </message>
+    <message>
         <source>Preview of the newsletter output formats in iframe?</source>
         <translation>Vorschau der Newsletterausgabeformate im iframe?</translation>
     </message>
@@ -9346,6 +9378,194 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
     <message>
         <source>AI proposal</source>
         <translation>KI-Vorschlag</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <!-- cjw_newsletter 5.2.0, layout editions: its strings only, appended here -->
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Mit Blöcken gestalten</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Layout bearbeiten</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Layout lösen</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mail-Prüfung</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Mail-Prüfung von „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Layout-Ausgabe</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Aus Blöcken gestaltet</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Vom Skin gestaltet</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>veröffentlicht</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nie veröffentlicht</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>unveröffentlichte Änderungen</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Die Ausgabe</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Warnung</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Warnungen</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wo</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>die ganze Mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Block %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Weiterlesen</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Größe des HTML-Teils</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size von %limit Bytes</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Größe des HTML-Teils: %size von %limit Bytes.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Die Mail-Prüfung hat nichts gefunden.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Die Mail-Prüfung hat Warnungen. Sie halten den Versand nicht auf.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Die Prüfung liest die Mail so, wie sie erzeugt wird (im Skin und in der Hauptsprache der Liste); sie öffnet sie nicht in Mailprogrammen. Warnungen halten einen Versand nicht auf.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Das Layout wurde nie veröffentlicht: Ein Versand wird abgelehnt, bis es veröffentlicht ist.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Das Layout hat unveröffentlichte Änderungen: Geprüft und versendet wird der veröffentlichte Stand.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Das Layout hat unveröffentlichte Änderungen: Versendet wird der veröffentlichte Stand.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Das Layout dieser Ausgabe wurde nie veröffentlicht. Veröffentlichen Sie es zuerst im Layout-Editor.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Der Skin %skin kann keine Layout-Ausgabe umrahmen. Wählen Sie einen anderen Skin.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Das Layout der Ausgabe konnte nicht angelegt werden.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Diese Ausgabe hat kein Layout. Wählen Sie zuerst „Mit Blöcken gestalten“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Die Ausgabe wird wieder von ihrem Skin gestaltet. Ihr Layout bleibt als ungenutztes Mail-Layout erhalten.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Diese Ausgabe wurde mit ihrem Layout versendet: Eine versendete Ausgabe behält ihr Layout.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Der HTML-Teil hat %size Bytes, mehr als %limit: Manche Mailprogramme kürzen die Mail und zeigen den Rest nur hinter einem Link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Dieser Block hat keine Mail-Darstellung und wird in der Mail nicht gezeigt.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Ein Bild dieses Blocks hat keinen Alternativtext: Wer Bilder blockiert und wer einen Screenreader nutzt, bekommt an seiner Stelle nichts.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Das Bild ist über seine Adresse angegeben und seine Größe ist unbekannt: Die Mail zeigt es in der Breite seines Platzes, das Mailprogramm skaliert es.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Aus dem HTML dieses Blocks entfernt, weil Mailprogramme es nicht ausführen oder zeigen: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Das HTML dieses Blocks hat style-Elemente oder Klassen: Mehrere Mailprogramme ignorieren sie. Inline-Styles funktionieren.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Der Text dieses Blocks ist in jeder Sprache der Liste gleich: Blocktext hat keine Übersetzung.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Die Artikel der Ausgabe in ihrer Reihenfolge (Artikel aus Pools eingeschlossen).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Die Artikel zu den Interessen jedes Abonnenten, beim Versand eingefügt.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Nur für Abonnenten, die passen: %condition</translation>
     </message>
 </context>
 </TS>

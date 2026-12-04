@@ -8019,4 +8019,191 @@ Upami anjeun henteu ngirim paménta ieu, bantun surélék ieu: teu aya nu robih.
         <translation>Usulan AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Susun ku blok</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Édit tata perenah</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Leupaskeun tata perenah</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Pamariksaan surélék</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Pamariksaan surélék "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Tata perenah</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Édisi nganggo tata perenah</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Disusun tina blok</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Dipintonkeun ku kulit</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>diterbitkeun</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>can kungsi diterbitkeun</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>parobahan anu can diterbitkeun</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Édisi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>pépéling</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Pépéling</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Pépéling</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Di mana</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>sakabéh surélék</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Baca salengkepna</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ukuran bagian HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size tina %limit bait</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ukuran bagian HTML: %size tina %limit bait.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Pamariksaan surélék teu manggihan nanaon.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Pamariksaan surélék aya pépélingna. Pépéling henteu ngeureunkeun kiriman.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Pamariksaan maca surélék sakumaha dipintonkeunana (dina kulit sareng basa utama daptar); henteu mukakeunana dina program surélék. Pépéling henteu ngeureunkeun kiriman.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Tata perenah can kungsi diterbitkeun: kiriman ditolak dugi ka diterbitkeun.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Tata perenah aya parobahan anu can diterbitkeun: kaayaan anu parantos diterbitkeun anu dipariksa sareng dikirim.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Tata perenah aya parobahan anu can diterbitkeun: kaayaan anu parantos diterbitkeun anu dikirim.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Tata perenah édisi ieu can kungsi diterbitkeun. Terbitkeun heula dina éditor tata perenah.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Kulit %skin teu tiasa ngabingkai édisi nganggo tata perenah. Pilih kulit séjén.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Tata perenah édisi teu tiasa didamel.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Édisi ieu teu gaduh tata perenah. Pilih heula "Susun ku blok".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Édisi dipintonkeun deui ku kulitna. Tata perenahna disimpen salaku tata perenah surélék anu teu dianggo.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Édisi ieu dikirim sareng tata perenahna: édisi anu dikirim tetep nyepeng tata perenahna.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Bagian HTML ukuranana %size bait, langkung ti %limit: sababaraha program surélék motong surélék sareng ngan ukur némbongkeun sésana di tukangeun tautan.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Blok ieu teu gaduh pintonan surélék sareng teu dipintonkeun dina surélék.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Aya gambar dina blok ieu anu teu gaduh téks alternatif: anu meungpeuk gambar sareng pamaca layar teu meunang nanaon salaku gantina.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Gambar dipasihkeun ngaliwatan alamatna sareng ukuranana teu dipikanyaho: surélék némbongkeunana saluar tempatna sareng program surélék ngarobah ukuranana.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Dipupus tina HTML blok ieu, sabab program surélék henteu ngajalankeun atanapi némbongkeunana: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML blok ieu ngandung élémén style atanapi kelas: seueur program surélék teu malire. Gaya inline jalan.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Téks blok ieu sami dina unggal basa daptar: téks blok teu gaduh tarjamahan.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Artikel édisi, numutkeun runtuyanana (kaasup artikel tina pool).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Artikel numutkeun minat unggal palanggan, dieusian nalika surélék dikirim.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ngan dipintonkeun ka palanggan anu cocog: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -243,8 +243,10 @@ class CjwNewsletterDbSchema
                         $block .= $line . "\n";
                     continue;
                 }
-                if ( trim( $plain ) === '' && preg_match( '/^\s*(BEGIN|DECLARE|CREATE\s+OR\s+REPLACE\s+(TRIGGER|PROCEDURE|FUNCTION|PACKAGE))\b/i', $line ) )
+                // comment lines before a block (the header of an update file) are no statement of their own
+                if ( trim( preg_replace( '/^\s*--.*$/m', '', $plain ) ) === '' && preg_match( '/^\s*(BEGIN|DECLARE|CREATE\s+OR\s+REPLACE\s+(TRIGGER|PROCEDURE|FUNCTION|PACKAGE))\b/i', $line ) )
                 {
+                    $plain = '';
                     $block = $line . "\n";
                     continue;
                 }

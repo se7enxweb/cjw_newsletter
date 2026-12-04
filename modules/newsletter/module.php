@@ -514,6 +514,18 @@ $ViewList['ai_assist'] = array(
 
 // ---- end AI assist views
 
+// ---- 5.2.0 layout editions: views
+
+// an edition composed of blocks: compose (POST), open the layout editor, detach (POST), the mail check
+// newsletter/layout/<compose|open|detach|check>/<edition object id>; the view also asks for content/edit of the edition
+$ViewList['layout'] = array(
+    'script' => 'layout.php',
+    'functions' => array( 'editorial' ),
+    'default_navigation_part' => 'eznewsletternavigationpart',
+    'params' => array( 'Action', 'EditionContentObjectId' ) );
+
+// ---- end layout editions views
+
 $FunctionList['subscribe'] = array();
 $FunctionList['configure'] = array();
 $FunctionList['unsubscribe'] = array();

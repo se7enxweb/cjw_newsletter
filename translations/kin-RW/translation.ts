@@ -8019,4 +8019,191 @@ Niba mutohereje ubu busabe, mwirengagize iyi meyili: nta kintu gihinduka.</trans
         <translation>Igitekerezo cya AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Kora ukoresheje ibloki</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Hindura imiterere y'urupapuro</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Tandukanya imiterere y'urupapuro</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Igenzura rya imeyili</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Igenzura rya imeyili "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Imiterere y'urupapuro</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Nimero ifite imiterere</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Yakozwe hakoreshejwe ibloki</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Igaragazwa n'isura</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>byatangajwe</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ntibyigeze bitangazwa</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>impinduka zitaratangazwa</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Nimero</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ni byiza</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>umuburo</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Umuburo</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Imiburo</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hehe</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>imeyili yose</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Ibloki %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Soma byinshi</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ingano y'igice cya HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size kuri bayiti %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ingano y'igice cya HTML: %size kuri bayiti %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Igenzura rya imeyili nta cyo ryabonye.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Igenzura rya imeyili rifite imiburo. Ntizihagarika kohereza.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Igenzura risoma imeyili uko igaragara (mu isura n'ururimi rw'ibanze rw'urutonde); ntiriyifungura muri porogaramu za imeyili. Imiburo ntihagarika kohereza.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Imiterere ntiyigeze itangazwa: kohereza biranga kugeza itangajwe.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Imiterere ifite impinduka zitaratangazwa: imiterere yatangajwe ni yo igenzurwa ikanoherezwa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Imiterere ifite impinduka zitaratangazwa: imiterere yatangajwe ni yo yoherezwa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Imiterere y'iyi nimero ntiyigeze itangazwa. Banza uyitangaze mu muhinduzi w'imiterere.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Isura %skin ntishobora gushyira ikadiri kuri nimero ifite imiterere. Hitamo indi sura.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Imiterere ya nimero ntiyashoboye kurema.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Iyi nimero nta miterere ifite. Banza uhitemo "Kora ukoresheje ibloki".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Nimero yongeye kugaragazwa n'isura yayo. Imiterere yayo ibikwa nk'imiterere ya imeyili idakoreshwa.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Iyi nimero yoherejwe n'imiterere yayo: nimero yoherejwe igumana imiterere yayo.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Igice cya HTML gifite bayiti %size, zirenze %limit: porogaramu zimwe za imeyili zica imeyili zikagaragaza ibisigaye inyuma y'ihuza gusa.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Iyi bloki nta sura ya imeyili ifite kandi ntigaragara muri imeyili.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Ishusho imwe y'iyi bloki nta nyandiko isimbura ifite: abahagarika amashusho n'abasomyi ba ekarani ntibabona ikintu mu mwanya wayo.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Ishusho yatanzwe na aderesi yayo kandi ingano yayo ntizwi: imeyili iyigaragaza ku bugari bw'umwanya wayo, porogaramu ya imeyili ikayihindurira ingano.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Yakuwe muri HTML y'iyi bloki, kuko porogaramu za imeyili zitayikoresha cyangwa ngo ziyigaragaze: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML y'iyi bloki ifite ibintu bya style cyangwa amashuri: porogaramu nyinshi za imeyili zirabyirengagiza. Imisusire iri mu murongo irakora.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Inyandiko y'iyi bloki ni imwe mu ndimi zose z'urutonde: inyandiko ya bloki nta busobanuro ifite.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Inkuru za nimero, uko zikurikirana (harimo n'inkuru zivuye mu bubiko).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Inkuru zijyanye n'ibyo buri wiyandikishije ashishikajwe, zuzuzwa igihe imeyili yoherezwa.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Igaragazwa gusa ku biyandikishije bihuye: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -1179,6 +1179,29 @@
         ],
         "buttons": []
     },
+    "templates/newsletter/layout/edition_part.tpl": {
+        "submits": [
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "DetachButton",
+                "value": "{'Detach layout'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
+                "type": "submit",
+                "name": "ComposeButton",
+                "value": "{'Compose with blocks'|i18n( $i18n )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            }
+        ],
+        "buttons": []
+    },
     "templates/newsletter/mailbox_edit.tpl": {
         "submits": [
             {

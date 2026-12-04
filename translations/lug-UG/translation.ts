@@ -8019,4 +8019,191 @@ Bw&apos;obadde totuweerezza kusaba kuno, tossaayo mwoyo ku bubaka buno: tewali k
         <translation>Ekirowoozo kya AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Kola ne bbulooka</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Kyusa enteekateeka</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Yawula enteekateeka</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Okukebera ebbaluwa</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Okukebera ebbaluwa ya "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Enteekateeka</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Ekifulumizibwa ekirina enteekateeka</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Kikoleddwa ne bbulooka</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Kirageddwa endabika</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>kifulumiziddwa</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>tekifulumizibwangako</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>enkyukakyuka ezitannafulumizibwa</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ekifulumizibwa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Kale</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>okulabula</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Okulabula</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Okulabula</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Wa</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ebbaluwa yonna</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bbulooka %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Soma ebisingawo</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Obunene bw'ekitundu kya HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ku bayiti %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Obunene bw'ekitundu kya HTML: %size ku bayiti %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Okukebera ebbaluwa tekwazudde kintu.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Okukebera ebbaluwa kulimu okulabula. Tekuyimiriza kuweereza.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Okukebera kusoma ebbaluwa nga bw'eragibwa (mu ndabika n'olulimi olukulu olw'enkalala); tekugiggulawo mu pulogulaamu za email. Okulabula tekuyimiriza kuweereza.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Enteekateeka tefulumizibwangako: okuweereza kugaanibwa okutuusa lw'efulumizibwa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Enteekateeka erina enkyukakyuka ezitannafulumizibwa: embeera efulumiziddwa y'ekeberebwa n'eweerezebwa.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Enteekateeka erina enkyukakyuka ezitannafulumizibwa: embeera efulumiziddwa y'eweerezebwa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Enteekateeka y'ekifulumizibwa kino tefulumizibwangako. Sooka ogifulumize mu mukyusa w'enteekateeka.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Endabika %skin teyinza kuteeka kifaananyi ku kifulumizibwa ekirina enteekateeka. Londa endabika endala.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Enteekateeka y'ekifulumizibwa teyasobodde kukolebwa.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ekifulumizibwa kino tekirina nteekateeka. Sooka olonde "Kola ne bbulooka".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Ekifulumizibwa kiddamu okulagibwa endabika yaakyo. Enteekateeka yaakyo ekuumibwa ng'enteekateeka y'ebbaluwa etakozesebwa.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ekifulumizibwa kino kyaweerezebwa n'enteekateeka yaakyo: ekifulumizibwa ekiweerezeddwa kikuuma enteekateeka yaakyo.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Ekitundu kya HTML kya bayiti %size, kisukka %limit: pulogulaamu za email ezimu zisala ebbaluwa ne ziraga ebisigadde emabega w'enkolagana kyokka.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bbulooka eno terina ndabika ya bbaluwa era terabika mu bbaluwa.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Ekifaananyi kimu mu bbulooka eno tekirina biwandiiko bikifaanana: abaziyiza ebifaananyi n'abasoma ku ssirini tebafuna kintu mu kifo kyakyo.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Ekifaananyi kiweereddwa ku ndagiriro yaakyo era obunene bwakyo tebumanyiddwa: ebbaluwa ekiraga mu bugazi bw'ekifo kyakyo, pulogulaamu ya email n'ekyusa obunene bwakyo.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Kiggiddwa mu HTML ya bbulooka eno, kubanga pulogulaamu za email tezikiddusa wadde okukiraga: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ya bbulooka eno erina ebitundu bya style oba kiraasi: pulogulaamu za email nnyingi tezibifaako. Emisono egiri mu lunyiriri gikola.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Ebiwandiiko bya bbulooka eno bye bimu mu nnimi zonna ez'enkalala: ebiwandiiko bya bbulooka tebirina nkyusa.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Ebiwandiiko by'ekifulumizibwa, mu nsengeka yaakyo (n'ebiwandiiko okuva mu bitereke).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Ebiwandiiko ebikwatagana n'ebyo buli eyeewandiisa by'ayagala, bijjuzibwa nga ebbaluwa eweerezebwa.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Kiragibwa abeewandiisa abakwatagana bokka: %condition</translation>
+    </message>
+</context>
 </TS>

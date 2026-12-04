@@ -195,6 +195,19 @@ class cjwNewsletterDbSchemaTest extends TestCase
         $this->assertSame( "ALTER TABLE t ADD a VARCHAR2(10) DEFAULT 'a;b'", $statements[3] );
     }
 
+    public function testAnOraclePlSqlBlockAfterHeaderCommentsIsOneStatement()
+    {
+        // an update file starts with comment lines; the block after them must not be cut at its inner ";"
+        $sql = "-- cjw_newsletter 5.1.0 -> 5.2.0, Oracle\n--\n-- Run it once.\n\n"
+             . "BEGIN\n  EXECUTE IMMEDIATE 'CREATE SEQUENCE se_t';\nEXCEPTION WHEN OTHERS THEN\n  IF SQLCODE != -955 THEN RAISE; END IF;\nEND;\n/\n\n"
+             . "CREATE TABLE t ( id INTEGER NOT NULL );\n";
+        $statements = CjwNewsletterDbSchema::splitStatements( $sql, 'oracle' );
+        $this->assertCount( 2, $statements );
+        $this->assertStringStartsWith( 'BEGIN', $statements[0] );
+        $this->assertStringEndsWith( 'END;', $statements[0] );
+        $this->assertSame( 'CREATE TABLE t ( id INTEGER NOT NULL )', $statements[1] );
+    }
+
     public function testSplitsSqlServerBatchesAtGo()
     {
         $sql = "CREATE TABLE t (\n  id INT IDENTITY(1,1) NOT NULL\n)\nGO\nALTER TABLE t ADD a NVARCHAR(10) CONSTRAINT [DF_t_a] DEFAULT N'' NOT NULL;\ngo\n";

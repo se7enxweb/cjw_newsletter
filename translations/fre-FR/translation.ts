@@ -8402,4 +8402,191 @@ Si vous n&apos;avez pas envoyé cette demande, ignorez cet e-mail : rien ne chan
         <translation>Proposition de l'IA</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Composer avec des blocs</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Modifier la mise en page</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Détacher la mise en page</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Vérification de l'e-mail</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Vérification de l'e-mail de « %name »</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Mise en page</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Édition à mise en page</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Composée de blocs</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Rendue par l'apparence</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publiée</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>jamais publiée</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>modifications non publiées</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>L'édition</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>avertissement</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Avertissement</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Avertissements</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Emplacement</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>tout l'e-mail</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloc %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Lire la suite</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Taille de la partie HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size sur %limit octets</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Taille de la partie HTML : %size sur %limit octets.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>La vérification de l'e-mail n'a rien trouvé.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>La vérification de l'e-mail a des avertissements. Ils n'empêchent pas l'envoi.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>La vérification lit l'e-mail tel qu'il est rendu (dans l'apparence et la langue principale de la liste) ; elle ne l'ouvre pas dans des logiciels de messagerie. Les avertissements n'empêchent pas un envoi.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>La mise en page n'a jamais été publiée : un envoi est refusé tant qu'elle ne l'est pas.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>La mise en page a des modifications non publiées : c'est l'état publié qui est vérifié et envoyé.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>La mise en page a des modifications non publiées : c'est l'état publié qui est envoyé.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>La mise en page de cette édition n'a jamais été publiée. Publiez-la d'abord dans l'éditeur de mise en page.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>L'apparence %skin ne peut pas encadrer une édition à mise en page. Choisissez une autre apparence.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>La mise en page de l'édition n'a pas pu être créée.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Cette édition n'a pas de mise en page. Choisissez d'abord « Composer avec des blocs ».</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>L'édition est de nouveau rendue par son apparence. Sa mise en page est conservée comme mise en page d'e-mail inutilisée.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Cette édition a été envoyée avec sa mise en page : une édition envoyée garde sa mise en page.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>La partie HTML fait %size octets, plus que %limit : certains logiciels de messagerie coupent l'e-mail et n'affichent le reste que derrière un lien.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ce bloc n'a pas de rendu pour l'e-mail et n'apparaît pas dans l'e-mail.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Une image de ce bloc n'a pas de texte alternatif : les lecteurs qui bloquent les images et les lecteurs d'écran n'obtiennent rien à sa place.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>L'image est indiquée par son adresse et sa taille est inconnue : l'e-mail l'affiche à la largeur de son emplacement et le logiciel de messagerie la met à l'échelle.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Retiré du HTML de ce bloc, car les logiciels de messagerie ne l'exécutent ni ne l'affichent : %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Le HTML de ce bloc contient des éléments style ou des classes : plusieurs logiciels de messagerie les ignorent. Les styles en ligne fonctionnent.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Le texte de ce bloc est le même dans toutes les langues de la liste : le texte des blocs n'a pas de traduction.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Les articles de l'édition, dans son ordre (articles des pools compris).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Les articles correspondant aux centres d'intérêt de chaque abonné, insérés à l'envoi.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Affiché uniquement aux abonnés concernés : %condition</translation>
+    </message>
+</context>
 </TS>

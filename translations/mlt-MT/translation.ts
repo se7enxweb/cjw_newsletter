@@ -8019,4 +8019,191 @@ Jekk ma bgħatx din it-talba, injora din l-email: xejn ma jinbidel.</translation
         <translation>Proposta tal-IA</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Ikkomponi bil-blokki</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Editja t-tqassim</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Aqla' t-tqassim</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kontroll tal-email</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kontroll tal-email "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Tqassim</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Edizzjoni bit-tqassim</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Komposta minn blokki</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Murija mit-tema</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ippubblikat</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>qatt ma ġie ppubblikat</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>bidliet mhux ippubblikati</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>L-edizzjoni</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>twissija</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Twissija</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Twissijiet</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Fejn</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>l-email kollha</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blokk %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Aqra aktar</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Daqs tal-parti HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size minn %limit bytes</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Daqs tal-parti HTML: %size minn %limit bytes.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Il-kontroll tal-email ma sab xejn.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Il-kontroll tal-email għandu twissijiet. Ma jwaqqfux il-bgħit.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Il-kontroll jaqra l-email kif tintwera (fit-tema u fil-lingwa ewlenija tal-lista); ma jiftaħhiex fi programmi tal-email. It-twissijiet ma jwaqqfux bgħit.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>It-tqassim qatt ma ġie ppubblikat: il-bgħit jiġi rrifjutat sakemm jiġi ppubblikat.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>It-tqassim għandu bidliet mhux ippubblikati: jiġi kkontrollat u mibgħut l-istat ippubblikat.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>It-tqassim għandu bidliet mhux ippubblikati: jintbagħat l-istat ippubblikat.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>It-tqassim ta' din l-edizzjoni qatt ma ġie ppubblikat. Ippubblikah l-ewwel fl-editur tat-tqassim.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>It-tema %skin ma tistax tqiegħed f'qafas edizzjoni bit-tqassim. Agħżel tema oħra.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>It-tqassim tal-edizzjoni ma setax jinħoloq.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Din l-edizzjoni m'għandhiex tqassim. Agħżel l-ewwel "Ikkomponi bil-blokki".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>L-edizzjoni terġa' tintwera mit-tema tagħha. It-tqassim tagħha jinżamm bħala tqassim tal-email mhux użat.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Din l-edizzjoni ntbagħtet bit-tqassim tagħha: edizzjoni mibgħuta żżomm it-tqassim tagħha.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Il-parti HTML għandha %size bytes, aktar minn %limit: xi programmi tal-email jaqtgħu l-email u juru l-bqija biss wara link.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Dan il-blokk m'għandux wiri għall-email u ma jidhirx fl-email.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Immaġni ta' dan il-blokk m'għandhiex test alternattiv: min jimblokka l-immaġnijiet u l-qarrejja tal-iskrin ma jieħdu xejn minflokha.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>L-immaġni hija mogħtija bl-indirizz tagħha u d-daqs tagħha mhux magħruf: l-email turiha bil-wisa' tal-post tagħha u l-programm tal-email jaġġustaha.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Imneħħi mill-HTML ta' dan il-blokk, għax il-programmi tal-email la jħaddmuh u lanqas juruh: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>L-HTML ta' dan il-blokk għandu elementi style jew klassijiet: diversi programmi tal-email jinjorawhom. L-istili inline jaħdmu.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>It-test ta' dan il-blokk huwa l-istess f'kull lingwa tal-lista: it-test tal-blokki m'għandux traduzzjoni.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>L-artikli tal-edizzjoni, fl-ordni tagħha (inklużi l-artikli mill-pools).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>L-artikli għall-interessi ta' kull abbonat, imdaħħla meta tintbagħat l-email.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Jintwera biss lill-abbonati li jaqblu: %condition</translation>
+    </message>
+</context>
 </TS>

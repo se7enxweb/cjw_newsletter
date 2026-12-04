@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ხელოვნური ინტელექტის შეთავაზება</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ბლოკებით აწყობა</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>განლაგების რედაქტირება</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>განლაგების მოხსნა</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>წერილის შემოწმება</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>წერილის „%name“ შემოწმება</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>განლაგება</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>გამოშვება განლაგებით</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>აწყობილია ბლოკებით</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>აჩვენებს სკინი</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>გამოქვეყნებულია</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>არასოდეს გამოქვეყნებულა</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>გამოუქვეყნებელი ცვლილებები</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>გამოშვება</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>კარგი</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>გაფრთხილება</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>გაფრთხილება</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>გაფრთხილებები</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>სად</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>მთელი წერილი</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ბლოკი %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>მეტის წაკითხვა</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML ნაწილის ზომა</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit ბაიტი</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML ნაწილის ზომა: %size / %limit ბაიტი.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>წერილის შემოწმებამ ვერაფერი იპოვა.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>წერილის შემოწმებას აქვს გაფრთხილებები. ისინი არ აჩერებენ გაგზავნას.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>შემოწმება კითხულობს წერილს ისე, როგორც ის ჩნდება (სიის სკინსა და მთავარ ენაზე); ის არ ხსნის მას საფოსტო პროგრამებში. გაფრთხილებები არ აჩერებენ გაგზავნას.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>განლაგება არასოდეს გამოქვეყნებულა: გაგზავნა უარყოფილია, სანამ არ გამოქვეყნდება.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>განლაგებას აქვს გამოუქვეყნებელი ცვლილებები: მოწმდება და იგზავნება გამოქვეყნებული მდგომარეობა.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>განლაგებას აქვს გამოუქვეყნებელი ცვლილებები: იგზავნება გამოქვეყნებული მდგომარეობა.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ამ გამოშვების განლაგება არასოდეს გამოქვეყნებულა. ჯერ გამოაქვეყნეთ იგი განლაგების რედაქტორში.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>სკინს %skin არ შეუძლია განლაგებიანი გამოშვების ჩარჩოში ჩასმა. აირჩიეთ სხვა სკინი.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>გამოშვების განლაგების შექმნა ვერ მოხერხდა.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ამ გამოშვებას არ აქვს განლაგება. ჯერ აირჩიეთ „ბლოკებით აწყობა“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>გამოშვებას ისევ მისი სკინი აჩვენებს. მისი განლაგება ინახება როგორც გამოუყენებელი წერილის განლაგება.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ეს გამოშვება გაიგზავნა თავისი განლაგებით: გაგზავნილი გამოშვება ინარჩუნებს განლაგებას.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML ნაწილი %size ბაიტია, %limit-ზე მეტი: ზოგი საფოსტო პროგრამა ჭრის წერილს და დანარჩენს მხოლოდ ბმულის მიღმა აჩვენებს.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ამ ბლოკს არ აქვს წერილის ჩვენება და წერილში არ ჩანს.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ამ ბლოკის სურათს არ აქვს ალტერნატიული ტექსტი: სურათების დამბლოკავები და ეკრანის წამკითხველები მის ნაცვლად ვერაფერს იღებენ.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>სურათი მითითებულია მისამართით და მისი ზომა უცნობია: წერილი აჩვენებს მას თავისი ადგილის სიგანით, საფოსტო პროგრამა კი ამასშტაბებს.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ამოღებულია ამ ბლოკის HTML-იდან, რადგან საფოსტო პროგრამები ამას არ ასრულებენ და არ აჩვენებენ: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>ამ ბლოკის HTML-ს აქვს style ელემენტები ან კლასები: ბევრი საფოსტო პროგრამა მათ უგულებელყოფს. ჩაშენებული სტილები მუშაობს.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ამ ბლოკის ტექსტი სიის ყველა ენაზე ერთნაირია: ბლოკის ტექსტს თარგმანი არ აქვს.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>გამოშვების სტატიები მისი რიგით (აუზების სტატიების ჩათვლით).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>სტატიები თითოეული გამომწერის ინტერესების მიხედვით, ივსება გაგზავნისას.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ჩანს მხოლოდ შესაბამისი გამომწერებისთვის: %condition</translation>
+    </message>
+</context>
 </TS>

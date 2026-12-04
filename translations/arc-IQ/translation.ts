@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>מתיותא דהונא עבידא</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>רכב בבלוכא</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>תקן לסדירותא</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>שרא לסדירותא</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>בוחרנא דאגרתא</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>בוחרנא דאגרתא "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>סדירותא</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>מפקתא דסדירותא</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>מרכבא מן בלוכא</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>מתחזיא בעטפא</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>מפרסמא</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>לעלם לא אתפרסמת</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>שחלופא דלא אתפרסמו</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>מפקתא</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>שפיר</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>זהירותא</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>זהירותא</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>זהירותא</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>איכא</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>כלה אגרתא</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>בלוך %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>קרי יתיר</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>רבותא דמנתא דHTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size מן %limit בייט</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>רבותא דמנתא דHTML: %size מן %limit בייט.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>בוחרנא דאגרתא מדם לא אשכח.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>לבוחרנא דאגרתא אית זהירותא. לא כליין לשודרא.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>בוחרנא קרא לאגרתא איך דמתחזיא (בעטפא ובלשנא רישיא דרשימתא); לא פתח לה בתרעיתא דברידא. זהירותא לא כליין לשודרא.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>סדירותא לעלם לא אתפרסמת: שודרא מתסרב עדמא דתתפרסם.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>לסדירותא אית שחלופא דלא אתפרסמו: מקמא מפרסמא מתבחר ומשתדר.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>לסדירותא אית שחלופא דלא אתפרסמו: מקמא מפרסמא משתדר.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>סדירותא דהדא מפקתא לעלם לא אתפרסמת. פרסמו לה לוקדם בתקנא דסדירותא.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>עטפא %skin לא משכח למחדרו מפקתא דסדירותא. גבו עטפא אחרנא.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>סדירותא דמפקתא לא אשתכחת למתעבדו.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>להדא מפקתא לית סדירותא. גבו לוקדם "רכב בבלוכא".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>מפקתא תוב מתחזיא בעטפה. סדירותה מתנטרא איך סדירותא דאגרתא דלא מתחשחא.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>הדא מפקתא אשתדרת עם סדירותה: מפקתא דאשתדרת נטרא לסדירותה.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>למנתא דHTML אית %size בייט, יתיר מן %limit: תרעיתא דברידא מנהון פסקן לאגרתא ומחוין לשרכא בלחוד בתר קטרא.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>להנא בלוך לית חזוא דאגרתא ולא מתחזא באגרתא.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>לצורתא דהנא בלוך לית כתבא חלופא: דכליין צורתא ודקרין מסכא מדם לא מקבלין בדוכתה.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>צורתא יהיבא במונעה ורבותה לא ידיעא: אגרתא מחויא לה בפותיא דדוכתה ותרעיתא דברידא משחלפא רבותה.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>אשתקל מן HTML דהנא בלוך, מטל דתרעיתא דברידא לא מפלחין ולא מחוין לה: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>לHTML דהנא בלוך אית הדמא style או גנסא: תרעיתא דברידא סגיאתא לא משגחין בהון. אסכמא דבגו שורתא פלחין.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>כתבא דהנא בלוך הו הו בכל לשנא דרשימתא: לכתבא דבלוכא לית תרגמא.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>מאמרא דמפקתא, בטכסה (עם מאמרא מן גבא).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>מאמרא לנציחותא דכל משתמענא, מתמלין כד משתדרא אגרתא.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>מתחזא בלחוד למשתמעניא דשוין: %condition</translation>
+    </message>
+</context>
 </TS>

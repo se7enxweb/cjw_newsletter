@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>د مصنوعي ځیرکتیا وړاندیز</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>د بلاکونو سره جوړول</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ترتیب سمول</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ترتیب جلا کول</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>د برېښنالیک کتنه</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>د "%name" برېښنالیک کتنه</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ترتیب</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>د ترتیب سره ګڼه</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>له بلاکونو جوړه شوې</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>د سکین له خوا ښودل شوې</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>خپور شوی</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>هېڅکله نه دی خپور شوی</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>نه خپاره شوې بدلونونه</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ګڼه</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>سمه ده</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>خبرتیا</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>خبرتیا</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>خبرتیاوې</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>چېرته</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ټول برېښنالیک</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>بلاک %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>نور ولولئ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>د HTML برخې اندازه</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size له %limit بایټونو</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>د HTML برخې اندازه: %size له %limit بایټونو.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>د برېښنالیک کتنې هېڅ ونه موندل.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>د برېښنالیک کتنه خبرتیاوې لري. هغوی لېږل نه دروي.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>کتنه برېښنالیک هماغسې لولي لکه څنګه چې جوړېږي (د لېست په سکین او اصلي ژبه کې)؛ دا یې د برېښنالیک په پروګرامونو کې نه پرانیزي. خبرتیاوې لېږل نه دروي.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ترتیب هېڅکله نه دی خپور شوی: تر خپرېدو پورې لېږل ردېږي.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ترتیب نه خپاره شوي بدلونونه لري: خپور شوی حالت کتل کېږي او لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ترتیب نه خپاره شوي بدلونونه لري: خپور شوی حالت لېږل کېږي.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>د دې ګڼې ترتیب هېڅکله نه دی خپور شوی. لومړی یې د ترتیب په سمونګر کې خپور کړئ.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>سکین %skin نشي کولای د ترتیب لرونکې ګڼې چوکاټ جوړ کړي. بل سکین وټاکئ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>د ګڼې ترتیب جوړ نه شو.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>دا ګڼه ترتیب نه لري. لومړی "د بلاکونو سره جوړول" وټاکئ.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ګڼه بیا د خپل سکین له خوا ښودل کېږي. ترتیب یې د نه کارول شوي برېښنالیک ترتیب په توګه ساتل کېږي.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>دا ګڼه د خپل ترتیب سره لېږل شوې: لېږل شوې ګڼه خپل ترتیب ساتي.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>د HTML برخه %size بایټه ده، له %limit څخه زیاته: ځینې برېښنالیک پروګرامونه برېښنالیک پرې کوي او پاتې یې یوازې د یوه لینک تر شا ښیي.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>دا بلاک د برېښنالیک لپاره بڼه نه لري او په برېښنالیک کې نه ښودل کېږي.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>د دې بلاک یو انځور بدیل متن نه لري: هغه کسان چې انځورونه بندوي او د پردې لوستونکي یې په ځای هېڅ نه ترلاسه کوي.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>انځور د خپلې پتې له لارې ورکړل شوی او اندازه یې معلومه نه ده: برېښنالیک یې د خپل ځای په پلن کې ښیي او د برېښنالیک پروګرام یې اندازه بدلوي.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>د دې بلاک له HTML څخه لرې شو، ځکه چې د برېښنالیک پروګرامونه یې نه چلوي او نه یې ښیي: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>د دې بلاک HTML د style عناصر یا ټولګي لري: ډېر برېښنالیک پروګرامونه یې له پامه غورځوي. کرښه‌ییز سټایلونه کار کوي.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>د دې بلاک متن د لېست په ټولو ژبو کې یو شان دی: د بلاک متن ژباړه نه لري.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>د ګڼې مقالې، د هغې په ترتیب (د زېرمو مقالې هم پکې).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>د هر ګډون کوونکي د علاقو مقالې، د لېږلو پر مهال ډکېږي.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>یوازې هغو ګډون کوونکو ته ښودل کېږي چې برابر وي: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -38,6 +38,10 @@ Each schedule has one of two modes:
     newsletter is public. Articles that earlier copies of the schedule carried are left out.
   - With **skip if empty** (the default) and nothing new, no copy is made and the run is logged as `skipped_empty`.
     Without it, the copy goes out with the template's own articles only.
+  - A template **composed of blocks** (a layout edition, 5.2.0) gives the copy a layout of its own: a copy of the
+    template's published layout, published with the copy's identifier. Changing the copy's layout never changes the
+    template's; a draft of the template is not copied. Block text is copied as it is; the edition-articles block
+    shows the copy's own articles ([layout-editions.md](layout-editions.md)).
 
 An optional **condition** is asked before each run.
 - It is a class that implements `CjwNewsletterScheduleConditionInterface` (`isMet( $schedule, $now )`, `name()`) and is

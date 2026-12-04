@@ -50,6 +50,8 @@ What you get:
 - A way to send mail: SMTP, sendmail, or the `file` transport for testing.
 - Optional: the extension expai, for the subject proposals, the AI review and the tone action of the send and edit
   forms ([doc/ai-assist.md](doc/ai-assist.md)). Without it these parts are absent.
+- Optional: explayouts and explayouts_ui_api with mail layouts (the layout group `mail`), for editions composed of
+  blocks ([doc/layout-editions.md](doc/layout-editions.md)). Without them every edition is rendered by its skin.
 
 ## Installation
 
@@ -239,6 +241,15 @@ administrator makes a check blocking; a test send is never stopped. With the ext
 the editor can also ask for **subject proposals** for the A/B test and an **AI review** of the text, and the edit
 form offers a **Newsletter tone** action. Only the edition's own content with unresolved placeholders is sent to the
 AI service, never subscriber data: [doc/ai-assist.md](doc/ai-assist.md).
+
+### Compose an edition with blocks
+
+With Exponential Layouts active, the edition window offers **Compose with blocks**: the edition gets a mail layout
+and the layout editor opens on it, with the blocks that have a mail rendering (title, text, rich text, HTML, image,
+button, spacer, divider, card, quote, list, single content, two columns, and the newsletter blocks edition articles,
+articles for your interests and conditional blocks). The list's skin frames the blocks; the mail is mail-safe HTML
+with a text part, and placeholders, conditions, tracking and languages work as in a classic edition. A **mail check**
+warns about what will not work in mail programs. See [doc/layout-editions.md](doc/layout-editions.md).
 
 ### Greet new subscribers with a welcome series
 
@@ -449,7 +460,7 @@ Replace the files (or run `composer update se7enxweb/cjw_newsletter`), run the d
 between from `update/database/<engine>/` (`./console ext:cjw_newsletter:dbschema --update --from=<old release> --apply`
 lists and runs them on every engine; Oracle, SQL Server and MongoDB have files from 4.3.3 on, see
 [doc/databases.md](doc/databases.md)), regenerate the autoloads and clear the caches. From 4.1, follow
-[doc/upgrade-4.2.md](doc/upgrade-4.2.md) step by step; from 4.2, follow [doc/upgrade-4.3.md](doc/upgrade-4.3.md); from 5.0, follow [doc/upgrade-5.1.md](doc/upgrade-5.1.md). Every release is described in [CHANGELOG](CHANGELOG).
+[doc/upgrade-4.2.md](doc/upgrade-4.2.md) step by step; from 4.2, follow [doc/upgrade-4.3.md](doc/upgrade-4.3.md); from 5.0, follow [doc/upgrade-5.1.md](doc/upgrade-5.1.md); from 5.1, follow [doc/upgrade-5.2.md](doc/upgrade-5.2.md). Every release is described in [CHANGELOG](CHANGELOG).
 
 To 5.0: run `update/database/<engine>/5.0/dbupdate-4.3.4-to-5.0.0.sql` **once**, before the new files are used (it
 adds `cjwnl_subscription.consent_version` and `consent_channel`; the persistent class needs them). Then check the

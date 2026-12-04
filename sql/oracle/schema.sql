@@ -3,12 +3,12 @@
 -- schema handler of the engine; do not edit by hand. A new installation creates the same tables from
 -- share/db_schema.dba; this file is for a database administrator who creates them by hand.
 -- Tables: cjwnl_ab_test, cjwnl_ab_variant, cjwnl_approval, cjwnl_article_pool, cjwnl_blacklist_item, cjwnl_edition,
---   cjwnl_edition_article, cjwnl_edition_send, cjwnl_edition_send_item, cjwnl_edition_send_output, cjwnl_import,
---   cjwnl_import_mapping, cjwnl_interest, cjwnl_link, cjwnl_link_click, cjwnl_list, cjwnl_mailbox,
---   cjwnl_mailbox_item, cjwnl_mailin_address, cjwnl_mailin_message, cjwnl_migration_log, cjwnl_open,
---   cjwnl_schedule, cjwnl_schedule_log, cjwnl_send_batch, cjwnl_sms_code, cjwnl_sms_inbound, cjwnl_sms_message,
---   cjwnl_stat_total, cjwnl_subscription, cjwnl_test_group, cjwnl_segment, cjwnl_throttle_state, cjwnl_user,
---   cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member
+--   cjwnl_edition_article, cjwnl_edition_layout, cjwnl_edition_send, cjwnl_edition_send_item,
+--   cjwnl_edition_send_output, cjwnl_import, cjwnl_import_mapping, cjwnl_interest, cjwnl_link, cjwnl_link_click,
+--   cjwnl_list, cjwnl_mailbox, cjwnl_mailbox_item, cjwnl_mailin_address, cjwnl_mailin_message,
+--   cjwnl_migration_log, cjwnl_open, cjwnl_schedule, cjwnl_schedule_log, cjwnl_send_batch, cjwnl_sms_code,
+--   cjwnl_sms_inbound, cjwnl_sms_message, cjwnl_stat_total, cjwnl_subscription, cjwnl_test_group, cjwnl_segment,
+--   cjwnl_throttle_state, cjwnl_user, cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member
 
 BEGIN
   EXECUTE IMMEDIATE 'CREATE SEQUENCE se_cjwnl_ab_test';
@@ -237,6 +237,37 @@ CREATE UNIQUE INDEX cjwnl_edition_article_edition ON cjwnl_edition_article ( edi
 
 
 CREATE INDEX cjwnl_edition_article_object ON cjwnl_edition_article ( contentobject_id );
+
+
+
+
+BEGIN
+  EXECUTE IMMEDIATE 'CREATE SEQUENCE se_cjwnl_edition_layout';
+EXCEPTION WHEN OTHERS THEN
+  IF SQLCODE != -955 THEN RAISE; END IF;
+END;
+/
+
+CREATE TABLE cjwnl_edition_layout (
+  id INTEGER NOT NULL,
+  contentobject_id INTEGER DEFAULT 0 NOT NULL,
+  layout_id INTEGER DEFAULT 0 NOT NULL,
+  created INTEGER DEFAULT 0 NOT NULL,
+  creator_id INTEGER DEFAULT 0 NOT NULL,
+  PRIMARY KEY ( id )
+);
+
+CREATE OR REPLACE TRIGGER cjwnl_edition_layout_id_tr
+BEFORE INSERT ON cjwnl_edition_layout FOR EACH ROW WHEN (new.id IS NULL)
+BEGIN
+  SELECT se_cjwnl_edition_layout.nextval INTO :new.id FROM dual;
+END;
+/
+
+CREATE INDEX cjwnl_edition_layout_layout ON cjwnl_edition_layout ( layout_id );
+
+
+CREATE UNIQUE INDEX cjwnl_edition_layout_object ON cjwnl_edition_layout ( contentobject_id );
 
 
 

@@ -8019,4 +8019,191 @@ Eskaera hau zuk bidali ez baduzu, ez egin kasurik mezu honi: ez da ezer aldatuko
         <translation>AA proposamena</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Blokeekin osatu</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Editatu orri-diseinua</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Askatu orri-diseinua</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Mezuaren egiaztapena</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" mezuaren egiaztapena</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Orri-diseinua</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Orri-diseinudun edizioa</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Blokeekin osatua</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Itxurak sortua</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>argitaratua</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>inoiz argitaratu gabea</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>argitaratu gabeko aldaketak</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Edizioa</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ados</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>abisua</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Abisua</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Abisuak</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Non</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>mezu osoa</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>%id blokea</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Irakurri gehiago</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML zatiaren tamaina</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML zatiaren tamaina: %size / %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Mezuaren egiaztapenak ez du ezer aurkitu.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Mezuaren egiaztapenak abisuak ditu. Ez dute bidalketa geldiarazten.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Egiaztapenak mezua sortzen den bezala irakurtzen du (zerrendaren itxuran eta hizkuntza nagusian); ez du posta-programetan irekitzen. Abisuek ez dute bidalketa geldiarazten.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Orri-diseinua ez da inoiz argitaratu: bidalketa ukatu egiten da argitaratu arte.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Orri-diseinuak argitaratu gabeko aldaketak ditu: argitaratutako egoera egiaztatu eta bidaltzen da.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Orri-diseinuak argitaratu gabeko aldaketak ditu: argitaratutako egoera bidaltzen da.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Edizio honen orri-diseinua ez da inoiz argitaratu. Argitaratu lehenik orri-diseinuaren editorean.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin itxurak ezin du orri-diseinudun edizio bat markoan sartu. Aukeratu beste itxura bat.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Ezin izan da edizioaren orri-diseinua sortu.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Edizio honek ez du orri-diseinurik. Aukeratu lehenik "Blokeekin osatu".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Edizioa berriro bere itxurak sortzen du. Bere orri-diseinua erabili gabeko mezu-diseinu gisa gordetzen da.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Edizio hau bere orri-diseinuarekin bidali zen: bidalitako edizio batek bere orri-diseinua gordetzen du.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML zatiak %size byte ditu, %limit baino gehiago: posta-programa batzuek mezua mozten dute eta gainerakoa esteka baten atzean bakarrik erakusten dute.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bloke honek ez du mezurako bertsiorik eta ez da mezuan erakusten.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Bloke honetako irudi batek ez du testu alternatiborik: irudiak blokeatzen dituztenek eta pantaila-irakurgailuek ez dute ezer jasotzen haren ordez.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Irudia bere helbidearen bidez ematen da eta bere tamaina ez da ezagutzen: mezuak bere lekuaren zabaleran erakusten du eta posta-programak eskalatzen du.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Bloke honen HTMLtik kendua, posta-programek ez dutelako exekutatzen ez erakusten: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Bloke honen HTMLak style elementuak edo klaseak ditu: posta-programa askok ez dituzte kontuan hartzen. Lerroko estiloek funtzionatzen dute.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Bloke honen testua berdina da zerrendako hizkuntza guztietan: blokeen testuak ez du itzulpenik.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Edizioaren artikuluak, bere ordenan (multzoetako artikuluak barne).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Harpidedun bakoitzaren interesen araberako artikuluak, bidaltzean txertatuak.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Bat datozen harpidedunei bakarrik erakusten zaie: %condition</translation>
+    </message>
+</context>
 </TS>

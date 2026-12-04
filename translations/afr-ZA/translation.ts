@@ -8019,4 +8019,191 @@ As u nie hierdie versoek gestuur het nie, ignoreer hierdie e-pos: niks verander 
         <translation>KI-voorstel</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Stel saam met blokke</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Wysig uitleg</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Ontkoppel uitleg</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>E-poskontrole</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>E-poskontrole van "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Uitleg</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Uitleg-uitgawe</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Saamgestel uit blokke</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Deur die voorkoms weergegee</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>gepubliseer</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nooit gepubliseer nie</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ongepubliseerde veranderinge</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Die uitgawe</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>waarskuwing</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Waarskuwing</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Waarskuwings</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Waar</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>die hele e-pos</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Lees meer</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Grootte van die HTML-deel</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size van %limit grepe</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Grootte van die HTML-deel: %size van %limit grepe.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Die e-poskontrole het niks gevind nie.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Die e-poskontrole het waarskuwings. Hulle keer nie die versending nie.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Die kontrole lees die e-pos soos dit weergegee word (in die voorkoms en hooftaal van die lys); dit maak dit nie in e-posprogramme oop nie. Waarskuwings keer nie 'n versending nie.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Die uitleg is nooit gepubliseer nie: 'n versending word geweier totdat dit gepubliseer is.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Die uitleg het ongepubliseerde veranderinge: die gepubliseerde toestand word gekontroleer en gestuur.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Die uitleg het ongepubliseerde veranderinge: die gepubliseerde toestand word gestuur.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Die uitleg van hierdie uitgawe is nooit gepubliseer nie. Publiseer dit eers in die uitlegredigeerder.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Die voorkoms %skin kan nie 'n uitleg-uitgawe omraam nie. Kies 'n ander voorkoms.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Die uitleg van die uitgawe kon nie geskep word nie.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Hierdie uitgawe het geen uitleg nie. Kies eers "Stel saam met blokke".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Die uitgawe word weer deur sy voorkoms weergegee. Sy uitleg word as 'n ongebruikte e-posuitleg bewaar.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Hierdie uitgawe is met sy uitleg gestuur: 'n gestuurde uitgawe behou sy uitleg.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Die HTML-deel is %size grepe, meer as %limit: sommige e-posprogramme kort die e-pos in en wys die res net agter 'n skakel.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Hierdie blok het geen e-posweergawe nie en word nie in die e-pos gewys nie.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>'n Prent in hierdie blok het geen alternatiewe teks nie: lesers wat prente blokkeer en skermlesers kry niks in die plek daarvan nie.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Die prent word deur sy adres gegee en sy grootte is onbekend: die e-pos wys dit op die breedte van sy plek en die e-posprogram skaal dit.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Uit die HTML van hierdie blok verwyder, omdat e-posprogramme dit nie uitvoer of wys nie: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Die HTML van hierdie blok het style-elemente of klasse: verskeie e-posprogramme ignoreer dit. Inline-style werk.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Die teks van hierdie blok is dieselfde in elke taal van die lys: bloktekst het geen vertaling nie.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Die artikels van die uitgawe, in sy volgorde (artikels uit poele ingesluit).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Die artikels vir die belangstellings van elke intekenaar, ingevul wanneer die e-pos gestuur word.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Slegs gewys aan intekenaars wat pas: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -271,6 +271,9 @@ class CjwNewsletterEditionType extends eZDataType
         $object = CjwNewsletterEdition::fetch( $contentObjectAttribute->attribute( "id" ), $contentObjectAttribute->attribute( "version" ) );
         if ( is_object( $object ) )
             $object->remove();
+        // the whole object goes (no version given): its layout goes with it (5.2.0, layout editions)
+        if ( $version === null && class_exists( 'CjwNewsletterLayoutEditions' ) )
+            CjwNewsletterLayoutEditions::removeForEdition( (int)$contentObjectAttribute->attribute( 'contentobject_id' ) );
     }
 
     /**

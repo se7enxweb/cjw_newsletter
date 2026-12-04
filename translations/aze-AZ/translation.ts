@@ -8019,4 +8019,191 @@ Bu sorğunu siz göndərməmisinizsə, bu e-məktuba məhəl qoymayın: heç nə
         <translation>Sİ təklifi</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Bloklarla qur</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Səhifə düzümünü redaktə et</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Səhifə düzümünü ayır</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Məktubun yoxlanması</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" məktubunun yoxlanması</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Səhifə düzümü</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Düzümlü buraxılış</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Bloklardan qurulub</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Mövzu ilə göstərilir</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>dərc olunub</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>heç vaxt dərc olunmayıb</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>dərc olunmamış dəyişikliklər</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Buraxılış</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>xəbərdarlıq</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Xəbərdarlıq</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Xəbərdarlıqlar</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Harada</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>bütün məktub</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Ardını oxu</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML hissəsinin ölçüsü</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit bayt</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML hissəsinin ölçüsü: %size / %limit bayt.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Məktubun yoxlanması heç nə tapmadı.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Məktubun yoxlanmasında xəbərdarlıqlar var. Onlar göndərişi dayandırmır.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Yoxlama məktubu yaradıldığı kimi oxuyur (siyahının mövzusunda və əsas dilində); onu poçt proqramlarında açmır. Xəbərdarlıqlar göndərişi dayandırmır.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Səhifə düzümü heç vaxt dərc olunmayıb: dərc olunana qədər göndəriş rədd edilir.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Səhifə düzümündə dərc olunmamış dəyişikliklər var: dərc olunmuş vəziyyət yoxlanılır və göndərilir.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Səhifə düzümündə dərc olunmamış dəyişikliklər var: dərc olunmuş vəziyyət göndərilir.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Bu buraxılışın səhifə düzümü heç vaxt dərc olunmayıb. Əvvəlcə onu düzüm redaktorunda dərc edin.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin mövzusu düzümlü buraxılışı çərçivəyə sala bilməz. Başqa mövzu seçin.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Buraxılışın səhifə düzümünü yaratmaq mümkün olmadı.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Bu buraxılışın səhifə düzümü yoxdur. Əvvəlcə "Bloklarla qur" seçin.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Buraxılış yenidən öz mövzusu ilə göstərilir. Onun düzümü istifadə olunmayan məktub düzümü kimi saxlanılır.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Bu buraxılış öz düzümü ilə göndərilib: göndərilmiş buraxılış öz düzümünü saxlayır.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML hissəsi %size baytdır, %limit-dən çox: bəzi poçt proqramları məktubu kəsir və qalanını yalnız keçidin arxasında göstərir.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bu blokun məktub görünüşü yoxdur və məktubda göstərilmir.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Bu blokdakı şəklin alternativ mətni yoxdur: şəkilləri bloklayanlar və ekran oxuyucuları onun yerinə heç nə almır.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Şəkil ünvanı ilə verilib və ölçüsü məlum deyil: məktub onu yerinin enində göstərir, poçt proqramı isə miqyaslayır.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Poçt proqramları icra etmədiyi və göstərmədiyi üçün bu blokun HTML-indən silindi: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Bu blokun HTML-ində style elementləri və ya siniflər var: bir çox poçt proqramı onlara məhəl qoymur. Daxili üslublar işləyir.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Bu blokun mətni siyahının bütün dillərində eynidir: blok mətninin tərcüməsi yoxdur.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Buraxılışın məqalələri, öz sırası ilə (hovuzlardakı məqalələr daxil).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Hər abunəçinin maraqlarına uyğun məqalələr, göndərişdə doldurulur.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Yalnız uyğun abunəçilərə göstərilir: %condition</translation>
+    </message>
+</context>
 </TS>

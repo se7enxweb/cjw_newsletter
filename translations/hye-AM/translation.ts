@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ԱԲ առաջարկ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Կազմել բլոկներից</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Խմբագրել դասավորությունը</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Անջատել դասավորությունը</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Նամակի ստուգում</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>«%name» նամակի ստուգում</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Դասավորություն</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Դասավորությամբ հրատարակություն</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Կազմված բլոկներից</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Ցուցադրվում է տեսքով</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>հրապարակված</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>երբեք չի հրապարակվել</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>չհրապարակված փոփոխություններ</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Հրատարակությունը</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Լավ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>նախազգուշացում</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Նախազգուշացում</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Նախազգուշացումներ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Որտեղ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ամբողջ նամակը</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Բլոկ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Կարդալ ավելին</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML մասի չափը</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size՝ %limit բայթից</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML մասի չափը՝ %size՝ %limit բայթից։</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Նամակի ստուգումը ոչինչ չգտավ։</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Նամակի ստուգումն ունի նախազգուշացումներ։ Դրանք չեն կանգնեցնում ուղարկումը։</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Ստուգումը կարդում է նամակն այնպես, ինչպես այն ցուցադրվում է (ցուցակի տեսքով և հիմնական լեզվով): այն չի բացում նամակը փոստային ծրագրերում։ Նախազգուշացումները չեն կանգնեցնում ուղարկումը։</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Դասավորությունը երբեք չի հրապարակվել. ուղարկումը մերժվում է, մինչև այն հրապարակվի։</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Դասավորությունն ունի չհրապարակված փոփոխություններ. ստուգվում և ուղարկվում է հրապարակված վիճակը։</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Դասավորությունն ունի չհրապարակված փոփոխություններ. ուղարկվում է հրապարակված վիճակը։</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Այս հրատարակության դասավորությունը երբեք չի հրապարակվել։ Նախ հրապարակեք այն դասավորության խմբագրիչում։</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin տեսքը չի կարող շրջանակել դասավորությամբ հրատարակություն։ Ընտրեք այլ տեսք։</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Հրատարակության դասավորությունը հնարավոր չեղավ ստեղծել։</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Այս հրատարակությունը դասավորություն չունի։ Նախ ընտրեք «Կազմել բլոկներից»։</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Հրատարակությունը կրկին ցուցադրվում է իր տեսքով։ Նրա դասավորությունը պահպանվում է որպես չօգտագործված նամակի դասավորություն։</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Այս հրատարակությունն ուղարկվել է իր դասավորությամբ. ուղարկված հրատարակությունը պահպանում է իր դասավորությունը։</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML մասը %size բայթ է, ավելի քան %limit. որոշ փոստային ծրագրեր կրճատում են նամակը և մնացածը ցույց տալիս միայն հղման հետևում։</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Այս բլոկը նամակի ցուցադրում չունի և նամակում չի երևում։</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Այս բլոկի պատկերներից մեկն այլընտրանքային տեքստ չունի. պատկերներն արգելափակողները և էկրանի ընթերցիչները դրա փոխարեն ոչինչ չեն ստանում։</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Պատկերը տրված է իր հասցեով, և չափը հայտնի չէ. նամակը ցույց է տալիս այն իր տեղի լայնությամբ, իսկ փոստային ծրագիրը մասշտաբավորում է։</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Հեռացվել է այս բլոկի HTML-ից, քանի որ փոստային ծրագրերը դա չեն կատարում և ցույց չեն տալիս. %list։</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Այս բլոկի HTML-ն ունի style տարրեր կամ դասեր. շատ փոստային ծրագրեր անտեսում են դրանք։ Ներկառուցված ոճերն աշխատում են։</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Այս բլոկի տեքստը նույնն է ցուցակի բոլոր լեզուներով. բլոկի տեքստը թարգմանություն չունի։</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Հրատարակության հոդվածները՝ իր հերթականությամբ (ներառյալ ավազաններից հոդվածները)։</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Հոդվածներ յուրաքանչյուր բաժանորդի հետաքրքրությունների համար՝ լրացվում են ուղարկելիս։</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ցուցադրվում է միայն համապատասխան բաժանորդներին. %condition</translation>
+    </message>
+</context>
 </TS>

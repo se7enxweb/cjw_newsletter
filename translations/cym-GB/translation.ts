@@ -8019,4 +8019,191 @@ Os na wnaethoch anfon y cais hwn, anwybyddwch yr e-bost hwn: ni fydd dim yn newi
         <translation>Cynnig AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Cyfansoddi gyda blociau</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Golygu'r cynllun</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Datgysylltu'r cynllun</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Gwiriad e-bost</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Gwiriad e-bost "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Cynllun</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Rhifyn cynllun</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Wedi'i gyfansoddi o flociau</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Wedi'i rendro gan y croen</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>wedi'i gyhoeddi</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>heb ei gyhoeddi erioed</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>newidiadau heb eu cyhoeddi</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Y rhifyn</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Iawn</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>rhybudd</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Rhybudd</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Rhybuddion</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ble</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>yr e-bost cyfan</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloc %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Darllen mwy</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Maint y rhan HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size o %limit beit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Maint y rhan HTML: %size o %limit beit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Ni chanfu'r gwiriad e-bost ddim.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Mae gan y gwiriad e-bost rybuddion. Nid ydynt yn atal yr anfon.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Mae'r gwiriad yn darllen yr e-bost fel y caiff ei rendro (yng nghroen a phrif iaith y rhestr); nid yw'n ei agor mewn rhaglenni e-bost. Nid yw rhybuddion yn atal anfon.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Ni chyhoeddwyd y cynllun erioed: gwrthodir anfon nes iddo gael ei gyhoeddi.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Mae gan y cynllun newidiadau heb eu cyhoeddi: y cyflwr a gyhoeddwyd sy'n cael ei wirio a'i anfon.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Mae gan y cynllun newidiadau heb eu cyhoeddi: y cyflwr a gyhoeddwyd sy'n cael ei anfon.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Ni chyhoeddwyd cynllun y rhifyn hwn erioed. Cyhoeddwch ef yn y golygydd cynllun yn gyntaf.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Ni all y croen %skin fframio rhifyn cynllun. Dewiswch groen arall.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Nid oedd modd creu cynllun y rhifyn.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Nid oes gan y rhifyn hwn gynllun. Dewiswch "Cyfansoddi gyda blociau" yn gyntaf.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Mae'r rhifyn yn cael ei rendro gan ei groen eto. Cedwir ei gynllun fel cynllun e-bost heb ei ddefnyddio.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Anfonwyd y rhifyn hwn gyda'i gynllun: mae rhifyn a anfonwyd yn cadw ei gynllun.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Mae'r rhan HTML yn %size beit, mwy na %limit: mae rhai rhaglenni e-bost yn torri'r e-bost ac yn dangos y gweddill y tu ôl i ddolen yn unig.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Nid oes gan y bloc hwn rendrad e-bost ac nid yw'n cael ei ddangos yn yr e-bost.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Nid oes gan ddelwedd yn y bloc hwn destun amgen: nid yw darllenwyr sy'n rhwystro delweddau na darllenwyr sgrin yn cael dim yn ei lle.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Rhoddir y ddelwedd drwy ei chyfeiriad ac nid yw ei maint yn hysbys: mae'r e-bost yn ei dangos ar led ei lle ac mae'r rhaglen e-bost yn ei graddio.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Wedi'i dynnu o HTML y bloc hwn, gan nad yw rhaglenni e-bost yn ei redeg na'i ddangos: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Mae gan HTML y bloc hwn elfennau style neu ddosbarthiadau: mae sawl rhaglen e-bost yn eu hanwybyddu. Mae arddulliau mewnol yn gweithio.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Mae testun y bloc hwn yr un fath ym mhob iaith y rhestr: nid oes cyfieithiad i destun blociau.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Erthyglau'r rhifyn, yn ei drefn (gan gynnwys erthyglau o gronfeydd).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Yr erthyglau ar gyfer diddordebau pob tanysgrifiwr, wedi'u llenwi pan anfonir yr e-bost.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Dim ond i danysgrifwyr sy'n cyfateb y'i dangosir: %condition</translation>
+    </message>
+</context>
 </TS>

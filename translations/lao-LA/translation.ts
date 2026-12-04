@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>ຂໍ້ສະເໜີຈາກ AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ສ້າງດ້ວຍບລັອກ</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>ແກ້ໄຂໂຄງຮ່າງ</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>ແຍກໂຄງຮ່າງ</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ກວດອີເມວ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>ກວດອີເມວ "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>ໂຄງຮ່າງ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>ສະບັບແບບໂຄງຮ່າງ</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ສ້າງຈາກບລັອກ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>ສະແດງໂດຍສກິນ</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ເຜີຍແຜ່ແລ້ວ</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ບໍ່ເຄີຍເຜີຍແຜ່</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ການປ່ຽນແປງທີ່ຍັງບໍ່ເຜີຍແຜ່</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ສະບັບ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ຕົກລົງ</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ຄຳເຕືອນ</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ຄຳເຕືອນ</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>ຄຳເຕືອນ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ບ່ອນໃດ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ອີເມວທັງໝົດ</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ບລັອກ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>ອ່ານຕໍ່</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>ຂະໜາດຂອງສ່ວນ HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ຈາກ %limit ໄບຕ໌</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>ຂະໜາດຂອງສ່ວນ HTML: %size ຈາກ %limit ໄບຕ໌.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ການກວດອີເມວບໍ່ພົບຫຍັງ.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>ການກວດອີເມວມີຄຳເຕືອນ. ຄຳເຕືອນບໍ່ຢຸດການສົ່ງ.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>ການກວດຈະອ່ານອີເມວຕາມທີ່ສະແດງຜົນ (ໃນສກິນ ແລະ ພາສາຫຼັກຂອງລາຍການ); ມັນບໍ່ເປີດໃນໂປຣແກຣມອີເມວ. ຄຳເຕືອນບໍ່ຢຸດການສົ່ງ.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ໂຄງຮ່າງບໍ່ເຄີຍເຜີຍແຜ່: ການສົ່ງຈະຖືກປະຕິເສດຈົນກວ່າຈະເຜີຍແຜ່.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>ໂຄງຮ່າງມີການປ່ຽນແປງທີ່ຍັງບໍ່ເຜີຍແຜ່: ສະຖານະທີ່ເຜີຍແຜ່ແລ້ວຈະຖືກກວດ ແລະ ສົ່ງ.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>ໂຄງຮ່າງມີການປ່ຽນແປງທີ່ຍັງບໍ່ເຜີຍແຜ່: ສະຖານະທີ່ເຜີຍແຜ່ແລ້ວຈະຖືກສົ່ງ.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ໂຄງຮ່າງຂອງສະບັບນີ້ບໍ່ເຄີຍເຜີຍແຜ່. ກະລຸນາເຜີຍແຜ່ໃນຕົວແກ້ໄຂໂຄງຮ່າງກ່ອນ.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ສກິນ %skin ບໍ່ສາມາດໃສ່ກອບສະບັບແບບໂຄງຮ່າງໄດ້. ກະລຸນາເລືອກສກິນອື່ນ.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ບໍ່ສາມາດສ້າງໂຄງຮ່າງຂອງສະບັບໄດ້.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ສະບັບນີ້ບໍ່ມີໂຄງຮ່າງ. ກະລຸນາເລືອກ "ສ້າງດ້ວຍບລັອກ" ກ່ອນ.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ສະບັບນີ້ກັບມາສະແດງໂດຍສກິນຂອງມັນ. ໂຄງຮ່າງຂອງມັນຈະຖືກເກັບໄວ້ເປັນໂຄງຮ່າງອີເມວທີ່ບໍ່ໄດ້ໃຊ້.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>ສະບັບນີ້ຖືກສົ່ງພ້ອມໂຄງຮ່າງຂອງມັນ: ສະບັບທີ່ສົ່ງແລ້ວຈະຮັກສາໂຄງຮ່າງໄວ້.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>ສ່ວນ HTML ມີ %size ໄບຕ໌, ຫຼາຍກວ່າ %limit: ບາງໂປຣແກຣມອີເມວຈະຕັດອີເມວ ແລະ ສະແດງສ່ວນທີ່ເຫຼືອຫຼັງລິ້ງເທົ່ານັ້ນ.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ບລັອກນີ້ບໍ່ມີຮູບແບບສຳລັບອີເມວ ແລະ ບໍ່ສະແດງໃນອີເມວ.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ຮູບພາບໃນບລັອກນີ້ບໍ່ມີຂໍ້ຄວາມແທນ: ຜູ້ທີ່ບລັອກຮູບພາບ ແລະ ໂປຣແກຣມອ່ານໜ້າຈໍຈະບໍ່ໄດ້ຮັບຫຍັງແທນ.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>ຮູບພາບລະບຸດ້ວຍທີ່ຢູ່ ແລະ ບໍ່ຮູ້ຂະໜາດ: ອີເມວຈະສະແດງຕາມຄວາມກວ້າງຂອງບ່ອນ ແລະ ໂປຣແກຣມອີເມວຈະປັບຂະໜາດ.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>ລຶບອອກຈາກ HTML ຂອງບລັອກນີ້, ເພາະໂປຣແກຣມອີເມວບໍ່ແລ່ນ ຫຼື ບໍ່ສະແດງມັນ: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ຂອງບລັອກນີ້ມີອົງປະກອບ style ຫຼື ຄລາສ: ຫຼາຍໂປຣແກຣມອີເມວບໍ່ສົນໃຈພວກມັນ. ສະໄຕລ໌ແບບອິນລາຍໃຊ້ໄດ້.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>ຂໍ້ຄວາມຂອງບລັອກນີ້ຄືກັນໃນທຸກພາສາຂອງລາຍການ: ຂໍ້ຄວາມບລັອກບໍ່ມີການແປ.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ບົດຄວາມຂອງສະບັບ, ຕາມລຳດັບຂອງມັນ (ລວມບົດຄວາມຈາກພູລ).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>ບົດຄວາມຕາມຄວາມສົນໃຈຂອງຜູ້ສະໝັກຮັບແຕ່ລະຄົນ, ເຕີມເມື່ອສົ່ງ.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>ສະແດງສະເພາະຜູ້ສະໝັກຮັບທີ່ກົງກັນ: %condition</translation>
+    </message>
+</context>
 </TS>

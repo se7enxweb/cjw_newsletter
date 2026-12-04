@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>קי־פֿאָרשלאָג</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>צונויפֿשטעלן פֿון בלאָקן</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>רעדאַקטירן דעם אויסלייג</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>אָפּבינדן דעם אויסלייג</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>בריוו־קאָנטראָל</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>בריוו־קאָנטראָל פֿון „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>אויסלייג</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>אויסגאַבע מיט אויסלייג</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>צונויפֿגעשטעלט פֿון בלאָקן</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>אויסגעשטעלט דורכן אויסזען</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>פֿאַרעפֿנטלעכט</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>קיין מאָל ניט פֿאַרעפֿנטלעכט</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>ניט־פֿאַרעפֿנטלעכטע ענדערונגען</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>די אויסגאַבע</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>גוט</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>וואָרנונג</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>וואָרנונג</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>וואָרנונגען</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>וווּ</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>דער גאַנצער בריוו</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>בלאָק %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>לייענט ווײַטער</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>גרייס פֿונעם HTML־טייל</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size פֿון %limit בײַטן</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>גרייס פֿונעם HTML־טייל: %size פֿון %limit בײַטן.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>די בריוו־קאָנטראָל האָט גאָרנישט געפֿונען.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>די בריוו־קאָנטראָל האָט וואָרנונגען. זיי שטעלן ניט אָפּ דאָס שיקן.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>די קאָנטראָל לייענט דעם בריוו ווי ער ווערט אויסגעשטעלט (אינעם אויסזען און אין דער הויפּט־שפּראַך פֿון דער רשימה); זי עפֿנט אים ניט אין בריוו־פּראָגראַמען. וואָרנונגען שטעלן ניט אָפּ אַ שיקונג.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>דער אויסלייג איז קיין מאָל ניט פֿאַרעפֿנטלעכט געוואָרן: אַ שיקונג ווערט אָפּגעוואָרפֿן ביז ער ווערט פֿאַרעפֿנטלעכט.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>דער אויסלייג האָט ניט־פֿאַרעפֿנטלעכטע ענדערונגען: דער פֿאַרעפֿנטלעכטער צושטאַנד ווערט קאָנטראָלירט און געשיקט.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>דער אויסלייג האָט ניט־פֿאַרעפֿנטלעכטע ענדערונגען: דער פֿאַרעפֿנטלעכטער צושטאַנד ווערט געשיקט.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>דער אויסלייג פֿון דער אויסגאַבע איז קיין מאָל ניט פֿאַרעפֿנטלעכט געוואָרן. פֿאַרעפֿנטלעכט אים פֿריִער אינעם אויסלייג־רעדאַקטאָר.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>דאָס אויסזען %skin קען ניט אײַנראַמען אַן אויסגאַבע מיט אויסלייג. קלײַבט אויס אַן אַנדער אויסזען.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>מען האָט ניט געקענט שאַפֿן דעם אויסלייג פֿון דער אויסגאַבע.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>די אויסגאַבע האָט ניט קיין אויסלייג. קלײַבט פֿריִער אויס „צונויפֿשטעלן פֿון בלאָקן“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>די אויסגאַבע ווערט ווידער אויסגעשטעלט דורך איר אויסזען. איר אויסלייג ווערט אָפּגעהיט ווי אַן אומגענוצטער בריוו־אויסלייג.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>די אויסגאַבע איז געשיקט געוואָרן מיט איר אויסלייג: אַ געשיקטע אויסגאַבע היט אָפּ איר אויסלייג.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>דער HTML־טייל האָט %size בײַטן, מער ווי %limit: עטלעכע בריוו־פּראָגראַמען שנײַדן דעם בריוו און ווײַזן דאָס איבעריקע נאָר הינטער אַ לינק.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>דער בלאָק האָט ניט קיין בריוו־אויסשטעלונג און ווערט ניט געוויזן אינעם בריוו.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>אַ בילד אין דעם בלאָק האָט ניט קיין אַלטערנאַטיוון טעקסט: ווער עס בלאָקירט בילדער און ווער עס ניצט אַן עקראַן־לייענער באַקומט גאָרנישט אויף זײַן אָרט.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>דאָס בילד איז געגעבן דורך זײַן אַדרעס און זײַן גרייס איז ניט באַקאַנט: דער בריוו ווײַזט עס אין דער ברייט פֿון זײַן אָרט און די בריוו־פּראָגראַם פֿאַרגרעסערט אָדער פֿאַרקלענערט עס.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>אַוועקגענומען פֿונעם HTML פֿון דעם בלאָק, ווײַל בריוו־פּראָגראַמען פֿירן עס ניט אויס און ווײַזן עס ניט: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>דער HTML פֿון דעם בלאָק האָט style־עלעמענטן אָדער קלאַסן: עטלעכע בריוו־פּראָגראַמען איגנאָרירן זיי. אינליין־סטילן אַרבעטן.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>דער טעקסט פֿון דעם בלאָק איז דער זעלביקער אין יעדער שפּראַך פֿון דער רשימה: בלאָק־טעקסט האָט ניט קיין איבערזעצונג.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>די אַרטיקלען פֿון דער אויסגאַבע, אין איר סדר (אַרײַנגערעכנט אַרטיקלען פֿון פּולן).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>די אַרטיקלען פֿאַר די אינטערעסן פֿון יעדן אַבאָנענט, אָנגעפֿילט בײַם שיקן.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>געוויזן נאָר צו אַבאָנענטן וואָס פּאַסן: %condition</translation>
+    </message>
+</context>
 </TS>

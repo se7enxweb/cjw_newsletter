@@ -8019,4 +8019,191 @@ Idan ba ku ne kuka aika wannan buƙatar ba, ku yi watsi da wannan saƙo: babu ab
         <translation>Shawarar AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Tsara da tubali</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Gyara shimfiɗa</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Raba shimfiɗa</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Duba wasiƙa</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Duba wasiƙar "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Shimfiɗa</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Fitowa mai shimfiɗa</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>An tsara da tubali</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Fata ce ke nuna shi</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>an wallafa</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ba a taɓa wallafawa ba</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>canje-canjen da ba a wallafa ba</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Fitowar</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>To</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>gargaɗi</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Gargaɗi</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Gargaɗi</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ina</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>dukkan wasiƙar</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Toshe %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Ƙara karantawa</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Girman ɓangaren HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size cikin baiti %limit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Girman ɓangaren HTML: %size cikin baiti %limit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Duba wasiƙa bai sami komai ba.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Duba wasiƙa yana da gargaɗi. Ba sa dakatar da aikawa.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Binciken yana karanta wasiƙar yadda ake nuna ta (a cikin fata da babban harshen jerin); ba ya buɗe ta a cikin shirye-shiryen imel. Gargaɗi ba sa dakatar da aikawa.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Ba a taɓa wallafa shimfiɗar ba: ana ƙin aikawa har sai an wallafa ta.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Shimfiɗar tana da canje-canjen da ba a wallafa ba: ana duba yanayin da aka wallafa kuma a aika shi.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Shimfiɗar tana da canje-canjen da ba a wallafa ba: ana aika yanayin da aka wallafa.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Ba a taɓa wallafa shimfiɗar wannan fitowa ba. Ku wallafa ta tukuna a editan shimfiɗa.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Fata %skin ba za ta iya ƙera fitowa mai shimfiɗa ba. Zaɓi wata fata.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Ba a iya ƙirƙirar shimfiɗar fitowar ba.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Wannan fitowa ba ta da shimfiɗa. Zaɓi "Tsara da tubali" tukuna.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Fatar fitowar ce ke sake nuna ta. Ana ajiye shimfiɗarta a matsayin shimfiɗar wasiƙa da ba a amfani da ita.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>An aika wannan fitowa tare da shimfiɗarta: fitowar da aka aika tana riƙe da shimfiɗarta.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Ɓangaren HTML baiti %size ne, fiye da %limit: wasu shirye-shiryen imel suna yanke wasiƙar kuma suna nuna sauran a bayan mahaɗi kawai.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Wannan toshe ba shi da kamannin wasiƙa kuma ba a nuna shi a wasiƙar.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Wani hoto na wannan toshe ba shi da madadin rubutu: masu toshe hotuna da masu karanta allo ba sa samun komai a madadinsa.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>An ba da hoton ta adireshinsa kuma ba a san girmansa ba: wasiƙar tana nuna shi a faɗin wurinsa kuma shirin imel yana daidaita girmansa.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>An cire daga HTML na wannan toshe, domin shirye-shiryen imel ba sa gudanar da shi ko nuna shi: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML na wannan toshe yana da abubuwan style ko azuzuwa: shirye-shiryen imel da yawa suna watsi da su. Salon cikin layi suna aiki.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Rubutun wannan toshe iri ɗaya ne a kowane harshe na jerin: rubutun toshe ba shi da fassara.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Labaran fitowar, bisa tsarinta (har da labarai daga tafkuna).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Labarai don abubuwan sha'awar kowane mai rajista, ana cike su lokacin aika wasiƙar.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ana nunawa ga masu rajista da suka dace kawai: %condition</translation>
+    </message>
+</context>
 </TS>

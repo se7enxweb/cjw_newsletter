@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Πρόταση ΤΝ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Σύνθεση με μπλοκ</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Επεξεργασία διάταξης</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Αποσύνδεση διάταξης</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Έλεγχος μηνύματος</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Έλεγχος μηνύματος «%name»</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Διάταξη</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Τεύχος με διάταξη</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Συντεθειμένο από μπλοκ</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Αποδίδεται από το θέμα εμφάνισης</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>δημοσιευμένη</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>δεν δημοσιεύτηκε ποτέ</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>μη δημοσιευμένες αλλαγές</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Το τεύχος</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>προειδοποίηση</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Προειδοποίηση</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Προειδοποιήσεις</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Πού</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>όλο το μήνυμα</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Μπλοκ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Διαβάστε περισσότερα</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Μέγεθος του τμήματος HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size από %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Μέγεθος του τμήματος HTML: %size από %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Ο έλεγχος μηνύματος δεν βρήκε τίποτα.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Ο έλεγχος μηνύματος έχει προειδοποιήσεις. Δεν σταματούν την αποστολή.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Ο έλεγχος διαβάζει το μήνυμα όπως αποδίδεται (στο θέμα εμφάνισης και την κύρια γλώσσα της λίστας)· δεν το ανοίγει σε προγράμματα αλληλογραφίας. Οι προειδοποιήσεις δεν σταματούν μια αποστολή.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Η διάταξη δεν δημοσιεύτηκε ποτέ: η αποστολή απορρίπτεται μέχρι να δημοσιευτεί.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Η διάταξη έχει μη δημοσιευμένες αλλαγές: ελέγχεται και αποστέλλεται η δημοσιευμένη κατάσταση.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Η διάταξη έχει μη δημοσιευμένες αλλαγές: αποστέλλεται η δημοσιευμένη κατάσταση.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Η διάταξη αυτού του τεύχους δεν δημοσιεύτηκε ποτέ. Δημοσιεύστε την πρώτα στον επεξεργαστή διάταξης.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Το θέμα εμφάνισης %skin δεν μπορεί να πλαισιώσει τεύχος με διάταξη. Επιλέξτε άλλο θέμα εμφάνισης.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Δεν ήταν δυνατή η δημιουργία της διάταξης του τεύχους.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Αυτό το τεύχος δεν έχει διάταξη. Επιλέξτε πρώτα «Σύνθεση με μπλοκ».</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Το τεύχος αποδίδεται ξανά από το θέμα εμφάνισής του. Η διάταξή του διατηρείται ως αχρησιμοποίητη διάταξη μηνύματος.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Αυτό το τεύχος στάλθηκε με τη διάταξή του: ένα σταλμένο τεύχος διατηρεί τη διάταξή του.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Το τμήμα HTML έχει %size byte, περισσότερα από %limit: ορισμένα προγράμματα αλληλογραφίας κόβουν το μήνυμα και δείχνουν το υπόλοιπο μόνο πίσω από έναν σύνδεσμο.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Αυτό το μπλοκ δεν έχει απόδοση για μήνυμα και δεν εμφανίζεται στο μήνυμα.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Μια εικόνα αυτού του μπλοκ δεν έχει εναλλακτικό κείμενο: όσοι αποκλείουν τις εικόνες και οι αναγνώστες οθόνης δεν παίρνουν τίποτα στη θέση της.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Η εικόνα δίνεται από τη διεύθυνσή της και το μέγεθός της δεν είναι γνωστό: το μήνυμα τη δείχνει στο πλάτος της θέσης της και το πρόγραμμα αλληλογραφίας την κλιμακώνει.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Αφαιρέθηκε από το HTML αυτού του μπλοκ, επειδή τα προγράμματα αλληλογραφίας δεν το εκτελούν ούτε το δείχνουν: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Το HTML αυτού του μπλοκ έχει στοιχεία style ή κλάσεις: πολλά προγράμματα αλληλογραφίας τα αγνοούν. Τα ενσωματωμένα στυλ λειτουργούν.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Το κείμενο αυτού του μπλοκ είναι ίδιο σε κάθε γλώσσα της λίστας: το κείμενο των μπλοκ δεν έχει μετάφραση.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Τα άρθρα του τεύχους, με τη σειρά του (μαζί με άρθρα από δεξαμενές).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Τα άρθρα για τα ενδιαφέροντα κάθε συνδρομητή, συμπληρώνονται κατά την αποστολή.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Εμφανίζεται μόνο στους συνδρομητές που ταιριάζουν: %condition</translation>
+    </message>
+</context>
 </TS>

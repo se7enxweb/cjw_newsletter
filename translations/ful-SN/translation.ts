@@ -8019,4 +8019,191 @@ So wanaa an nelli ɗaɓɓitgol ngoo, jaɓu iimeel ndee ko alaa: alaa ko wayloo.<
         <translation>Miijo AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Tolnu e bloc-ji</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Taƴto tolno</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Seerndu tolno</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Ƴeewndo bataake</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Ƴeewndo bataake "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Tolno</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Yaltannde jogiinde tolno</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Tolnaaɗe e bloc-ji</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Mbaydi nde hollata ɗum</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>saakaama</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>saakaaka abada</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>waylooji ɗi saakaaka</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Yaltannde ndee</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ɗum moƴƴii</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>jeertinol</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Jeertinol</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Jeertine</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Hol to</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>bataake kaa fof</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloc %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Jangu goɗɗum</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Mawnude geɗal HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size e nder %limit bayt</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Mawnude geɗal HTML: %size e nder %limit bayt.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Ƴeewndo bataake heɓaani hay huunde.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Ƴeewndo bataake ina jogii jeertine. Ɗi ndartintaa neldagol.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Ƴeewndo ngo ina janngoo bataake kaa no hollirta (e mbaydi e ɗemngal mawngal doggol ngol); ngo uddittaa ka e porogaraamuuji iimeel. Jeertine ndartintaa neldagol.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Tolno ngo saakaaka abada: neldagol ina salee haa saakee.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Tolno ngo ina jogii waylooji ɗi saakaaka: ngonka saakaaɗo ko ƴeewetee e neldee.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Tolno ngo ina jogii waylooji ɗi saakaaka: ngonka saakaaɗo ko neldetee.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Tolno yaltannde ndee saakaaka abada. Adan saakaade ngo e taƴtorde tolno.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Mbaydi %skin waawaa huɓɓude yaltannde jogiinde tolno. Suɓo mbaydi goɗndi.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Tolno yaltannde ndee waawaa soseede.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Yaltannde ndee alaa tolno. Adan suɓaade "Tolnu e bloc-ji".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Mbaydi mum hollata yaltannde ndee kadi. Tolno mum ina mardee no tolno bataake mo kuutorteeko.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Yaltannde ndee neldaama e tolno mum: yaltannde neldaande ina marda tolno mum.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Geɗal HTML ko bayt %size, ina ɓuri %limit: won porogaraamuuji iimeel ina taƴa bataake kaa, ina holla heddiiɗe ɗee tan caggal jokkol.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bloc oo alaa mbaydi bataake, hollaaka e bataake kaa.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Natal e nder bloc oo alaa binndol lomtingol: ɓe haɗata nate e janngooji yaynirde heɓataa hay huunde e nokku mum.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Natal ngal hokkaama e ñiiɓirde mum, mawnude mum anndaaka: bataake kaa ina holla ngal e njaajeendi nokku mum, porogaraam iimeel ina waylita mawnude mum.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Ittaama e HTML bloc oo, sabu porogaraamuuji iimeel ɗi njaɓɓintaa ɗum, ɗi kollataa ɗum: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML bloc oo ina jogii geɗe style walla klaasuuji: porogaraamuuji iimeel keewɗi ina accita ɗi. Mbaydiiji nder diidol ina golla.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Binndol bloc oo ko gootol e ɗemɗe doggol ngol fof: binndol bloc alaa firo.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Winndannde yaltannde ndee, e jokkondiral mum (e winndannde iwnde e ndiyamji).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Winndannde ngam ɗaɓɓitaaji tokkitoowo kala, ina keewnee nde bataake neldetee.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ina hollee tokkitooɓe hawrooɓe tan: %condition</translation>
+    </message>
+</context>
 </TS>

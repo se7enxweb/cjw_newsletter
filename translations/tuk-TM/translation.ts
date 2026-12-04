@@ -8019,4 +8019,191 @@ Eger bu haýyşy siz ibermedik bolsaňyz, bu hata üns bermäň: hiç zat üýtg
         <translation>EA teklibi</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Bloklardan düz</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Maketi üýtget</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Maketi aýyr</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Hatyň barlagy</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" hatynyň barlagy</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Maket</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Maketli çykarylyş</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Bloklardan düzülen</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Daşky görnüş arkaly görkezilýär</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>neşir edildi</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>hiç haçan neşir edilmedi</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>neşir edilmedik üýtgeşmeler</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Çykarylyş</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Bolýar</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>duýduryş</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Duýduryş</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Duýduryşlar</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Nirede</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>bütin hat</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Dowamyny oka</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML böleginiň ölçegi</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit baýt</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML böleginiň ölçegi: %size / %limit baýt.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Hatyň barlagy hiç zat tapmady.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Hatyň barlagynda duýduryşlar bar. Olar iberişi saklamaýar.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Barlag haty nähili döredilýän bolsa şeýle okaýar (sanawyň daşky görnüşinde we esasy dilinde); ony poçta programmalarynda açmaýar. Duýduryşlar iberişi saklamaýar.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Maket hiç haçan neşir edilmedi: neşir edilýänçä iberiş ret edilýär.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Maketde neşir edilmedik üýtgeşmeler bar: neşir edilen ýagdaý barlanýar we iberilýär.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Maketde neşir edilmedik üýtgeşmeler bar: neşir edilen ýagdaý iberilýär.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Bu çykarylyşyň maketi hiç haçan neşir edilmedi. Ilki ony maket redaktorynda neşir ediň.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>%skin daşky görnüşi maketli çykarylyşy çarçuwa salyp bilmeýär. Başga daşky görnüş saýlaň.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Çykarylyşyň maketini döredip bolmady.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Bu çykarylyşyň maketi ýok. Ilki "Bloklardan düz" saýlaň.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Çykarylyş ýene öz daşky görnüşi arkaly görkezilýär. Onuň maketi ulanylmaýan hat maketi hökmünde saklanýar.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Bu çykarylyş öz maketi bilen iberildi: iberilen çykarylyş öz maketini saklaýar.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML bölegi %size baýt, %limit-den köp: käbir poçta programmalary haty gysgaldýar we galanyny diňe salgylanmanyň aňyrsynda görkezýär.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Bu blogyň hatdaky görnüşi ýok we hatda görkezilmeýär.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Bu blokdaky suratyň alternatiw teksti ýok: suratlary petikleýänler we ekran okaýjylar onuň ýerine hiç zat almaýar.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Surat salgysy arkaly berlen we ölçegi belli däl: hat ony öz ýeriniň giňliginde görkezýär, poçta programmasy bolsa masştablaýar.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Poçta programmalary ony ýerine ýetirmeýändigi we görkezmeýändigi sebäpli bu blogyň HTML-inden aýryldy: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Bu blogyň HTML-inde style elementleri ýa-da synplar bar: köp poçta programmalary olary äsgermeýär. Içerki stiller işleýär.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Bu blogyň teksti sanawyň ähli dillerinde birmeňzeş: blok tekstiniň terjimesi ýok.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Çykarylyşyň makalalary, öz tertibinde (howuzlardaky makalalar bilen).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Her abunaçynyň gyzyklanmalaryna laýyk makalalar, iberilende doldurylýar.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Diňe laýyk gelýän abunaçylara görkezilýär: %condition</translation>
+    </message>
+</context>
 </TS>

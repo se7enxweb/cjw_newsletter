@@ -426,6 +426,22 @@ class Createoutput extends \Exponential\Runnable\Command
         \CjwNewsletterRendering::prepareTemplate( $tpl, $contentObject, $skinName, $renderLanguage !== '' ? $renderLanguage : $locale, $urlArray );
         $plainTextSkin = \CjwNewsletterRendering::skinTextFormat( $skinName ) === 'plain';
 
+        // 5.2.0: a layout edition is drawn by the skin's layout frame with the edition's blocks inside (their text
+        // part is plain text); a classic edition, or any edition without explayouts, by the skin's templates
+        $layoutRow = \CjwNewsletterLayoutOutput::layoutOf( $objectId );
+        $templateSet = \CjwNewsletterLayoutOutput::templateSet( $layoutRow !== null && \CjwNewsletterRendering::layoutSkinExists( $skinName ),
+                                                                \CjwNewsletterLayoutOutput::available() );
+        $layoutSummary = null;
+        if ( $templateSet === 'layout' )
+        {
+            $rendered = \CjwNewsletterLayoutOutput::render( $layoutRow, $tpl, \CjwNewsletterRendering::skinSettings( $skinName ),
+                                                            $renderLanguage !== '' ? $renderLanguage : $locale );
+            $tpl->setVariable( 'newsletter_layout_html', $rendered['html'] );
+            $tpl->setVariable( 'newsletter_layout_text', $rendered['text'] );
+            $layoutSummary = \CjwNewsletterLayoutOutput::summary( $rendered );
+            $plainTextSkin = true;
+        }
+        $skinTemplates = \CjwNewsletterLayoutOutput::templates( $skinName, $templateSet );
 
         switch( $outputFormatId )
         {
@@ -434,7 +450,7 @@ class Createoutput extends \Exponential\Runnable\Command
             case \CjwNewsletterSubscription::OUTPUT_FORMAT_HTML :
             {
                 // textpart (a skin with TextFormat=plain writes the text part itself, with the plaintext views)
-                $template = 'design:newsletter/skin/'.$skinName.'/outputformat/text.tpl';
+                $template = $skinTemplates['text'];
                 $content = $tpl->fetch( $template );
                 if ( $plainTextSkin )
                 {
@@ -447,7 +463,7 @@ class Createoutput extends \Exponential\Runnable\Command
                 }
                 $newsletterEditionContent['text'] = $content;
                 // htmlpart
-                $template = 'design:newsletter/skin/'.$skinName.'/outputformat/html.tpl';
+                $template = $skinTemplates['html'];
                 $content = $tpl->fetch( $template );
                 $content = generateAbsoluteLinks( $content, $urlArray );
                 $newsletterEditionContent['html'] = $content;
@@ -462,7 +478,7 @@ class Createoutput extends \Exponential\Runnable\Command
             // text 1
             case \CjwNewsletterSubscription::OUTPUT_FORMAT_TEXT :
             {
-                $template = 'design:newsletter/skin/'.$skinName.'/outputformat/text.tpl';
+                $template = $skinTemplates['text'];
                 $content = $tpl->fetch( $template );
 
                 if ( $plainTextSkin )
@@ -525,6 +541,9 @@ class Createoutput extends \Exponential\Runnable\Command
                                );
 
         $outputArray = array_merge( $outputArray, $urlArray );
+        // 5.2.0: what the mail check of a layout edition needs (left-out blocks, filtered HTML); not stored with a send
+        if ( $layoutSummary !== null )
+            $outputArray['layout'] = $layoutSummary;
 
         //serialize( $ini );
         $cli->output( serialize( $outputArray ) );

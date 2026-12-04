@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Предлог од ВИ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Состави од блокови</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Уреди го распоредот</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Одвој го распоредот</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Проверка на пораката</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Проверка на пораката „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Распоред</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Издание со распоред</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Составено од блокови</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Прикажано со изгледот</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>објавено</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>никогаш не е објавено</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>необјавени промени</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Изданието</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Во ред</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>предупредување</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Предупредување</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Предупредувања</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Каде</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>целата порака</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Блок %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Прочитај повеќе</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Големина на HTML-делот</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size од %limit бајти</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Големина на HTML-делот: %size од %limit бајти.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Проверката на пораката не најде ништо.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Проверката на пораката има предупредувања. Тие не го запираат испраќањето.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Проверката ја чита пораката онака како што се прикажува (во изгледот и главниот јазик на листата); не ја отвора во програми за е-пошта. Предупредувањата не го запираат испраќањето.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Распоредот никогаш не е објавен: испраќањето се одбива додека не биде.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Распоредот има необјавени промени: се проверува и се испраќа објавената состојба.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Распоредот има необјавени промени: се испраќа објавената состојба.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Распоредот на ова издание никогаш не е објавен. Прво објавете го во уредникот на распореди.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Изгледот %skin не може да врамни издание со распоред. Изберете друг изглед.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Распоредот на изданието не можеше да се создаде.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ова издание нема распоред. Прво изберете „Состави од блокови“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Изданието повторно се прикажува со својот изглед. Неговиот распоред се чува како некористен распоред за е-пошта.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ова издание е испратено со својот распоред: испратено издание го задржува својот распоред.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-делот има %size бајти, повеќе од %limit: некои програми за е-пошта ја скратуваат пораката и остатокот го покажуваат само зад врска.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Овој блок нема приказ за е-пошта и не се покажува во пораката.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Слика во овој блок нема алтернативен текст: тие што блокираат слики и читачите на екран не добиваат ништо на нејзино место.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Сликата е зададена со адресата и нејзината големина не е позната: пораката ја прикажува во ширината на нејзиното место, а програмата за е-пошта ја скалира.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Отстрането од HTML на овој блок, бидејќи програмите за е-пошта не го извршуваат и не го прикажуваат: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML на овој блок има елементи style или класи: многу програми за е-пошта ги игнорираат. Вградените стилови работат.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Текстот на овој блок е ист на сите јазици на листата: текстот на блоковите нема превод.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Статиите на изданието, по неговиот редослед (вклучувајќи статии од базени).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Статиите според интересите на секој претплатник, внесени при испраќањето.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Се прикажува само на соодветните претплатници: %condition</translation>
+    </message>
+</context>
 </TS>

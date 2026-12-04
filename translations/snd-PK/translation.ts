@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>اي آءِ تجويز</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>بلاڪن سان ٺاهيو</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>لي آئوٽ ۾ ترميم ڪريو</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>لي آئوٽ الڳ ڪريو</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>ميل جي جانچ</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name" جي ميل جانچ</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>لي آئوٽ</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>لي آئوٽ وارو ايڊيشن</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>بلاڪن مان ٺهيل</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>اسڪن ذريعي رينڊر ٿيل</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>شايع ٿيل</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ڪڏهن به شايع نه ٿيو</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>اڻ شايع ٿيل تبديليون</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>ايڊيشن</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ٺيڪ آهي</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>خبرداري</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>خبرداري</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>خبرداريون</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ڪٿي</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>سڄي ميل</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>بلاڪ %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>وڌيڪ پڙهو</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML حصي جي ماپ</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit مان %size بائيٽ</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML حصي جي ماپ: %limit مان %size بائيٽ.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ميل جي جانچ کي ڪجهه نه مليو.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>ميل جي جانچ ۾ خبرداريون آهن. اهي موڪل نٿيون روڪين.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>جانچ ميل کي ائين پڙهي ٿي جيئن اها رينڊر ٿئي ٿي (فهرست جي اسڪن ۽ مکيه ٻولي ۾)؛ اها ان کي ميل پروگرامن ۾ نٿي کولي. خبرداريون موڪل نٿيون روڪين.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>لي آئوٽ ڪڏهن به شايع نه ٿيو: شايع ٿيڻ تائين موڪل رد ڪئي وڃي ٿي.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>لي آئوٽ ۾ اڻ شايع ٿيل تبديليون آهن: شايع ٿيل حالت جانچي ۽ موڪلي وڃي ٿي.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>لي آئوٽ ۾ اڻ شايع ٿيل تبديليون آهن: شايع ٿيل حالت موڪلي وڃي ٿي.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>هن ايڊيشن جو لي آئوٽ ڪڏهن به شايع نه ٿيو. پهريان ان کي لي آئوٽ ايڊيٽر ۾ شايع ڪريو.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>اسڪن %skin لي آئوٽ واري ايڊيشن کي فريم نٿي ڪري سگهي. ٻي اسڪن چونڊيو.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ايڊيشن جو لي آئوٽ ٺاهي نه سگهيو.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>هن ايڊيشن جو ڪو لي آئوٽ ناهي. پهريان "بلاڪن سان ٺاهيو" چونڊيو.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>ايڊيشن وري پنهنجي اسڪن ذريعي رينڊر ٿئي ٿو. ان جو لي آئوٽ اڻ استعمال ٿيل ميل لي آئوٽ طور رکيو وڃي ٿو.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>هي ايڊيشن پنهنجي لي آئوٽ سان موڪليو ويو: موڪليل ايڊيشن پنهنجو لي آئوٽ رکي ٿو.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML حصو %size بائيٽ آهي، %limit کان وڌيڪ: ڪي ميل پروگرام ميل ڪٽي ڇڏيندا آهن ۽ باقي رڳو هڪ لنڪ جي پويان ڏيکاريندا آهن.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>هن بلاڪ جي ڪا ميل شڪل ناهي ۽ اهو ميل ۾ نٿو ڏيکاريو وڃي.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>هن بلاڪ جي هڪ تصوير جو ڪو متبادل متن ناهي: تصويرون روڪيندڙن ۽ اسڪرين ريڊر کي ان جي جاءِ تي ڪجهه نٿو ملي.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>تصوير پنهنجي پتي سان ڏنل آهي ۽ ان جي ماپ معلوم ناهي: ميل ان کي ان جي جاءِ جي ويڪر ۾ ڏيکاري ٿي ۽ ميل پروگرام ان کي اسڪيل ڪري ٿو.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>هن بلاڪ جي HTML مان هٽايو ويو، ڇاڪاڻ ته ميل پروگرام ان کي نه هلائين ٿا نه ڏيکارين ٿا: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>هن بلاڪ جي HTML ۾ style عنصر يا ڪلاس آهن: ڪيترائي ميل پروگرام انهن کي نظرانداز ڪن ٿا. ان لائن اسٽائل ڪم ڪن ٿا.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>هن بلاڪ جو متن فهرست جي هر ٻولي ۾ ساڳيو آهي: بلاڪ متن جو ڪو ترجمو ناهي.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>ايڊيشن جا مضمون، ان جي ترتيب ۾ (پولز جا مضمون شامل).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>هر ميمبر جي دلچسپين لاءِ مضمون، ميل موڪلڻ وقت ڀريا وڃن ٿا.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>رڳو ملندڙ ميمبرن کي ڏيکاريو وڃي ٿو: %condition</translation>
+    </message>
+</context>
 </TS>

@@ -8019,4 +8019,191 @@ Ako niste poslali ovaj zahtjev, zanemarite ovu poruku: ništa se ne mijenja.</tr
         <translation>Prijedlog VI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Složi od blokova</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Uredi raspored</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Odvoji raspored</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Provjera poruke</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Provjera poruke „%name“</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Raspored</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Izdanje s rasporedom</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Složeno od blokova</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Prikazano izgledom</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>objavljeno</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nikad objavljeno</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>neobjavljene promjene</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Izdanje</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>U redu</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>upozorenje</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Upozorenje</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Upozorenja</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Gdje</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>cijela poruka</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blok %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Pročitaj više</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Veličina HTML dijela</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size od %limit bajta</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Veličina HTML dijela: %size od %limit bajta.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Provjera poruke nije ništa pronašla.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Provjera poruke ima upozorenja. Ona ne zaustavljaju slanje.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Provjera čita poruku onako kako se prikazuje (u izgledu i glavnom jeziku liste); ne otvara je u programima za e-poštu. Upozorenja ne zaustavljaju slanje.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Raspored nikad nije objavljen: slanje se odbija dok ne bude objavljen.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Raspored ima neobjavljene promjene: provjerava se i šalje objavljeno stanje.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Raspored ima neobjavljene promjene: šalje se objavljeno stanje.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Raspored ovog izdanja nikad nije objavljen. Prvo ga objavite u uređivaču rasporeda.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Izgled %skin ne može uokviriti izdanje s rasporedom. Odaberite drugi izgled.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Raspored izdanja nije moguće napraviti.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ovo izdanje nema raspored. Prvo odaberite „Složi od blokova“.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Izdanje ponovo prikazuje njegov izgled. Njegov raspored se čuva kao nekorišteni raspored poruke.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ovo izdanje je poslano sa svojim rasporedom: poslano izdanje zadržava svoj raspored.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML dio ima %size bajta, više od %limit: neki programi za e-poštu skraćuju poruku i ostatak prikazuju samo iza linka.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Ovaj blok nema prikaz za poruku i ne prikazuje se u poruci.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Slika u ovom bloku nema alternativni tekst: ko blokira slike i ko koristi čitač ekrana ne dobija ništa umjesto nje.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Slika je zadana adresom i njena veličina nije poznata: poruka je prikazuje u širini njenog mjesta, a program za e-poštu je skalira.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Uklonjeno iz HTML-a ovog bloka jer ga programi za e-poštu ne izvršavaju niti prikazuju: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML ovog bloka ima elemente style ili klase: mnogi programi za e-poštu ih zanemaruju. Ugrađeni stilovi rade.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Tekst ovog bloka je isti na svim jezicima liste: tekst blokova nema prijevod.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Članci izdanja, njegovim redoslijedom (uključujući članke iz skupova).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Članci prema interesovanjima svakog pretplatnika, umetnuti pri slanju.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Prikazuje se samo pretplatnicima koji odgovaraju: %condition</translation>
+    </message>
+</context>
 </TS>

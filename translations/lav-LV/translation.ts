@@ -8019,4 +8019,191 @@ Ja šo pieprasījumu nesūtījāt jūs, ignorējiet šo e-pasta ziņojumu: nekas
         <translation>MI priekšlikums</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Veidot no blokiem</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Rediģēt izkārtojumu</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Atsaistīt izkārtojumu</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>E-pasta pārbaude</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>E-pasta “%name” pārbaude</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Izkārtojums</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Izdevums ar izkārtojumu</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Veidots no blokiem</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Atveidots ar apvalku</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>publicēts</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>nekad nav publicēts</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>nepublicētas izmaiņas</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Izdevums</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Labi</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>brīdinājums</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Brīdinājums</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Brīdinājumi</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Kur</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>viss e-pasts</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Bloks %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Lasīt vairāk</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML daļas izmērs</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size no %limit baitiem</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML daļas izmērs: %size no %limit baitiem.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>E-pasta pārbaude neko neatrada.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>E-pasta pārbaudei ir brīdinājumi. Tie neaptur nosūtīšanu.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Pārbaude lasa e-pastu tā, kā tas tiek atveidots (saraksta apvalkā un galvenajā valodā); tā neatver to e-pasta programmās. Brīdinājumi neaptur nosūtīšanu.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Izkārtojums nekad nav publicēts: nosūtīšana tiek atteikta, līdz tas tiks publicēts.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Izkārtojumam ir nepublicētas izmaiņas: tiek pārbaudīts un nosūtīts publicētais stāvoklis.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Izkārtojumam ir nepublicētas izmaiņas: tiek nosūtīts publicētais stāvoklis.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Šī izdevuma izkārtojums nekad nav publicēts. Vispirms publicējiet to izkārtojuma redaktorā.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Apvalks %skin nevar ierāmēt izdevumu ar izkārtojumu. Izvēlieties citu apvalku.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Izdevuma izkārtojumu nevarēja izveidot.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Šim izdevumam nav izkārtojuma. Vispirms izvēlieties “Veidot no blokiem”.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Izdevumu atkal atveido tā apvalks. Tā izkārtojums tiek saglabāts kā neizmantots e-pasta izkārtojums.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Šis izdevums tika nosūtīts ar savu izkārtojumu: nosūtīts izdevums saglabā savu izkārtojumu.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML daļa ir %size baiti, vairāk nekā %limit: dažas e-pasta programmas saīsina e-pastu un pārējo rāda tikai aiz saites.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Šim blokam nav e-pasta atveidojuma, un tas e-pastā netiek rādīts.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Attēlam šajā blokā nav alternatīvā teksta: tie, kas bloķē attēlus, un ekrāna lasītāji tā vietā nesaņem neko.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Attēls ir norādīts ar adresi, un tā izmērs nav zināms: e-pasts to rāda tā vietas platumā, un e-pasta programma to mērogo.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Noņemts no šī bloka HTML, jo e-pasta programmas to neizpilda un nerāda: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Šī bloka HTML ir style elementi vai klases: vairākas e-pasta programmas tos ignorē. Iekļautie stili darbojas.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Šī bloka teksts visās saraksta valodās ir vienāds: bloka tekstam nav tulkojuma.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Izdevuma raksti tā secībā (ieskaitot rakstus no krātuvēm).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Raksti atbilstoši katra abonenta interesēm, ievietoti nosūtīšanas brīdī.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Rāda tikai atbilstošajiem abonentiem: %condition</translation>
+    </message>
+</context>
 </TS>

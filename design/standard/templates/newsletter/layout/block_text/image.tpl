@@ -1,0 +1,2 @@
+{* Text of the layout block "image": its alternative text in brackets and its link, nothing without them. *}
+{if $block.values.alt|ne( '' )}[{$block.values.alt}]{"\n"}{/if}{if first_set( $block.values.link, '' )|ne( '' )}{cond( $block.values.link|begins_with( '[[' ), $block.values.link, $block.values.link|cjwnl_abs_url )}{"\n"}{/if}{if or( $block.values.alt|ne( '' ), first_set( $block.values.link, '' )|ne( '' ) )}{"\n"}{/if}

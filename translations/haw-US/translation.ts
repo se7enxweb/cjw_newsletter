@@ -8019,4 +8019,191 @@ Inā ʻaʻole ʻoe i hoʻouna i kēia noi, mai nānā i kēia leka: ʻaʻohe mea
         <translation>Manaʻo AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Haku me nā poloka</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Hoʻoponopono i ka hoʻolālā</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Wehe i ka hoʻolālā</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Nānā leka</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Nānā leka o "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Hoʻolālā</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Paʻi hoʻolālā</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Haku ʻia me nā poloka</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Hōʻike ʻia e ka ʻili</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>ua paʻi ʻia</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>ʻaʻole i paʻi ʻia</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>nā loli ʻaʻole i paʻi ʻia</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ka paʻi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ua pono</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>ʻōlelo aʻo</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>ʻŌlelo aʻo</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Nā ʻōlelo aʻo</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Ma hea</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>ka leka holoʻokoʻa</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Poloka %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Heluhelu hou aku</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Ka nui o ka hapa HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size o %limit paita</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Ka nui o ka hapa HTML: %size o %limit paita.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>ʻAʻohe mea i loaʻa i ka nānā leka.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>He mau ʻōlelo aʻo ko ka nānā leka. ʻAʻole lākou e kāohi i ka hoʻouna ʻana.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Heluhelu ka nānā i ka leka e like me kona hōʻike ʻia ʻana (ma ka ʻili a me ka ʻōlelo nui o ka papa helu); ʻaʻole ia e wehe iā ia ma nā polokalamu leka. ʻAʻole e kāohi nā ʻōlelo aʻo i ka hoʻouna ʻana.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>ʻAʻole i paʻi ʻia ka hoʻolālā: hōʻole ʻia ka hoʻouna ʻana a paʻi ʻia.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>He mau loli ʻaʻole i paʻi ʻia ko ka hoʻolālā: nānā ʻia a hoʻouna ʻia ke kūlana i paʻi ʻia.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>He mau loli ʻaʻole i paʻi ʻia ko ka hoʻolālā: hoʻouna ʻia ke kūlana i paʻi ʻia.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>ʻAʻole i paʻi ʻia ka hoʻolālā o kēia paʻi. E paʻi mua iā ia ma ka mea hoʻoponopono hoʻolālā.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>ʻAʻole hiki i ka ʻili %skin ke kāpili i ke kiʻi lāʻau no kekahi paʻi hoʻolālā. E koho i ʻili ʻē aʻe.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>ʻAʻole hiki ke hana i ka hoʻolālā o ka paʻi.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>ʻAʻohe hoʻolālā o kēia paʻi. E koho mua i "Haku me nā poloka".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Hōʻike hou ʻia ka paʻi e kona ʻili. Mālama ʻia kona hoʻolālā ma ke ʻano he hoʻolālā leka ʻaʻole i hoʻohana ʻia.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ua hoʻouna ʻia kēia paʻi me kona hoʻolālā: mālama ka paʻi i hoʻouna ʻia i kona hoʻolālā.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>He %size paita ka hapa HTML, ʻoi aku ma mua o %limit: ʻoki kekahi mau polokalamu leka i ka leka a hōʻike i ke koena ma hope wale nō o kekahi loulou.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>ʻAʻohe ʻano leka o kēia poloka a ʻaʻole ia e hōʻike ʻia ma ka leka.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>ʻAʻohe palapala ʻē aʻe o kekahi kiʻi o kēia poloka: ʻaʻohe mea e loaʻa ma kona wahi i ka poʻe e kāohi ana i nā kiʻi a me nā mea heluhelu pākaukau.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Hāʻawi ʻia ke kiʻi ma kona wahi noho a ʻaʻole ʻike ʻia kona nui: hōʻike ka leka iā ia ma ka laulā o kona wahi a hoʻololi ka polokalamu leka i kona nui.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Lawe ʻia mai ka HTML o kēia poloka, no ka mea ʻaʻole holo a hōʻike nā polokalamu leka iā ia: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>He mau mea style a papa paha ko ka HTML o kēia poloka: haʻalele nā polokalamu leka he nui iā lākou. Hana nā ʻano kāhiko i loko o ka laina.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Ua like ka palapala o kēia poloka ma nā ʻōlelo a pau o ka papa helu: ʻaʻohe unuhi o ka palapala poloka.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Nā ʻatikala o ka paʻi, ma kona hoʻonohonoho (me nā ʻatikala mai nā pūʻulu).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Nā ʻatikala no nā hoihoi o kēlā me kēia mea kākau inoa, hoʻopiha ʻia i ka hoʻouna ʻana.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Hōʻike ʻia i nā mea kākau inoa kūpono wale nō: %condition</translation>
+    </message>
+</context>
 </TS>

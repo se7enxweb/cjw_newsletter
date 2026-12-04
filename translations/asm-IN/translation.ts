@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>AI প্ৰস্তাৱ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>ব্লকেৰে গঠন কৰক</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>লেআউট সম্পাদনা কৰক</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>লেআউট পৃথক কৰক</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>মেইল পৰীক্ষা</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name"ৰ মেইল পৰীক্ষা</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>লেআউট</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>লেআউটযুক্ত সংস্কৰণ</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>ব্লকেৰে গঠিত</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>স্কিনে ৰেণ্ডাৰ কৰা</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>প্ৰকাশিত</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>কেতিয়াও প্ৰকাশিত হোৱা নাই</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>অপ্ৰকাশিত সালসলনি</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>সংস্কৰণ</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>ঠিক আছে</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>সতৰ্কবাণী</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>সতৰ্কবাণী</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>সতৰ্কবাণীসমূহ</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>ক'ত</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>সম্পূৰ্ণ মেইল</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>ব্লক %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>অধিক পঢ়ক</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML অংশৰ আকাৰ</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%limit ৰ ভিতৰত %size বাইট</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML অংশৰ আকাৰ: %limit ৰ ভিতৰত %size বাইট।</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>মেইল পৰীক্ষাই একো নাপালে।</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>মেইল পৰীক্ষাত সতৰ্কবাণী আছে। সেইবোৰে প্ৰেৰণ বন্ধ নকৰে।</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>পৰীক্ষাই মেইলটো যিদৰে ৰেণ্ডাৰ হয় সেইদৰে পঢ়ে (তালিকাৰ স্কিন আৰু মূল ভাষাত); ই ইয়াক মেইল প্ৰগ্ৰামত নোখোলে। সতৰ্কবাণীয়ে প্ৰেৰণ বন্ধ নকৰে।</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>লেআউট কেতিয়াও প্ৰকাশিত হোৱা নাই: প্ৰকাশিত নোহোৱালৈকে প্ৰেৰণ নাকচ কৰা হয়।</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>লেআউটত অপ্ৰকাশিত সালসলনি আছে: প্ৰকাশিত অৱস্থা পৰীক্ষা কৰি পঠিওৱা হয়।</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>লেআউটত অপ্ৰকাশিত সালসলনি আছে: প্ৰকাশিত অৱস্থা পঠিওৱা হয়।</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>এই সংস্কৰণৰ লেআউট কেতিয়াও প্ৰকাশিত হোৱা নাই। প্ৰথমে ইয়াক লেআউট সম্পাদকত প্ৰকাশ কৰক।</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>স্কিন %skin এ লেআউটযুক্ত সংস্কৰণক ফ্ৰেম কৰিব নোৱাৰে। আন এটা স্কিন বাছক।</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>সংস্কৰণৰ লেআউট সৃষ্টি কৰিব পৰা নগ'ল।</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>এই সংস্কৰণৰ লেআউট নাই। প্ৰথমে "ব্লকেৰে গঠন কৰক" বাছক।</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>সংস্কৰণটো পুনৰ ইয়াৰ স্কিনে ৰেণ্ডাৰ কৰে। ইয়াৰ লেআউট অব্যৱহৃত মেইল লেআউট হিচাপে ৰখা হয়।</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>এই সংস্কৰণটো ইয়াৰ লেআউটৰ সৈতে পঠিওৱা হৈছিল: পঠিওৱা সংস্কৰণে ইয়াৰ লেআউট ৰাখে।</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML অংশ %size বাইট, %limit তকৈ বেছি: কিছুমান মেইল প্ৰগ্ৰামে মেইল কাটি দিয়ে আৰু বাকীখিনি কেৱল এটা লিংকৰ পিছত দেখুৱায়।</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>এই ব্লকৰ মেইল ৰূপ নাই আৰু ই মেইলত দেখুওৱা নহয়।</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>এই ব্লকৰ এখন ছবিৰ বিকল্প পাঠ নাই: ছবি অৱৰোধ কৰা আৰু স্ক্ৰীণ ৰিডাৰে ইয়াৰ ঠাইত একো নাপায়।</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>ছবিখন ইয়াৰ ঠিকনাৰে দিয়া আৰু ইয়াৰ আকাৰ জনা নাই: মেইলে ইয়াক ইয়াৰ ঠাইৰ বহলত দেখুৱায় আৰু মেইল প্ৰগ্ৰামে ইয়াক স্কেল কৰে।</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>মেইল প্ৰগ্ৰামে ইয়াক নচলায় আৰু নেদেখুৱায় বাবে এই ব্লকৰ HTML ৰ পৰা আঁতৰোৱা হ'ল: %list।</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>এই ব্লকৰ HTML ত style উপাদান বা ক্লাছ আছে: বহু মেইল প্ৰগ্ৰামে সেইবোৰ উপেক্ষা কৰে। ইনলাইন শৈলীয়ে কাম কৰে।</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>এই ব্লকৰ পাঠ তালিকাৰ সকলো ভাষাত একে: ব্লক পাঠৰ অনুবাদ নাই।</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>সংস্কৰণৰ প্ৰবন্ধসমূহ, ইয়াৰ ক্ৰমত (পুলৰ প্ৰবন্ধসহ)।</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>প্ৰতিজন গ্ৰাহকৰ আগ্ৰহৰ প্ৰবন্ধ, মেইল পঠিওৱাৰ সময়ত পূৰণ কৰা হয়।</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>কেৱল মিল থকা গ্ৰাহকক দেখুওৱা হয়: %condition</translation>
+    </message>
+</context>
 </TS>

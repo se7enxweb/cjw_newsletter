@@ -8019,4 +8019,191 @@ Nếu bạn không gửi yêu cầu này, hãy bỏ qua thư này: không có g�
         <translation>Đề xuất của AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Soạn bằng khối</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Sửa bố cục</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Tách bố cục</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Kiểm tra thư</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Kiểm tra thư "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Bố cục</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Ấn bản có bố cục</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Soạn từ các khối</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Do giao diện hiển thị</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>đã xuất bản</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>chưa từng xuất bản</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>thay đổi chưa xuất bản</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ấn bản</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>cảnh báo</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Cảnh báo</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Cảnh báo</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Vị trí</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>toàn bộ thư</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Khối %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Đọc thêm</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Kích thước phần HTML</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size / %limit byte</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Kích thước phần HTML: %size / %limit byte.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Kiểm tra thư không tìm thấy gì.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Kiểm tra thư có cảnh báo. Chúng không chặn việc gửi.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Việc kiểm tra đọc thư đúng như khi được hiển thị (theo giao diện và ngôn ngữ chính của danh sách); nó không mở thư trong chương trình thư. Cảnh báo không chặn việc gửi.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Bố cục chưa từng được xuất bản: việc gửi bị từ chối cho đến khi bố cục được xuất bản.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Bố cục có thay đổi chưa xuất bản: trạng thái đã xuất bản được kiểm tra và gửi.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Bố cục có thay đổi chưa xuất bản: trạng thái đã xuất bản được gửi.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Bố cục của ấn bản này chưa từng được xuất bản. Hãy xuất bản nó trước trong trình sửa bố cục.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Giao diện %skin không thể đóng khung một ấn bản có bố cục. Hãy chọn giao diện khác.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Không thể tạo bố cục của ấn bản.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ấn bản này không có bố cục. Hãy chọn "Soạn bằng khối" trước.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Ấn bản lại được giao diện của nó hiển thị. Bố cục của nó được giữ lại làm bố cục thư chưa dùng.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ấn bản này đã được gửi cùng bố cục của nó: ấn bản đã gửi giữ bố cục của mình.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Phần HTML có %size byte, nhiều hơn %limit: một số chương trình thư cắt thư và chỉ hiện phần còn lại sau một liên kết.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Khối này không có dạng hiển thị cho thư và không xuất hiện trong thư.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Một hình ảnh của khối này không có văn bản thay thế: người chặn hình ảnh và trình đọc màn hình không nhận được gì thay cho nó.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Hình ảnh được chỉ định bằng địa chỉ và không rõ kích thước: thư hiển thị nó theo chiều rộng vị trí của nó và chương trình thư co giãn nó.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Đã gỡ khỏi HTML của khối này, vì các chương trình thư không chạy cũng không hiển thị nó: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML của khối này có phần tử style hoặc lớp: nhiều chương trình thư bỏ qua chúng. Kiểu nội tuyến vẫn hoạt động.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Văn bản của khối này giống nhau ở mọi ngôn ngữ của danh sách: văn bản khối không có bản dịch.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Các bài viết của ấn bản, theo thứ tự của nó (kể cả bài từ các nhóm).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Các bài viết theo sở thích của từng người đăng ký, được điền vào khi gửi.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Chỉ hiển thị cho người đăng ký phù hợp: %condition</translation>
+    </message>
+</context>
 </TS>

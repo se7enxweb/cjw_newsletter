@@ -7,6 +7,9 @@
 {* Newsletter status *}
 {include uri='design:cjw_newsletter_edition_status.tpl'}
 
+{* Layout edition (5.2.0): composed of blocks or rendered by the skin, and the actions *}
+{include uri='design:newsletter/layout/edition_part.tpl' node_id=$node.node_id}
+
 {* Newsletter testmail *}
 {include uri='design:cjw_newsletter_edition_send_testmail.tpl'}
 

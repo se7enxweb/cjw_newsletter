@@ -8019,4 +8019,191 @@ Qinnut una nassiussimanngikkukku e-mail una sumiginnarsinnaavat: allanngortitsis
         <translation>AI-p siunnersuutaa</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Blokkinik katitsigit</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Inissiineq aaqqissoruk</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Inissiineq avissaartiguk</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>E-mailip misissorneqarnera</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>"%name"-p e-mailiata misissorneqarnera</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Inissiineq</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Saqqummersitaq inissiinilik</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Blokkinik katitigaq</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Isikkumit takutinneqartoq</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>saqqummiunneqarpoq</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>saqqummiunneqarsimanngisaannarpoq</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>allannguutit saqqummiunneqanngitsut</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Saqqummersitaq</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Ajunngilaq</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>mianersoqqussut</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Mianersoqqussut</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Mianersoqqussutit</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Sumi</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>e-mail tamarmi</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blokki %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Atuarnerugit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>HTML-ip ilaata angissusia</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size bytes-init %limit-iniit</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>HTML-ip ilaata angissusia: %size bytes-init %limit-iniit.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>E-mailip misissorneqarnera sumik nassaarsinngilaq.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>E-mailip misissorneqarnera mianersoqqussuteqarpoq. Nassiussineq unitsinngilaat.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Misissuineq e-mail takutinneqarnera malillugu atuartarpaa (allattorsimaffiup isikkuani oqaatsinilu pingaarnerni); e-mailinut programmini ammartinngilaa. Mianersoqqussutit nassiussineq unitsinngilaat.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Inissiineq saqqummiunneqarsimanngisaannarpoq: saqqummiunneqarnissaata tungaanut nassiussineq itigartinneqarpoq.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Inissiineq allannguuteqarpoq saqqummiunneqanngitsunik: killiffik saqqummiunneqarsimasoq misissorneqassaaq nassiunneqassallunilu.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Inissiineq allannguuteqarpoq saqqummiunneqanngitsunik: killiffik saqqummiunneqarsimasoq nassiunneqassaaq.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Saqqummersitap matuma inissiinera saqqummiunneqarsimanngisaannarpoq. Siullermik inissiinermi aaqqissuussivimmi saqqummiuguk.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Isikkoq %skin saqqummersitamik inissiinilimmik killiliisinnaanngilaq. Isikkumik allamik toqqaagit.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Saqqummersitap inissiinera pilersinneqarsinnaanngilaq.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Saqqummersitaq una inissiineqanngilaq. Siullermik "Blokkinik katitsigit" toqqaruk.</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Saqqummersitaq isikkuminit takutinneqaqqippoq. Inissiinera e-mailimut inissiinertut atorneqanngitsutut toqqorneqarpoq.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Saqqummersitaq una inissiinini peqatigalugu nassiunneqarpoq: saqqummersitaq nassiunneqarsimasoq inissiinini pigiinnartarpaa.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-ip ilaa %size bytes-iuvoq, %limit-imit amerlanerullutik: e-mailinut programmit ilaasa e-mail kipittarpaat, sinnerali innersuussutip tunuani kisimi takutittarlugu.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Blokki una e-mailimi takutitsinissamut isikkoqanngilaq e-mailimilu takutinneqarneq ajorpoq.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Blokkimi matumani assit ataaseq taarsiullugu allagaqanngilaq: assinik matusisartut qarasaasiamilu atuffassisartut taassuma taarsiullugu sumik pissarsinngillat.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Assi najugaatigut tunniunneqarpoq angissusialu ilisimaneqanngilaq: e-mailip inissap silissusaa malillugu takutittarpaa, e-mailinullu programmip angissusia allanngortittarpaa.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Blokkip matuma HTML-ianit peerneqarpoq, e-mailinut programmit aallartinneq ajormassuk takutinneq ajormassullu: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>Blokkip matuma HTML-ia style-imik imaqartunik klassinilluunniit imaqarpoq: e-mailinut programmit amerlasuut tamakku sumiginnaasarpaat. Inline-style-t atuupput.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Blokkip matuma allagaa allattorsimaffiup oqaatsini tamani assigiipput: blokkip allagaa nutserneqanngilaq.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Saqqummersitap allaaserisai, tulleriiaarnera malillugu (katersugaaniit allaaserisat ilanngullugit).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Abonnementeqartut tamarmik soqutigisaannut allaaserisat, e-mail nassiunneqartillugu ilisarneqartarput.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Abonnementeqartunut naleqquttunut kisimi takutinneqarpoq: %condition</translation>
+    </message>
+</context>
 </TS>

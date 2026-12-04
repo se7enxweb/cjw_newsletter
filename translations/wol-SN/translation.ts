@@ -8019,4 +8019,191 @@ Su ngeen yónneewul ñaan bii, bàyyil imeel bii: dara du soppiku.</translation>
         <translation>Xalaatu AI</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Tëral ak blokk yi</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Soppi tëralin bi</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Tàqale tëralin bi</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Seetlu bataaxal</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Seetlu bataaxal "%name"</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Tëralin</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Ëdisioŋ bu am tëralin</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Def nañu ko ak blokk</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Melokaan bi moo koy wone</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>siiwal nañu ko</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>siiwaluñu ko mukk</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>coppite yu ñu siiwalagul</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Ëdisioŋ bi</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>Baax na</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>artu</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Artu</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Artu yi</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Fan</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>bataaxal bi yépp</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Blokk %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Jàng li ci des</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Dayob pàcc HTML bi</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size ci %limit bayt</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Dayob pàcc HTML bi: %size ci %limit bayt.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Seetlu bataaxal bi gisul dara.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Seetlu bataaxal bi am na ay artu. Taxawaluñu yónnent bi.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Seetlu bi dafay jàng bataaxal bi ni ñu koy wonee (ci melokaan bi ak làkk bu mag bu lim bi); du ko ubbi ci prograam imeel yi. Artu yi taxawaluñu yónnent.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Siiwaluñu tëralin bi mukk: dañuy bañ yónnent bi ba ñu koy siiwal.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>Tëralin bi am na coppite yu ñu siiwalagul: anam bi ñu siiwal lañuy seetlu te yónne.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>Tëralin bi am na coppite yu ñu siiwalagul: anam bi ñu siiwal lañuy yónne.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Siiwaluñu mukk tëralinu ëdisioŋ bii. Jëkkal siiwal ko ci soppikaayu tëralin bi.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Melokaan %skin mënul a def kadar ci ëdisioŋ bu am tëralin. Tànnal beneen melokaan.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Mënuñoo sos tëralinu ëdisioŋ bi.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>Ëdisioŋ bii amul tëralin. Jëkkal tànn "Tëral ak blokk yi".</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Melokaanam moo koy wone ci kanam. Tëralinam dañu koy denc ni tëralinu bataaxal bu ñu jëfandikoowul.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Ëdisioŋ bii dañu ko yónne ak tëralinam: ëdisioŋ bu ñu yónne dafay denc tëralinam.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>Pàcc HTML bi %size bayt la, ëpp %limit: yenn prograam imeel yi dañuy dagg bataaxal bi te wone li ci des rekk ginnaaw lëkkalekaay.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Blokk bii amul melokaanu bataaxal te wonewul ci bataaxal bi.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Benn nataal ci blokk bii amul mbind mu koy wuutu: ñi tëj nataal yi ak jàngukaayu ekraan yi duñu am dara ci barabam.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Nataal bi ci adreesam lañu ko joxe te xamuñu dayoom: bataaxal bi dafay wone ko ci yaatuwaayu barabam te prograam imeel bi dafay soppi dayoom.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Dindi nañu ko ci HTML bu blokk bii, ndax prograam imeel yi duñu ko doxal walla wone: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML bu blokk bii am na ay elemaa style walla klaas: prograam imeel yu bari duñu ko faale. Estil yi nekk ci rëdd bi dañuy dox.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Mbindu blokk bii benn la ci làkk yépp yu lim bi: mbindu blokk amul tekki.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Taxañu ëdisioŋ bi, ci toppante bi (ak taxañ yi jóge ci dencukaay yi).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Taxañ yi ñeel bëgg-bëggu ku nekk ci ñi abone, dañu leen di def bu ñuy yónne bataaxal bi.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Ñi abone te dëppoo rekk lañu koy wone: %condition</translation>
+    </message>
+</context>
 </TS>

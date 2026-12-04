@@ -126,7 +126,8 @@ class CjwNewsletterRenderingOperators
             case 'skin_settings':
                 return CjwNewsletterRendering::skinSettings( (string)$param );
             case 'allowed_skins':
-                return CjwNewsletterRendering::allowedSkins( self::listOfNode( (int)$param ) );
+                // a layout edition offers only the skins that can frame it
+                return CjwNewsletterRendering::allowedSkins( self::listOfNode( (int)$param ), class_exists( 'CjwNewsletterLayoutHooks' ) && CjwNewsletterLayoutHooks::isLayoutEditionNode( (int)$param ) );
             case 'list_of_node':
                 return self::listOfNode( (int)$param );
             case 'list_languages':

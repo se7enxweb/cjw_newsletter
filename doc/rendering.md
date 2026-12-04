@@ -140,6 +140,25 @@ With `TextFormat=plain` the text template writes the text part itself: include
 `design:newsletter/rendering/plaintext_attribute.tpl` for each field. The template engine drops line breaks next
 to block tags (`{if}`, `{foreach}`), so write those line breaks as `{"\n"}` (see the company skin).
 
+### Layout editions: the two paths of the output command
+
+Since 5.2.0 the output command (`extension/cjw_newsletter/bin/php/createoutput.php`) has two paths:
+
+- a **classic edition** (no row in `cjwnl_edition_layout`, or explayouts without mail layouts) is drawn by
+  `outputformat/html.tpl` and `text.tpl`, as before;
+- a **layout edition** renders the published state of its mail layout block by block with the mail templates of the
+  blocks (`[MailBlock_<id>]`), then fetches the skin's `outputformat/layout_html.tpl` and `layout_text.tpl`. They get
+  the variables above plus `$newsletter_layout_html` and `$newsletter_layout_text` (the rendered blocks), draw the
+  frame around them and set `$subject` as `html.tpl` does. The text part of a layout edition is always plain text (as
+  with `TextFormat=plain`).
+
+Everything after the command (stored output, languages, conditions, the interests block, placeholders, tracking) is
+the same for both. A skin of your own needs both `layout_*` templates to frame a layout edition; include
+`design:newsletter/layout/frame_head.tpl` in the `<head>` of `layout_html.tpl` (colour schemes and the media query
+that stacks columns). The skin settings the blocks use (`ContentWidth`, `FontFamily`, `TextColor`, `LinkColor`,
+`BackgroundColor`, `DarkMode`) and the rest are in [layout-editions.md](layout-editions.md).
+
+
 ## 7. Plain text views
 
 `design/standard/templates/content/datatype/view/plaintext/` has a plain text view of every field type of the

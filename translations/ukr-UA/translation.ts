@@ -8019,4 +8019,191 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <translation>Пропозиція ШІ</translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/layout</name>
+    <message>
+        <source>Compose with blocks</source>
+        <translation>Скласти з блоків</translation>
+    </message>
+    <message>
+        <source>Edit layout</source>
+        <translation>Редагувати макет</translation>
+    </message>
+    <message>
+        <source>Detach layout</source>
+        <translation>Від'єднати макет</translation>
+    </message>
+    <message>
+        <source>Mail check</source>
+        <translation>Перевірка листа</translation>
+    </message>
+    <message>
+        <source>Mail check of "%name"</source>
+        <translation>Перевірка листа «%name»</translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation>Макет</translation>
+    </message>
+    <message>
+        <source>Layout edition</source>
+        <translation>Випуск із макетом</translation>
+    </message>
+    <message>
+        <source>Composed of blocks</source>
+        <translation>Складено з блоків</translation>
+    </message>
+    <message>
+        <source>Rendered by the skin</source>
+        <translation>Сформовано темою оформлення</translation>
+    </message>
+    <message>
+        <source>published</source>
+        <translation>опубліковано</translation>
+    </message>
+    <message>
+        <source>never published</source>
+        <translation>жодного разу не опубліковано</translation>
+    </message>
+    <message>
+        <source>unpublished changes</source>
+        <translation>неопубліковані зміни</translation>
+    </message>
+    <message>
+        <source>The edition</source>
+        <translation>Випуск</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>warning</source>
+        <translation>попередження</translation>
+    </message>
+    <message>
+        <source>Warning</source>
+        <translation>Попередження</translation>
+    </message>
+    <message>
+        <source>Warnings</source>
+        <translation>Попередження</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>Де</translation>
+    </message>
+    <message>
+        <source>the whole mail</source>
+        <translation>увесь лист</translation>
+    </message>
+    <message>
+        <source>Block %id</source>
+        <translation>Блок %id</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Читати далі</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part</source>
+        <translation>Розмір HTML-частини</translation>
+    </message>
+    <message>
+        <source>%size of %limit bytes</source>
+        <translation>%size з %limit байтів</translation>
+    </message>
+    <message>
+        <source>Size of the HTML part: %size of %limit bytes.</source>
+        <translation>Розмір HTML-частини: %size з %limit байтів.</translation>
+    </message>
+    <message>
+        <source>The mail check found nothing.</source>
+        <translation>Перевірка листа нічого не знайшла.</translation>
+    </message>
+    <message>
+        <source>The mail check has warnings. They do not stop the send.</source>
+        <translation>Перевірка листа має попередження. Вони не зупиняють надсилання.</translation>
+    </message>
+    <message>
+        <source>The check reads the mail as it is rendered (in the list's skin and main language); it does not open it in mail programs. Warnings do not stop a send.</source>
+        <translation>Перевірка читає лист у тому вигляді, у якому він формується (у темі оформлення та основній мові списку); вона не відкриває його в поштових програмах. Попередження не зупиняють надсилання.</translation>
+    </message>
+    <message>
+        <source>The layout was never published: a send is refused until it is.</source>
+        <translation>Макет жодного разу не опубліковано: надсилання відхиляється, доки його не буде опубліковано.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is checked and sent.</source>
+        <translation>У макеті є неопубліковані зміни: перевіряється й надсилається опублікований стан.</translation>
+    </message>
+    <message>
+        <source>The layout has changes that are not published: the published state is sent.</source>
+        <translation>У макеті є неопубліковані зміни: надсилається опублікований стан.</translation>
+    </message>
+    <message>
+        <source>The layout of this edition was never published. Publish it in the layout editor first.</source>
+        <translation>Макет цього випуску жодного разу не опубліковано. Спершу опублікуйте його в редакторі макетів.</translation>
+    </message>
+    <message>
+        <source>The skin %skin cannot frame a layout edition. Choose another skin.</source>
+        <translation>Тема оформлення %skin не може обрамити випуск із макетом. Виберіть іншу тему оформлення.</translation>
+    </message>
+    <message>
+        <source>The layout of the edition could not be made.</source>
+        <translation>Не вдалося створити макет випуску.</translation>
+    </message>
+    <message>
+        <source>This edition has no layout. Choose "Compose with blocks" first.</source>
+        <translation>У цього випуску немає макета. Спершу виберіть «Скласти з блоків».</translation>
+    </message>
+    <message>
+        <source>The edition is rendered by its skin again. Its layout is kept as an unused mail layout.</source>
+        <translation>Випуск знову формується своєю темою оформлення. Його макет зберігається як невикористаний поштовий макет.</translation>
+    </message>
+    <message>
+        <source>This edition was sent with its layout: a sent edition keeps its layout.</source>
+        <translation>Цей випуск було надіслано з його макетом: надісланий випуск зберігає свій макет.</translation>
+    </message>
+    <message>
+        <source>The HTML part has %size bytes, more than %limit: some mail programs cut the mail and show the rest only behind a link.</source>
+        <translation>HTML-частина має %size байтів, більше ніж %limit: деякі поштові програми обрізають лист і показують решту лише за посиланням.</translation>
+    </message>
+    <message>
+        <source>This block has no mail rendering and is not shown in the mail.</source>
+        <translation>Цей блок не має поштового подання і не показується в листі.</translation>
+    </message>
+    <message>
+        <source>An image of this block has no alternative text: readers who block images, and screen readers, get nothing in its place.</source>
+        <translation>Зображення цього блоку не має альтернативного тексту: ті, хто блокує зображення, і користувачі програм читання з екрана нічого не отримають замість нього.</translation>
+    </message>
+    <message>
+        <source>The image is given by its address and its size is not known: the mail shows it at the width of its place and the mail program scales it.</source>
+        <translation>Зображення задано адресою, і його розмір невідомий: лист показує його на ширину його місця, а поштова програма масштабує його.</translation>
+    </message>
+    <message>
+        <source>Removed from the HTML of this block, as mail programs do not run or show it: %list.</source>
+        <translation>Вилучено з HTML цього блоку, бо поштові програми не виконують і не показують цього: %list.</translation>
+    </message>
+    <message>
+        <source>The HTML of this block has style elements or classes: several mail programs ignore them. Inline styles work.</source>
+        <translation>HTML цього блоку має елементи style або класи: багато поштових програм їх ігнорують. Вбудовані стилі працюють.</translation>
+    </message>
+    <message>
+        <source>The text of this block is the same in every language of the list: block text has no translation.</source>
+        <translation>Текст цього блоку однаковий усіма мовами списку: текст блоків не має перекладу.</translation>
+    </message>
+    <message>
+        <source>The articles of the edition, in its order (articles from pools included).</source>
+        <translation>Статті випуску в його порядку (включно зі статтями з пулів).</translation>
+    </message>
+    <message>
+        <source>The articles for the interests of each subscriber, filled when the mail is sent.</source>
+        <translation>Статті за інтересами кожного підписника, підставляються під час надсилання.</translation>
+    </message>
+    <message>
+        <source>Shown only to subscribers who match: %condition</source>
+        <translation>Показується лише відповідним підписникам: %condition</translation>
+    </message>
+</context>
 </TS>
