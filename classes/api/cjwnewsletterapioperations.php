@@ -7,6 +7,14 @@
  *   POST /api/content/v1/newsletter/subscribe    Mutation.newsletterSubscribe    double opt-in sign-up
  *   POST /api/content/v1/newsletter/confirm      Mutation.newsletterConfirm      the confirmation link of the opt-in mail
  *   POST /api/content/v1/newsletter/unsubscribe  Mutation.newsletterUnsubscribe  the unsubscribe link of a newsletter
+ *   GET  /api/content/v1/newsletter/editions     Query.newsletterEditions        the editions sent to public lists (archive)
+ *   GET  /api/content/v1/newsletter/preferences/{hash}  Query.newsletterPreferences  a subscriber's choices, by the configure link
+ *   POST /api/content/v1/newsletter/preferences  Mutation.newsletterPreferencesSet  change them (the page newsletter/configure)
+ *   GET  /api/content/v1/newsletter/stats        Query.newsletterStats           editors: the sends with their numbers
+ *   GET  /api/content/v1/newsletter/stats/{sendId}  Query.newsletterStatsSend    editors: one send with its links
+ *
+ * The later five exist on the catalogue only (no hand-written GraphQL fields). The statistics are totals, never a
+ * person (CjwNewsletterStatisticsReport), for holders of newsletter/statistics.
  *
  * One contract: the field names, arguments, type names, nullability and error codes are those of the hand-written
  * fields of CjwNewsletterGraphQLExtension, which step aside on a kernel with this catalogue (the parity test
@@ -67,7 +75,7 @@ class CjwNewsletterApiOperations implements expApiOperationProvider
 
     public function description()
     {
-        return 'Newsletter sign-up: the lists a site offers, double opt-in subscribe, confirm and unsubscribe.';
+        return 'Newsletter: the lists a site offers, double opt-in subscribe, confirm and unsubscribe, the archive of editions, a subscriber\'s preferences, statistics for editors.';
     }
 
     public function version()
@@ -94,6 +102,7 @@ class CjwNewsletterApiOperations implements expApiOperationProvider
     {
         $int = array( 'type' => 'integer' );
         $string = array( 'type' => 'string' );
+        $number = array( 'type' => 'number', 'description' => 'Percent, one decimal.' );
         $ref = function ( $name ) { return array( '$ref' => '#/components/schemas/' . $name ); };
         $named = function ( $description ) use ( $int, $string ) {
             return array( 'type' => 'object', 'description' => $description, 'required' => array( 'id', 'name' ),
@@ -138,6 +147,40 @@ class CjwNewsletterApiOperations implements expApiOperationProvider
                 'listIds' => array( 'type' => 'array', 'items' => $int, 'description' => 'The public lists the person is subscribed to now.' ) ) ),
             'NewsletterUnsubscribePayload' => array( 'type' => 'object', 'required' => array( 'status' ), 'properties' => array(
                 'status' => array( 'type' => 'string', 'description' => 'UNSUBSCRIBED' ) ) ),
+            'NewsletterEdition' => array( 'type' => 'object', 'description' => 'An edition sent to a public list.',
+                'required' => array( 'sendId', 'editionId', 'listId', 'listName', 'subject', 'sent', 'archiveUrl' ),
+                'properties' => array( 'sendId' => $int, 'editionId' => $int, 'listId' => $int, 'listName' => $string, 'subject' => $string,
+                                       'sent' => array( 'type' => array( 'string', 'null' ), 'description' => 'ISO 8601: when the send finished.' ),
+                                       'archiveUrl' => array( 'type' => 'string', 'description' => 'The web version (newsletter/archive).' ) ) ),
+            'NewsletterEditionPage' => array( 'type' => 'object', 'required' => array( 'items', 'total', 'offset', 'limit' ),
+                'properties' => array( 'items' => array( 'type' => 'array', 'items' => $ref( 'NewsletterEdition' ) ), 'total' => $int, 'offset' => $int, 'limit' => $int ) ),
+            'NewsletterSubscriptionChoice' => array( 'type' => 'object', 'required' => array( 'listId', 'listName', 'status', 'outputFormatIds' ),
+                'properties' => array( 'listId' => $int, 'listName' => $string,
+                                       'status' => array( 'type' => 'string', 'enum' => array( 'pending', 'confirmed', 'approved', 'removed_self', 'removed_admin', 'bounced_soft', 'bounced_hard', 'blacklisted' ) ),
+                                       'outputFormatIds' => array( 'type' => 'array', 'items' => $int ) ) ),
+            'NewsletterInterestChoice' => array( 'type' => 'object', 'required' => array( 'id', 'name', 'listName', 'picked' ),
+                'properties' => array( 'id' => $int, 'name' => $string, 'listName' => $string, 'picked' => array( 'type' => 'boolean' ) ) ),
+            'NewsletterPreferences' => array( 'type' => 'object', 'description' => 'A subscriber\'s choices on the public lists; the address masked.',
+                'required' => array( 'email', 'confirmed', 'salutation', 'firstName', 'lastName', 'subscriptions', 'interests' ),
+                'properties' => array( 'email' => $string, 'confirmed' => array( 'type' => 'boolean' ), 'salutation' => array( 'type' => array( 'integer', 'null' ) ),
+                                       'firstName' => $string, 'lastName' => $string,
+                                       'subscriptions' => array( 'type' => 'array', 'items' => $ref( 'NewsletterSubscriptionChoice' ) ),
+                                       'interests' => array( 'type' => 'array', 'items' => $ref( 'NewsletterInterestChoice' ) ) ) ),
+            'NewsletterSendStats' => array( 'type' => 'object', 'description' => 'The numbers of one send: totals only, never a person.',
+                'required' => array( 'sendId', 'editionId', 'editionName', 'listId', 'listName', 'status', 'channel', 'created', 'finished', 'trackingEnabled',
+                                     'sent', 'delivered', 'bounced', 'opens', 'uniqueOpens', 'clicks', 'uniqueClicks', 'openRate', 'clickRate', 'unsubscribes', 'bounceRate', 'links' ),
+                'properties' => array( 'sendId' => $int, 'editionId' => $int, 'editionName' => $string, 'listId' => $int, 'listName' => $string,
+                                       'status' => array( 'type' => 'integer', 'description' => 'CjwNewsletterEditionSend::STATUS_* (3: finished).' ),
+                                       'channel' => $string, 'created' => $string, 'finished' => array( 'type' => array( 'string', 'null' ) ),
+                                       'trackingEnabled' => array( 'type' => 'boolean' ),
+                                       'sent' => $int, 'delivered' => $int, 'bounced' => $int, 'opens' => $int, 'uniqueOpens' => $int, 'clicks' => $int, 'uniqueClicks' => $int,
+                                       'openRate' => $number, 'clickRate' => $number, 'unsubscribes' => $int, 'bounceRate' => $number,
+                                       'links' => array( 'type' => 'array', 'description' => 'Per link, most clicked first; empty in a list of sends.',
+                                                         'items' => $ref( 'NewsletterLinkStats' ) ) ) ),
+            'NewsletterLinkStats' => array( 'type' => 'object', 'required' => array( 'url', 'position', 'clicks', 'uniqueClicks', 'share' ),
+                'properties' => array( 'url' => $string, 'position' => $int, 'clicks' => $int, 'uniqueClicks' => $int, 'share' => $number ) ),
+            'NewsletterStatsPage' => array( 'type' => 'object', 'required' => array( 'items', 'total', 'offset', 'limit' ),
+                'properties' => array( 'items' => array( 'type' => 'array', 'items' => $ref( 'NewsletterSendStats' ) ), 'total' => $int, 'offset' => $int, 'limit' => $int ) ),
         );
     }
 
@@ -183,6 +226,45 @@ class CjwNewsletterApiOperations implements expApiOperationProvider
                    'output' => $nullable( 'NewsletterUnsubscribePayload' ),
                    'policy' => 'public', 'scope' => 'graphql:write', 'events' => array( 'newsletter.unsubscribed' ),
                    'handler' => array( $class, 'unsubscribe' ) ),
+            array( 'id' => 'newsletter.editions', 'kind' => 'query', 'http' => array( 'GET', '/editions' ),
+                   'summary' => 'The editions sent to the public lists, newest first, with the address of their web version.',
+                   'input' => array( 'type' => 'object', 'additionalProperties' => false, 'properties' => array(
+                       'listId' => array( 'type' => 'integer', 'minimum' => 1, 'description' => 'Only this public list.' ),
+                       'limit' => array( 'type' => 'integer', 'minimum' => 1, 'maximum' => 100, 'default' => 20 ),
+                       'offset' => array( 'type' => 'integer', 'minimum' => 0, 'default' => 0 ) ) ),
+                   'output' => array( '$ref' => '#/components/schemas/NewsletterEditionPage' ),
+                   'policy' => 'public', 'handler' => array( $class, 'editions' ) ),
+            array( 'id' => 'newsletter.preferences', 'kind' => 'query', 'http' => array( 'GET', '/preferences/{hash}' ),
+                   'summary' => 'A subscriber\'s choices on the public lists, by the hash of the configure link of a newsletter. Reading changes nothing.',
+                   'input' => array( 'type' => 'object', 'additionalProperties' => false, 'required' => array( 'hash' ),
+                                     'properties' => array( 'hash' => array( 'type' => 'string', 'pattern' => '^[0-9a-fA-F]{16,64}$', 'description' => 'The hash of the configure link.' ) ) ),
+                   'output' => array( '$ref' => '#/components/schemas/NewsletterPreferences' ),
+                   'policy' => 'public', 'handler' => array( $class, 'preferences' ) ),
+            array( 'id' => 'newsletter.preferencesSet', 'kind' => 'mutation', 'http' => array( 'POST', '/preferences' ),
+                   'summary' => 'Changes a subscriber\'s choices as the page newsletter/configure does: the public lists named are subscribed, the others ended; lists that are not public are never touched.',
+                   'input' => array( 'type' => 'object', 'additionalProperties' => false, 'required' => array( 'hash', 'lists' ), 'properties' => array(
+                       'hash' => array( 'type' => 'string', 'pattern' => '^[0-9a-fA-F]{16,64}$', 'description' => 'The hash of the configure link.' ),
+                       'lists' => array( 'type' => 'array', 'items' => array( '$ref' => '#/components/schemas/NewsletterListChoice' ),
+                                         'description' => 'Every public list the subscriber wants; an empty list ends them all.' ),
+                       'interestIds' => array( 'type' => array( 'array', 'null' ), 'items' => array( 'type' => 'integer' ), 'description' => 'The interests wanted, of those the lists offer; null leaves them.' ),
+                       'salutation' => array( 'type' => array( 'integer', 'null' ) ),
+                       'firstName' => array( 'type' => array( 'string', 'null' ), 'maxLength' => 255 ),
+                       'lastName' => array( 'type' => array( 'string', 'null' ), 'maxLength' => 255 ) ) ),
+                   'output' => array( '$ref' => '#/components/schemas/NewsletterPreferences' ),
+                   'policy' => 'public', 'scope' => 'graphql:write', 'handler' => array( $class, 'preferencesSet' ) ),
+            array( 'id' => 'newsletter.stats', 'kind' => 'query', 'http' => array( 'GET', '/stats' ),
+                   'summary' => 'Editors: the sends with their numbers, newest first (totals only).',
+                   'input' => array( 'type' => 'object', 'additionalProperties' => false, 'properties' => array(
+                       'limit' => array( 'type' => 'integer', 'minimum' => 1, 'maximum' => 100, 'default' => 25 ),
+                       'offset' => array( 'type' => 'integer', 'minimum' => 0, 'default' => 0 ) ) ),
+                   'output' => array( '$ref' => '#/components/schemas/NewsletterStatsPage' ),
+                   'policy' => array( 'newsletter', 'statistics' ), 'internal' => true, 'handler' => array( $class, 'stats' ) ),
+            array( 'id' => 'newsletter.statsSend', 'kind' => 'query', 'http' => array( 'GET', '/stats/{sendId}' ),
+                   'summary' => 'Editors: one send with its numbers and its links (totals only).',
+                   'input' => array( 'type' => 'object', 'additionalProperties' => false, 'required' => array( 'sendId' ),
+                                     'properties' => array( 'sendId' => array( 'type' => 'integer', 'minimum' => 1 ) ) ),
+                   'output' => array( '$ref' => '#/components/schemas/NewsletterSendStats' ),
+                   'policy' => array( 'newsletter', 'statistics' ), 'internal' => true, 'handler' => array( $class, 'statsSend' ) ),
         );
     }
 
@@ -218,6 +300,61 @@ class CjwNewsletterApiOperations implements expApiOperationProvider
     public static function unsubscribe( array $input, expApiOperationCall $call )
     {
         return self::run( $call, function ( $ctx ) use ( $input ) { return self::resolve()->unsubscribe( $ctx, (string)$input['hash'] ); } );
+    }
+
+    public static function editions( array $input, expApiOperationCall $call )
+    {
+        return self::run( $call, function ( $ctx ) use ( $input ) { return self::resolve()->editions( $ctx, $input ); } );
+    }
+
+    public static function preferences( array $input, expApiOperationCall $call )
+    {
+        return self::run( $call, function ( $ctx ) use ( $input ) { return self::resolve()->preferences( $ctx, (string)$input['hash'] ); } );
+    }
+
+    public static function preferencesSet( array $input, expApiOperationCall $call )
+    {
+        return self::run( $call, function ( $ctx ) use ( $input ) { return self::resolve()->setPreferences( $ctx, $input ); } );
+    }
+
+    public static function stats( array $input, expApiOperationCall $call )
+    {
+        $limit = isset( $input['limit'] ) ? (int)$input['limit'] : 25;
+        $offset = isset( $input['offset'] ) ? (int)$input['offset'] : 0;
+        $items = array();
+        foreach ( CjwNewsletterStatisticsReport::sends( $limit, $offset ) as $report )
+            $items[] = self::statsShape( $report );
+        return array( 'items' => $items, 'total' => CjwNewsletterStatisticsReport::sendCount(), 'offset' => $offset, 'limit' => $limit );
+    }
+
+    public static function statsSend( array $input, expApiOperationCall $call )
+    {
+        $send = CjwNewsletterEditionSend::fetch( (int)$input['sendId'] );
+        if ( !is_object( $send ) )
+            throw new expApiProblem( 404, 'There is no send ' . (int)$input['sendId'] . '.' );
+        return self::statsShape( CjwNewsletterStatisticsReport::send( $send ) );
+    }
+
+    /**
+     * A report of CjwNewsletterStatisticsReport::send() as the contract answers it (pure): totals and links only.
+     *
+     * @param array $r
+     * @return array NewsletterSendStats
+     */
+    public static function statsShape( array $r )
+    {
+        $iso = function ( $t ) { return (int)$t > 0 ? gmdate( 'Y-m-d\\TH:i:s\\Z', (int)$t ) : null; };
+        $links = array();
+        foreach ( isset( $r['links'] ) ? (array)$r['links'] : array() as $link )
+            $links[] = array( 'url' => (string)$link['url'], 'position' => (int)$link['position'], 'clicks' => (int)$link['clicks'],
+                              'uniqueClicks' => (int)$link['unique_clicks'], 'share' => (float)$link['share'] );
+        return array( 'sendId' => (int)$r['id'], 'editionId' => (int)$r['edition']['object_id'], 'editionName' => (string)$r['edition']['name'],
+                      'listId' => (int)$r['list']['object_id'], 'listName' => (string)$r['list']['name'], 'status' => (int)$r['status'],
+                      'channel' => (string)$r['channel'], 'created' => (string)$iso( $r['created'] ), 'finished' => $iso( $r['finished'] ),
+                      'trackingEnabled' => (bool)$r['tracking_enabled'], 'sent' => (int)$r['sent'], 'delivered' => (int)$r['delivered'],
+                      'bounced' => (int)$r['bounced'], 'opens' => (int)$r['opens'], 'uniqueOpens' => (int)$r['unique_opens'], 'clicks' => (int)$r['clicks'],
+                      'uniqueClicks' => (int)$r['unique_clicks'], 'openRate' => (float)$r['open_rate'], 'clickRate' => (float)$r['click_rate'],
+                      'unsubscribes' => (int)$r['unsubscribes'], 'bounceRate' => (float)$r['bounce_rate'], 'links' => $links );
     }
 
     /**

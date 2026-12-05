@@ -28,6 +28,13 @@ class cjwNewsletterApiOperationsTest extends TestCase
     const FIELDS = array( 'query' => array( 'newsletterLists' ),
                           'mutation' => array( 'newsletterSubscribe', 'newsletterConfirm', 'newsletterUnsubscribe' ) );
 
+    /** The root fields the set added later, on the catalogue only (no hand-written field before them). */
+    const LATER = array( 'query' => array( 'newsletterEditions', 'newsletterPreferences', 'newsletterStats', 'newsletterStatsSend' ),
+                         'mutation' => array( 'newsletterPreferencesSet' ) );
+
+    /** The operations for editors only: never listed to the public */
+    const EDITORS = array( 'newsletter.stats', 'newsletter.statsSend' );
+
     /** @var array settings changed by a test: array( file, group, name, old value or null ) */
     protected $changed = array();
 
@@ -177,19 +184,27 @@ class cjwNewsletterApiOperationsTest extends TestCase
         foreach ( $catalogue->operations() as $operation )
         {
             $names[$operation['kind']][] = $operation['name'];
-            $this->assertSame( 'public', $operation['policy'], $operation['id'] . ': open to anonymous callers, the guard decides' );
+            if ( in_array( $operation['id'], self::EDITORS, true ) )
+            {
+                $this->assertSame( array( 'newsletter', 'statistics' ), $operation['policy'], $operation['id'] . ': editors only' );
+                $this->assertTrue( $operation['internal'], $operation['id'] . ': never to a public request' );
+            }
+            else
+                $this->assertSame( 'public', $operation['policy'], $operation['id'] . ': open to anonymous callers, the guard decides' );
             $this->assertSame( $operation['kind'] === 'query' ? 'read' : 'graphql:write', $operation['scope'], $operation['id'] );
         }
         sort( $names['mutation'] );
+        sort( $names['query'] );
         ksort( $names );
-        $expected = self::FIELDS;
+        $expected = array_merge_recursive( self::FIELDS, self::LATER );
         sort( $expected['mutation'] );
+        sort( $expected['query'] );
         ksort( $expected );
         $this->assertSame( $expected, $names );
         $extension = new expApiOperationGraphQLExtension( $catalogue, array( null, false ) );
         $open = $extension->anonymousMutationFields();
         sort( $open );
-        $this->assertSame( $expected['mutation'], $open, 'the mutations an anonymous caller may send, as before' );
+        $this->assertSame( $expected['mutation'], $open, 'the mutations an anonymous caller may send: those of before and the preferences by hash' );
         $this->assertSame( self::handWritten()->anonymousMutationFields(), array( 'newsletterSubscribe', 'newsletterConfirm', 'newsletterUnsubscribe' ) );
     }
 
@@ -208,7 +223,7 @@ class cjwNewsletterApiOperationsTest extends TestCase
         $this->assertSame( array( 'NewsletterConfirmPayload', 'NewsletterConsent', 'NewsletterInterest', 'NewsletterList', 'NewsletterListChoice',
                                   'NewsletterOutputFormat', 'NewsletterSignupPayload', 'NewsletterSignupStatus', 'NewsletterUnsubscribePayload' ),
                            array_keys( $typesBefore ) );
-        $this->assertSame( $typesBefore, self::newsletterTypes( $after ), 'every type of the newsletter, printed' );
+        $this->assertSame( $typesBefore, array_intersect_key( self::newsletterTypes( $after ), $typesBefore ), 'every type of the newsletter, printed' );
     }
 
     public function testTheSameRequestsGetTheSameAnswers()
@@ -302,6 +317,48 @@ class cjwNewsletterApiOperationsTest extends TestCase
     {
         $call = clone $call;
         return $catalogue->run( 'newsletter.lists', array(), $call );
+    }
+
+    public function testTheLaterOperations()
+    {
+        $catalogue = self::catalogue();
+        $anonymous = new eZUser( array( 'contentobject_id' => 10 ) );
+        $visible = array_keys( $catalogue->visibleTo( $anonymous, true )->operations() );
+        foreach ( self::EDITORS as $id )
+            $this->assertNotContains( $id, $visible, "$id is never listed to a public request" );
+        $this->assertContains( 'newsletter.preferences', $visible );
+        // the guard decides as for confirm and unsubscribe: no newsletter/configure, no preferences
+        CjwNewsletterGraphQLGuard::$policyChecker = function () { return false; };
+        $call = new expApiOperationCall( array(), $anonymous, null, true, expApiOperationCall::TRANSPORT_REST, 'https://www.example.com' );
+        foreach ( array( 'newsletter.preferences' => array( 'hash' => '0123456789abcdef' ),
+                         'newsletter.preferencesSet' => array( 'hash' => '0123456789abcdef', 'lists' => array() ) ) as $id => $input )
+        {
+            try
+            {
+                $catalogue->run( $id, $input, clone $call );
+                $this->fail( "$id ran without newsletter/configure" );
+            }
+            catch ( expApiProblem $problem )
+            {
+                $this->assertSame( 403, $problem->status, $id );
+            }
+        }
+        $this->assertSame( array( 'items' => array(), 'total' => 0, 'offset' => 0, 'limit' => 20 ), $catalogue->run( 'newsletter.editions', array(), clone $call ),
+                           'no newsletter/archive: no edition' );
+        $this->assertSame( 'a***@example.com', CjwNewsletterGraphQLExtension::maskAddress( 'anna@example.com' ) );
+        $this->assertSame( '***', CjwNewsletterGraphQLExtension::maskAddress( 'nobody' ) );
+        // the statistics: totals and links, never a person
+        $report = array( 'id' => 5, 'edition' => array( 'object_id' => 61, 'name' => 'May' ), 'list' => array( 'object_id' => 347, 'name' => 'News' ),
+                         'status' => 3, 'channel' => 'email', 'created' => 1796400000, 'finished' => 0, 'tracking_enabled' => true, 'sent' => 10,
+                         'delivered' => 9, 'bounced' => 1, 'opens' => 7, 'unique_opens' => 5, 'clicks' => 3, 'unique_clicks' => 2, 'open_rate' => 55.6,
+                         'click_rate' => 22.2, 'unsubscribes' => 1, 'bounce_rate' => 10.0, 'counted_people' => 6,
+                         'links' => array( array( 'id' => 1, 'url' => 'https://www.example.com/a', 'position' => 1, 'clicks' => 3, 'unique_clicks' => 2,
+                                                  'share' => 100.0, 'object' => null ) ), 'days' => array() );
+        $shape = CjwNewsletterApiOperations::statsShape( $report );
+        $this->assertNull( $shape['finished'] );
+        $this->assertSame( array( 'url' => 'https://www.example.com/a', 'position' => 1, 'clicks' => 3, 'uniqueClicks' => 2, 'share' => 100.0 ), $shape['links'][0] );
+        $operation = $catalogue->operation( 'newsletter.statsSend' );
+        $this->assertSame( array(), expJsonSchemaValidator::validate( json_decode( json_encode( $shape ), true ), $catalogue->resolvable( $operation['output'] ) ) );
     }
 
     public function testOneDefinitionOnAKernelWithTheCatalogue()

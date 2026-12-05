@@ -47,6 +47,31 @@ update.
   check, with the message of the catalogue ("The API key does not have the scope graphql:write this operation
   needs."); the code stays `FORBIDDEN`.
 
+## Archive, preferences and statistics (5.2.2)
+
+These operations exist on the catalogue only (no hand-written GraphQL field came before them):
+
+| GraphQL | REST | What |
+|---|---|---|
+| `Query.newsletterEditions(listId, limit, offset): NewsletterEditionPage` | `GET /api/content/v1/newsletter/editions` | the editions sent to the public lists, newest first: `sendId`, `editionId`, `listId`, `listName`, `subject`, `sent`, `archiveUrl` (the web version, `newsletter/archive`) |
+| `Query.newsletterPreferences(hash): NewsletterPreferences` | `GET /api/content/v1/newsletter/preferences/{hash}` | a subscriber's choices by the hash of the configure link of every newsletter: the address masked, confirmed, salutation and names, the subscriptions to the public lists (status, output formats), the interests offered and picked; reading changes nothing |
+| `Mutation.newsletterPreferencesSet(hash, lists, interestIds, salutation, firstName, lastName): NewsletterPreferences` | `POST /api/content/v1/newsletter/preferences` | change them as the page `newsletter/configure` does |
+| `Query.newsletterStats(limit, offset): NewsletterStatsPage` | `GET /api/content/v1/newsletter/stats` | editors: the sends with their numbers, newest first |
+| `Query.newsletterStatsSend(sendId): NewsletterSendStats` | `GET /api/content/v1/newsletter/stats/{sendId}` | editors: one send with its links |
+
+- **Editions**: only finished e-mail sends of the lists of `PublicListList[]` that the caller may read, of editions the
+  caller may read, and only for holders of `newsletter/archive`; without it the page is empty.
+- **Preferences**: need `newsletter/configure`, limited per caller as the confirm and unsubscribe links are; an
+  unknown, blacklisted or removed subscriber answers `NOT_FOUND`. `newsletterPreferencesSet` goes through the code of
+  the configure page (`CjwNewsletterSubscription::createSubscriptionByArray()`, context `configure`): `lists` is every
+  public list the subscriber wants (an empty array ends them all), a public list not named is ended by the subscriber,
+  a list that is not public is never touched; an unconfirmed subscriber is confirmed first, as the first visit of the
+  configure page does. `interestIds` picks among the interests the subscribed lists offer (null leaves them). A list
+  that is not public answers `BAD_USER_INPUT` and nothing is stored. The mutation follows the mutation rules of the
+  set (POST, `graphql:write` for a key, the form token for a session).
+- **Statistics**: `newsletter/statistics`, never to a public request; totals of `CjwNewsletterStatisticsReport`
+  (sent, delivered, bounced, opens, clicks, unique counts, rates in percent, unsubscribes, links): never a person.
+
 ## Switching it on
 
 `settings/rest.ini.append.php` of the extension registers the provider and switches the set on:

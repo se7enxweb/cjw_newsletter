@@ -47,6 +47,33 @@ dieselben Antworten.
 - Ein Unterschied bei API-Schlüsseln: Ein Schlüssel ohne `graphql:write` wird vom Katalog vor der Prüfung des
   Newsletters abgelehnt, mit der Meldung des Katalogs; der Code bleibt `FORBIDDEN`.
 
+## Archiv, Einstellungen und Statistik (5.2.2)
+
+Diese Operationen gibt es nur im Katalog (vor ihnen gab es kein handgeschriebenes GraphQL-Feld):
+
+| GraphQL | REST | Was |
+|---|---|---|
+| `Query.newsletterEditions(listId, limit, offset): NewsletterEditionPage` | `GET /api/content/v1/newsletter/editions` | die an öffentliche Listen versandten Ausgaben, neueste zuerst: `sendId`, `editionId`, `listId`, `listName`, `subject`, `sent`, `archiveUrl` (die Webversion, `newsletter/archive`) |
+| `Query.newsletterPreferences(hash): NewsletterPreferences` | `GET /api/content/v1/newsletter/preferences/{hash}` | die Auswahl eines Abonnenten über den Hash des Konfigurationslinks jedes Newsletters: Adresse maskiert, bestätigt, Anrede und Namen, die Abonnements der öffentlichen Listen (Status, Ausgabeformate), angebotene und gewählte Interessen; Lesen ändert nichts |
+| `Mutation.newsletterPreferencesSet(hash, lists, interestIds, salutation, firstName, lastName): NewsletterPreferences` | `POST /api/content/v1/newsletter/preferences` | sie ändern, wie die Seite `newsletter/configure` es tut |
+| `Query.newsletterStats(limit, offset): NewsletterStatsPage` | `GET /api/content/v1/newsletter/stats` | Redaktion: die Versände mit ihren Zahlen, neueste zuerst |
+| `Query.newsletterStatsSend(sendId): NewsletterSendStats` | `GET /api/content/v1/newsletter/stats/{sendId}` | Redaktion: ein Versand mit seinen Links |
+
+- **Ausgaben**: nur abgeschlossene E-Mail-Versände an Listen aus `PublicListList[]`, die der Aufrufer lesen darf, von
+  Ausgaben, die er lesen darf, und nur mit `newsletter/archive`; ohne sie ist die Seite leer.
+- **Einstellungen**: brauchen `newsletter/configure` und sind pro Aufrufer begrenzt wie die Bestätigungs- und
+  Abmeldelinks; ein unbekannter, gesperrter oder entfernter Abonnent ergibt `NOT_FOUND`. `newsletterPreferencesSet`
+  geht durch den Code der Konfigurationsseite (`CjwNewsletterSubscription::createSubscriptionByArray()`, Kontext
+  `configure`): `lists` ist jede öffentliche Liste, die der Abonnent will (ein leeres Array beendet alle), eine nicht
+  genannte öffentliche Liste beendet der Abonnent, eine nicht öffentliche Liste wird nie berührt; ein unbestätigter
+  Abonnent wird zuerst bestätigt, wie beim ersten Besuch der Konfigurationsseite. `interestIds` wählt unter den
+  Interessen der abonnierten Listen (null lässt sie). Eine nicht öffentliche Liste ergibt `BAD_USER_INPUT`, und nichts
+  wird gespeichert. Die Mutation folgt den Mutationsregeln des Bereichs (POST, `graphql:write` für einen Schlüssel,
+  das Formular-Token für eine Sitzung).
+- **Statistik**: `newsletter/statistics`, nie für eine öffentliche Anfrage; Summen aus
+  `CjwNewsletterStatisticsReport` (versandt, zugestellt, zurückgewiesen, Öffnungen, Klicks, eindeutige Zahlen, Quoten
+  in Prozent, Abmeldungen, Links): nie eine Person.
+
 ## Einschalten
 
 `settings/rest.ini.append.php` der Erweiterung meldet den Anbieter an und schaltet den Bereich ein:
