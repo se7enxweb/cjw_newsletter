@@ -23,13 +23,16 @@ What you get:
   handling from mail accounts.
 - Deliverability: suppression of hard bounces and complaints, retries of soft bounces, rate limits and batches,
   test groups, subscribe and unsubscribe by e-mail.
+  A sending brake (off by default) pauses a send whose hard bounces or complaints pass a threshold, alerts the editors
+  and waits until a person resumes it.
 - Editorial tools: recurring sends, article pools and an article picker, approval of editions through the
-  collaboration inbox.
+  collaboration inbox or, as a further mode, through a workflow.
 - Personalization: placeholders, a "newsletter condition" tag for parts only some subscribers get, interests, one
   edition in several languages, preview as a subscriber.
 - Statistics with privacy in mind: opens and clicks per person only with consent, anonymous totals otherwise, A/B
-  subject tests, CSV export, retention.
+  subject tests, CSV export, retention, and an optional report mail to the editors after each send.
 - Newsletters by SMS (file, generic HTTP/JSON or a Twilio-style transport).
+- Notifications for send finished, send report, send paused, send resumed and approval needed through the kernel's user notification service (bell, e-mail, optional chat), with the previous mails as fallback.
 - Console commands and cronjob parts for everything that runs in the background.
 - A migration from the old eznewsletter extension.
 - Translations for 18 locales.
@@ -202,6 +205,7 @@ The other blocks of `cjw_newsletter.ini` and the guide that explains them:
 | `[PlaceholderSettings]`, `[ConditionTagSettings]`, `[InterestSettings]`, `[LanguageSettings]`, `[TextViewSettings]`, `[Skin_*]` | [Rendering](doc/rendering.md) |
 | `[TrackingSettings]`, `[ABTestSettings]`, `[StatisticsSettings]` | [Statistics](doc/statistics.md) |
 | `[SmsSettings]`, `[SmsTransport_*]` | [SMS](doc/sms.md) |
+| `[NotificationSettings]`, `settings/usernotification.ini.append.php` | [Notifications](doc/notifications.md) |
 | `[ExtensionPointSettings]`, `[NotificationCardSettings]`, `[DebugSettings]` | comments in `cjw_newsletter.ini` |
 
 What is on and off by default (tracking, SMS, rate limits and mail-in are off) is listed in

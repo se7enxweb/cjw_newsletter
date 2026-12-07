@@ -112,6 +112,7 @@ CREATE TABLE cjwnl_edition_send (
   throttle_transport character varying(50) DEFAULT ''::character varying NOT NULL,
   segment_id integer DEFAULT 0 NOT NULL,
   series_step_id integer DEFAULT 0 NOT NULL,
+  report_sent integer DEFAULT 0 NOT NULL,
   CONSTRAINT cjwnl_edition_send_pkey PRIMARY KEY (id)
 );
 
@@ -139,6 +140,7 @@ CREATE TABLE cjwnl_edition_send_item (
   open_count integer DEFAULT 0 NOT NULL,
   click_count integer DEFAULT 0 NOT NULL,
   person_tracking smallint DEFAULT '0' NOT NULL,
+  bounce_kind character varying(16) DEFAULT ''::character varying NOT NULL,
   CONSTRAINT cjwnl_edition_send_item_pkey PRIMARY KEY (id)
 );
 
@@ -353,6 +355,30 @@ CREATE TABLE IF NOT EXISTS cjwnl_send_batch (
 );
 CREATE INDEX cjwnl_send_batch_send ON cjwnl_send_batch USING btree ( edition_send_id, status );
 ALTER TABLE ONLY cjwnl_send_batch ADD CONSTRAINT cjwnl_send_batch_pkey PRIMARY KEY ( id );
+
+CREATE SEQUENCE IF NOT EXISTS cjwnl_send_brake_id_seq
+  START 1
+  INCREMENT 1
+  MAXVALUE 9223372036854775807
+  MINVALUE 1
+  CACHE 1;
+CREATE TABLE IF NOT EXISTS cjwnl_send_brake (
+  id integer DEFAULT nextval('cjwnl_send_brake_id_seq'::text) NOT NULL,
+  edition_send_id integer DEFAULT 0 NOT NULL,
+  kind character varying(16) DEFAULT ''::character varying NOT NULL,
+  rate_text character varying(16) DEFAULT ''::character varying NOT NULL,
+  threshold_text character varying(16) DEFAULT ''::character varying NOT NULL,
+  sent_count integer DEFAULT 0 NOT NULL,
+  event_count integer DEFAULT 0 NOT NULL,
+  window_start integer DEFAULT 0 NOT NULL,
+  tripped integer DEFAULT 0 NOT NULL,
+  alerted integer DEFAULT 0 NOT NULL,
+  resumed integer DEFAULT 0 NOT NULL,
+  resumed_by integer DEFAULT 0 NOT NULL,
+  note character varying(255) DEFAULT ''::character varying NOT NULL
+);
+CREATE INDEX cjwnl_send_brake__edition_send_id ON cjwnl_send_brake USING btree ( edition_send_id );
+ALTER TABLE ONLY cjwnl_send_brake ADD CONSTRAINT cjwnl_send_brake_pkey PRIMARY KEY ( id );
 
 CREATE SEQUENCE IF NOT EXISTS cjwnl_mailin_address_id_seq
   START 1
