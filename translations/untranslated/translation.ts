@@ -4102,6 +4102,77 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <source>Suppression import</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Paused sends</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The sending brake stopped these sends because of too many hard bounces or spam reports. A send continues only when a person resumes it; mails sent before that no longer count.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sending paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mails counted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resumed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hard bounces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>spam reports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>spam complaints</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>still paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send paused: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send of the edition &quot;%edition&quot; to the list &quot;%list&quot; was paused: %rate percent of the %sent mails counted ended as %what, the limit is %threshold percent.
+
+No more mails go out until the pause is resumed. Check the list for bad addresses, then resume the send on the rate limits page:
+%link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) bounced hard.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) were reported as spam.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is not paused.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/editorial</name>
@@ -5276,6 +5347,70 @@ If you did not send this request, ignore this mail: nothing changes.</source>
     </message>
     <message>
         <source>The approval of the newsletter edition &quot;%name&quot; at %sitename has changed. See the request:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow &quot;%workflow&quot; holds this version in the stage &quot;%stage&quot;. It can be sent when the workflow has approved it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow closed this version without approving it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow of this version was cancelled, so it is not approved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No workflow approved this version. Bind a workflow to the edition class or subtree.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow approval is not available in this siteaccess: the workflow extension is not active.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow state of this version could not be read, so it is not approved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow approval needs the workflow extension in this siteaccess.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>yes, an edition is sent only after the workflow of the edition has approved it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>an edition is sent only after its workflow has approved it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%count lists need workflow approval, but the workflow extension is not active in this siteaccess.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>approved by workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Approved by workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>waiting for the workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>not approved by a workflow</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

@@ -8,7 +8,8 @@
 --   cjwnl_list, cjwnl_mailbox, cjwnl_mailbox_item, cjwnl_mailin_address, cjwnl_mailin_message,
 --   cjwnl_migration_log, cjwnl_open, cjwnl_schedule, cjwnl_schedule_log, cjwnl_send_batch, cjwnl_sms_code,
 --   cjwnl_sms_inbound, cjwnl_sms_message, cjwnl_stat_total, cjwnl_subscription, cjwnl_test_group, cjwnl_segment,
---   cjwnl_throttle_state, cjwnl_user, cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member
+--   cjwnl_throttle_state, cjwnl_user, cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member,
+--   cjwnl_send_brake
 
 CREATE TABLE cjwnl_ab_test (
   id INT IDENTITY(1,1) NOT NULL,
@@ -186,7 +187,8 @@ CREATE TABLE cjwnl_edition_send_item (
   first_opened INT CONSTRAINT [DF_cjwnl_edition_send_item_first_opened] DEFAULT 0 NOT NULL,
   open_count INT CONSTRAINT [DF_cjwnl_edition_send_item_open_count] DEFAULT 0 NOT NULL,
   click_count INT CONSTRAINT [DF_cjwnl_edition_send_item_click_count] DEFAULT 0 NOT NULL,
-  person_tracking SMALLINT CONSTRAINT [DF_cjwnl_edition_send_item_person_tracking] DEFAULT 0 NOT NULL
+  person_tracking SMALLINT CONSTRAINT [DF_cjwnl_edition_send_item_person_tracking] DEFAULT 0 NOT NULL,
+  bounce_kind NVARCHAR(16) CONSTRAINT [DF_cjwnl_edition_send_item_bounce_kind] DEFAULT N'' NOT NULL
 );
 ALTER TABLE cjwnl_edition_send_item ADD CONSTRAINT [PK_cjwnl_edition_send_item] PRIMARY KEY (id);
 CREATE INDEX [edition_send_id] ON cjwnl_edition_send_item (edition_send_id);
@@ -677,3 +679,21 @@ CREATE TABLE cjwnl_series_member (
 ALTER TABLE cjwnl_series_member ADD CONSTRAINT [PK_cjwnl_series_member] PRIMARY KEY (id);
 CREATE UNIQUE INDEX [cjwnl_series_member_sub] ON cjwnl_series_member (series_id, subscription_id);
 CREATE INDEX [cjwnl_series_member_pending] ON cjwnl_series_member (pending_send_id);
+
+CREATE TABLE cjwnl_send_brake (
+  id INT IDENTITY(1,1) NOT NULL,
+  edition_send_id INT CONSTRAINT [DF_cjwnl_send_brake_edition_send_id] DEFAULT 0 NOT NULL,
+  kind NVARCHAR(16) CONSTRAINT [DF_cjwnl_send_brake_kind] DEFAULT N'' NOT NULL,
+  rate_text NVARCHAR(16) CONSTRAINT [DF_cjwnl_send_brake_rate_text] DEFAULT N'' NOT NULL,
+  threshold_text NVARCHAR(16) CONSTRAINT [DF_cjwnl_send_brake_threshold_text] DEFAULT N'' NOT NULL,
+  sent_count INT CONSTRAINT [DF_cjwnl_send_brake_sent_count] DEFAULT 0 NOT NULL,
+  event_count INT CONSTRAINT [DF_cjwnl_send_brake_event_count] DEFAULT 0 NOT NULL,
+  window_start INT CONSTRAINT [DF_cjwnl_send_brake_window_start] DEFAULT 0 NOT NULL,
+  tripped INT CONSTRAINT [DF_cjwnl_send_brake_tripped] DEFAULT 0 NOT NULL,
+  alerted INT CONSTRAINT [DF_cjwnl_send_brake_alerted] DEFAULT 0 NOT NULL,
+  resumed INT CONSTRAINT [DF_cjwnl_send_brake_resumed] DEFAULT 0 NOT NULL,
+  resumed_by INT CONSTRAINT [DF_cjwnl_send_brake_resumed_by] DEFAULT 0 NOT NULL,
+  note NVARCHAR(255) CONSTRAINT [DF_cjwnl_send_brake_note] DEFAULT N'' NOT NULL
+);
+ALTER TABLE cjwnl_send_brake ADD CONSTRAINT [PK_cjwnl_send_brake] PRIMARY KEY (id);
+CREATE INDEX [cjwnl_send_brake__edition_send_id] ON cjwnl_send_brake (edition_send_id);

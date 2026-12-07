@@ -787,6 +787,28 @@
             ]
         },
         {
+            "name": "cjwnl_send_brake",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_send_brake__edition_send_id"
+                    }
+                }
+            ]
+        },
+        {
             "name": "cjwnl_series",
             "indexes": [
                 {

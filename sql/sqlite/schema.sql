@@ -169,7 +169,8 @@ CREATE TABLE cjwnl_edition_send_item (
   first_opened INTEGER(11) NOT NULL DEFAULT '0',
   open_count INTEGER(11) NOT NULL DEFAULT '0',
   click_count INTEGER(11) NOT NULL DEFAULT '0',
-  person_tracking tinyint(1) NOT NULL DEFAULT '0'
+  person_tracking tinyint(1) NOT NULL DEFAULT '0',
+  bounce_kind varchar(16) NOT NULL DEFAULT ''
 );
 CREATE  INDEX cjwnl_edition_send_item__edition_send_id ON cjwnl_edition_send_item  ( edition_send_id );
 CREATE  INDEX cjwnl_edition_send_item__newsletter_user_id ON cjwnl_edition_send_item  ( newsletter_user_id );
@@ -435,6 +436,23 @@ CREATE TABLE cjwnl_send_batch (
   finished INTEGER(11) NOT NULL DEFAULT '0'
 );
 CREATE  INDEX cjwnl_send_batch_send ON cjwnl_send_batch  ( edition_send_id, status );
+
+CREATE TABLE cjwnl_send_brake (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  edition_send_id INTEGER(11) NOT NULL DEFAULT '0',
+  kind varchar(16) NOT NULL DEFAULT '',
+  rate_text varchar(16) NOT NULL DEFAULT '',
+  threshold_text varchar(16) NOT NULL DEFAULT '',
+  sent_count INTEGER(11) NOT NULL DEFAULT '0',
+  event_count INTEGER(11) NOT NULL DEFAULT '0',
+  window_start INTEGER(11) NOT NULL DEFAULT '0',
+  tripped INTEGER(11) NOT NULL DEFAULT '0',
+  alerted INTEGER(11) NOT NULL DEFAULT '0',
+  resumed INTEGER(11) NOT NULL DEFAULT '0',
+  resumed_by INTEGER(11) NOT NULL DEFAULT '0',
+  note varchar(255) NOT NULL DEFAULT ''
+);
+CREATE  INDEX cjwnl_send_brake__edition_send_id ON cjwnl_send_brake  ( edition_send_id );
 
 CREATE TABLE cjwnl_sms_code (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
