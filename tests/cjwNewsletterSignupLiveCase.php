@@ -43,6 +43,10 @@ abstract class cjwNewsletterSignupLiveCase extends cjwNewsletterTestCase
         // a known state: the shipped consent off unless a test sets one, no confirmation address, no public list
         $this->consent( '', '' );
         $this->setIni( 'cjw_newsletter.ini', 'GraphQLSettings', 'ConfirmUrl', '' );
+        // the hand-written fields, also on a kernel where the operation catalogue serves them: their resolvers are what
+        // both answer with (cjwNewsletterApiOperationsTest covers the catalogue's side)
+        if ( class_exists( 'CjwNewsletterGraphQLExtension' ) )
+            CjwNewsletterGraphQLExtension::$handWritten = true;
         // no package event kinds unless a test registers them (the registry is kept per request, and a test run is one)
         if ( class_exists( 'expGraphQLEventKinds' ) )
             expGraphQLEventKinds::setCurrent( expGraphQLEventKinds::fromExtensions( array() ) );
@@ -53,7 +57,10 @@ abstract class cjwNewsletterSignupLiveCase extends cjwNewsletterTestCase
         if ( class_exists( 'CjwNewsletterGraphQLGuard' ) )
             CjwNewsletterGraphQLGuard::$policyChecker = null;
         if ( class_exists( 'CjwNewsletterGraphQLExtension' ) )
+        {
             CjwNewsletterGraphQLExtension::$readChecker = null;
+            CjwNewsletterGraphQLExtension::$handWritten = null;
+        }
         if ( class_exists( 'expGraphQLEventListener' ) )
         {
             expGraphQLEventListener::reset();

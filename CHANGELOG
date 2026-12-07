@@ -33,6 +33,41 @@ Unreleased
   no workflow is bound, or the workflow did not approve; the extension still runs without the workflow extension. A
   package version without this mode reads such a list as "no approval", so switch the lists back before a downgrade.
 
+5.2.2
+=====
+
+Release note: three more parts of the newsletter on the Exponential API contract, on kernels with the operation
+catalogue only; nothing changes elsewhere. See doc/newsletter-api.md.
+
+- Added: newsletterEditions (GET /api/content/v1/newsletter/editions): the editions sent to the public lists, with the
+  address of their web version; newsletter/archive, read rights on the list and the edition.
+- Added: newsletterPreferences and newsletterPreferencesSet (GET .../preferences/{hash}, POST .../preferences): a
+  subscriber's lists, output formats, interests and names by the hash of the configure link, changed through the code
+  of the page newsletter/configure; public lists only, newsletter/configure, limited per caller.
+- Added: newsletterStats and newsletterStatsSend (GET .../stats, .../stats/{sendId}): the numbers of the sends and their
+  links for holders of newsletter/statistics, totals only.
+- Updated: tests/cjwNewsletterApiOperationsTest.php checks the later operations (policies, never listed in public for
+  the statistics, refusals, the statistics shape against its schema); doc/newsletter-api.md (EN) and
+  doc/newsletter-api.ger-DE.md (DE).
+
+5.2.1
+=====
+
+Release note: on an Exponential kernel with the API contract's operation catalogue (a kernel whose
+expApiOperationCall has $context), the newsletter's GraphQL fields are the feature set newsletter of the contract;
+nothing changes for clients. On other kernels nothing changes at all. See doc/newsletter-api.md.
+
+- Added: The feature set newsletter (CjwNewsletterApiOperations, settings/rest.ini.append.php): newsletterLists,
+  newsletterSubscribe, newsletterConfirm and newsletterUnsubscribe on the operation catalogue under the same names,
+  with the same arguments, types, nullability, answers and error codes, so GraphQL, REST
+  (/api/content/v1/newsletter/lists, subscribe, confirm, unsubscribe), the OpenAPI document, the SDL and the schema
+  hash come from one definition. The set follows the newsletter's own switch: nothing is served until
+  [GraphQLSettings] PublicListList[] names a list.
+- Updated: CjwNewsletterGraphQLExtension steps aside on such a kernel (isAvailable() is false), so no field is defined
+  twice; its resolvers, guard, limits and audit serve both. Kept for kernels without the catalogue.
+- Added: tests/cjwNewsletterApiOperationsTest.php compares both definitions field by field and type by type, and sends
+  the same requests to both (the same JSON and audit); doc/newsletter-api.md (EN) and doc/newsletter-api.ger-DE.md (DE).
+
 5.2.0
 =====
 

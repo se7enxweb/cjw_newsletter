@@ -8941,4 +8941,51 @@ If you did not send this request, ignore this mail: nothing changes.</translatio
         <translation>Shown only to subscribers who match: %condition</translation>
     </message>
 </context>
+<context>
+    <name>design/standard/explayouts_ui_api/parameters</name>
+    <message>
+        <source>Most articles (0: all)</source>
+        <translation>Most articles (0: all)</translation>
+    </message>
+    <message>
+        <source>Show the intro</source>
+        <translation>Show the intro</translation>
+    </message>
+    <message>
+        <source>Heading</source>
+        <translation>Heading</translation>
+    </message>
+    <message>
+        <source>Most articles (0: the setting MaxArticlesPerBlock)</source>
+        <translation>Most articles (0: the setting MaxArticlesPerBlock)</translation>
+    </message>
+    <message>
+        <source>Subscriber field</source>
+        <translation>Subscriber field</translation>
+    </message>
+    <message>
+        <source>Comparison</source>
+        <translation>Comparison</translation>
+    </message>
+    <message>
+        <source>Value (for "in": separated by commas)</source>
+        <translation>Value (for "in": separated by commas)</translation>
+    </message>
+    <message>
+        <source>Lists (object ids, separated by commas)</source>
+        <translation>Lists (object ids, separated by commas)</translation>
+    </message>
+    <message>
+        <source>Languages (ger-DE,eng-GB)</source>
+        <translation>Languages (ger-DE,eng-GB)</translation>
+    </message>
+    <message>
+        <source>Interests (identifiers or tag ids, separated by commas)</source>
+        <translation>Interests (identifiers or tag ids, separated by commas)</translation>
+    </message>
+    <message>
+        <source>The opposite</source>
+        <translation>The opposite</translation>
+    </message>
+</context>
 </TS>
