@@ -6,11 +6,11 @@ a65c763ef0340e232cfe8c274f56fca0  .github/FUNDING.yml
 a3099ee66a64e5d7e77c4d9d71b2e666  .github/workflows/engines.yml
 aa9ea80af84e6cba65e0764a80b56e16  .gitignore
 9117d005390aaad31bac1c68dd351317  AGENTS.md
-0dfca6b316e207780a881e31b2246792  CHANGELOG
+028d8a432fddf0426ad17d21cb636341  CHANGELOG
 d6fab46a528e9205716d5d7a12b628c6  FAQ
 153c75b3b81119edad890afba7ec5071  INSTALL
 0636e73ff0215e8d672dc4c32c317bb3  LICENSE
-b23b9f40c5aea2529d7cf548e4b3be52  README.md
+4783cc0378d00ef964074bcc774c34cd  README.md
 365448c0f30ce8b58e9333eaae7cdfa0  autoloads/cjwnewsletteroperators.php
 7eee5f33bdc84297be5ee9f768890130  autoloads/eztemplateautoload.php
 f795984ddf06ef378004b56f48840e3f  bin/php/class-languages.php
@@ -51,7 +51,7 @@ db2ddc084ae48eb27fc63795e2ffe7b0  classes/cjwnewsletterdashboard.php
 77e3e9894c49fc3b4eeb9a091fc550ba  classes/cjwnewslettereditionsend.php
 776c103a1a3559cdbf6f34b5935d6cd7  classes/cjwnewslettereditionsenditem.php
 e3e0b60f7f433a7d1d2b1f570b5d642a  classes/cjwnewslettererrorhandler.php
-854924a7636fbe63a80b8221859e233b  classes/cjwnewsletterextensionpoints.php
+638be362346c840bee4a86496035a8eb  classes/cjwnewsletterextensionpoints.php
 46d17fcdfd35ce9846d55f79abfef99c  classes/cjwnewsletterfilter.php
 4996dbcb842c339eb4be92034e6184ab  classes/cjwnewsletterfiltertype.php
 b9bb943b90d288641e3051f6ec46f9fc  classes/cjwnewslettergatetransport.php
@@ -71,7 +71,7 @@ b466680bdebc8f61dcc02ed5613f8212  classes/cjwnewslettermailparser.php
 e2c514eeef2ba9a2dd01e6e4c4a1cbf6  classes/cjwnewslettermailpreferences.php
 74a56567d6a2a01952cd119961be5691  classes/cjwnewsletterplaceholders.php
 3d16ed33ef7fb2a563d1885466d83de0  classes/cjwnewsletterprogress.php
-c4097b0dc7572f22ab9f7ec009c99965  classes/cjwnewsletterrunner.php
+76d302583e50e7e7b4aa24e2a788343f  classes/cjwnewsletterrunner.php
 40a1591c51df89a092b1537e4b361913  classes/cjwnewslettersubscription.php
 aa675f094d9ec01f80857790eaf58278  classes/cjwnewslettersubscriptionvirtual.php
 310f4cff49d793d48c0205824df7165b  classes/cjwnewslettertransport.php
@@ -93,7 +93,7 @@ f118e4449a01d1d30938181e11f17bd6  classes/deliverability/cjwnewslettertestgroup.
 9ae412805b404d45b6936f13757ae318  classes/deliverability/cjwnewsletterthrottle.php
 32299dd7d4ff55ed022660ccea17ccb3  classes/deliverability/cjwnewsletterthrottlestate.php
 7631685636ece255805cfb9bf94dda8a  classes/editorial/cjwnewsletterapproval.php
-cd58e80cbd6ea864b3d6e90a269f66d5  classes/editorial/cjwnewsletterapprovalflow.php
+6016c8bc4bc0217b258b6ddcd159e2c0  classes/editorial/cjwnewsletterapprovalflow.php
 106d9b9636e46db8ec6ad0a681de412e  classes/editorial/cjwnewsletterarticlepool.php
 7bf54dc8285f1181539cd95d4bad767c  classes/editorial/cjwnewsletterarticlepoolfinder.php
 755c4bd1f210f48f3c28148484e6e1d0  classes/editorial/cjwnewslettereditionarticle.php
@@ -132,7 +132,7 @@ aaf96196afd73b2b5a13c1d862b2174a  classes/layout/cjwnewsletterlayouthooks.php
 af0a878e85230df35119402ceb0632b4  classes/layout/cjwnewsletterlayoutoutput.php
 8a63206d1477731f9fcedd4c15d80a44  classes/layout/cjwnewsletterlayoutrenderer.php
 06b2b8d64da6e16451963fdfba61d689  classes/layout/cjwnewsletterlayoutsendrules.php
-45053f9cb27da235d9fc753575cb6bec  classes/queue/cjwnewsletterdeliversendhandler.php
+f96f9297000479c2714872e812756d80  classes/queue/cjwnewsletterdeliversendhandler.php
 f938b82131a0e50cc3663efa402a4d50  classes/queue/cjwnewsletterdeliveryschedule.php
 bf0d0fb62117576ea09d9d4cd7c8ca21  classes/queue/cjwnewsletterexpqueue.php
 cb4c7966f712a6dbfb79c630269eb1a7  classes/queue/cjwnewsletterqueue.php
@@ -832,7 +832,7 @@ f559924b059b3df3884bfea42f011324  design/standard/templates/parts/newsletter/new
 7ad2e7b3b6e54f62b2b8dff55211c53c  design/standard/templates/parts/newsletter/notices.tpl
 67e854a75d383288363ed7d89dcdfc59  design/standard/templates/parts/newsletter/script.tpl
 d9de6432265679a25b6fc34a0d9dec1e  design/standard/templates/parts/websitetoolbar/cjw_newsletter.tpl
-e8cb67095b113e13a8321bf29ddfeef3  doc/README.md
+c5c684581786c764b9827f6aefa1883c  doc/README.md
 e02adfd6f8bbd762b56b3deedfc99591  doc/admin4.md
 d455abe94e8695ec3ea4ecffb15c9c91  doc/ai-assist.md
 73ba8830edee1d1d8f15578672ca12b4  doc/changelogs/1.0/CHANGELOG-0.1.3-to-1.0.0
@@ -842,8 +842,8 @@ d455abe94e8695ec3ea4ecffb15c9c91  doc/ai-assist.md
 371dbc3e74b409b63c132f83c20c8a21  doc/cjw_newsletter_documentation.odt
 d1f3777b537d1c6f585617c71c4e9a9a  doc/cjw_newsletter_documentation.pdf
 7bf4e87fc704762e1e83198a9b131aa6  doc/databases.md
-1a2ee2e7351ce82a1a6d8a29969a4b22  doc/deliverability.md
-bdde630063acb2459b90fc3ece07c736  doc/editorial.md
+d039b66a0a65de4b5fb512025c850c15  doc/deliverability.md
+b5a79c44f8bf91c72a43458083e3c4f4  doc/editorial.md
 7d06f2ab93c9e85a0e536f4e52275a17  doc/graphql.md
 36041d178492c1ec0ce48f3018e4eca0  doc/importexport.md
 17fbaabc7a72c0cf4479d983e98c1614  doc/layout-editions.md
@@ -855,7 +855,7 @@ f4171f28565003def3dec5b7f2a8f94c  doc/rendering.md
 540115a64939bb40c1760094136fc9d2  doc/segments.md
 22ca56b31e250159da1469fedd178934  doc/series.md
 5c78c779d7d3a465a93170a9cd71e6ad  doc/sms.md
-57c99ebf94386dcc6a8d05166417b800  doc/statistics.md
+b1fff366e2fb2e5cfe213aca03f94646  doc/statistics.md
 c3ce0df8bc798c5ce10b4e0d5332b1fb  doc/uml/cjw_newsletter_dbschema.mwb
 cf1036b2d3360f8e36d7462c0c58eaa8  doc/uml/cjw_newsletter_dbschema_v1.0.0.png
 71f4165c0974cba8273f21381b2a7031  doc/uml/class_diagram.svg
@@ -938,7 +938,7 @@ a69903aeb97a3fd09b92c2a885864983  packages/cjw_newsletter_classes-1.0-1.ezpkg
 b56b45c4e6af2d4aed01fe9dcb90ee4c  packages/cjw_newsletter_list_virtual-1.0-1.ezpkg
 8f9878ff3745b1a6140ecaafd9da4668  settings/admininterface.ini.append.php
 1d4b17a226d9a96a79649d9b2ea636c9  settings/audit.ini.append.php
-d527793be86533889445c3e7ddc621d6  settings/cjw_newsletter.ini
+b5a067b583420f430f9ee4e23e318346  settings/cjw_newsletter.ini
 91750fbb96ffb091e4a48017ebcc014c  settings/collaboration.ini.append.php
 f9e25797aca3f53f727ff4bc290ea4af  settings/content.ini.append.php
 dabf79f5ec9c323b6045e0c75a6f1178  settings/contentstructuremenu.ini.append.php
@@ -951,7 +951,7 @@ c278225468851c1d033152fc5fe916e6  settings/expqueue.ini.append.php
 d947e6ec05cafb332690ada1a015453e  settings/graphql.ini.append.php
 f4f00b1e25828edb64aa1e9a8ba21d3d  settings/icon.ini.append.php
 424cba50f01139f61f1c4572c875a683  settings/kernelservices.ini.append.php
-cfa1d0d42b56c344ee9a302c177ce96e  settings/mailpreferences.ini.append.php
+11e6f99a083b82e5e228b2712fffa9fc  settings/mailpreferences.ini.append.php
 077b9d6e1df4e6aee840833b9328e8e2  settings/menu.ini.append.php
 583081682e134c1be24c9752046a8a9f  settings/module.ini.append.php
 6415d736eea24c5079e5bd361180873b  settings/notification.ini.append.php
@@ -1083,7 +1083,7 @@ c949bafe1738a8dd8f620ecdc01ed5e2  translations/eus-ES/translation.ts
 fe2655bac9d76c1c4e8f1916b9390dd9  translations/fin-FI/translation.ts
 c0f4c23731b3928fd44a80ee5c045c9e  translations/fre-FR/translation.ts
 81f7e81c9ebebb4d64c18762115a8a2f  translations/ful-SN/translation.ts
-d1d9400dc84d0efe9479d34a8bddce79  translations/ger-DE/translation.ts
+6efc222f382c9acf9e152fd383b72fd5  translations/ger-DE/translation.ts
 627852d9f1b5b2819e571f646811b376  translations/gla-GB/translation.ts
 e3b4d020e8278e4835365cc5ed61e4c5  translations/gle-IE/translation.ts
 fe5d427b9f1d6fb3f71d2030cdf397cf  translations/glg-ES/translation.ts
@@ -1166,7 +1166,7 @@ d983df53e0d55f20470fc20320e2f5f7  translations/tuk-TM/translation.ts
 b23e7ba158b1dd1024f3748ab8cc01be  translations/tur-TR/translation.ts
 939ca05dd06111c27048a48275930c60  translations/uig-CN/translation.ts
 89e1d1e1d15d2e5303bfa432b38a0cc3  translations/ukr-UA/translation.ts
-699f8ca9830aa9f871a76f108c2293ac  translations/untranslated/translation.ts
+8a885d6d2a0fcd2afcb456dd6123586e  translations/untranslated/translation.ts
 8c0ed97bad1434ef2aafc1c62e59a164  translations/urd-PK/translation.ts
 a99c6e7e3aafce40d2dd6497028f91dd  translations/uzb-UZ/translation.ts
 01322e6c101a1abb2cd7e026d2041251  translations/vie-VN/translation.ts
