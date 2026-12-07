@@ -5,6 +5,9 @@ unsubscribe page through the site's GraphQL API (`/api/graphql`) instead of the 
 code serves the HTML form (`newsletter/subscribe`), so both channels check the same, answer the same and record the
 same consent.
 
+From 5.2.1, on a kernel with the API contract's operation catalogue, these fields are the feature set `newsletter`
+of the contract, unchanged for clients and also served over REST: see doc/newsletter-api.md.
+
 ## 1. Requirements
 
 - **Exponential 6.0.15 or later (7.0.0 included)** with the GraphQL API switched on (`./console exp:graphql:enable`)
