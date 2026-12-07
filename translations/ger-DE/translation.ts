@@ -9568,4 +9568,51 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
         <translation>Nur für Abonnenten, die passen: %condition</translation>
     </message>
 </context>
+<context>
+    <name>design/standard/explayouts_ui_api/parameters</name>
+    <message>
+        <source>Most articles (0: all)</source>
+        <translation>Höchstens so viele Artikel (0: alle)</translation>
+    </message>
+    <message>
+        <source>Show the intro</source>
+        <translation>Einleitung anzeigen</translation>
+    </message>
+    <message>
+        <source>Heading</source>
+        <translation>Überschrift</translation>
+    </message>
+    <message>
+        <source>Most articles (0: the setting MaxArticlesPerBlock)</source>
+        <translation>Höchstens so viele Artikel (0: die Einstellung MaxArticlesPerBlock)</translation>
+    </message>
+    <message>
+        <source>Subscriber field</source>
+        <translation>Feld des Abonnenten</translation>
+    </message>
+    <message>
+        <source>Comparison</source>
+        <translation>Vergleich</translation>
+    </message>
+    <message>
+        <source>Value (for "in": separated by commas)</source>
+        <translation>Wert (bei „in“: durch Kommas getrennt)</translation>
+    </message>
+    <message>
+        <source>Lists (object ids, separated by commas)</source>
+        <translation>Listen (Objekt-IDs, durch Kommas getrennt)</translation>
+    </message>
+    <message>
+        <source>Languages (ger-DE,eng-GB)</source>
+        <translation>Sprachen (ger-DE,eng-GB)</translation>
+    </message>
+    <message>
+        <source>Interests (identifiers or tag ids, separated by commas)</source>
+        <translation>Interessen (Kennungen oder Tag-IDs, durch Kommas getrennt)</translation>
+    </message>
+    <message>
+        <source>The opposite</source>
+        <translation>Das Gegenteil</translation>
+    </message>
+</context>
 </TS>
