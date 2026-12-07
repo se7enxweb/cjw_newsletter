@@ -23,12 +23,14 @@ What you get:
   handling from mail accounts.
 - Deliverability: suppression of hard bounces and complaints, retries of soft bounces, rate limits and batches,
   test groups, subscribe and unsubscribe by e-mail.
+  A sending brake (off by default) pauses a send whose hard bounces or complaints pass a threshold, alerts the editors
+  and waits until a person resumes it.
 - Editorial tools: recurring sends, article pools and an article picker, approval of editions through the
-  collaboration inbox.
+  collaboration inbox or, as a further mode, through a workflow.
 - Personalization: placeholders, a "newsletter condition" tag for parts only some subscribers get, interests, one
   edition in several languages, preview as a subscriber.
 - Statistics with privacy in mind: opens and clicks per person only with consent, anonymous totals otherwise, A/B
-  subject tests, CSV export, retention.
+  subject tests, CSV export, retention, and an optional report mail to the editors after each send.
 - Newsletters by SMS (file, generic HTTP/JSON or a Twilio-style transport).
 - Console commands and cronjob parts for everything that runs in the background.
 - A migration from the old eznewsletter extension.

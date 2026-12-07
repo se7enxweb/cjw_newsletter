@@ -12,6 +12,7 @@ log, the bounce reader and the double opt-in. The newsletter keeps no parallel s
 | Test groups for the test sends | Newsletter > Test groups (`newsletter/test_group_list`) | `[TestSendSettings]` |
 | Subscribe and unsubscribe by e-mail | Newsletter > Mail-in addresses (`newsletter/mailin_address_list`) | `[MailInSettings]`, `mailpreferences.ini [BounceSettings]` |
 | CSV import into the suppression list | Newsletter > Suppression import (`newsletter/suppression_import`) | `[DeliverabilitySettings] SuppressionImportMaxRows` |
+| Sending brake: a send with too many hard bounces or complaints is paused | automatic, when switched on | `[DeliverabilitySettings] Brake` and the `Brake…` keys |
 
 All the admin pages, and the block "Deliverability" on the newsletter dashboard, need the policy function
 `newsletter/deliverability`. The console command is `ext:cjw_newsletter:deliverability` (see the end of this page).
@@ -256,3 +257,57 @@ address. With `--dry-run` it says what would happen. Every action ends with `PAS
 - **Tests**: `tests/tests/extension/cjw_newsletter/cjwNewsletterDeliverabilityTest.php` of the Exponential
   installation, with the messages in `fixtures/deliverability/`, and the kernel's
   `MailPreferencesBounceListenersTest`.
+
+## 9. The brake
+
+```ini
+[DeliverabilitySettings]
+Brake=disabled              # enabled: switch the brake on; it ships off
+BrakeHardBounceRate=5       # percent; 0 switches this check off
+BrakeComplaintRate=0.3      # percent; 0 switches this check off
+BrakeMinSent=200            # the least mails of the send that went out before the rates are looked at
+BrakeMinEvents=2            # the least bounces (complaints) needed, however small the share is
+BrakeCheckEvery=50          # a running send is checked after this many mails
+BrakeAlertCreator=enabled
+#BrakeAlertUserIds[]=14
+#BrakeAlertGroupIds[]=12
+```
+
+A send that bounces a lot harms the sender's reputation, so the brake stops it before the rest of the list is mailed.
+
+- **The rule.** For a send, the brake counts the mails that went out (or were refused at once) in the current window,
+  and among them the hard bounces and the complaints. The rates are percent of those mails. The send is paused when
+  at least `BrakeMinSent` mails are counted, at least `BrakeMinEvents` of them ended as the kind in question, and the
+  rate is above the threshold. Hard bounces are checked before complaints. **Soft bounces do not count.** With
+  `Brake=disabled` nothing is read and nothing is paused.
+- **When it looks.** Before a send is processed, and while it runs after every `BrakeCheckEvery` mails (a bounce that
+  arrives later is seen at the next check). A paused send is held by the same two hooks as a paused transport: it
+  sends nothing more until it is resumed. The pause is recorded once per send, in `cjwnl_send_brake`.
+- **The window.** It starts with the send. When a person resumes a send, the window starts again at that moment: mails
+  sent before do not count any more, so the send is not stopped again by the same bounces. The brake can pause the
+  send again if the mails sent after the resume bounce too.
+- **The alert.** The brake sends one mail to the creator of the send (`BrakeAlertCreator`), the users in
+  `BrakeAlertUserIds[]` and the members of the groups in `BrakeAlertGroupIds[]`. Only enabled users who hold a policy
+  function of the newsletter module (`newsletter/send`) get it; the anonymous user never does. The mail names the
+  edition and the list, the rate, the number of counted mails, the threshold and the link to the page where the pause is
+  resumed. It names no subscriber and no address. When nobody qualifies, or no mail could be sent, the pause stands
+  and a line is written to the log.
+- **Resume.** On Newsletter > Rate limits and batches (`newsletter/throttle`) the block "Paused sends" lists the open
+  pauses, with an optional note and a button to resume. It needs the policy function `newsletter/deliverability`; the
+  resume is written to the audit log. The send then goes on with the next run of the queue. The statistics report of the
+  edition shows the pauses of its send.
+
+  ```
+  ./console ext:cjw_newsletter:deliverability brakes [--json]
+  ./console ext:cjw_newsletter:deliverability resume-send --send=<id> [--note="..."] [--dry-run]
+  ```
+
+  `brakes` lists the sends that are paused; `resume-send` resumes one of them. With `--dry-run` it only says what would
+  happen. Both end with `PASS` or `FAIL`.
+- **The dashboard.** Every open pause is an error in the block "Deliverability" of the newsletter dashboard
+  (`send_paused`): the send, the counted mails and the rate, linking to the rate limits page.
+- **The database.** The brake needs the column `bounce_kind` on `cjwnl_edition_send_item` (what kind of bounce a mail
+  ended in: `hard` or `complaint`) and the table `cjwnl_send_brake` (one row per pause: kind, rate, threshold, counted
+  mails, window start, times of the pause, the alert and the resume, who resumed and the note). A database of 4.3.3 gets
+  both from `update/database/<engine>/5.3/dbupdate-5.2.0-to-5.3.0.sql` (`.json` on MongoDB). Run it once. A new
+  installation has them in `sql/<engine>/schema.sql` and `share/db_schema.dba`.

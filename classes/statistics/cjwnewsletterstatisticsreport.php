@@ -108,6 +108,16 @@ class CjwNewsletterStatisticsReport
         }
         usort( $links, function ( $a, $b ) { return $b['clicks'] - $a['clicks'] ?: $a['position'] - $b['position']; } );
 
+        $brakes = array();
+        foreach ( CjwNewsletterSendBrake::fetchListBySend( $sendId ) as $pause )
+        {
+            $by = (int)$pause->attribute( 'resumed_by' ) > 0 ? eZContentObject::fetch( (int)$pause->attribute( 'resumed_by' ) ) : null;
+            $brakes[] = array( 'kind' => (string)$pause->attribute( 'kind' ), 'rate' => (string)$pause->attribute( 'rate_text' ),
+                'sent' => (int)$pause->attribute( 'sent_count' ), 'events' => (int)$pause->attribute( 'event_count' ),
+                'tripped' => (int)$pause->attribute( 'tripped' ), 'resumed' => (int)$pause->attribute( 'resumed' ),
+                'resumed_by' => is_object( $by ) ? (string)$by->attribute( 'name' ) : '', 'note' => (string)$pause->attribute( 'note' ) );
+        }
+
         $test = CjwNewsletterAbTester::forSend( $send );
         return array(
             'id' => $sendId, 'edition' => $edition, 'list' => $list,
@@ -122,7 +132,7 @@ class CjwNewsletterStatisticsReport
             'counted_people' => $uniqueBase,
             'unsubscribes' => self::unsubscribes( $send ), 'unsubscribe_rate' => self::percent( self::unsubscribes( $send ), $delivered ),
             'bounce_rate' => self::percent( $bounced, $sent ),
-            'links' => $links, 'days' => self::days( $sendId ),
+            'links' => $links, 'days' => self::days( $sendId ), 'brakes' => $brakes,
             'ab_test' => $test ? CjwNewsletterAbTester::summary( $test, $send ) : null );
     }
 

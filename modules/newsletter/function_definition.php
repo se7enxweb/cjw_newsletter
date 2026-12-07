@@ -250,6 +250,13 @@ $FunctionList['article_pool_list'] = array( 'name' => 'article_pool_list',
                                                        'method' => 'fetchArticlePoolList' ),
                                'parameter_type' => 'standard',
                                'parameters' => array() );
+// {fetch( 'newsletter', 'workflow_approval_available', hash() )} true when the workflow approval mode can be used here
+$FunctionList['workflow_approval_available'] = array( 'name' => 'workflow_approval_available',
+                               'operation_types' => array( 'read' ),
+                               'call_method' => array( 'class' => 'CjwNewsletterEditorialFetch',
+                                                       'method' => 'fetchWorkflowApprovalAvailable' ),
+                               'parameter_type' => 'standard',
+                               'parameters' => array() );
 // {fetch( 'newsletter', 'schedule_list', hash( 'list_contentobject_id', $id ) )} the recurring sends (0 = of every list)
 $FunctionList['schedule_list'] = array( 'name' => 'schedule_list',
                                'operation_types' => array( 'read' ),

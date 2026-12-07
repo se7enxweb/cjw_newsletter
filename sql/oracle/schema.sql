@@ -8,7 +8,8 @@
 --   cjwnl_list, cjwnl_mailbox, cjwnl_mailbox_item, cjwnl_mailin_address, cjwnl_mailin_message,
 --   cjwnl_migration_log, cjwnl_open, cjwnl_schedule, cjwnl_schedule_log, cjwnl_send_batch, cjwnl_sms_code,
 --   cjwnl_sms_inbound, cjwnl_sms_message, cjwnl_stat_total, cjwnl_subscription, cjwnl_test_group, cjwnl_segment,
---   cjwnl_throttle_state, cjwnl_user, cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member
+--   cjwnl_throttle_state, cjwnl_user, cjwnl_user_interest, cjwnl_series, cjwnl_series_step, cjwnl_series_member,
+--   cjwnl_send_brake
 
 BEGIN
   EXECUTE IMMEDIATE 'CREATE SEQUENCE se_cjwnl_ab_test';
@@ -312,6 +313,7 @@ CREATE TABLE cjwnl_edition_send (
   throttle_transport VARCHAR2(50),
   segment_id INTEGER DEFAULT 0 NOT NULL,
   series_step_id INTEGER DEFAULT 0 NOT NULL,
+  report_sent INTEGER DEFAULT 0 NOT NULL,
   PRIMARY KEY ( id )
 );
 
@@ -360,6 +362,7 @@ CREATE TABLE cjwnl_edition_send_item (
   open_count INTEGER DEFAULT 0 NOT NULL,
   click_count INTEGER DEFAULT 0 NOT NULL,
   person_tracking INTEGER DEFAULT 0 NOT NULL,
+  bounce_kind VARCHAR2(16),
   PRIMARY KEY ( id )
 );
 
@@ -1412,3 +1415,39 @@ CREATE INDEX cjwnl_series_member_pending ON cjwnl_series_member ( pending_send_i
 
 
 CREATE UNIQUE INDEX cjwnl_series_member_sub ON cjwnl_series_member ( series_id, subscription_id );
+
+
+
+
+BEGIN
+  EXECUTE IMMEDIATE 'CREATE SEQUENCE se_cjwnl_send_brake';
+EXCEPTION WHEN OTHERS THEN
+  IF SQLCODE != -955 THEN RAISE; END IF;
+END;
+/
+
+CREATE TABLE cjwnl_send_brake (
+  id INTEGER NOT NULL,
+  edition_send_id INTEGER DEFAULT 0 NOT NULL,
+  kind VARCHAR2(16),
+  rate_text VARCHAR2(16),
+  threshold_text VARCHAR2(16),
+  sent_count INTEGER DEFAULT 0 NOT NULL,
+  event_count INTEGER DEFAULT 0 NOT NULL,
+  window_start INTEGER DEFAULT 0 NOT NULL,
+  tripped INTEGER DEFAULT 0 NOT NULL,
+  alerted INTEGER DEFAULT 0 NOT NULL,
+  resumed INTEGER DEFAULT 0 NOT NULL,
+  resumed_by INTEGER DEFAULT 0 NOT NULL,
+  note VARCHAR2(255),
+  PRIMARY KEY ( id )
+);
+
+CREATE OR REPLACE TRIGGER cjwnl_send_brake_id_tr
+BEFORE INSERT ON cjwnl_send_brake FOR EACH ROW WHEN (new.id IS NULL)
+BEGIN
+  SELECT se_cjwnl_send_brake.nextval INTO :new.id FROM dual;
+END;
+/
+
+CREATE INDEX cjwnl_send_brake__edit_e2a92_i ON cjwnl_send_brake ( edition_send_id );

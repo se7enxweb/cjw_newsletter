@@ -485,6 +485,14 @@ class CjwNewsletterDeliverability
             $summary['problems'][] = array( 'level' => 'info', 'code' => 'mailin_no_reader',
                 'text' => ezpI18n::tr( 'cjw_newsletter/deliverability', 'Mail-in addresses exist, but no mailbox reads them: switch on the bounce reader of the e-mail preferences or a newsletter mail account.' ),
                 'url' => 'newsletter/mailin_address_list' );
+        $pauses = array();
+        foreach ( CjwNewsletterSendBrake::fetchOpenList() as $pause )
+            $pauses[] = array( 'edition_send_id' => (int)$pause->attribute( 'edition_send_id' ), 'kind' => (string)$pause->attribute( 'kind' ),
+                'rate_text' => (string)$pause->attribute( 'rate_text' ), 'sent_count' => (int)$pause->attribute( 'sent_count' ),
+                'event_count' => (int)$pause->attribute( 'event_count' ) );
+        $summary['paused_sends'] = $pauses;
+        foreach ( CjwNewsletterBrake::problems( $pauses ) as $problem )
+            $summary['problems'][] = $problem;
         return $summary;
     }
 
