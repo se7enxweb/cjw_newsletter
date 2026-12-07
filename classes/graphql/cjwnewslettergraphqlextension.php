@@ -17,6 +17,12 @@
  * The newsletter's event kinds are declared by a schema extension of their own (CjwNewsletterGraphQLEventKinds),
  * which loads on kernels without event kinds of packages too.
  *
+ * On a kernel with the API contract's operation catalogue (CjwNewsletterApiOperations::kernelServes()) these fields
+ * are the feature set newsletter (CjwNewsletterApiOperations, doc/newsletter-api.md), with the same names, arguments,
+ * types and codes, and this schema extension steps aside (isAvailable() is false), so nothing is defined twice. Its
+ * resolvers serve both; the hand-written fields remain for kernels without the catalogue and are removed once the
+ * extension requires such a kernel.
+ *
  * @copyright Copyright CJW Network and Exponential Foundation. All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package cjw_newsletter
@@ -49,6 +55,12 @@ class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGra
     public static $readChecker = null;
 
     /**
+     * @var bool|null whether the hand-written fields serve: null as the kernel decides (not where the operation catalogue
+     *      serves the set newsletter), true always (the tests of the resolvers), false never
+     */
+    public static $handWritten = null;
+
+    /**
      * @param CjwNewsletterSignupLimits|null $limits
      * @param int[]|null $publicListIds
      */
@@ -59,6 +71,17 @@ class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGra
     }
 
     public function isAvailable()
+    {
+        $handWritten = self::$handWritten !== null ? self::$handWritten
+                       : !( class_exists( 'CjwNewsletterApiOperations' ) && CjwNewsletterApiOperations::kernelServes() );
+        return $handWritten && $this->listsConfigured();
+    }
+
+    /**
+     * @return bool the newsletter has something to offer here: a list named public (for the hand-written fields and
+     *         for the feature set newsletter alike)
+     */
+    public function listsConfigured()
     {
         return class_exists( 'CjwNewsletterList' ) && count( $this->configuredListIds() ) > 0;
     }
@@ -308,6 +331,215 @@ class CjwNewsletterGraphQLExtension implements expGraphQLSchemaExtension, expGra
         $listId = (int)$subscription->attribute( 'list_contentobject_id' );
         $this->done( $ctx, $name, in_array( $listId, $this->configuredListIds(), true ) ? array( $listId ) : array(), self::UNSUBSCRIBED );
         return array( 'status' => self::UNSUBSCRIBED );
+    }
+
+    // -------------------------------------------------------------------------------------------------- the set newsletter only
+
+    /** The status names of a subscription (CjwNewsletterSubscription::STATUS_*) as the API answers them */
+    const SUBSCRIPTION_STATUSES = array( 0 => 'pending', 1 => 'confirmed', 2 => 'approved', 3 => 'removed_self', 4 => 'removed_admin',
+                                         6 => 'bounced_soft', 7 => 'bounced_hard', 8 => 'blacklisted' );
+
+    /**
+     * newsletterEditions (the set newsletter of the API contract): the editions sent to a public list, newest first, with
+     * the address of their web version (newsletter/archive). Only finished e-mail sends of the lists of
+     * PublicListList[] the caller may read, of editions the caller may read; needs newsletter/archive.
+     *
+     * @param expGraphQLContext $ctx
+     * @param array $args listId (optional), limit, offset
+     * @return array items, total, offset, limit
+     */
+    public function editions( $ctx, array $args )
+    {
+        $user = $ctx->user instanceof eZUser ? $ctx->user : eZUser::currentUser();
+        $limit = isset( $args['limit'] ) ? max( 1, min( 100, (int)$args['limit'] ) ) : 20;
+        $offset = isset( $args['offset'] ) ? max( 0, (int)$args['offset'] ) : 0;
+        $out = array( 'items' => array(), 'total' => 0, 'offset' => $offset, 'limit' => $limit );
+        if ( !CjwNewsletterGraphQLGuard::hasPolicy( $user, 'archive' ) )
+            return $out;
+        $lists = array();
+        foreach ( $this->publicLists( $ctx ) as $list )
+            $lists[(int)$list['id']] = (string)$list['name'];
+        if ( isset( $args['listId'] ) && $args['listId'] !== null )
+            $lists = isset( $lists[(int)$args['listId']] ) ? array( (int)$args['listId'] => $lists[(int)$args['listId']] ) : array();
+        if ( !$lists )
+            return $out;
+        $sends = eZPersistentObject::fetchObjectList( CjwNewsletterEditionSend::definition(), null,
+            array( 'list_contentobject_id' => array( array_keys( $lists ) ), 'status' => CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED ),
+            array( 'mailqueue_process_finished' => 'desc', 'id' => 'desc' ), null, true );
+        $items = array();
+        foreach ( (array)$sends as $send )
+        {
+            $channel = (string)$send->attribute( 'channel' );
+            if ( $channel !== '' && $channel !== 'email' )
+                continue;
+            $edition = eZContentObject::fetch( (int)$send->attribute( 'edition_contentobject_id' ) );
+            if ( !$edition instanceof eZContentObject )
+                continue;
+            $readable = self::$readChecker !== null ? (bool)call_user_func( self::$readChecker, $edition, $user )
+                : $edition->checkAccess( 'read', false, false, false, false, $user instanceof eZUser ? (int)$user->attribute( 'contentobject_id' ) : false ) == 1;
+            if ( !$readable )
+                continue;
+            $items[] = self::editionShape( $send, $edition, $lists[(int)$send->attribute( 'list_contentobject_id' )], (string)$ctx->baseUrl );
+        }
+        $out['total'] = count( $items );
+        $out['items'] = array_slice( $items, $offset, $limit );
+        return $out;
+    }
+
+    /**
+     * @return array a sent edition as the set newsletter answers it (pure apart from the URL helper)
+     */
+    public static function editionShape( $send, eZContentObject $edition, $listName, $baseUrl )
+    {
+        $finished = (int)$send->attribute( 'mailqueue_process_finished' );
+        $path = 'newsletter/archive/' . (string)$send->attribute( 'hash' );
+        eZURI::transformURI( $path );
+        return array( 'sendId' => (int)$send->attribute( 'id' ), 'editionId' => (int)$edition->attribute( 'id' ),
+                      'listId' => (int)$send->attribute( 'list_contentobject_id' ), 'listName' => (string)$listName,
+                      'subject' => (string)$edition->attribute( 'name' ),
+                      'sent' => $finished > 0 ? gmdate( 'Y-m-d\TH:i:s\Z', $finished ) : null,
+                      'archiveUrl' => preg_match( '#^https?://#', $path ) ? $path : rtrim( (string)$baseUrl, '/' ) . $path );
+    }
+
+    /**
+     * newsletterPreferences: what a subscriber chose, by the hash of the "configure" link of every newsletter, as the
+     * page newsletter/configure shows it: the subscriptions to the public lists, their output formats, the interests
+     * offered and picked, the names. Never the address in full. Reading changes nothing.
+     *
+     * @param expGraphQLContext $ctx
+     * @param string $hash the subscriber's hash
+     * @return array
+     */
+    public function preferences( $ctx, $hash )
+    {
+        $name = 'newsletterPreferences';
+        // a read: not the mutation guard (POST, form token), the policy of the configure page only
+        $user = $ctx->user instanceof eZUser ? $ctx->user : eZUser::currentUser();
+        if ( !CjwNewsletterGraphQLGuard::hasPolicy( $user, 'configure' ) )
+        {
+            $this->fail( $ctx, $name, 'policy', array() );
+            throw new expGraphQLError( ezpI18n::tr( 'cjw_newsletter/graphql', 'You may not use the newsletter function %function.', null, array( '%function' => 'configure' ) ),
+                                       expGraphQLError::FORBIDDEN );
+        }
+        $this->clientLimit( $ctx, $this->limits(), 'hash', $name );
+        return $this->preferencesShape( $this->subscriberByHash( $ctx, $hash, $name ) );
+    }
+
+    /**
+     * newsletterPreferencesSet: changes what a subscriber chose, through the code of the page newsletter/configure
+     * (CjwNewsletterSubscription::createSubscriptionByArray(), context configure): the public lists named are
+     * subscribed (an unconfirmed subscriber is confirmed first, as the page's first visit does), the public lists not
+     * named are ended by the subscriber; lists that are not public are never touched. Interests are those the
+     * subscribed lists offer.
+     *
+     * @param expGraphQLContext $ctx
+     * @param array $args hash, lists (listId, outputFormatIds), interestIds, salutation, firstName, lastName
+     * @return array the preferences after
+     */
+    public function setPreferences( $ctx, array $args )
+    {
+        $name = 'newsletterPreferencesSet';
+        $this->guard( $ctx, 'configure', $name );
+        $this->clientLimit( $ctx, $this->limits(), 'hash', $name );
+        $newsletterUser = $this->subscriberByHash( $ctx, isset( $args['hash'] ) ? $args['hash'] : '', $name );
+        $public = array();
+        foreach ( $this->publicLists( $ctx ) as $list )
+            $public[(int)$list['id']] = $list;
+        $wanted = array();
+        $formats = array();
+        foreach ( isset( $args['lists'] ) ? (array)$args['lists'] : array() as $choice )
+        {
+            $listId = isset( $choice['listId'] ) ? (int)$choice['listId'] : 0;
+            if ( !isset( $public[$listId] ) )
+            {
+                $this->fail( $ctx, $name, 'bad_user_input', array( $listId ) );
+                throw new expGraphQLError( ezpI18n::tr( 'cjw_newsletter/graphql', 'The list %id is not offered here.', null, array( '%id' => $listId ) ),
+                                           expGraphQLError::BAD_USER_INPUT );
+            }
+            $offered = array_map( 'intval', array_column( $public[$listId]['outputFormats'], 'id' ) );
+            $ids = isset( $choice['outputFormatIds'] ) && $choice['outputFormatIds'] ? array_values( array_intersect( array_map( 'intval', (array)$choice['outputFormatIds'] ), $offered ) ) : array();
+            if ( !$ids )
+                $ids = $offered ? array( $offered[0] ) : array( 0 );
+            $wanted[] = $listId;
+            $formats[$listId] = $ids;
+        }
+        if ( !$newsletterUser->isConfirmed() )
+            $newsletterUser->confirmAll();
+        $data = array( 'email' => (string)$newsletterUser->attribute( 'email' ), 'ez_user_id' => (int)$newsletterUser->attribute( 'ez_user_id' ),
+                       'salutation' => array_key_exists( 'salutation', $args ) && $args['salutation'] !== null ? (int)$args['salutation'] : $newsletterUser->attribute( 'salutation' ),
+                       'first_name' => array_key_exists( 'firstName', $args ) && $args['firstName'] !== null ? trim( (string)$args['firstName'] ) : (string)$newsletterUser->attribute( 'first_name' ),
+                       'last_name' => array_key_exists( 'lastName', $args ) && $args['lastName'] !== null ? trim( (string)$args['lastName'] ) : (string)$newsletterUser->attribute( 'last_name' ),
+                       'id_array' => array_keys( $public ), 'list_array' => $wanted, 'list_output_format_array' => $formats );
+        // the subscriber is confirmed now, so a newly chosen list starts confirmed (createUpdateNewsletterSubscription())
+        $result = CjwNewsletterSubscription::createSubscriptionByArray( $data, CjwNewsletterUser::STATUS_PENDING, false, 'configure' );
+        if ( !is_array( $result ) || !empty( $result['errors'] ) )
+        {
+            $this->fail( $ctx, $name, 'bad_user_input', $wanted );
+            throw new expGraphQLError( ezpI18n::tr( 'cjw_newsletter/graphql', 'The choices could not be stored.' ), expGraphQLError::BAD_USER_INPUT );
+        }
+        $newsletterUser = CjwNewsletterUser::fetch( (int)$newsletterUser->attribute( 'id' ) );
+        if ( isset( $args['interestIds'] ) && is_array( $args['interestIds'] ) )
+        {
+            $choices = CjwNewsletterInterests::choicesForUser( (int)$newsletterUser->attribute( 'id' ) );
+            CjwNewsletterInterests::setForUser( (int)$newsletterUser->attribute( 'id' ), $args['interestIds'], $choices['offered_ids'] );
+        }
+        $this->done( $ctx, $name, $wanted, 'SAVED' );
+        return $this->preferencesShape( $newsletterUser );
+    }
+
+    /**
+     * @return CjwNewsletterUser the subscriber of a hash, not blacklisted or removed; NOT_FOUND otherwise
+     */
+    protected function subscriberByHash( $ctx, $hash, $name )
+    {
+        $newsletterUser = self::validHash( $hash ) ? CjwNewsletterUser::fetchByHash( $hash ) : null;
+        if ( !is_object( $newsletterUser ) || $newsletterUser->isOnBlacklist()
+             || in_array( (int)$newsletterUser->attribute( 'status' ), array( CjwNewsletterUser::STATUS_BLACKLISTED, CjwNewsletterUser::STATUS_REMOVED_ADMIN,
+                                                                               CjwNewsletterUser::STATUS_REMOVED_SELF ), true ) )
+            $this->notFound( $ctx, $name );
+        return $newsletterUser;
+    }
+
+    /**
+     * @param CjwNewsletterUser $newsletterUser
+     * @return array the preferences: only the public lists, the address masked
+     */
+    protected function preferencesShape( $newsletterUser )
+    {
+        $public = $this->configuredListIds();
+        $id = (int)$newsletterUser->attribute( 'id' );
+        $subscriptions = array();
+        foreach ( CjwNewsletterSubscription::fetchSubscriptionListByNewsletterUserId( $id ) as $subscription )
+        {
+            $listId = (int)$subscription->attribute( 'list_contentobject_id' );
+            if ( !in_array( $listId, $public, true ) )
+                continue;
+            $status = (int)$subscription->attribute( 'status' );
+            $subscriptions[] = array( 'listId' => $listId, 'listName' => (string)CjwNewsletterPlaceholders::listName( $listId ),
+                                      'status' => isset( self::SUBSCRIPTION_STATUSES[$status] ) ? self::SUBSCRIPTION_STATUSES[$status] : 'pending',
+                                      'outputFormatIds' => array_values( array_map( 'intval', array_keys( (array)$subscription->attribute( 'output_format_array' ) ) ) ) );
+        }
+        $interests = array();
+        $choices = CjwNewsletterInterests::choicesForUser( $id );
+        foreach ( $choices['interests'] as $interest )
+            $interests[] = array( 'id' => (int)$interest['id'], 'name' => (string)$interest['name'], 'listName' => (string)$interest['list_name'], 'picked' => (bool)$interest['checked'] );
+        $salutation = $newsletterUser->attribute( 'salutation' );
+        return array( 'email' => self::maskAddress( (string)$newsletterUser->attribute( 'email' ) ), 'confirmed' => (bool)$newsletterUser->isConfirmed(),
+                      'salutation' => $salutation === null || $salutation === '' ? null : (int)$salutation,
+                      'firstName' => (string)$newsletterUser->attribute( 'first_name' ), 'lastName' => (string)$newsletterUser->attribute( 'last_name' ),
+                      'subscriptions' => $subscriptions, 'interests' => $interests );
+    }
+
+    /**
+     * @param string $email
+     * @return string the address with the local part shortened to its first character (pure)
+     */
+    public static function maskAddress( $email )
+    {
+        $at = strrpos( (string)$email, '@' );
+        if ( $at === false || $at === 0 )
+            return '***';
+        return substr( $email, 0, 1 ) . '***' . substr( $email, $at );
     }
 
     // -------------------------------------------------------------------------------------------------- internals
