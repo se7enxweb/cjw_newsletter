@@ -121,11 +121,13 @@ class CjwNewsletterApproval extends eZPersistentObject
     const STATUS_APPROVED = 1;
     const STATUS_REJECTED = 2;
     const STATUS_WITHDRAWN = 3;
+    const STATUS_APPROVED_BY_WORKFLOW = 4;
 
-    /** @return string pending, approved, rejected or withdrawn */
+    /** @return string pending, approved, rejected, withdrawn or approved_workflow */
     function statusIdentifier()
     {
-        $map = array( self::STATUS_PENDING => 'pending', self::STATUS_APPROVED => 'approved', self::STATUS_REJECTED => 'rejected', self::STATUS_WITHDRAWN => 'withdrawn' );
+        $map = array( self::STATUS_PENDING => 'pending', self::STATUS_APPROVED => 'approved', self::STATUS_REJECTED => 'rejected', self::STATUS_WITHDRAWN => 'withdrawn',
+                      self::STATUS_APPROVED_BY_WORKFLOW => 'approved_workflow' );
         $status = (int)$this->attribute( 'status' );
         return isset( $map[$status] ) ? $map[$status] : 'pending';
     }
@@ -138,6 +140,7 @@ class CjwNewsletterApproval extends eZPersistentObject
             case self::STATUS_APPROVED: return ezpI18n::tr( 'cjw_newsletter/editorial', 'approved' );
             case self::STATUS_REJECTED: return ezpI18n::tr( 'cjw_newsletter/editorial', 'rejected' );
             case self::STATUS_WITHDRAWN: return ezpI18n::tr( 'cjw_newsletter/editorial', 'replaced' );
+            case self::STATUS_APPROVED_BY_WORKFLOW: return ezpI18n::tr( 'cjw_newsletter/editorial', 'Approved by workflow' );
             default: return ezpI18n::tr( 'cjw_newsletter/editorial', 'waiting for approval' );
         }
     }

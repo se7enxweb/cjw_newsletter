@@ -12,8 +12,8 @@
     <h4>{'Editorial'|i18n( 'cjw_newsletter/editorial' )}</h4>
     {if and( $ap, $ap.required )}
     <p>{'Approval'|i18n( 'cjw_newsletter/editorial' )}: {include uri='design:newsletter/editorial/approval_pill.tpl' state=$ap.state}
-        <a href={concat( 'newsletter/approval/', $object_version.contentobject_id, '/', $object_version.version )|ezurl}>{if $ap.may_send}{'Details'|i18n( 'cjw_newsletter/editorial' )}{else}{'Ask for or give the approval'|i18n( 'cjw_newsletter/editorial' )}{/if}</a></p>
-    {if $ap.may_send|not}<p class="nl-danger">{'The list needs an approval: this version cannot be sent before it is approved.'|i18n( 'cjw_newsletter/editorial' )}</p>{/if}
+        <a href={concat( 'newsletter/approval/', $object_version.contentobject_id, '/', $object_version.version )|ezurl}>{if or( $ap.may_send, eq( $ap.mode, 2 ) )}{'Details'|i18n( 'cjw_newsletter/editorial' )}{else}{'Ask for or give the approval'|i18n( 'cjw_newsletter/editorial' )}{/if}</a></p>
+    {if $ap.may_send|not}<p class="nl-danger">{if and( eq( $ap.mode, 2 ), $ap.message )}{$ap.message|wash}{else}{'The list needs an approval: this version cannot be sent before it is approved.'|i18n( 'cjw_newsletter/editorial' )}{/if}</p>{/if}
     {/if}
     <p>{'Articles from the pool'|i18n( 'cjw_newsletter/editorial' )}: <strong>{$picks|count}</strong>
         {if $node_id}<a href={concat( 'newsletter/article_pool/', $node_id )|ezurl}>{'Pick articles'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}</p>
