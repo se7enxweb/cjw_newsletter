@@ -61,6 +61,8 @@ class CjwNewsletterStatisticsCategoryHandler implements expMailCategoryHandler
     /** @return int lists that count per person (with consent) */
     protected static function perPersonListCount()
     {
+        if ( !CjwNewsletterMailPreferences::installed() )
+            return 0;
         $rows = eZDB::instance()->arrayQuery( 'SELECT COUNT( DISTINCT l.contentobject_id ) AS c FROM cjwnl_list l, ezcontentobject o WHERE o.id = l.contentobject_id AND l.tracking_mode = ' . CjwNewsletterTracking::MODE_PERSON );
         return isset( $rows[0]['c'] ) ? (int)$rows[0]['c'] : 0;
     }

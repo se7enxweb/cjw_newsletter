@@ -246,6 +246,8 @@ class CjwNewsletterSms
      */
     public static function newsletterUserFor( $recipient )
     {
+        if ( !CjwNewsletterMailPreferences::installed() )
+            return null;
         $user = null;
         if ( $recipient->userId() > 0 )
             $user = CjwNewsletterUser::fetchByEzUserId( $recipient->userId() );
