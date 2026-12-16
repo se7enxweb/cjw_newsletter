@@ -196,6 +196,8 @@ class CjwNewsletterMailCategoryHandler implements expMailCategoryHandler
      */
     protected static function newsletterUser( expMailRecipient $recipient )
     {
+        if ( !CjwNewsletterMailPreferences::installed() )
+            return false;
         $newsletterUser = false;
         if ( $recipient->userId() > 0 )
             $newsletterUser = CjwNewsletterUser::fetchByEzUserId( $recipient->userId() );

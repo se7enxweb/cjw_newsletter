@@ -83,6 +83,11 @@ class CjwNewsletterMailPreferences
         return $available;
     }
 
+    public static function installed()
+    {
+        return class_exists( 'expMailPreferencesService' ) && expMailPreferencesService::tableExists( 'cjwnl_user' );
+    }
+
     /**
      * The person of a newsletter user: the account when there is one, else the address.
      *

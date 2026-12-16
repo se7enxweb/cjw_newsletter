@@ -114,6 +114,8 @@ class CjwNewsletterStatisticsRetention
      */
     static function forgetRecipient( $recipient )
     {
+        if ( !CjwNewsletterMailPreferences::installed() )
+            return 0;
         $ids = array();
         if ( $recipient->userId() > 0 )
             foreach ( (array)eZPersistentObject::fetchObjectList( CjwNewsletterUser::definition(), array( 'id' ), array( 'ez_user_id' => (int)$recipient->userId() ), null, null, false ) as $row )
