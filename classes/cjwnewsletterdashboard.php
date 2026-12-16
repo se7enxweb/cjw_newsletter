@@ -32,7 +32,9 @@ class CjwNewsletterDashboard
                       // 4.3.0 (doc/upgrade-4.3.md): segments, welcome series
                       'cjwnl_segment', 'cjwnl_series', 'cjwnl_series_step', 'cjwnl_series_member',
                       // 5.2.0 (doc/upgrade-5.2.md): layout editions
-                      'cjwnl_edition_layout' );
+                      'cjwnl_edition_layout',
+                      // 5.3.0 (doc/deliverability.md): the sending brake
+                      'cjwnl_send_brake' );
     }
 
     /*!
