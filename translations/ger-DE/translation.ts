@@ -9970,6 +9970,10 @@ Es gehen keine weiteren Mails hinaus, bis die Pause aufgehoben wird. Prüfen Sie
 <context>
     <name>cjw_newsletter/segments</name>
     <message>
+        <source>Fill in the fields of this condition below, then save.</source>
+        <translation>Füllen Sie unten die Felder dieser Bedingung aus und speichern Sie dann.</translation>
+    </message>
+    <message>
         <source>- choose -</source>
         <translation>- wählen -</translation>
     </message>
