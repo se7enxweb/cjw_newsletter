@@ -1,8 +1,17 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
-Unreleased
-==========
+5.3.0
+=====
 
+Release note: four features, three of them off by default (the sending brake, the report mail after a send; the
+workflow approval is a mode a list has to choose), and the newsletter's notifications through the kernel's notification
+service where the kernel has one. The schema gains the column `bounce_kind` on `cjwnl_edition_send_item`, the column
+`report_sent` on `cjwnl_edition_send` and the table `cjwnl_send_brake`: run the update file of your engine,
+`update/database/<engine>/5.3/dbupdate-5.2.0-to-5.3.0.*`. 5.2.1 and 5.2.2 below were never tagged; their changes ship
+with 5.3.0.
+
+- Updated: Removing an account works also on a database without the newsletter tables: the mail category handlers, the
+  SMS lookup and the statistics retention ask `CjwNewsletterMailPreferences::installed()` first (pull request #25).
 - Added: Notifications through the kernel's notification service when it is present (`expUserNotificationService`;
   without it nothing changes, and `[NotificationSettings] Notifications=disabled` switches it off): a finished send, a tripped brake, a resumed send, a due send report and an approval
   request are stored as notifications of five types (`newsletter.send_finished`, `newsletter.send_paused`,
