@@ -1,5 +1,13 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
+Unreleased
+==========
+
+- Added: Approval through a workflow as a third approval mode of a list (`approval_required` = 2): an edition is sent
+  only after the workflow of its version has approved it. It fails closed when the workflow extension is not active,
+  no workflow is bound, or the workflow did not approve; the extension still runs without the workflow extension. A
+  package version without this mode reads such a list as "no approval", so switch the lists back before a downgrade.
+
 5.2.2
 =====
 

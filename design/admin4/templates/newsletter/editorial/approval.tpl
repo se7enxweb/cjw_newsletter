@@ -1,5 +1,5 @@
 {* The approval of an edition version, admin4. Same data and actions as design/standard/templates/newsletter/editorial/approval.tpl.
-   Variables: edition, version, current_version, required, approval (the current request or null), state, history,
+   Variables: edition, version, current_version, required, approval (the current request or null), state, mode, workflow_state, message, history,
    can_request, can_decide, approver_count, picks, notices. *}
 {def $self = concat( 'newsletter/approval/', $edition.id, '/', $version )}
 <div class="a4-page newsletter newsletter-approval">
@@ -33,7 +33,16 @@
     </div>
     {/if}
 
-    {if and( $approval, eq( $state, 'pending' ), $can_decide )}
+    {if eq( $mode, 2 )}
+    <div class="a4-card">
+        <h2 class="a4-h2">{'Workflow'|i18n( 'cjw_newsletter/editorial' )}</h2>
+        {if $workflow_state.workflow}<dl class="a4-facts">
+            <div><dt>{'Workflow'|i18n( 'cjw_newsletter/editorial' )}</dt><dd>{$workflow_state.workflow|wash}</dd></div>
+            <div><dt>{'Stage'|i18n( 'cjw_newsletter/editorial' )}</dt><dd>{$workflow_state.stage|wash}</dd></div>
+        </dl>{/if}
+        {if $message}<p class="a4-help">{$message|wash}</p>{/if}
+    </div>
+    {elseif and( $approval, eq( $state, 'pending' ), $can_decide )}
     <form class="a4-card" method="post" action={$self|ezurl}>
         <h2 class="a4-h2">{'Your decision'|i18n( 'cjw_newsletter/editorial' )}</h2>
         <div class="a4-field">

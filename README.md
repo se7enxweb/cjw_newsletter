@@ -24,7 +24,7 @@ What you get:
 - Deliverability: suppression of hard bounces and complaints, retries of soft bounces, rate limits and batches,
   test groups, subscribe and unsubscribe by e-mail.
 - Editorial tools: recurring sends, article pools and an article picker, approval of editions through the
-  collaboration inbox.
+  collaboration inbox or, as a further mode, through a workflow.
 - Personalization: placeholders, a "newsletter condition" tag for parts only some subscribers get, interests, one
   edition in several languages, preview as a subscriber.
 - Statistics with privacy in mind: opens and clicks per person only with consent, anonymous totals otherwise, A/B

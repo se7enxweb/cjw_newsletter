@@ -6647,6 +6647,70 @@ Wenn Sie diese Bitte nicht geschickt haben, beachten Sie diese Mail nicht: Es ä
         <source>The approval of the newsletter edition &quot;%name&quot; at %sitename has changed. See the request:</source>
         <translation>Die Freigabe der Newsletter-Ausgabe „%name“ auf %sitename hat sich geändert. Zur Anfrage:</translation>
     </message>
+    <message>
+        <source>The workflow &quot;%workflow&quot; holds this version in the stage &quot;%stage&quot;. It can be sent when the workflow has approved it.</source>
+        <translation>Der Workflow „%workflow“ hält diese Version in der Stufe „%stage“. Sie kann versendet werden, sobald der Workflow sie freigegeben hat.</translation>
+    </message>
+    <message>
+        <source>The workflow closed this version without approving it.</source>
+        <translation>Der Workflow hat diese Version abgeschlossen, ohne sie freizugeben.</translation>
+    </message>
+    <message>
+        <source>The workflow of this version was cancelled, so it is not approved.</source>
+        <translation>Der Workflow dieser Version wurde abgebrochen, sie ist daher nicht freigegeben.</translation>
+    </message>
+    <message>
+        <source>No workflow approved this version. Bind a workflow to the edition class or subtree.</source>
+        <translation>Kein Workflow hat diese Version freigegeben. Binden Sie einen Workflow an die Ausgabenklasse oder den Teilbaum.</translation>
+    </message>
+    <message>
+        <source>Workflow approval is not available in this siteaccess: the workflow extension is not active.</source>
+        <translation>Die Freigabe per Workflow ist in diesem Siteaccess nicht verfügbar: Die Workflow-Erweiterung ist nicht aktiv.</translation>
+    </message>
+    <message>
+        <source>The workflow state of this version could not be read, so it is not approved.</source>
+        <translation>Der Workflow-Zustand dieser Version konnte nicht gelesen werden, sie ist daher nicht freigegeben.</translation>
+    </message>
+    <message>
+        <source>Workflow approval needs the workflow extension in this siteaccess.</source>
+        <translation>Die Freigabe per Workflow braucht die Workflow-Erweiterung in diesem Siteaccess.</translation>
+    </message>
+    <message>
+        <source>yes, an edition is sent only after the workflow of the edition has approved it</source>
+        <translation>ja, eine Ausgabe wird erst versendet, nachdem der Workflow der Ausgabe sie freigegeben hat</translation>
+    </message>
+    <message>
+        <source>an edition is sent only after its workflow has approved it</source>
+        <translation>eine Ausgabe wird erst versendet, nachdem ihr Workflow sie freigegeben hat</translation>
+    </message>
+    <message>
+        <source>%count lists need workflow approval, but the workflow extension is not active in this siteaccess.</source>
+        <translation>%count Listen brauchen die Freigabe per Workflow, aber die Workflow-Erweiterung ist in diesem Siteaccess nicht aktiv.</translation>
+    </message>
+    <message>
+        <source>Workflow</source>
+        <translation>Workflow</translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation>Stufe</translation>
+    </message>
+    <message>
+        <source>approved by workflow</source>
+        <translation>vom Workflow freigegeben</translation>
+    </message>
+    <message>
+        <source>Approved by workflow</source>
+        <translation>Vom Workflow freigegeben</translation>
+    </message>
+    <message>
+        <source>waiting for the workflow</source>
+        <translation>wartet auf den Workflow</translation>
+    </message>
+    <message>
+        <source>not approved by a workflow</source>
+        <translation>nicht per Workflow freigegeben</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/rendering</name>

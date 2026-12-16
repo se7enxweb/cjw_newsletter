@@ -5278,6 +5278,70 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <source>The approval of the newsletter edition &quot;%name&quot; at %sitename has changed. See the request:</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>The workflow &quot;%workflow&quot; holds this version in the stage &quot;%stage&quot;. It can be sent when the workflow has approved it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow closed this version without approving it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow of this version was cancelled, so it is not approved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No workflow approved this version. Bind a workflow to the edition class or subtree.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow approval is not available in this siteaccess: the workflow extension is not active.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The workflow state of this version could not be read, so it is not approved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow approval needs the workflow extension in this siteaccess.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>yes, an edition is sent only after the workflow of the edition has approved it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>an edition is sent only after its workflow has approved it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%count lists need workflow approval, but the workflow extension is not active in this siteaccess.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stage</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>approved by workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Approved by workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>waiting for the workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>not approved by a workflow</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/rendering</name>

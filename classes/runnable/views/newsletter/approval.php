@@ -39,6 +39,10 @@ class Approval extends \Exponential\Runnable\ModuleView
         $self = '/newsletter/approval/' . $editionId . '/' . $version;
         $comment = \CjwNewsletterEditorialUI::postedText( $http, 'Comment', 2000 );
         $canRequest = \CjwNewsletterEditorialUI::can( 'editorial' ) || \CjwNewsletterEditorialUI::can( 'send' );
+        // in workflow mode the workflow decides; the page offers no buttons and refuses posted ones
+        $workflowMode = \CjwNewsletterApprovalFlow::mode( $listId ) === \CjwNewsletterApprovalMode::WORKFLOW;
+        if ( $workflowMode && ( $http->hasPostVariable( 'RequestButton' ) || $http->hasPostVariable( 'ApproveButton' ) || $http->hasPostVariable( 'RejectButton' ) ) )
+            return $this->viewResult( null, $module->redirectTo( $self ) );
 
         if ( $http->hasPostVariable( 'RequestButton' ) && $canRequest )
         {
@@ -63,9 +67,15 @@ class Approval extends \Exponential\Runnable\ModuleView
         $tpl->setVariable( 'edition', $edition );
         $tpl->setVariable( 'version', $version );
         $tpl->setVariable( 'current_version', (int)$edition->attribute( 'current_version' ) );
-        $tpl->setVariable( 'required', \CjwNewsletterApprovalFlow::isRequired( $listId ) );
+        $mode = \CjwNewsletterApprovalFlow::mode( $listId );
+        $decision = \CjwNewsletterApprovalFlow::decision( $editionId, $version, $listId );
+        $tpl->setVariable( 'required', $mode !== \CjwNewsletterApprovalMode::NONE );
+        $tpl->setVariable( 'mode', $mode );
+        $tpl->setVariable( 'workflow_state', $decision['workflow'] );
+        $tpl->setVariable( 'may_send', $decision['may_send'] );
+        $tpl->setVariable( 'message', \CjwNewsletterApprovalMode::message( $decision['reason'], $decision['workflow'] ) );
         $tpl->setVariable( 'approval', $current );
-        $tpl->setVariable( 'state', $current ? $current->statusIdentifier() : 'none' );
+        $tpl->setVariable( 'state', $mode === \CjwNewsletterApprovalMode::WORKFLOW ? $decision['state'] : ( $current ? $current->statusIdentifier() : 'none' ) );
         $tpl->setVariable( 'history', \CjwNewsletterApprovalFlow::history( $editionId ) );
         $tpl->setVariable( 'can_request', $canRequest );
         $tpl->setVariable( 'can_decide', $current ? \CjwNewsletterApprovalFlow::canDecide( $current ) : false );

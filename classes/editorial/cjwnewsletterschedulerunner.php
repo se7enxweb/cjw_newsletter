@@ -285,12 +285,18 @@ class CjwNewsletterScheduleRunner
 
         $version = (int)$edition->attribute( 'current_version' );
         $notes = array();
-        if ( CjwNewsletterApprovalFlow::isRequired( $listId ) && !CjwNewsletterApprovalFlow::isApproved( $edition->attribute( 'id' ), $version ) )
+        $approvalMode = CjwNewsletterApprovalFlow::mode( $listId );
+        if ( $approvalMode === CjwNewsletterApprovalMode::SINGLE && !CjwNewsletterApprovalFlow::isApprovedForMode( $edition->attribute( 'id' ), $version, $listId ) )
         {
             $creator = (int)$schedule->attribute( 'creator_contentobject_id' );
             CjwNewsletterApprovalFlow::request( $edition, $version, $creator > 0 ? $creator : (int)eZUser::currentUserID(),
                 ezpI18n::tr( 'cjw_newsletter/editorial', 'Made by the recurring send %id.', null, array( '%id' => (int)$schedule->attribute( 'id' ) ) ) );
             $notes[] = 'The send waits for the approval of the edition.';
+        }
+        else if ( $approvalMode === CjwNewsletterApprovalMode::WORKFLOW && !CjwNewsletterApprovalFlow::isApprovedForMode( $edition->attribute( 'id' ), $version, $listId ) )
+        {
+            // The queue holds the send until the workflow has approved the version.
+            $notes[] = 'The send waits for the approval of the workflow.';
         }
 
         $send = $content->createNewsletterSendObject( (int)$now );

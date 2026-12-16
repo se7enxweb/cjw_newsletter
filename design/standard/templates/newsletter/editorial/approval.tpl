@@ -1,7 +1,7 @@
 {*  newsletter/editorial/approval.tpl (cjw_newsletter 4.2.0, area editorial)
 
     The approval of an edition version. Variables: edition, version, current_version, required, approval (the
-    current request or null), state, history, can_request, can_decide, approver_count, picks, notices.
+    current request or null), state, mode, workflow_state, message, history, can_request, can_decide, approver_count, picks, notices.
 *}
 {ezcss_require( array( 'newsletter_ui.css', 'newsletter_editorial.css' ) )}
 {def $self = concat( 'newsletter/approval/', $edition.id, '/', $version )}
@@ -34,7 +34,16 @@
         </dl>
         {/if}
 
-        {if and( $approval, eq( $state, 'pending' ), $can_decide )}
+        {if eq( $mode, 2 )}
+        <div class="nl-ed-part">
+            <h3>{'Workflow'|i18n( 'cjw_newsletter/editorial' )}</h3>
+            {if $workflow_state.workflow}<dl class="nl-kv">
+                <dt>{'Workflow'|i18n( 'cjw_newsletter/editorial' )}</dt><dd>{$workflow_state.workflow|wash}</dd>
+                <dt>{'Stage'|i18n( 'cjw_newsletter/editorial' )}</dt><dd>{$workflow_state.stage|wash}</dd>
+            </dl>{/if}
+            {if $message}<p class="nl-muted">{$message|wash}</p>{/if}
+        </div>
+        {elseif and( $approval, eq( $state, 'pending' ), $can_decide )}
         <form class="nl-ed-part" method="post" action={$self|ezurl}>
             <h3>{'Your decision'|i18n( 'cjw_newsletter/editorial' )}</h3>
             <p><label for="nl-ed-comment">{'Comment'|i18n( 'cjw_newsletter/editorial' )}</label><br />
