@@ -83,6 +83,7 @@ CREATE TABLE cjwnl_edition_send_item (
   open_count int(11) NOT NULL DEFAULT '0',
   click_count int(11) NOT NULL DEFAULT '0',
   person_tracking tinyint(1) NOT NULL DEFAULT '0',
+  bounce_kind varchar(16) NOT NULL DEFAULT '',
   PRIMARY KEY (id),
   KEY edition_send_id (edition_send_id),
   KEY newsletter_user_id (newsletter_user_id),
@@ -268,6 +269,24 @@ CREATE TABLE cjwnl_throttle_state (
   modified int(11) NOT NULL DEFAULT '0',
   PRIMARY KEY ( id ),
   UNIQUE KEY cjwnl_throttle_state_window ( transport, window_type )
+) ENGINE=InnoDB;
+
+CREATE TABLE cjwnl_send_brake (
+  id int(11) NOT NULL AUTO_INCREMENT,
+  edition_send_id int(11) NOT NULL DEFAULT '0',
+  kind varchar(16) NOT NULL DEFAULT '',
+  rate_text varchar(16) NOT NULL DEFAULT '',
+  threshold_text varchar(16) NOT NULL DEFAULT '',
+  sent_count int(11) NOT NULL DEFAULT '0',
+  event_count int(11) NOT NULL DEFAULT '0',
+  window_start int(11) NOT NULL DEFAULT '0',
+  tripped int(11) NOT NULL DEFAULT '0',
+  alerted int(11) NOT NULL DEFAULT '0',
+  resumed int(11) NOT NULL DEFAULT '0',
+  resumed_by int(11) NOT NULL DEFAULT '0',
+  note varchar(255) NOT NULL DEFAULT '',
+  PRIMARY KEY ( id ),
+  KEY cjwnl_send_brake__edition_send_id ( edition_send_id )
 ) ENGINE=InnoDB;
 
 CREATE TABLE cjwnl_send_batch (

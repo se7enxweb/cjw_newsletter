@@ -738,7 +738,16 @@
     "templates/newsletter/deliverability/throttle.tpl": {
         "submits": [
             {
-                "tag": "input",
+                "tag": "button",
+                "type": "submit",
+                "name": "ResumeSendButton",
+                "value": "{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}",
+                "form": null,
+                "disabled": false,
+                "data": []
+            },
+            {
+                "tag": "button",
                 "type": "submit",
                 "name": "ResumeButton",
                 "value": "{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}",
@@ -747,7 +756,7 @@
                 "data": []
             },
             {
-                "tag": "input",
+                "tag": "button",
                 "type": "submit",
                 "name": "PauseButton",
                 "value": "{'Pause'|i18n( 'cjw_newsletter/deliverability' )|wash}",

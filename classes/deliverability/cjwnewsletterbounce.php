@@ -381,7 +381,7 @@ class CjwNewsletterBounce
         }
         $now = self::now();
         if ( is_object( $sendItem ) )
-            $sendItem->setBounced();
+            $sendItem->setBounced( in_array( $kind, array( self::HARD, self::SOFT, self::COMPLAINT ), true ) ? $kind : '' );
         if ( is_object( $user ) )
         {
             $user->setAttribute( 'last_bounce', $now );

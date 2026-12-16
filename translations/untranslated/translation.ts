@@ -4102,6 +4102,77 @@ If you did not send this request, ignore this mail: nothing changes.</source>
         <source>Suppression import</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Paused sends</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The sending brake stopped these sends because of too many hard bounces or spam reports. A send continues only when a person resumes it; mails sent before that no longer count.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sending paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mails counted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resumed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hard bounces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>spam reports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>spam complaints</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>still paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send paused: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send of the edition &quot;%edition&quot; to the list &quot;%list&quot; was paused: %rate percent of the %sent mails counted ended as %what, the limit is %threshold percent.
+
+No more mails go out until the pause is resumed. Check the list for bad addresses, then resume the send on the rate limits page:
+%link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) bounced hard.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is paused: %events of %sent mails (%rate %) were reported as spam.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send %send is not paused.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/editorial</name>

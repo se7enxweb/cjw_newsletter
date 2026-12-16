@@ -1,0 +1,36 @@
+{
+    "from": "5.2.0",
+    "to": "5.3.0",
+    "comment": "Sending brake: the field bounce_kind of cjwnl_edition_send_item and the collection cjwnl_send_brake.",
+    "collections": [
+        {
+            "name": "cjwnl_send_brake",
+            "indexes": [
+                {
+                    "keys": {
+                        "id": 1
+                    },
+                    "options": {
+                        "name": "PRIMARY",
+                        "unique": true
+                    }
+                },
+                {
+                    "keys": {
+                        "edition_send_id": 1
+                    },
+                    "options": {
+                        "name": "cjwnl_send_brake__edition_send_id"
+                    }
+                }
+            ]
+        }
+    ],
+    "fields": [
+        {
+            "collection": "cjwnl_edition_send_item",
+            "field": "bounce_kind",
+            "default": ""
+        }
+    ]
+}

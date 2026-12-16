@@ -101,6 +101,8 @@ class CjwNewsletterEditionSendItem extends eZPersistentObject
                                          'click_count' => array( 'name' => 'ClickCount', 'datatype' => 'integer', 'default' => 0, 'required' => false ), // N4
                                          // cjw_newsletter 4.3.0
                                          'person_tracking' => array( 'name' => 'PersonTracking', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
+                                         // cjw_newsletter 5.3.0: '', 'hard', 'soft' or 'complaint'
+                                         'bounce_kind' => array( 'name' => 'BounceKind', 'datatype' => 'string', 'default' => '', 'required' => false ),
 
 
                                                                     ),
@@ -567,14 +569,36 @@ class CjwNewsletterEditionSendItem extends eZPersistentObject
      * set bounced to current timestamp so we know that this item has a bouncemail detected
      * by this system
      *
+     * The kind of the bounce (hard, soft or complaint) is kept with the timestamp; a stronger kind replaces a
+     * weaker one, never the other way round. Without a kind the item is marked as before.
+     *
+     * @param string $kind hard, soft, complaint or '' for unknown
      * return integer (timestamp)
      */
-    public function setBounced()
+    public function setBounced( $kind = '' )
     {
         $timestamp = time();
         $this->setAttribute( 'bounced', $timestamp );
+        if ( $kind !== '' )
+            $this->setAttribute( 'bounce_kind', self::strongerBounceKind( (string)$this->attribute( 'bounce_kind' ), $kind ) );
         $this->store();
         return $timestamp;
+    }
+
+    /**
+     * Which of two bounce kinds is kept: complaint over hard over soft over nothing. An unknown kind changes nothing.
+     *
+     * @param string $old the kind stored on the item
+     * @param string $new the kind of the bounce that arrived
+     * @return string
+     */
+    public static function strongerBounceKind( $old, $new )
+    {
+        $rank = array( '' => 0, 'soft' => 1, 'hard' => 2, 'complaint' => 3 );
+        $old = isset( $rank[$old] ) ? $old : '';
+        if ( !isset( $rank[$new] ) )
+            return $old;
+        return $rank[$new] > $rank[$old] ? $new : $old;
     }
 
     /**

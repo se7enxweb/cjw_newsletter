@@ -17,6 +17,31 @@
                 {'%count mails wait for their retry'|i18n( 'cjw_newsletter/deliverability',, hash( '%count', $retries_waiting ) )|wash}</dd>
         </dl>
 
+        {if $paused_sends|count}
+        <section>
+            <h2>{'Paused sends'|i18n( 'cjw_newsletter/deliverability' )}</h2>
+            <p class="nl-muted">{'The sending brake stopped these sends because of too many hard bounces or spam reports. A send continues only when a person resumes it; mails sent before that no longer count.'|i18n( 'cjw_newsletter/deliverability' )}</p>
+            <table class="list nl-table">
+                <tr><th class="nl-num">{'Send'|i18n( 'cjw_newsletter/deliverability' )}</th><th>{'Reason'|i18n( 'cjw_newsletter/deliverability' )}</th><th class="nl-num">{'Rate'|i18n( 'cjw_newsletter/deliverability' )}</th><th>{'Paused'|i18n( 'cjw_newsletter/deliverability' )}</th><th></th></tr>
+                {foreach $paused_sends as $p sequence array( 'bglight', 'bgdark' ) as $seq}
+                <tr class="{$seq}">
+                    <td class="nl-num"><a href={concat( 'newsletter/report/', $p.send_id )|ezurl}>{$p.send_id}</a>{if $p.edition}<br /><span class="nl-muted">{$p.edition|wash}</span>{/if}</td>
+                    <td>{if eq( $p.kind, 'complaint' )}{'spam reports'|i18n( 'cjw_newsletter/deliverability' )}{else}{'hard bounces'|i18n( 'cjw_newsletter/deliverability' )}{/if}</td>
+                    <td class="nl-num">{$p.rate|wash} % ({$p.events} / {$p.sent})</td>
+                    <td>{$p.tripped|l10n( 'shortdatetime' )}</td>
+                    <td>
+                        <form action={'newsletter/throttle'|ezurl} method="post" style="margin: 0">
+                            <input type="hidden" name="SendId" value="{$p.send_id}" />
+                            <input type="text" name="ResumeNote" value="" maxlength="500" aria-label="{'Note'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+                            <input class="button" type="submit" name="ResumeSendButton" value="{'Resume'|i18n( 'cjw_newsletter/deliverability' )|wash}" />
+                        </form>
+                    </td>
+                </tr>
+                {/foreach}
+            </table>
+        </section>
+        {/if}
+
         <section>
             <h2>{'Transports'|i18n( 'cjw_newsletter/deliverability' )}</h2>
             <p class="nl-muted">{'A pause holds every send of the transport, also when the limits are off. The limits are set per transport in [ThrottleSettings] MaxPerMinute[] and MaxPerHour[].'|i18n( 'cjw_newsletter/deliverability' )}</p>

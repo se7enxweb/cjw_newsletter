@@ -63,6 +63,26 @@
         <p class="a4-empty">{'No link of this send is tracked.'|i18n( $i18n )}</p>
         {/if}
     </section>
+    {if $r.brakes|count}
+    <section class="a4-section">
+        <h2 class="a4-h2">{'Sending paused'|i18n( 'cjw_newsletter/deliverability' )}</h2>
+        <div class="a4-table-wrap"><table class="a4-table">
+            <thead><tr><th scope="col">{'Reason'|i18n( 'cjw_newsletter/deliverability' )}</th><th scope="col" class="a4-num">{'Rate'|i18n( 'cjw_newsletter/deliverability' )}</th><th scope="col" class="a4-num">{'Mails counted'|i18n( 'cjw_newsletter/deliverability' )}</th><th scope="col">{'Paused'|i18n( 'cjw_newsletter/deliverability' )}</th><th scope="col">{'Resumed'|i18n( 'cjw_newsletter/deliverability' )}</th></tr></thead>
+            <tbody>
+            {foreach $r.brakes as $b}
+            <tr>
+                <td>{if eq( $b.kind, 'complaint' )}{'spam reports'|i18n( 'cjw_newsletter/deliverability' )}{else}{'hard bounces'|i18n( 'cjw_newsletter/deliverability' )}{/if}</td>
+                <td class="a4-num">{$b.rate|wash} % ({$b.events})</td>
+                <td class="a4-num">{$b.sent}</td>
+                <td>{$b.tripped|l10n( 'shortdatetime' )}</td>
+                <td>{if $b.resumed}{$b.resumed|l10n( 'shortdatetime' )}{if $b.resumed_by} - {$b.resumed_by|wash}{/if}{if $b.note}<br /><span class="a4-muted">{$b.note|wash}</span>{/if}{else}<span class="a4-badge is-warn">{'still paused'|i18n( 'cjw_newsletter/deliverability' )}</span>{/if}</td>
+            </tr>
+            {/foreach}
+            </tbody>
+        </table></div>
+    </section>
+    {/if}
+
 
     {if $r.ab_test}
     <section class="a4-section">

@@ -44,6 +44,27 @@ class Throttle extends \Exponential\Runnable\ModuleView
             return $this->viewResult( null, $module->redirectTo( '/newsletter/throttle' ) );
         }
 
+        if ( $http->hasPostVariable( 'ResumeSendButton' ) )
+        {
+            $access = \eZUser::currentUser()->hasAccessTo( 'newsletter', 'deliverability' );
+            $sendId = $http->hasPostVariable( 'SendId' ) ? (int)$http->postVariable( 'SendId' ) : 0;
+            $note = $http->hasPostVariable( 'ResumeNote' ) ? (string)$http->postVariable( 'ResumeNote' ) : '';
+            $userId = (int)\eZUser::currentUserID();
+            $done = \CjwNewsletterBrake::resumeRequest( $sendId, $userId, $note, $access['accessWord'] !== 'no' );
+            if ( $done === 'denied' )
+                return $this->viewResult( null, $module->handleError( \eZError::KERNEL_ACCESS_DENIED, 'kernel' ) );
+            if ( $done === 'resumed' )
+            {
+                \CjwNewsletterUI::notice( 'feedback', \ezpI18n::tr( 'cjw_newsletter/deliverability', 'Send %send is resumed.', null, array( '%send' => $sendId ) ) );
+                if ( class_exists( 'expAudit' ) )
+                    \expAudit::event( 'system.cjw_newsletter.brake_resume', array( 'object' => 'cjw_newsletter:send:' . $sendId,
+                        'after' => array( 'send_id' => $sendId, 'resumed_by' => $userId ) ) );
+            }
+            else
+                \CjwNewsletterUI::notice( 'warning', \ezpI18n::tr( 'cjw_newsletter/deliverability', 'Send %send is not paused.', null, array( '%send' => $sendId ) ) );
+            return $this->viewResult( null, $module->redirectTo( '/newsletter/throttle' ) );
+        }
+
         include_once( 'kernel/common/template.php' );
         $tpl = \eZTemplate::factory();
         $batches = array();
@@ -57,6 +78,18 @@ class Throttle extends \Exponential\Runnable\ModuleView
                                 'failed' => (int)$batch->attribute( 'failed_count' ), 'status' => isset( $names[$status] ) ? $names[$status] : (string)$status,
                                 'started' => (int)$batch->attribute( 'started' ), 'finished' => (int)$batch->attribute( 'finished' ) );
         }
+        $pausedSends = array();
+        foreach ( \CjwNewsletterSendBrake::fetchOpenList() as $pause )
+        {
+            $send = \CjwNewsletterEditionSend::fetch( (int)$pause->attribute( 'edition_send_id' ) );
+            $edition = is_object( $send ) ? \eZContentObject::fetch( (int)$send->attribute( 'edition_contentobject_id' ) ) : null;
+            $pausedSends[] = array( 'send_id' => (int)$pause->attribute( 'edition_send_id' ),
+                                    'edition' => is_object( $edition ) ? (string)$edition->attribute( 'name' ) : '',
+                                    'kind' => (string)$pause->attribute( 'kind' ), 'rate' => (string)$pause->attribute( 'rate_text' ),
+                                    'sent' => (int)$pause->attribute( 'sent_count' ), 'events' => (int)$pause->attribute( 'event_count' ),
+                                    'tripped' => (int)$pause->attribute( 'tripped' ) );
+        }
+        $tpl->setVariable( 'paused_sends', $pausedSends );
         $tpl->setVariable( 'enabled', \CjwNewsletterThrottle::enabled() );
         $tpl->setVariable( 'batch_size', \CjwNewsletterThrottle::batchSize() );
         $tpl->setVariable( 'pause_between', \CjwNewsletterThrottle::pauseBetweenBatches() );
