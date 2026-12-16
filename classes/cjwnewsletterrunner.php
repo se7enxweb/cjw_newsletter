@@ -909,6 +909,7 @@ class CjwNewsletterRunner
             $result['finished'] = true;
             $sendObject->setAttribute('status', \CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED  );
             $sendObject->store();
+            \CjwNewsletterExtensionPoints::call( 'sendFinished', array( $sendObject, $cli ) );
 
             $message = "Status set: editonSend  STATUS_MAILQUEUE_PROCESS_FINISHED";
             $cli->output( $message );

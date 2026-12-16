@@ -101,6 +101,7 @@ class CjwNewsletterDeliverSendHandler extends expQueueHandlerBase
         {
             $send->setAttribute( 'status', CjwNewsletterEditionSend::STATUS_MAILQUEUE_PROCESS_FINISHED );
             $send->store();
+            CjwNewsletterExtensionPoints::call( 'sendFinished', array( $send, null ) );
             $data['finished'] = true;
         }
         return array( 'outcome' => 'done', 'seconds' => 0, 'data' => $data );

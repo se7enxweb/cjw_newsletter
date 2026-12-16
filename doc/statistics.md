@@ -177,3 +177,5 @@ default; when it is switched on, sends that finished longer ago than the delay p
 - Reports, the dashboard, the article box and the CSV export show totals only, never an address or a name.
 - Retention, withdrawal and erasure: section 3. The compliance checklist of Exponential lists these points with their
   tests (`doc/specifications/6.0/mail-preferences-compliance.md`, "Newsletter statistics").
+
+- **Notifications.** With the notification service the report is sent as a notification instead of a mail; the mail is the fallback. See `doc/notifications.md`, section "Report".

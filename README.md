@@ -32,6 +32,7 @@ What you get:
 - Statistics with privacy in mind: opens and clicks per person only with consent, anonymous totals otherwise, A/B
   subject tests, CSV export, retention, and an optional report mail to the editors after each send.
 - Newsletters by SMS (file, generic HTTP/JSON or a Twilio-style transport).
+- Notifications for send finished, send report, send paused, send resumed and approval needed through the kernel's user notification service (bell, e-mail, optional chat), with the previous mails as fallback.
 - Console commands and cronjob parts for everything that runs in the background.
 - A migration from the old eznewsletter extension.
 - Translations for 18 locales.
@@ -204,6 +205,7 @@ The other blocks of `cjw_newsletter.ini` and the guide that explains them:
 | `[PlaceholderSettings]`, `[ConditionTagSettings]`, `[InterestSettings]`, `[LanguageSettings]`, `[TextViewSettings]`, `[Skin_*]` | [Rendering](doc/rendering.md) |
 | `[TrackingSettings]`, `[ABTestSettings]`, `[StatisticsSettings]` | [Statistics](doc/statistics.md) |
 | `[SmsSettings]`, `[SmsTransport_*]` | [SMS](doc/sms.md) |
+| `[NotificationSettings]`, `settings/usernotification.ini.append.php` | [Notifications](doc/notifications.md) |
 | `[ExtensionPointSettings]`, `[NotificationCardSettings]`, `[DebugSettings]` | comments in `cjw_newsletter.ini` |
 
 What is on and off by default (tracking, SMS, rate limits and mail-in are off) is listed in

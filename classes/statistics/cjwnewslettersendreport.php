@@ -269,6 +269,14 @@ class CjwNewsletterSendReport
                     self::log( 'send report: no recipient for send ' . $id . ', no report was sent' );
                     continue;
                 }
+                // The notification service takes the report when it can; the mail is the way without it.
+                if ( class_exists( 'CjwNewsletterNotificationHooks' )
+                    && CjwNewsletterNotificationHooks::sendReport( $id, (array)$data['report'], $recipients ) )
+                {
+                    $totals['sent']++;
+                    $say( 'Send report: send ' . $id . ' reported by notification to ' . count( $recipients ) . ' editor(s)' );
+                    continue;
+                }
                 $mail = self::text( $data['report'], $data['url'], self::translator(), $settings['top_links'] );
                 $count = self::$mailer !== null
                     ? (int)call_user_func( self::$mailer, $recipients, $mail['subject'], $mail['text'] )

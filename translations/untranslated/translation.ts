@@ -8395,4 +8395,142 @@ No more mails go out until the pause is resumed. Check the list for bad addresse
         <translation type="unfinished"></translation>
     </message>
 </context>
+<context>
+    <name>cjw_newsletter/notifications</name>
+    <message>
+        <source>Newsletter notification</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>deleted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The newsletter content of this notification was deleted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sent to %list: %sent sent, %failed failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Report for %list: %sent sent, %delivered delivered, %bounced bounced, %unsubscribes unsubscribes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%opens unique opens, %clicks unique clicks.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send to %list was paused: %kind %rate% is above the threshold of %threshold% after %sent mails (%events events).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send to %list was resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The send to %list was resumed from the console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version %version of %edition for %list waits for approval, requested by %requester.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version %version of %edition for %list waits for approval.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id finished: %sent sent, %failed failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id report: %sent sent, %delivered delivered, %bounced bounced, %unsubscribes unsubscribes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id paused: %kind rate %rate% (threshold %threshold%), %sent sent.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send %id resumed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter approval %approval needed for edition %edition, version %version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send finished: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send report: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send paused: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send resumed: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Approval needed: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>hard bounce rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>complaint rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send finished</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send report</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send paused</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter send resumed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter approval needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>kernel/mailpreferences/categories</name>
+    <message>
+        <source>Newsletter alerts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A send was paused or resumed, or an edition waits for your approval.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Newsletter reports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A newsletter send is finished, and the report of a send.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
 </TS>
