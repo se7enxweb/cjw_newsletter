@@ -41,7 +41,8 @@ class cjwNewsletterDeliverSendHandlerTest extends cjwNewsletterQueueLiveTestCase
     public function tearDown(): void
     {
         cjwNewsletterDeliverSendHandlerTestCloser::$email = '';
-        if ( class_exists( 'CjwNewsletterThrottle' ) )
+        // Without an installed site the test was skipped and there is no database to clean.
+        if ( self::$bootError === null && class_exists( 'CjwNewsletterThrottle' ) )
             eZDB::instance()->query( "DELETE FROM cjwnl_throttle_state WHERE transport LIKE 'nltest%'" );
         parent::tearDown();
     }

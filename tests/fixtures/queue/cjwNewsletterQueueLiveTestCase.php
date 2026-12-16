@@ -35,9 +35,10 @@ if ( is_file( $cjwnlKernelCase ) )
             if ( class_exists( 'CjwNewsletterQueueDelivery' ) )
             {
                 CjwNewsletterQueueDelivery::reset();
-                $db = eZDB::instance();
+                // A skipped test (no installed site) made no send; asking for the database there would throw.
                 foreach ( $this->sendIds as $id )
-                    $db->query( 'DELETE FROM cjwnl_send_batch WHERE edition_send_id = ' . (int)$id );
+                    eZDB::instance()->query( 'DELETE FROM cjwnl_send_batch WHERE edition_send_id = ' . (int)$id );
+                $this->sendIds = array();
             }
             parent::tearDown();
         }
