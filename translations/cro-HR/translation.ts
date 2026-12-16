@@ -7992,6 +7992,10 @@ Ako niste poslali ovaj zahtjev, zanemarite ovu poruku: ništa se ne mijenja.</tr
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>pauzirano</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Korisnik biltena s ovom adresom postavlja se na "na crnoj listi" i više ne prima poruke.</translation>
     </message>

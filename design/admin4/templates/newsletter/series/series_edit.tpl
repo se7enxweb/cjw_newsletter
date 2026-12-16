@@ -12,7 +12,7 @@
     <p>{if $series.id|eq( 0 )}<span class="a4-badge">{'Not stored yet'|i18n( $i18n )}</span>{elseif $series.paused}<span class="a4-badge is-warn">{'Paused'|i18n( $i18n )}</span>{else}<span class="a4-badge is-ok">{'Active'|i18n( $i18n )}</span>{/if}</p>
     <div class="a4-field"><label for="nl-series-audience">{'Audience'|i18n( $i18n )}</label><select id="nl-series-audience" name="Audience"><option value="0"{if eq( $series.segment_id, 0 )} selected="selected"{/if}>{'The whole list'|i18n( $i18n )}</option>{foreach $segments as $segment}<option value="{$segment.id}"{if eq( $series.segment_id, $segment.id )} selected="selected"{/if}>{$segment.name|wash}</option>{/foreach}</select></div>
     {if $steps|count}
-    <table class="a4-table"><thead><tr><th scope="col">{'Step'|i18n( $i18n )}</th><th scope="col">{'Edition'|i18n( $i18n )}</th><th scope="col">{'Delay (days)'|i18n( $i18n )}</th><th scope="col">{'Members at this step'|i18n( $i18n )}</th><th scope="col">{'Actions'|i18n( $i18n )}</th></tr></thead><tbody>
+    <div class="a4-table-wrap"><table class="a4-table"><thead><tr><th scope="col">{'Step'|i18n( $i18n )}</th><th scope="col">{'Edition'|i18n( $i18n )}</th><th scope="col">{'Delay (days)'|i18n( $i18n )}</th><th scope="col">{'Members at this step'|i18n( $i18n )}</th><th scope="col">{'Actions'|i18n( $i18n )}</th></tr></thead><tbody>
     {foreach $steps as $step}
     <tr>
         <td>{$step.position}{if $step.broken} <span class="a4-badge is-bad">{'Edition missing'|i18n( $i18n )}</span>{/if}</td>
@@ -22,7 +22,7 @@
         <td><button class="a4-btn" type="submit" name="MoveUpButton[{$step.id}]" value="{'Move up'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move up'|i18n( $i18n )|wash}</button> <button class="a4-btn" type="submit" name="MoveDownButton[{$step.id}]" value="{'Move down'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-arrows-move" aria-hidden="true"></span>{'Move down'|i18n( $i18n )|wash}</button> <button class="a4-btn" type="submit" name="SendTestButton[{$step.id}]" value="{'Send to me'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-envelope-paper" aria-hidden="true"></span>{'Send to me'|i18n( $i18n )|wash}</button> <button class="a4-btn a4-btn-danger nl-danger" type="submit" name="RemoveStepButton[{$step.id}]" value="{'Remove this step'|i18n( $i18n )|wash}"><span class="a4-icon a4-bi-trash" aria-hidden="true"></span>{'Remove this step'|i18n( $i18n )|wash}</button></td>
     </tr>
     {/foreach}
-    </tbody></table>
+    </tbody></table></div>
     {else}
     <p class="a4-help">{'The series has no steps yet.'|i18n( $i18n )}</p>
     {/if}

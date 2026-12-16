@@ -7992,6 +7992,10 @@ Om du inte skickade denna begäran kan du bortse från detta meddelande: ingenti
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>pausad</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>En nyhetsbrevsanvändare med den här adressen sätts till "svartlistad" och får inga fler mejl.</translation>
     </message>

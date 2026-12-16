@@ -4124,6 +4124,10 @@ müssen Sie diese Seite bestätigen.</translation>
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>angehalten</translation>
+    </message>
+    <message>
         <source>These mails still leave the server: %settings.</source>
         <translation>Diese Mails verlassen den Server trotzdem: %settings.</translation>
     </message>
@@ -9961,6 +9965,265 @@ Es gehen keine weiteren Mails hinaus, bis die Pause aufgehoben wird. Prüfen Sie
     <message>
         <source>The opposite</source>
         <translation>Das Gegenteil</translation>
+    </message>
+</context>
+<context>
+    <name>cjw_newsletter/segments</name>
+    <message>
+        <source>Fill in the fields of this condition below, then save.</source>
+        <translation>Füllen Sie unten die Felder dieser Bedingung aus und speichern Sie dann.</translation>
+    </message>
+    <message>
+        <source>- choose -</source>
+        <translation>- wählen -</translation>
+    </message>
+    <message>
+        <source>Add a condition</source>
+        <translation>Bedingung hinzufügen</translation>
+    </message>
+    <message>
+        <source>Add at least one condition.</source>
+        <translation>Fügen Sie mindestens eine Bedingung hinzu.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Abbrechen</translation>
+    </message>
+    <message>
+        <source>Choose a type and press "Show size"; the parameters of the type then appear.</source>
+        <translation>Wählen Sie eine Art und klicken Sie auf „Größe anzeigen“; dann erscheinen die Angaben zu dieser Art.</translation>
+    </message>
+    <message>
+        <source>Content object ID</source>
+        <translation>Inhaltsobjekt-ID</translation>
+    </message>
+    <message>
+        <source>Date</source>
+        <translation>Datum</translation>
+    </message>
+    <message>
+        <source>E-mail</source>
+        <translation>E-Mail</translation>
+    </message>
+    <message>
+        <source>Enter a name for the segment.</source>
+        <translation>Geben Sie einen Namen für das Segment ein.</translation>
+    </message>
+    <message>
+        <source>Format</source>
+        <translation>Format</translation>
+    </message>
+    <message>
+        <source>In a row (sends)</source>
+        <translation>Hintereinander (Versände)</translation>
+    </message>
+    <message>
+        <source>Interest ID</source>
+        <translation>Interessen-ID</translation>
+    </message>
+    <message>
+        <source>Languages (comma separated codes)</source>
+        <translation>Sprachen (Codes, durch Komma getrennt)</translation>
+    </message>
+    <message>
+        <source>Manage</source>
+        <translation>Verwalten</translation>
+    </message>
+    <message>
+        <source>Members must match</source>
+        <translation>Mitglieder müssen erfüllen</translation>
+    </message>
+    <message>
+        <source>Mr</source>
+        <translation>Herr</translation>
+    </message>
+    <message>
+        <source>Ms</source>
+        <translation>Frau</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Name</translation>
+    </message>
+    <message>
+        <source>New segment</source>
+        <translation>Neues Segment</translation>
+    </message>
+    <message>
+        <source>Number</source>
+        <translation>Zahl</translation>
+    </message>
+    <message>
+        <source>Of these, %count have not yet consented to this kind of mail.</source>
+        <translation>Davon haben %count dieser Art von Mail noch nicht zugestimmt.</translation>
+    </message>
+    <message>
+        <source>Of these, fewer than %minimum have not yet consented to this kind of mail.</source>
+        <translation>Davon haben weniger als %minimum dieser Art von Mail noch nicht zugestimmt.</translation>
+    </message>
+    <message>
+        <source>Operator</source>
+        <translation>Operator</translation>
+    </message>
+    <message>
+        <source>Picked</source>
+        <translation>Gewählt</translation>
+    </message>
+    <message>
+        <source>Please check the form</source>
+        <translation>Bitte prüfen Sie das Formular</translation>
+    </message>
+    <message>
+        <source>Profile field</source>
+        <translation>Profilfeld</translation>
+    </message>
+    <message>
+        <source>Remove the segment</source>
+        <translation>Segment entfernen</translation>
+    </message>
+    <message>
+        <source>Remove this condition</source>
+        <translation>Diese Bedingung entfernen</translation>
+    </message>
+    <message>
+        <source>Salutation</source>
+        <translation>Anrede</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Speichern</translation>
+    </message>
+    <message>
+        <source>Segments</source>
+        <translation>Segmente</translation>
+    </message>
+    <message>
+        <source>Show size</source>
+        <translation>Größe anzeigen</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>Größe</translation>
+    </message>
+    <message>
+        <source>Subscribed</source>
+        <translation>Angemeldet</translation>
+    </message>
+    <message>
+        <source>Tag ID</source>
+        <translation>Schlagwort-ID</translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <source>The segment "%name" was stored.</source>
+        <translation>Das Segment „%name“ wurde gespeichert.</translation>
+    </message>
+    <message>
+        <source>The segment cannot be removed while a send that is waiting or scheduled uses it.</source>
+        <translation>Das Segment kann nicht entfernt werden, solange ein wartender oder geplanter Versand es verwendet.</translation>
+    </message>
+    <message>
+        <source>The segment does not belong to the list of this edition.</source>
+        <translation>Das Segment gehört nicht zur Liste dieser Ausgabe.</translation>
+    </message>
+    <message>
+        <source>The segment does not exist or does not belong to the list of this edition.</source>
+        <translation>Das Segment existiert nicht oder gehört nicht zur Liste dieser Ausgabe.</translation>
+    </message>
+    <message>
+        <source>The segment has an invalid condition. Correct it before sending.</source>
+        <translation>Das Segment hat eine ungültige Bedingung. Korrigieren Sie sie vor dem Versand.</translation>
+    </message>
+    <message>
+        <source>The segment was removed.</source>
+        <translation>Das Segment wurde entfernt.</translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation>Art</translation>
+    </message>
+    <message>
+        <source>Value (for equals and contains)</source>
+        <translation>Wert (für „ist gleich“ und „enthält“)</translation>
+    </message>
+    <message>
+        <source>Within</source>
+        <translation>Innerhalb</translation>
+    </message>
+    <message>
+        <source>all conditions</source>
+        <translation>alle Bedingungen</translation>
+    </message>
+    <message>
+        <source>any condition</source>
+        <translation>eine der Bedingungen</translation>
+    </message>
+    <message>
+        <source>confirmed</source>
+        <translation>bestätigt</translation>
+    </message>
+    <message>
+        <source>contains</source>
+        <translation>enthält</translation>
+    </message>
+    <message>
+        <source>equals</source>
+        <translation>ist gleich</translation>
+    </message>
+    <message>
+        <source>fewer than %minimum recipients</source>
+        <translation>weniger als %minimum Empfänger</translation>
+    </message>
+    <message>
+        <source>is empty</source>
+        <translation>ist leer</translation>
+    </message>
+    <message>
+        <source>is filled</source>
+        <translation>ist ausgefüllt</translation>
+    </message>
+    <message>
+        <source>not picked</source>
+        <translation>nicht gewählt</translation>
+    </message>
+    <message>
+        <source>not specified</source>
+        <translation>nicht angegeben</translation>
+    </message>
+    <message>
+        <source>picked</source>
+        <translation>gewählt</translation>
+    </message>
+    <message>
+        <source>recipients</source>
+        <translation>Empfänger</translation>
+    </message>
+    <message>
+        <source>subscribed</source>
+        <translation>angemeldet</translation>
+    </message>
+    <message>
+        <source>the last days</source>
+        <translation>der letzten Tage</translation>
+    </message>
+    <message>
+        <source>the last sends</source>
+        <translation>der letzten Versände</translation>
+    </message>
+    <message>
+        <source>Inactive (no open, no click)</source>
+        <translation>Inaktiv (keine Öffnung, kein Klick)</translation>
+    </message>
+    <message>
+        <source>Within the last days</source>
+        <translation>Innerhalb der letzten Tage</translation>
+    </message>
+    <message>
+        <source>At least this many sends</source>
+        <translation>Mindestens so viele Sendungen</translation>
     </message>
 </context>
 </TS>

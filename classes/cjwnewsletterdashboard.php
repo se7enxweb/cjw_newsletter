@@ -39,9 +39,10 @@ class CjwNewsletterDashboard
 
     /*!
      \static
+     \param $names the tables to look for, empty for every table of the extension
      \return array of the table names that do not exist yet
     */
-    static function missingTables()
+    static function missingTables( array $names = array() )
     {
         $db = eZDB::instance();
         if ( in_array( $db->databaseName(), array( 'sqlite', 'sqlite3' ) ) )
@@ -58,7 +59,7 @@ class CjwNewsletterDashboard
             $list = $db->relationList();
         }
         $existing = array_map( 'strtolower', is_array( $list ) ? $list : array() );
-        return array_values( array_diff( self::tableNames(), $existing ) );
+        return array_values( array_diff( $names ? $names : self::tableNames(), $existing ) );
     }
 
     /*!
@@ -198,6 +199,13 @@ class CjwNewsletterDashboard
         }
         $summary['sends'] = $sends;
         $statusNames = array( 4 => 'scheduled', 0 => 'waiting for the queue', 1 => 'queued', 2 => 'sending', 3 => 'finished', 9 => 'aborted' );
+        // a send the deliverability brake paused keeps the status "sending"; its open pause is what the table shows
+        $paused = array();
+        if ( !in_array( 'cjwnl_send_brake', self::missingTables( array( 'cjwnl_send_brake' ) ), true ) )
+        {
+            foreach ( (array)$db->arrayQuery( 'SELECT DISTINCT edition_send_id FROM cjwnl_send_brake WHERE resumed = 0' ) as $b )
+                $paused[(int)$b['edition_send_id']] = true;
+        }
         foreach ( (array)$db->arrayQuery( 'SELECT id, edition_contentobject_id, status, created, mailqueue_process_started, mailqueue_process_finished FROM cjwnl_edition_send ORDER BY id DESC', array( 'limit' => 5 ) ) as $r )
         {
             // a send outlives its edition when the edition is removed: no debug error for it
@@ -211,7 +219,8 @@ class CjwNewsletterDashboard
             }
             $summary['last_sends'][] = array( 'id' => (int)$r['id'], 'name' => $edition ? $edition->attribute( 'name' ) : '#' . (int)$r['edition_contentobject_id'],
                                               'node_id' => $edition ? (int)$edition->attribute( 'main_node_id' ) : 0,
-                                              'status' => isset( $statusNames[(int)$r['status']] ) ? $statusNames[(int)$r['status']] : (string)$r['status'],
+                                              'status' => ( (int)$r['status'] === 2 && isset( $paused[(int)$r['id']] ) ) ? 'paused'
+                                                          : ( isset( $statusNames[(int)$r['status']] ) ? $statusNames[(int)$r['status']] : (string)$r['status'] ),
                                               'status_code' => (int)$r['status'], 'created' => (int)$r['created'], 'finished' => (int)$r['mailqueue_process_finished'], 'items' => $items );
         }
 

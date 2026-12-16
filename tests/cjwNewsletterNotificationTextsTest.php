@@ -13,6 +13,7 @@
 use PHPUnit\Framework\TestCase;
 
 require_once dirname( __DIR__ ) . '/classes/notifications/cjwnewsletternotificationtexts.php';
+require_once dirname( __DIR__, 3 ) . '/kernel/classes/usernotification/expusernotificationfeed.php';
 
 class cjwNewsletterNotificationTextsTest extends TestCase
 {
@@ -47,11 +48,11 @@ class cjwNewsletterNotificationTextsTest extends TestCase
     private static function links()
     {
         return array(
-            'newsletter.send_finished' => 'newsletter/report/42',
-            'newsletter.send_report' => 'newsletter/report/42',
-            'newsletter.send_paused' => 'newsletter/throttle',
-            'newsletter.send_resumed' => 'newsletter/throttle',
-            'newsletter.approval_needed' => 'newsletter/approval/7/2',
+            'newsletter.send_finished' => '/newsletter/report/42',
+            'newsletter.send_report' => '/newsletter/report/42',
+            'newsletter.send_paused' => '/newsletter/throttle',
+            'newsletter.send_resumed' => '/newsletter/throttle',
+            'newsletter.approval_needed' => '/newsletter/approval/7/2',
         );
     }
 
@@ -170,7 +171,7 @@ class cjwNewsletterNotificationTextsTest extends TestCase
         foreach ( self::samples() as $type => $data )
         {
             $with = CjwNewsletterNotificationTexts::outward( $type, $data, 'https://admin.example.org', $this->tr );
-            $this->assertStringEndsWith( ' https://admin.example.org/' . $links[$type], $with, $type );
+            $this->assertStringEndsWith( ' https://admin.example.org' . $links[$type], $with, $type );
             $without = CjwNewsletterNotificationTexts::outward( $type, $data, '', $this->tr );
             $this->assertStringNotContainsString( 'http', $without, $type );
             $this->assertStringNotContainsString( $links[$type], $without, $type );
@@ -311,6 +312,20 @@ class cjwNewsletterNotificationTextsTest extends TestCase
                 if ( $dir === 'ger-DE' )
                     $this->assertNotSame( '', $found[$s], "$dir: $s" );
             }
+        }
+    }
+
+    /**
+     * The bell, the list and the mail keep a link only when expUserNotificationFeed::localURL() accepts it: a path that
+     * starts with one "/". Without it every newsletter notification lost its link.
+     */
+    public function testEveryLinkIsALocalUrlOfTheFeed()
+    {
+        foreach ( self::samples() as $type => $data )
+        {
+            $r = CjwNewsletterNotificationTexts::internal( $type, $data, array(), $this->tr );
+            $this->assertNotSame( '', $r['link'], $type );
+            $this->assertSame( $r['link'], expUserNotificationFeed::localURL( $r['link'] ), $type );
         }
     }
 }

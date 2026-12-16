@@ -7992,6 +7992,10 @@ Hvis du ikke sendte denne forespørselen, kan du se bort fra denne e-posten: ing
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>satt på pause</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>En nyhetsbrevbruker med denne adressen settes til "svartelistet" og får ikke flere e-poster.</translation>
     </message>

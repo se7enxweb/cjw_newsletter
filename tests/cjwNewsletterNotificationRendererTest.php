@@ -83,7 +83,7 @@ class cjwNewsletterNotificationRendererTest extends TestCase
             $this->assertIsString( $type->url( $n, $view ), $id );
         }
         $n = new cjwNewsletterRendererTestNotification( self::data( 'newsletter.approval_needed' ) );
-        $this->assertSame( 'newsletter/approval/7/2', ( new CjwNewsletterApprovalNeededNotification() )->url( $n, self::view( 'readable' ) ) );
+        $this->assertSame( '/newsletter/approval/7/2', ( new CjwNewsletterApprovalNeededNotification() )->url( $n, self::view( 'readable' ) ) );
         $this->assertStringContainsString( 'Pat Example', ( new CjwNewsletterApprovalNeededNotification() )->text( $n, self::view( 'readable' ) ) );
     }
 
@@ -119,7 +119,7 @@ class cjwNewsletterNotificationRendererTest extends TestCase
         $type = new CjwNewsletterSendFinishedNotification();
         $this->assertNull( $type->url( new cjwNewsletterRendererTestNotification( $data ), self::view( 'readable' ) ) );
         $data['report_link'] = true;
-        $this->assertSame( 'newsletter/report/42', $type->url( new cjwNewsletterRendererTestNotification( $data ), self::view( 'readable' ) ) );
+        $this->assertSame( '/newsletter/report/42', $type->url( new cjwNewsletterRendererTestNotification( $data ), self::view( 'readable' ) ) );
     }
 
     public function testOutwardTextHasNoNamesAndTheAdminLink()

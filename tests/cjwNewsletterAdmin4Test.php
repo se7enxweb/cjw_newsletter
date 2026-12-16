@@ -228,4 +228,24 @@ class cjwNewsletterAdmin4Test extends TestCase
         }
         $this->assertStringContainsString( "design:newsletter/queue/send_state.tpl", $admin4['templates/cjw_newsletter_edition_send_statistic.tpl'] );
     }
+
+    /** Every table sits in an a4-table-wrap: at phone width it scrolls sideways instead of cutting off its last columns. */
+    public function testEveryTableScrollsAtPhoneWidth()
+    {
+        $bare = array();
+        foreach ( self::design( 'admin4' ) as $path => $source )
+        {
+            if ( !preg_match_all( '/<table\b[^>]*class="[^"]*\ba4-table\b/', $source, $m, PREG_OFFSET_CAPTURE ) )
+                continue;
+            foreach ( $m[0] as $hit )
+            {
+                $before = substr( $source, 0, $hit[1] );
+                $opened = strrpos( $before, 'a4-table-wrap' );
+                $closed = strrpos( $before, '</table>' );
+                if ( $opened === false || ( $closed !== false && $closed > $opened ) )
+                    $bare[] = $path;
+            }
+        }
+        $this->assertSame( array(), $bare, 'tables outside an a4-table-wrap' );
+    }
 }

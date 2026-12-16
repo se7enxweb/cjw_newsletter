@@ -19,6 +19,9 @@
  */
 class CjwNewsletterSegmentForm
 {
+    /** A row with a type whose fields were not shown yet. */
+    const ERROR_FILL_PARAMS = 'fill_params';
+
     /**
      * @param array $post the POST variables
      * @return array[] the posted rows, reindexed in the order they were posted
@@ -68,7 +71,10 @@ class CjwNewsletterSegmentForm
         $errors = array();
         foreach ( array_values( $rows ) as $index => $row )
         {
+            // only the type posted: the fields of the type were not on the page yet (they come with the round trip)
             $result = CjwNewsletterSegmentCondition::normalise( self::toCondition( $row ), $tagsAvailable );
+            if ( $result === CjwNewsletterSegmentCondition::ERROR_MISSING_PARAM && array_keys( $row ) === array( 'type' ) )
+                $result = self::ERROR_FILL_PARAMS;
             if ( is_array( $result ) )
                 $conditions[] = $result;
             else

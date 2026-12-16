@@ -105,4 +105,24 @@ class cjwNewsletterSegmentFormTest extends TestCase
         $this->assertSame( 'all', CjwNewsletterSegmentForm::matchMode( array( 'MatchMode' => 'x' ) ) );
         $this->assertSame( 'all', CjwNewsletterSegmentForm::matchMode( array() ) );
     }
+
+    /**
+     * A row that carries only its type was never shown with the fields of that type (they appear after the round trip):
+     * it says so instead of "A value is missing.", which named fields nobody could see yet. A row whose fields were
+     * posted empty is still missing_param.
+     */
+    public function testARowWithOnlyItsTypeAsksForItsFields()
+    {
+        $result = CjwNewsletterSegmentForm::validate( array( array( 'type' => 'output_format' ) ) );
+        $this->assertSame( array( 0 => 'fill_params' ), $result['errors'] );
+        $result = CjwNewsletterSegmentForm::validate( array( array( 'type' => 'output_format', 'format' => '' ) ) );
+        $this->assertSame( array( 0 => 'missing_param' ), $result['errors'] );
+        $result = CjwNewsletterSegmentForm::validate( array( array( 'type' => '' ) ) );
+        $this->assertSame( array( 0 => 'unknown_type' ), $result['errors'] );
+        foreach ( array( 'admin4', 'standard' ) as $design )
+        {
+            $tpl = (string)file_get_contents( dirname( __DIR__ ) . "/design/$design/templates/newsletter/segments/segment_edit.tpl" );
+            $this->assertStringContainsString( "'fill_params', ", $tpl, $design );
+        }
+    }
 }

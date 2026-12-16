@@ -15,6 +15,7 @@
        'clicked_tag', 'Clicked a tag'|i18n( $i18n ) )
      $error_names = hash(
        'unknown_type', 'Choose a condition type.'|i18n( $i18n ),
+       'fill_params', 'Fill in the fields of this condition below, then save.'|i18n( $i18n ),
        'missing_param', 'A value is missing.'|i18n( $i18n ),
        'invalid_param', 'A value is not valid.'|i18n( $i18n ),
        'field_not_allowed', 'This field cannot be used.'|i18n( $i18n ),

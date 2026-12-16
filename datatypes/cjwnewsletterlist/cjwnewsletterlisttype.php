@@ -102,6 +102,11 @@ class CjwNewsletterListType extends eZDataType
         $prefix = $base . '_CjwNewsletterList_';
         $postfix =  '_'. $contentObjectAttribute->attribute( 'id' );
 
+        // A request without the list's form part (publishing from the edit-conflict page posts no attribute fields) leaves
+        // the stored list as it is; reading the absent fields built an empty list, and the draft's input is stored even
+        // when it is invalid. EmailSender is a text input the form always sends.
+        if ( !$http->hasPostVariable( $prefix . 'EmailSender' . $postfix ) )
+            return eZInputValidator::STATE_ACCEPTED;
 
         // ContentObjectAttribute_CjwNewsletterList_MainSiteaccess_123
 
