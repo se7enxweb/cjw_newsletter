@@ -30,7 +30,7 @@ What you get:
 - Personalization: placeholders, a "newsletter condition" tag for parts only some subscribers get, interests, one
   edition in several languages, preview as a subscriber.
 - Statistics with privacy in mind: opens and clicks per person only with consent, anonymous totals otherwise, A/B
-  subject tests, CSV export, retention.
+  subject tests, CSV export, retention, and an optional report mail to the editors after each send.
 - Newsletters by SMS (file, generic HTTP/JSON or a Twilio-style transport).
 - Console commands and cronjob parts for everything that runs in the background.
 - A migration from the old eznewsletter extension.

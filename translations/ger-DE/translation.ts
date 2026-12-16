@@ -7825,6 +7825,78 @@ Es gehen keine weiteren Mails hinaus, bis die Pause aufgehoben wird. Prüfen Sie
         <source>cancelled</source>
         <translation>abgebrochen</translation>
     </message>
+    <message>
+        <source>Edition: %edition</source>
+        <translation>Ausgabe: %edition</translation>
+    </message>
+    <message>
+        <source>List: %list</source>
+        <translation>Liste: %list</translation>
+    </message>
+    <message>
+        <source>Send finished: %time</source>
+        <translation>Versand beendet: %time</translation>
+    </message>
+    <message>
+        <source>These figures are as of this report and can still change. The live report page shows the current state.</source>
+        <translation>Diese Zahlen gelten zum Zeitpunkt dieses Berichts und können sich noch ändern. Die Berichtsseite zeigt den aktuellen Stand.</translation>
+    </message>
+    <message>
+        <source>Sent: %count</source>
+        <translation>Gesendet: %count</translation>
+    </message>
+    <message>
+        <source>Delivered: %count</source>
+        <translation>Zugestellt: %count</translation>
+    </message>
+    <message>
+        <source>Bounced: %count (%rate%)</source>
+        <translation>Zurückgewiesen: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Unsubscribes since the send: %count (%rate%)</source>
+        <translation>Abmeldungen seit dem Versand: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Unique opens: %count (%rate%)</source>
+        <translation>Einzelne Öffnungen: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Unique clicks: %count (%rate%)</source>
+        <translation>Einzelne Klicks: %count (%rate%)</translation>
+    </message>
+    <message>
+        <source>Opens: %count</source>
+        <translation>Öffnungen: %count</translation>
+    </message>
+    <message>
+        <source>Clicks: %count</source>
+        <translation>Klicks: %count</translation>
+    </message>
+    <message>
+        <source>Unique opens and clicks are counted only for subscribers who agreed to statistics.</source>
+        <translation>Einzelne Öffnungen und Klicks werden nur für Abonnenten gezählt, die der Statistik zugestimmt haben.</translation>
+    </message>
+    <message>
+        <source>Opens and clicks were not counted for this send.</source>
+        <translation>Öffnungen und Klicks wurden für diesen Versand nicht gezählt.</translation>
+    </message>
+    <message>
+        <source>%url: %clicks clicks</source>
+        <translation>%url: %clicks Klicks</translation>
+    </message>
+    <message>
+        <source>Top links</source>
+        <translation>Meistgeklickte Links</translation>
+    </message>
+    <message>
+        <source>Report: %url</source>
+        <translation>Bericht: %url</translation>
+    </message>
+    <message>
+        <source>Report: %edition (%list)</source>
+        <translation>Bericht: %edition (%list)</translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/sms</name>

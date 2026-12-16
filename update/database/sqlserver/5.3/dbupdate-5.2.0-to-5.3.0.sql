@@ -1,7 +1,8 @@
 -- cjw_newsletter 5.2.0 -> 5.3.0, Microsoft SQL Server and Azure SQL
 --
 -- Sending brake: the kind of a bounce on a send item (cjwnl_edition_send_item.bounce_kind) and the table of brake
--- events (cjwnl_send_brake).
+-- events (cjwnl_send_brake). Send report: the claim column of the report mail after a send
+-- (cjwnl_edition_send.report_sent).
 -- Run it once: it has no IF NOT EXISTS and fails on a database that has it already.
 
 ALTER TABLE cjwnl_edition_send_item ADD bounce_kind NVARCHAR(16) CONSTRAINT [DF_cjwnl_edition_send_item_bounce_kind] DEFAULT N'' NOT NULL;
@@ -23,3 +24,5 @@ CREATE TABLE cjwnl_send_brake (
 );
 ALTER TABLE cjwnl_send_brake ADD CONSTRAINT [PK_cjwnl_send_brake] PRIMARY KEY (id);
 CREATE INDEX [cjwnl_send_brake__edition_send_id] ON cjwnl_send_brake (edition_send_id);
+
+ALTER TABLE cjwnl_edition_send ADD report_sent INT CONSTRAINT [DF_cjwnl_edition_send_report_sent] DEFAULT 0 NOT NULL;

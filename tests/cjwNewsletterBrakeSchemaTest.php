@@ -39,20 +39,23 @@ class cjwNewsletterBrakeSchemaTest extends TestCase
         return $content;
     }
 
-    /** The unreleased upgrade file of an engine: the one whose target version is not yet in extension.xml. */
-    private static function upgradeFile( $engine )
+    /**
+     * The unreleased upgrade file of an engine that carries $needle: its target version is not yet in extension.xml.
+     * Several unreleased versions can be pending at once, so the newest one is not necessarily it.
+     */
+    private static function upgradeFile( $engine, $needle )
     {
         preg_match( '#<version>([^<]+)</version>#', self::read( 'extension.xml' ), $m );
         $released = $m[1];
         $found = array();
         foreach ( glob( self::ext() . "/update/database/$engine/*/dbupdate-*-to-*.sql" ) as $file )
         {
-            if ( preg_match( '/dbupdate-(.+)-to-(.+)\.sql$/', $file, $f ) && version_compare( $f[2], $released, '>' ) )
-                $found[$f[2]] = $file;
+            if ( preg_match( '/dbupdate-(.+)-to-(.+)\.sql$/', $file, $f ) && version_compare( $f[2], $released, '>' )
+                 && strpos( (string)file_get_contents( $file ), $needle ) !== false )
+                $found[] = $file;
         }
-        self::assertNotEmpty( $found, "$engine: an upgrade file newer than $released" );
-        uksort( $found, 'version_compare' );
-        return file_get_contents( end( $found ) );
+        self::assertCount( 1, $found, "$engine: exactly one upgrade file newer than $released has $needle" );
+        return file_get_contents( $found[0] );
     }
 
     private static function tableBlock( $sql, $table )
@@ -100,7 +103,7 @@ class cjwNewsletterBrakeSchemaTest extends TestCase
     {
         foreach ( array( 'mysql', 'postgresql', 'sqlite' ) as $engine )
         {
-            $sql = self::upgradeFile( $engine );
+            $sql = self::upgradeFile( $engine, 'CREATE TABLE cjwnl_send_brake' );
             $this->assertMatchesRegularExpression( '/ALTER TABLE cjwnl_edition_send_item ADD COLUMN bounce_kind /', $sql, $engine );
             $this->assertMatchesRegularExpression( '/CREATE TABLE cjwnl_send_brake \(/', $sql, $engine );
             $this->assertDoesNotMatchRegularExpression( '/IF NOT EXISTS/i', preg_replace( '/--[^\n]*/', '', $sql ), $engine );
@@ -122,6 +125,8 @@ class cjwNewsletterBrakeSchemaTest extends TestCase
         $sql = self::read( 'sql/sqlite/schema.sql' );
         $sql = preg_replace( '/CREATE TABLE cjwnl_send_brake \(.*?\n\);\n(?:CREATE[^\n]*cjwnl_send_brake[^\n]*\n)*/s', '', $sql );
         $sql = preg_replace( '/^\s*bounce_kind [^\n]*\n/m', '', $sql );
+        // The send report's column follows in the same upgrade file, so the old schema lacks it as well.
+        $sql = preg_replace( '/^\s*report_sent [^\n]*\n/m', '', $sql );
         $sql = str_replace( ",\n);", "\n);", $sql );
         $this->assertStringNotContainsString( 'cjwnl_send_brake', $sql );
         $this->assertStringNotContainsString( 'bounce_kind', $sql );
@@ -130,7 +135,7 @@ class cjwNewsletterBrakeSchemaTest extends TestCase
         $pdo->exec( $sql );
         $pdo->exec( "INSERT INTO cjwnl_edition_send_item ( edition_send_id, hash ) VALUES ( 1, 'x' )" );
         // The current schema already has the other columns of the upgrade file, so only the new statements run.
-        $upgrade = self::upgradeFile( 'sqlite' );
+        $upgrade = self::upgradeFile( 'sqlite', 'ADD COLUMN bounce_kind' );
         $pdo->exec( substr( $upgrade, strpos( $upgrade, 'ALTER TABLE cjwnl_edition_send_item ADD COLUMN bounce_kind' ) ) );
         $pdo->exec( "INSERT INTO cjwnl_send_brake ( edition_send_id, kind ) VALUES ( 1, 'hard' )" );
         $this->assertSame( 1, (int)$pdo->query( 'SELECT COUNT(*) FROM cjwnl_send_brake' )->fetchColumn() );

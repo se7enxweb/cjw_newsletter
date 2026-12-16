@@ -6453,6 +6453,78 @@ No more mails go out until the pause is resumed. Check the list for bad addresse
         <source>cancelled</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Edition: %edition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>List: %list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send finished: %time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>These figures are as of this report and can still change. The live report page shows the current state.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sent: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delivered: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bounced: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsubscribes since the send: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unique opens: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unique clicks: %count (%rate%)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Opens: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clicks: %count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unique opens and clicks are counted only for subscribers who agreed to statistics.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Opens and clicks were not counted for this send.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%url: %clicks clicks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top links</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Report: %url</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Report: %edition (%list)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>cjw_newsletter/sms</name>

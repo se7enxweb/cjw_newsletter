@@ -128,6 +128,8 @@ from that list and grant it to the anonymous role instead).
 | `ABTestSettings` | `SamplePercent`, `Variants`, `Criterion`, `WaitHours` | `10`, `2`, `open`, `4` | defaults of the send form |
 | `StatisticsSettings` | `ArticleStatsBox` | `enabled` | the article box |
 | | `TrendDays` | `90` | days of the dashboard trend |
+| `SendReportSettings` | `Report`, `DelayHours`, `WindowHours`, `IncludeCreator`, `TopLinks` | `disabled`, `24`, `48`, `enabled`, `5` | the report mail after a send (section 8a) |
+| | `RecipientUserIds[]`, `RecipientGroupIds[]` | none | users and user groups who get it besides the creator |
 
 ## 8. Command
 
@@ -136,7 +138,35 @@ from that list and grant it to the anonymous role instead).
 ./console ext:cjw_newsletter:statistics --cleanup      retention cleanup (--dry-run counts only)
 ./console ext:cjw_newsletter:statistics --decide       move the A/B tests on (winner when the wait is over)
             --at=<date or Unix time>                   act as if it were then
+./console ext:cjw_newsletter:statistics --reports      send the report mails that are due (--dry-run lists them)
 ```
+
+## 8a. Report mail after a send
+
+When a send has finished and its figures have settled, the editors can get one report mail per send. It is off by
+default; when it is switched on, sends that finished longer ago than the delay plus the window get no report.
+
+- **Switch:** `[SendReportSettings] Report=enabled`.
+- **Delay and window:** the report is made `DelayHours` (default 24) after the end of the send, so the opens and clicks
+  have come in; a send still gets it for `WindowHours` (default 48) after that, older sends are never reported. Both
+  take 1 to 720. A value out of range falls back to the default, with one log line per run.
+- **Recipients:** the users in `RecipientUserIds[]`, the members of the user groups in `RecipientGroupIds[]` and, with
+  `IncludeCreator=enabled` (the default), the user who created the send. Only enabled users who have the policy
+  `newsletter/statistics` get it; the others are left out.
+- **Content:** a plain text mail (wrapped in the mail layout) with sent, delivered, bounced and unsubscribes since
+  the send (the last two with rates); by tracking mode of the send the opens and clicks (totals, or unique counts only for those who
+  agreed to statistics), or a line that nothing was counted; when the send was tracked, up to `TopLinks` (0 to 20) most clicked links that were clicked at least once; a link
+  to the report page. The mail holds aggregates only, never an address or a name of a subscriber.
+- **Once per send:** a send is claimed in the column `cjwnl_edition_send.report_sent` before the report is made, so two
+  runs at the same time send one mail. A claim is never released: a report that failed is logged and not tried again
+  (the report page still has the figures), and a send with nobody to send to stays claimed.
+- **What is left out:** sends of a series step (a small send per run would flood the editors), sends that did not
+  finish and sends by SMS.
+- **Console:** `./console ext:cjw_newsletter:statistics --reports` makes the due reports now; with `--dry-run` it
+  lists the due sends and the number of recipients of each and claims nothing. The send run (`queueProcessBefore()`)
+  makes them as well.
+- **Upgrade:** the column comes with the update file `5.3/dbupdate-5.2.0-to-5.3.0` of each database engine; run it
+  before switching the report on.
 
 ## 9. Privacy notes
 

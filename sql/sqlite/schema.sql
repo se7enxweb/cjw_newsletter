@@ -144,7 +144,8 @@ CREATE TABLE cjwnl_edition_send (
   test_group_id INTEGER(11) NOT NULL DEFAULT '0',
   throttle_transport varchar(50) NOT NULL DEFAULT '',
   segment_id INTEGER(11) NOT NULL DEFAULT '0',
-  series_step_id INTEGER(11) NOT NULL DEFAULT '0'
+  series_step_id INTEGER(11) NOT NULL DEFAULT '0',
+  report_sent INTEGER(11) NOT NULL DEFAULT '0'
 );
 CREATE  INDEX cjwnl_edition_send__edition_contentobject_id ON cjwnl_edition_send  ( edition_contentobject_id );
 CREATE  INDEX cjwnl_edition_send__edition_contentobject_version ON cjwnl_edition_send  ( edition_contentobject_version );

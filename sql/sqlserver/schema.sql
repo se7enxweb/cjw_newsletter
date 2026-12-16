@@ -161,7 +161,8 @@ CREATE TABLE cjwnl_edition_send (
   test_group_id INT CONSTRAINT [DF_cjwnl_edition_send_test_group_id] DEFAULT 0 NOT NULL,
   throttle_transport NVARCHAR(50) CONSTRAINT [DF_cjwnl_edition_send_throttle_transport] DEFAULT N'' NOT NULL,
   segment_id INT CONSTRAINT [DF_cjwnl_edition_send_segment_id] DEFAULT 0 NOT NULL,
-  series_step_id INT CONSTRAINT [DF_cjwnl_edition_send_series_step_id] DEFAULT 0 NOT NULL
+  series_step_id INT CONSTRAINT [DF_cjwnl_edition_send_series_step_id] DEFAULT 0 NOT NULL,
+  report_sent INT CONSTRAINT [DF_cjwnl_edition_send_report_sent] DEFAULT 0 NOT NULL
 );
 ALTER TABLE cjwnl_edition_send ADD CONSTRAINT [PK_cjwnl_edition_send] PRIMARY KEY (id);
 CREATE INDEX [edition_contentobject_id] ON cjwnl_edition_send (edition_contentobject_id);

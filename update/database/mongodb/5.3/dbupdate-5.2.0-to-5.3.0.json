@@ -1,7 +1,7 @@
 {
     "from": "5.2.0",
     "to": "5.3.0",
-    "comment": "Sending brake: the field bounce_kind of cjwnl_edition_send_item and the collection cjwnl_send_brake.",
+    "comment": "Sending brake: the field bounce_kind of cjwnl_edition_send_item and the collection cjwnl_send_brake. Send report: the field report_sent of cjwnl_edition_send.",
     "collections": [
         {
             "name": "cjwnl_send_brake",
@@ -31,6 +31,11 @@
             "collection": "cjwnl_edition_send_item",
             "field": "bounce_kind",
             "default": ""
+        },
+        {
+            "collection": "cjwnl_edition_send",
+            "field": "report_sent",
+            "default": 0
         }
     ]
 }

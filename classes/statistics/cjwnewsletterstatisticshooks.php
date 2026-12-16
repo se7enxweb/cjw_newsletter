@@ -16,7 +16,8 @@
  *   drawn.
  * - itemBeforeSend: the recipient's tracking key (per person only with consent) and the A/B subject.
  * - sendProcessAllowed: false while an A/B test waits for its winner.
- * - queueProcessBefore: the A/B tests whose wait is over choose their winner; the daily retention cleanup.
+ * - queueProcessBefore: the A/B tests whose wait is over choose their winner; the daily retention cleanup; the report
+ *   mails of the sends that are due.
  * - itemSent: the A/B counts.
  * - sendFormValidate / sendFormStored: the tracking mode and the A/B test of a send.
  * - listAttributeInput: the tracking mode of a list.
@@ -143,6 +144,17 @@ class CjwNewsletterStatisticsHooks
         catch ( Exception $e )
         {
             eZDebug::writeError( 'Retention cleanup: ' . $e->getMessage(), __METHOD__ );
+        }
+        // the report of the sends that finished a while ago; a failure never stops the send run
+        try
+        {
+            $r = CjwNewsletterSendReport::runDue( $cli );
+            if ( $r['sent'] > 0 && is_object( $cli ) )
+                $cli->output( "Statistics: {$r['sent']} send report(s) mailed" );
+        }
+        catch ( Throwable $e )
+        {
+            eZDebug::writeError( 'Send report: ' . $e->getMessage(), __METHOD__ );
         }
     }
 

@@ -142,6 +142,8 @@ class CjwNewsletterEditionSend extends eZPersistentObject
                                          // cjw_newsletter 4.3.0
                                          'segment_id' => array( 'name' => 'SegmentId', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
                                          'series_step_id' => array( 'name' => 'SeriesStepId', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
+                                         // cjw_newsletter 5.3.0
+                                         'report_sent' => array( 'name' => 'ReportSent', 'datatype' => 'integer', 'default' => 0, 'required' => false ),
                                                                                            ),
 
 
