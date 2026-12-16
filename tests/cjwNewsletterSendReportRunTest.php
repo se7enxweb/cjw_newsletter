@@ -15,6 +15,7 @@ use PHPUnit\Framework\TestCase;
 require_once dirname( __DIR__ ) . '/classes/segments/cjwnewslettersegmentdb.php';
 require_once dirname( __DIR__ ) . '/classes/statistics/cjwnewslettersendreport.php';
 require_once dirname( __DIR__ ) . '/classes/deliverability/cjwnewslettereditorrecipients.php';
+require_once dirname( __DIR__ ) . '/classes/notifications/cjwnewsletternotifications.php';
 require_once __DIR__ . '/fixtures/segments/cjwnewslettersegmentsqlitedb.php';
 
 class cjwNewsletterSendReportRunTest extends TestCase
@@ -31,6 +32,10 @@ class cjwNewsletterSendReportRunTest extends TestCase
     {
         $this->db = new CjwNewsletterSegmentSqliteDb();
         $this->mails = $this->log = $this->claims = array();
+        // the mail path: on a kernel with the notification service the bridge would take the message over
+        // (cjwNewsletterNotificationFallbackTest covers that)
+        CjwNewsletterNotifications::reset();
+        CjwNewsletterNotifications::$available = false;
         CjwNewsletterSendReport::resetSeams();
         CjwNewsletterSendReport::$db = $this->db;
         CjwNewsletterSendReport::$now = self::NOW;
@@ -65,6 +70,7 @@ class cjwNewsletterSendReportRunTest extends TestCase
     {
         CjwNewsletterSendReport::resetSeams();
         CjwNewsletterEditorRecipients::$lookup = null;
+        CjwNewsletterNotifications::reset();
     }
 
     private function send( array $o = array() )

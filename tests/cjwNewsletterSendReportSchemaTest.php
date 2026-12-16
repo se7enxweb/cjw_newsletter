@@ -1,7 +1,7 @@
 <?php
 /**
  * The send report claim column: cjwnl_edition_send.report_sent is in the .dba, the three schema files and the
- * unreleased upgrade file of each engine. No kernel, no database server:
+ * upgrade file of each engine. No kernel, no database server:
  *
  *   php vendor/bin/phpunit extension/cjw_newsletter/tests/cjwNewsletterSendReportSchemaTest.php
  *
@@ -30,21 +30,19 @@ class cjwNewsletterSendReportSchemaTest extends TestCase
     }
 
     /**
-     * The unreleased upgrade file of an engine that carries $needle: its target version is not yet in extension.xml.
-     * Several unreleased versions can be pending at once, so the newest one is not necessarily it.
+     * The one upgrade file of an engine that carries $needle, whether its version is released yet or not: the change
+     * is made once, so exactly one file of the engine has it (a check bound to the version in extension.xml failed
+     * the moment the version was released).
      */
     private static function upgradeFile( $engine, $needle )
     {
-        preg_match( '#<version>([^<]+)</version>#', self::read( 'extension.xml' ), $m );
-        $released = $m[1];
         $found = array();
         foreach ( glob( self::ext() . "/update/database/$engine/*/dbupdate-*-to-*.sql" ) as $file )
         {
-            if ( preg_match( '/dbupdate-(.+)-to-(.+)\.sql$/', $file, $f ) && version_compare( $f[2], $released, '>' )
-                 && strpos( (string)file_get_contents( $file ), $needle ) !== false )
+            if ( strpos( (string)file_get_contents( $file ), $needle ) !== false )
                 $found[] = $file;
         }
-        self::assertCount( 1, $found, "$engine: exactly one upgrade file newer than $released has $needle" );
+        self::assertCount( 1, $found, "$engine: exactly one upgrade file has $needle" );
         return file_get_contents( $found[0] );
     }
 

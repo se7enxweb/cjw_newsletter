@@ -12,6 +12,7 @@ with 5.3.0.
 
 - Updated: Removing an account works also on a database without the newsletter tables: the mail category handlers, the
   SMS lookup and the statistics retention ask `CjwNewsletterMailPreferences::installed()` first (pull request #25).
+- Updated: The table check (CjwNewsletterDashboard::tableNames()) knows the sending brake's table `cjwnl_send_brake`.
 - Added: Notifications through the kernel's notification service when it is present (`expUserNotificationService`;
   without it nothing changes, and `[NotificationSettings] Notifications=disabled` switches it off): a finished send, a tripped brake, a resumed send, a due send report and an approval
   request are stored as notifications of five types (`newsletter.send_finished`, `newsletter.send_paused`,

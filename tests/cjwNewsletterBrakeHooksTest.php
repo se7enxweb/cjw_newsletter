@@ -17,6 +17,7 @@ require_once dirname( __DIR__ ) . '/classes/deliverability/cjwnewsletterbrake.ph
 require_once dirname( __DIR__ ) . '/classes/deliverability/cjwnewslettereditorrecipients.php';
 require_once dirname( __DIR__ ) . '/classes/deliverability/cjwnewslettereditormail.php';
 require_once dirname( __DIR__ ) . '/classes/deliverability/cjwnewsletterbrakeguard.php';
+require_once dirname( __DIR__ ) . '/classes/notifications/cjwnewsletternotifications.php';
 require_once __DIR__ . '/fixtures/segments/cjwnewslettersegmentsqlitedb.php';
 
 class cjwNewsletterBrakeHooksTest extends TestCase
@@ -36,6 +37,10 @@ class cjwNewsletterBrakeHooksTest extends TestCase
     {
         $this->db = new CjwNewsletterSegmentSqliteDb();
         $this->rows = $this->mails = $this->log = $this->vars = array();
+        // the mail path: on a kernel with the notification service the bridge would take the message over
+        // (cjwNewsletterNotificationFallbackTest covers that)
+        CjwNewsletterNotifications::reset();
+        CjwNewsletterNotifications::$available = false;
         CjwNewsletterBrake::$settings = array( 'Brake' => 'enabled', 'BrakeMinSent' => '10', 'BrakeMinEvents' => '2',
             'BrakeHardBounceRate' => '5', 'BrakeCheckEvery' => '3', 'BrakeAlertUserIds' => array( '1' ), 'BrakeAlertCreator' => 'enabled' );
         CjwNewsletterEditorRecipients::$lookup = array(
@@ -80,6 +85,7 @@ class cjwNewsletterBrakeHooksTest extends TestCase
         CjwNewsletterBrakeGuard::$recorder = CjwNewsletterBrakeGuard::$renderer = CjwNewsletterBrakeGuard::$names = null;
         CjwNewsletterBrakeGuard::$logger = CjwNewsletterBrakeGuard::$alertMarker = null;
         CjwNewsletterBrakeGuard::reset();
+        CjwNewsletterNotifications::reset();
     }
 
     private static function send( $id = 7, $creator = 2 )

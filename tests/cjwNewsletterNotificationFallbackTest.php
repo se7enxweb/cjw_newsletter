@@ -207,6 +207,10 @@ class cjwNewsletterNotificationFallbackTest extends TestCase
 
     public function testBrakeTripWithTheBridgeUnseamedAndNoServiceMailsAsBefore()
     {
+        // "no service" is the case under test: on a kernel that has the notification service (the CI legs, a live
+        // installation) the unseamed bridge finds it and rightly hands the alert over
+        if ( class_exists( 'expUserNotificationService' ) )
+            $this->markTestSkipped( 'the kernel has the notification service' );
         CjwNewsletterNotifications::$available = null;
         CjwNewsletterNotifications::$settings = array();
         $this->items( 20, 4 );
