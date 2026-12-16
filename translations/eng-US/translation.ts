@@ -3518,6 +3518,10 @@ you have to confirm this page.</translation>
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>paused</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>A newsletter user with this address is set to "blacklisted" and gets no more mail.</translation>
     </message>

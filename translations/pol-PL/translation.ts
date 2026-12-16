@@ -7992,6 +7992,10 @@ Jeśli ta prośba nie została wysłana z tego adresu, wiadomość można zignor
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>wstrzymano</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Użytkownik newslettera z tym adresem otrzymuje status "na czarnej liście" i nie dostaje już wiadomości.</translation>
     </message>

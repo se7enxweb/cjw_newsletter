@@ -7992,6 +7992,10 @@ Pokud jste tuto žádost neodeslali, tuto zprávu ignorujte: nic se nezmění.</
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>pozastaveno</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Uživatel zpravodaje s touto adresou je nastaven na "na černé listině" a již nedostává žádné e-maily.</translation>
     </message>

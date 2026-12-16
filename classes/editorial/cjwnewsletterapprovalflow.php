@@ -60,14 +60,30 @@ class CjwNewsletterApprovalFlow
     }
 
     /**
+     * The list of an edition: the parent of its main node, or, for an edition that was never published (no node yet),
+     * the parent its newest version is placed under. Without that fallback a draft had no list, its list's approval mode
+     * read as "none" and the approval page said the list needs no approval.
+     *
      * @return int the content object id of the list of an edition, 0 when it has none
      */
     static function listOfEdition( $editionObjectId )
     {
         $object = eZContentObject::fetch( (int)$editionObjectId );
-        $node = $object ? $object->attribute( 'main_node' ) : null;
+        if ( !$object )
+            return 0;
+        $node = $object->attribute( 'main_node' );
         $parent = $node ? $node->attribute( 'parent' ) : null;
-        return $parent ? (int)$parent->attribute( 'contentobject_id' ) : 0;
+        if ( $parent )
+            return (int)$parent->attribute( 'contentobject_id' );
+        foreach ( (array)eZNodeAssignment::fetchForObject( (int)$editionObjectId, (int)$object->attribute( 'current_version' ) ) as $assignment )
+        {
+            if ( !$assignment instanceof eZNodeAssignment || !(int)$assignment->attribute( 'is_main' ) )
+                continue;
+            $parentNode = eZContentObjectTreeNode::fetch( (int)$assignment->attribute( 'parent_node' ) );
+            if ( $parentNode )
+                return (int)$parentNode->attribute( 'contentobject_id' );
+        }
+        return 0;
     }
 
     /**

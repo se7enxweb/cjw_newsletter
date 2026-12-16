@@ -7992,6 +7992,10 @@ Bu talebi siz göndermediyseniz bu e-postayı dikkate almayın: hiçbir şey de�
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>duraklatıldı</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Bu adrese sahip bir bülten kullanıcısı "kara listede" durumuna alınır ve artık e-posta almaz.</translation>
     </message>

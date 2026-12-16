@@ -94,9 +94,9 @@
         <p>{if $preview.few}{'fewer than %minimum recipients'|i18n( 'cjw_newsletter/segments',, hash( '%minimum', $preview.minimum ) )}{else}<strong>{$preview.size}</strong> {'recipients'|i18n( 'cjw_newsletter/segments' )}{/if}</p>
         {if $preview.not_consented|ne( null )}<p>{if $preview.not_consented_few}{'Of these, fewer than %minimum have not yet consented to this kind of mail.'|i18n( 'cjw_newsletter/segments',, hash( '%minimum', $preview.minimum ) )}{else}{'Of these, %count have not yet consented to this kind of mail.'|i18n( 'cjw_newsletter/segments',, hash( '%count', $preview.not_consented ) )}{/if}</p>{/if}
         {if $preview.sample|count}
-        <table class="a4-table"><thead><tr><th scope="col">{'E-mail'|i18n( 'cjw_newsletter/segments' )}</th><th scope="col">{'Name'|i18n( 'cjw_newsletter/segments' )}</th><th scope="col">{'Subscribed'|i18n( 'cjw_newsletter/segments' )}</th></tr></thead><tbody>
+        <div class="a4-table-wrap"><table class="a4-table"><thead><tr><th scope="col">{'E-mail'|i18n( 'cjw_newsletter/segments' )}</th><th scope="col">{'Name'|i18n( 'cjw_newsletter/segments' )}</th><th scope="col">{'Subscribed'|i18n( 'cjw_newsletter/segments' )}</th></tr></thead><tbody>
         {foreach $preview.sample as $s}<tr><td>{$s.email|wash}</td><td>{$s.name|wash}</td><td>{$s.created|l10n( 'shortdate' )}</td></tr>{/foreach}
-        </tbody></table>
+        </tbody></table></div>
         {/if}
     </div>
     {/if}

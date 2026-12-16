@@ -70,7 +70,8 @@ class cjwNewsletterWorkflowApprovalFormTest extends TestCase
         $list->data['approval_required'] = $stored;
         $http = new cjwNewsletterWorkflowApprovalFormTestHttp();
         $http->post = array( self::BASE . 'EditorialPart_5' => '1', self::BASE . 'ApprovalRequired_5' => $posted );
-        $errors = CjwNewsletterEditorialHooks::listAttributeInput( $list, $http, 'ContentObjectAttribute',
+        // the datatype passes the full prefix and postfix (cjwnewsletterlisttype.php: $prefix, $postfix)
+        $errors = CjwNewsletterEditorialHooks::listAttributeInput( $list, $http, self::BASE,
             '_5', new cjwNewsletterWorkflowApprovalFormTestAttribute() );
         return array( $errors, $list->attribute( 'approval_required' ) );
     }
@@ -257,5 +258,19 @@ class cjwNewsletterWorkflowApprovalFormTest extends TestCase
             $this->assertStringContainsString( '$ap.message', $source, $design );
             $this->assertStringContainsString( 'eq( $ap.mode, 2 )', $source, $design );
         }
+    }
+
+    /**
+     * The hook reads the POST names exactly as the datatype passes prefix and postfix; building them a second time
+     * ("…_CjwNewsletterList__CjwNewsletterList_…") never found the form part, so approval mode and pool were never stored.
+     */
+    public function testTheHookUsesThePrefixAndPostfixOfTheDatatype()
+    {
+        $type = (string)file_get_contents( dirname( __DIR__ ) . '/datatypes/cjwnewsletterlist/cjwnewsletterlisttype.php' );
+        $this->assertStringContainsString( "\$prefix = \$base . '_CjwNewsletterList_';", $type );
+        $this->assertStringContainsString( 'listAttributeInput( $listObject, $http, $prefix, $postfix, $contentObjectAttribute )', $type );
+        list( $errors, $mode ) = $this->submit( 0, '1', false );
+        $this->assertSame( array(), $errors );
+        $this->assertSame( 1, $mode, 'a posted mode is stored' );
     }
 }

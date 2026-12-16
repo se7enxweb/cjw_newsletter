@@ -67,8 +67,9 @@ class CjwNewsletterEditorialHooks
      */
     static function listAttributeInput( $list, $http, $prefix, $postfix, $contentObjectAttribute )
     {
-        $base = $prefix . '_CjwNewsletterList_';
-        $id = '_' . $contentObjectAttribute->attribute( 'id' );
+        // The datatype passes the full name parts (<base>_CjwNewsletterList_ and _<attribute id>), as the template writes them.
+        $base = (string)$prefix;
+        $id = (string)$postfix;
         if ( !$http->hasPostVariable( $base . 'EditorialPart' . $id ) )
             return array();
         $mode = CjwNewsletterApprovalMode::normalize( $http->hasPostVariable( $base . 'ApprovalRequired' . $id ) ? $http->postVariable( $base . 'ApprovalRequired' . $id ) : 0 );

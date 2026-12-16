@@ -7992,6 +7992,10 @@ Als je dit verzoek niet hebt verstuurd, negeer deze mail dan: er verandert niets
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>gepauzeerd</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Een nieuwsbriefgebruiker met dit adres wordt op "geblokkeerd" gezet en krijgt geen mail meer.</translation>
     </message>

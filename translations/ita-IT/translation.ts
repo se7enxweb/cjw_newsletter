@@ -7992,6 +7992,10 @@ Se non hai inviato questa richiesta, ignora questa e-mail: non cambia nulla.</tr
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>in pausa</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>Un utente della newsletter con questo indirizzo viene impostato su "in lista nera" e non riceve più e-mail.</translation>
     </message>

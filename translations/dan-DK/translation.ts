@@ -7992,6 +7992,10 @@ Hvis du ikke har sendt denne anmodning, kan du se bort fra denne mail: intet æn
 <context>
     <name>extension/cjw_newsletter</name>
     <message>
+        <source>paused</source>
+        <translation>sat på pause</translation>
+    </message>
+    <message>
         <source>A newsletter user with this address is set to "blacklisted" and gets no more mail.</source>
         <translation>En nyhedsbrevsbruger med denne adresse sættes til "blokeret" og får ikke flere mails.</translation>
     </message>

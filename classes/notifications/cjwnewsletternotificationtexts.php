@@ -163,7 +163,7 @@ class CjwNewsletterNotificationTexts
         $path = self::path( $type, $data );
         $adminUrl = rtrim( trim( (string)$adminUrl ), '/' );
         if ( $adminUrl !== '' && $path !== '' )
-            $line .= ' ' . $adminUrl . '/' . $path;
+            $line .= ' ' . $adminUrl . $path;
         return $line;
     }
 
@@ -185,20 +185,20 @@ class CjwNewsletterNotificationTexts
         return 'Approval needed: %edition';
     }
 
-    /** Admin path of the notification, '' when it has none. */
+    /** Admin path of the notification, starting with "/" (the feed keeps only such local links), '' when it has none. */
     private static function path( $type, array $data )
     {
         switch ( $type )
         {
             case self::TYPE_FINISHED:
-                return ( isset( $data['report_link'] ) && $data['report_link'] === true ) ? 'newsletter/report/' . self::int( $data, 'send_id' ) : '';
+                return ( isset( $data['report_link'] ) && $data['report_link'] === true ) ? '/newsletter/report/' . self::int( $data, 'send_id' ) : '';
             case self::TYPE_REPORT:
-                return 'newsletter/report/' . self::int( $data, 'send_id' );
+                return '/newsletter/report/' . self::int( $data, 'send_id' );
             case self::TYPE_PAUSED:
             case self::TYPE_RESUMED:
-                return 'newsletter/throttle';
+                return '/newsletter/throttle';
         }
-        return 'newsletter/approval/' . self::int( $data, 'edition_id' ) . '/' . self::int( $data, 'version' );
+        return '/newsletter/approval/' . self::int( $data, 'edition_id' ) . '/' . self::int( $data, 'version' );
     }
 
     private static function tr( $tr, $source, array $params = array() )
