@@ -15,7 +15,6 @@
 <div class="a4-page" id="exp-collab">
     <div class="a4-collaboration-head">
         <div>
-            <p class="a4-collaboration-crumb"><a href={'collaboration/view/summary'|ezurl}>{'Collaboration'|i18n( 'design/admin/collaboration/inbox' )}</a> / {'Newsletter approval'|i18n( 'cjw_newsletter/editorial' )}</p>
             <h1>{$title|wash}</h1>
         </div>
         <span class="a4-badge {switch match=$collab_item.data_int3}{case match=1}is-ok{/case}{case in=array( 2, 3 )}is-bad{/case}{case}is-warn{/case}{/switch}">
