@@ -45,7 +45,7 @@ describes the content classes, the lists, the editions and the sending; the guid
   bounce reader with `[BounceSettings] MessageListeners[]`, the category handlers with `erased()` and the category
   part hook `partTemplate()` / `partVariables()` / `storePart()`). On an older kernel the newsletter still sends; the
   features that need the e-mail preferences stay off.
-- PHP 8.0 to 8.5.
+- PHP 8.0 to 8.6.
 - MySQL / MariaDB, PostgreSQL or SQLite (Oracle through the kernel's driver, untested for 4.2.0).
 
 ## License
