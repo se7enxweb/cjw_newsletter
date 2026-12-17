@@ -45,7 +45,7 @@ What you get:
 - The newsletter on the GraphQL API ([doc/graphql.md](doc/graphql.md)) needs Exponential 6.0.15 or later, 7.0.0
   included, with the GraphQL API switched on. Its own event kinds need a kernel with event kinds of packages; on a
   kernel without them the events are the kernel's `mutation` event.
-- PHP 8.0 or later (tested up to 8.5).
+- PHP 8.0 or later (tested up to 8.6).
 - One of the seven site databases: SQLite, PostgreSQL, MongoDB, MariaDB, MySQL, Oracle (extension ezoracle) or
   Microsoft SQL Server / Azure SQL. The schema of each, its update files and the CI that proves them are described in
   [doc/databases.md](doc/databases.md).
