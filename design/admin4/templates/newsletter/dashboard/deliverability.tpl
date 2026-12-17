@@ -66,7 +66,7 @@
             {/if}
             {if $d.mailin.enabled|not}<p class="a4-meta">{'Subscribe and unsubscribe by e-mail is switched off ([MailInSettings] MailIn).'|i18n( 'cjw_newsletter/deliverability' )}</p>{/if}
             <div class="a4-actions">
-                <a class="a4-btn" href={'newsletter/test_group_list'|ezurl}>{'Test groups'|i18n( 'cjw_newsletter/deliverability' )}</a>
+                <a class="a4-btn" href={'newsletter/test_group_list'|ezurl}><span class="a4-icon a4-bi-clipboard-check" aria-hidden="true"></span>{'Test groups'|i18n( 'cjw_newsletter/deliverability' )}</a>
                 <a class="a4-btn" href={'newsletter/mailin_address_list'|ezurl}>{'Mail-in addresses'|i18n( 'cjw_newsletter/deliverability' )}</a>
             </div>
         </section>

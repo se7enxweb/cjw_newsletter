@@ -40,7 +40,7 @@
         </dl>
         {if $edition}
         <p>
-            <a class="a4-btn" href={concat( 'content/view/full/', $edition.main_node_id )|ezurl}>{'Open the edition'|i18n( 'cjw_newsletter/editorial' )}</a>
+            <a class="a4-btn" href={concat( 'content/view/full/', $edition.main_node_id )|ezurl}><span class="a4-icon a4-bi-box-arrow-in-right" aria-hidden="true"></span>{'Open the edition'|i18n( 'cjw_newsletter/editorial' )}</a>
             <a class="a4-btn" href={concat( 'newsletter/preview/', $edition.id, '/', $version, '/0' )|ezurl} target="_blank"><span class="a4-icon a4-bi-eye" aria-hidden="true"></span>{'Preview'|i18n( 'cjw_newsletter/editorial' )}</a>
             <a class="a4-btn" href={concat( 'newsletter/approval/', $edition.id, '/', $version )|ezurl}>{'Approval page'|i18n( 'cjw_newsletter/editorial' )}</a>
         </p>

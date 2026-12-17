@@ -40,7 +40,7 @@
         {/if}
         <div class="a4-actions">
             <button class="a4-btn a4-btn-primary" type="submit" name="SubmitUserSearch" value="{'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}"><span class="a4-icon a4-bi-search" aria-hidden="true"></span> {'Search for existing user'|i18n( 'cjw_newsletter/user_list' )|wash}</button>
-            {if or( $vp.q, $vp.status, $vp.list )}<a class="a4-btn" href={'newsletter/user_list'|ezurl}>{'Clear'|i18n( 'extension/cjw_newsletter' )}</a>{/if}
+            {if or( $vp.q, $vp.status, $vp.list )}<a class="a4-btn" href={'newsletter/user_list'|ezurl}><span class="a4-icon a4-bi-eraser" aria-hidden="true"></span>{'Clear'|i18n( 'extension/cjw_newsletter' )}</a>{/if}
         </div>
     </form>
 

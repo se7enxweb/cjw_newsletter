@@ -114,7 +114,7 @@
         <nav class="a4-pager cjwnl-a4-pager">
             <span>{'%from to %to of %total'|i18n( 'cjw_newsletter/editorial',, hash( '%from', sum( $filters.offset, 1 ), '%to', min( sum( $filters.offset, $page_size ), $total ), '%total', $total ) )}</span>
             <span>
-                {if $filters.offset|gt( 0 )}<a class="a4-btn a4-btn-small" href={concat( $base, $filter_url, '/(offset)/', max( 0, sub( $filters.offset, $page_size ) ) )|ezurl}>{'Previous'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
+                {if $filters.offset|gt( 0 )}<a class="a4-btn a4-btn-small" href={concat( $base, $filter_url, '/(offset)/', max( 0, sub( $filters.offset, $page_size ) ) )|ezurl}><span class="a4-icon a4-bi-chevron-left" aria-hidden="true"></span>{'Previous'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
                 {if sum( $filters.offset, $page_size )|lt( $total )}<a class="a4-btn a4-btn-small" href={concat( $base, $filter_url, '/(offset)/', sum( $filters.offset, $page_size ) )|ezurl}><span class="a4-icon a4-bi-chevron-right" aria-hidden="true"></span>{'Next'|i18n( 'cjw_newsletter/editorial' )}</a>{/if}
             </span>
         </nav>
