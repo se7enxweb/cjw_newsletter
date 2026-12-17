@@ -19,7 +19,7 @@
             <div class="a4-searchrow">
                 <input id="nl-blacklist-filter" type="search" name="Filter" value="{$vp.q|wash}" placeholder="{'Address or note'|i18n( 'extension/cjw_newsletter' )|wash}" />
                 <button class="a4-btn a4-btn-primary" type="submit" name="FilterButton" value="{'Filter'|i18n( 'extension/cjw_newsletter' )|wash}"><span class="a4-icon a4-bi-search" aria-hidden="true"></span>{'Filter'|i18n( 'extension/cjw_newsletter' )|wash}</button>
-                {if $vp.q}<a class="a4-btn" href={'newsletter/blacklist_item_list'|ezurl}>{'Clear'|i18n( 'extension/cjw_newsletter' )}</a>{/if}
+                {if $vp.q}<a class="a4-btn" href={'newsletter/blacklist_item_list'|ezurl}><span class="a4-icon a4-bi-eraser" aria-hidden="true"></span>{'Clear'|i18n( 'extension/cjw_newsletter' )}</a>{/if}
             </div>
         </div>
     </form>
