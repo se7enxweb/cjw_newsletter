@@ -88,7 +88,7 @@
     <section class="a4-section">
         <h2 class="a4-h2">{'A/B subject test'|i18n( $i18n )}</h2>
         {include uri='design:newsletter/statistics/ab_table.tpl' test=$r.ab_test}
-        <div class="a4-actions"><a class="a4-btn" href={concat( 'newsletter/ab_test/', $r.id )|ezurl}>{'Open the A/B test'|i18n( $i18n )}</a></div>
+        <div class="a4-actions"><a class="a4-btn" href={concat( 'newsletter/ab_test/', $r.id )|ezurl}><span class="a4-icon a4-bi-box-arrow-in-right" aria-hidden="true"></span>{'Open the A/B test'|i18n( $i18n )}</a></div>
     </section>
     {/if}
 
