@@ -53,6 +53,15 @@ with 5.3.0.
   no workflow is bound, or the workflow did not approve; the extension still runs without the workflow extension. A
   package version without this mode reads such a list as "no approval", so switch the lists back before a downgrade.
 
+5.2.3
+=====
+
+Release note: a maintenance release tagged from 5.2.0 (branch 5.2.x), with no database change, for installs that stay
+on 5.2 until they run the 5.3.0 update. Its one change is in 5.3.0 too.
+
+- Updated: newsletter/configure and `CjwNewsletterSubscription::createSubscriptionByArray()` cast the posted list and
+  output format ids to integers (see 5.3.0).
+
 5.2.2
 =====
 
