@@ -105,8 +105,38 @@ class CjwNewsletterSendBrake extends eZPersistentObject
      */
     static function fetchListBySend( $sendId )
     {
-        $list = eZPersistentObject::fetchObjectList( self::definition(), null,
-            array( 'edition_send_id' => (int)$sendId ), array( 'id' => 'desc' ), null, true );
+        return self::fetchList( array( 'edition_send_id' => (int)$sendId ) );
+    }
+
+    /**
+     * @param array|null $conditions
+     * @param int $limit 0 = all
+     * @param int $offset
+     * @param array|null $sorts field => asc|desc, null = newest id first
+     * @return CjwNewsletterSendBrake[]
+     */
+    static function fetchList( $conditions = null, $limit = 0, $offset = 0, $sorts = null )
+    {
+        $limits = (int)$limit > 0 ? array( 'limit' => (int)$limit, 'offset' => (int)$offset ) : null;
+        $list = eZPersistentObject::fetchObjectList( self::definition(), null, $conditions,
+            $sorts === null ? array( 'id' => 'desc' ) : $sorts, $limits, true );
         return is_array( $list ) ? $list : array();
+    }
+
+    /**
+     * @param array|null $conditions
+     * @return int
+     */
+    static function fetchListCount( $conditions = null )
+    {
+        return (int)eZPersistentObject::count( self::definition(), $conditions );
+    }
+
+    /**
+     * @return CjwNewsletterSendBrake[] the rows with these values (index cjwnl_send_brake__edition_send_id), newest id first
+     */
+    static function fetchListByEditionSendId( $editionSendId, $limit = 0, $offset = 0 )
+    {
+        return self::fetchList( array( 'edition_send_id' => (int)$editionSendId ), $limit, $offset );
     }
 }
