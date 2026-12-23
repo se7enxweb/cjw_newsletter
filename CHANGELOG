@@ -10,6 +10,9 @@ service where the kernel has one. The schema gains the column `bounce_kind` on `
 `update/database/<engine>/5.3/dbupdate-5.2.0-to-5.3.0.*`. 5.2.1 and 5.2.2 below were never tagged; their changes ship
 with 5.3.0.
 
+- Updated: newsletter/configure, which a subscriber reaches by the hash alone, takes every posted list and output
+  format id as an integer (`array_map( 'intval', ... )`, as newsletter/subscribe does) and the names as strings, and
+  `CjwNewsletterSubscription::createSubscriptionByArray()` casts the ids of every caller the same way.
 - Updated: Findings of a browser check of the admin4 newsletter administration (pull request #26): the links of the
   notifications start with "/", so the bell, the notification list and the mail link to the report, the brake page
   and the approval page; the list form stores its approval mode and article pool again; the approval page of an
