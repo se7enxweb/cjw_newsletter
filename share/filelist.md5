@@ -1,12 +1,12 @@
 name: cjw_newsletter
-version: 5.2.0
-files_count: 1206
+version: 5.2.3
+files_count: 1207
 
 a65c763ef0340e232cfe8c274f56fca0  .github/FUNDING.yml
 a3099ee66a64e5d7e77c4d9d71b2e666  .github/workflows/engines.yml
 aa9ea80af84e6cba65e0764a80b56e16  .gitignore
 9117d005390aaad31bac1c68dd351317  AGENTS.md
-914ef6e7debb8bce2d72b3f52450102d  CHANGELOG
+b2c7e696b69f78cb8d01db776e5232e0  CHANGELOG
 d6fab46a528e9205716d5d7a12b628c6  FAQ
 153c75b3b81119edad890afba7ec5071  INSTALL
 0636e73ff0215e8d672dc4c32c317bb3  LICENSE
@@ -71,7 +71,7 @@ e2c514eeef2ba9a2dd01e6e4c4a1cbf6  classes/cjwnewslettermailpreferences.php
 74a56567d6a2a01952cd119961be5691  classes/cjwnewsletterplaceholders.php
 3d16ed33ef7fb2a563d1885466d83de0  classes/cjwnewsletterprogress.php
 c4097b0dc7572f22ab9f7ec009c99965  classes/cjwnewsletterrunner.php
-40a1591c51df89a092b1537e4b361913  classes/cjwnewslettersubscription.php
+0a69323e32f396941a2ae9cfb37ba5c2  classes/cjwnewslettersubscription.php
 aa675f094d9ec01f80857790eaf58278  classes/cjwnewslettersubscriptionvirtual.php
 310f4cff49d793d48c0205824df7165b  classes/cjwnewslettertransport.php
 caa00eb321b3ece870b149583e97f286  classes/cjwnewslettertransportfile.php
@@ -179,7 +179,7 @@ ba1c87b25a096f2c8cb37b2acaa64865  classes/runnable/views/newsletter/article_pool
 a13511f3ba73cb69a5b0c9eedb8d8610  classes/runnable/views/newsletter/blacklist_item_add.php
 57c30c0cb2defc71459e4f96924f74e5  classes/runnable/views/newsletter/blacklist_item_list.php
 a69442ff647c9e50c46084c6140c5f95  classes/runnable/views/newsletter/blacklist_item_remove.php
-ad3ca4ba3c25af9a9ecef57cfb15c779  classes/runnable/views/newsletter/configure.php
+d53670d44fc6338fe1365e364d953775  classes/runnable/views/newsletter/configure.php
 f13c3e203d87ba24e543c6e2d5350cfe  classes/runnable/views/newsletter/import_list.php
 4fa82672c086069ecee4184bab980b70  classes/runnable/views/newsletter/import_mapping.php
 5c6114bfa218c38add362489af902aa1  classes/runnable/views/newsletter/import_view.php
@@ -862,8 +862,8 @@ f90eec2d1f019a7db9a9dfb9d9632d42  doc/upgrade-4.2.md
 0ef2965e1705245e2c9c6d2c6bff9987  doc/upgrade-5.2.md
 fc0b891ae50b0fdf6ee85a11071ef97e  extendedattributefilter/cjwnewslettereditionfilter.php
 782edd7ce72084d23e44e94ae248d722  extendedattributefilter/cjwnewsletterlistfilter.php
-58d73b0630a232093ff35015179bb67d  extension.xml
-9cb95618b745c4df150d4e2aa0e1f54c  ezinfo.php
+62c561b28858a76866f4937c06969200  extension.xml
+06e2c813f6b5ae9ee39c365ce63e997b  ezinfo.php
 08e5a5193934b13ce28e2ce77edb9c1a  modules/newsletter/ab_test.php
 8544d65d1faf26ee7f709a101261b4e8  modules/newsletter/ai_assist.php
 995f483df1f8211f99619bef0f674aa2  modules/newsletter/approval.php
@@ -973,6 +973,7 @@ b56661cff0b6f940f726de96d2c19046  tests/cjwNewsletterAdmin4Test.php
 e94b7587258dcfa8c9e91fb273edb0a9  tests/cjwNewsletterAiInputTest.php
 729799cecd0df628e8ebe0856b00393e  tests/cjwNewsletterAiProposalsTest.php
 8ea5895fb6f574cfa499ff26161ff834  tests/cjwNewsletterAiReviewTest.php
+880a65b080e95fec8d79e29ea7a784c3  tests/cjwNewsletterConfigureInputLiveTest.php
 35a36bf83f3b9e33846e7cbd6d354b97  tests/cjwNewsletterConsentSchemaTest.php
 a5185b07100c7a22f6e5196316b1333e  tests/cjwNewsletterConsentTest.php
 34e6fd03044967c86f5985179e38700f  tests/cjwNewsletterCopyCheckTest.php
