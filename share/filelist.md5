@@ -1,6 +1,6 @@
 name: cjw_newsletter
 version: 5.2.3
-files_count: 1207
+files_count: 1214
 
 a65c763ef0340e232cfe8c274f56fca0  .github/FUNDING.yml
 a3099ee66a64e5d7e77c4d9d71b2e666  .github/workflows/engines.yml
@@ -963,6 +963,13 @@ dd545189a2e8399e7f049614178b56d0  sql/mysql/schema.sql
 6cdb68e3f4e86685d12aeb9962a85f53  sql/postgresql/schema.sql
 32a3002ef3cbbc85640a2cf8d6498e18  sql/sqlite/schema.sql
 f139868bd2e52db4bb41ade32c0dae74  sql/sqlserver/schema.sql
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/mariadb.txt
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/mongodb.txt
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/mysql.txt
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/oracle.txt
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/postgresql.txt
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/sqlite.txt
+f24ee29828d7c24810bf940ff646de50  tests/ci/known-failures/sqlserver.txt
 5e3864b21327419bd7d26e48cceeba40  tests/ci/newsletter-list.php
 d2e81d07d856d6f56d4e0441f63693a0  tests/ci/prepare-database.php
 90c4c2d4a45f60f898eacaca1dcb1566  tests/cjwNewsletterAdmin4SubmitFieldsTest.php

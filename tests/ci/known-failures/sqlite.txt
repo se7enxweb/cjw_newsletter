@@ -1,0 +1,6 @@
+# Known failures of the 5.2 line against the kernel's current live tests (see the "Known failures" step of
+# .github/workflows/engines.yml). One line per test: <suite> <class>::<test>
+#
+# ED28 tests the list attribute's approval mode and article pool, which ship with 5.3.0 (kernel pull request
+# #694 adapted the test to 5.3.0); 5.2.x does not have them.
+live cjwNewsletterEditorialTest::testED28TheListAttributeTakesTheApprovalAndThePool
