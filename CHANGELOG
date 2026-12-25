@@ -1,5 +1,15 @@
 # CHANGELOG # cjw_newsletter # - YYYYMMDD Description #
 
+5.2.3
+=====
+
+Release note: a maintenance release of 5.2.0 with one change and no database change. 5.2.1 and 5.2.2 were never
+tagged; their changes ship with 5.3.0.
+
+- Updated: newsletter/configure, which a subscriber reaches by the hash alone, takes every posted list and output
+  format id as an integer (`array_map( 'intval', ... )`, as newsletter/subscribe does) and the names as strings, and
+  `CjwNewsletterSubscription::createSubscriptionByArray()` casts the ids of every caller the same way.
+
 5.2.0
 =====
 

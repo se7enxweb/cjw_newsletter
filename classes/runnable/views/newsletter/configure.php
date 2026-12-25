@@ -101,20 +101,21 @@ class Configure extends \Exponential\Runnable\ModuleView
             $subscriptionDataArray['email'] = $newsletterUser->attribute('email');
             $subscriptionDataArray['ez_user_id'] = $newsletterUser->attribute('ez_user_id');
 
-            // form data
+            // form data: names as strings, every id as an integer (the page is reached by the hash alone, without a
+            // login, so nothing posted to it goes on as it came), as the subscribe view does
             if ( $http->hasPostVariable( 'Subscription_FirstName' ) )
-                $subscriptionDataArray['first_name'] = trim( $http->postVariable( 'Subscription_FirstName' ) );
+                $subscriptionDataArray['first_name'] = trim( (string)$http->postVariable( 'Subscription_FirstName' ) );
             if ( $http->hasPostVariable( 'Subscription_LastName' ) )
-                $subscriptionDataArray['last_name'] = trim( $http->postVariable( 'Subscription_LastName' ) );
+                $subscriptionDataArray['last_name'] = trim( (string)$http->postVariable( 'Subscription_LastName' ) );
 
             if ( $http->hasPostVariable( 'Subscription_Salutation' ) )
-                $subscriptionDataArray['salutation'] = trim( $http->postVariable( 'Subscription_Salutation' ) );
+                $subscriptionDataArray['salutation'] = trim( (string)$http->postVariable( 'Subscription_Salutation' ) );
 
             if ( $http->hasPostVariable( 'Subscription_IdArray' ) )
-                $subscriptionDataArray['id_array'] = $http->postVariable( 'Subscription_IdArray' );
+                $subscriptionDataArray['id_array'] = array_map( 'intval', (array)$http->postVariable( 'Subscription_IdArray' ) );
 
             if ( $http->hasPostVariable( 'Subscription_ListArray' ) )
-                $subscriptionDataArray['list_array'] = $http->postVariable( 'Subscription_ListArray' );
+                $subscriptionDataArray['list_array'] = array_map( 'intval', (array)$http->postVariable( 'Subscription_ListArray' ) );
 
             // $subscriptionDataArr['list_output_format_array'] = array();
 
@@ -122,7 +123,7 @@ class Configure extends \Exponential\Runnable\ModuleView
             {
                 if ( $http->hasPostVariable( "Subscription_OutputFormatArray_$listId" ) )
                 {
-                    $subscriptionDataArray['list_output_format_array'][ $listId ] = $http->postVariable( "Subscription_OutputFormatArray_$listId" );
+                    $subscriptionDataArray['list_output_format_array'][ $listId ] = array_map( 'intval', (array)$http->postVariable( "Subscription_OutputFormatArray_$listId" ) );
                 }
                 else
                 {

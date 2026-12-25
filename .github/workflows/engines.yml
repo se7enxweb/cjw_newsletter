@@ -2,7 +2,7 @@
 # MySQL, Oracle (extension ezoracle, oci8) and Microsoft SQL Server (sqlsrv, pdo_sqlsrv, PDO_ODBC).
 #
 # Each leg runs in a throwaway job container with its database as a service container (name db) on the job's own
-# network, up to three legs side by side: nothing is installed on the runner and no runner port is used.
+# network, every leg on a GitHub-hosted runner of its own: nothing is installed on the runner and no runner port is used.
 # Each leg checks out the kernel (se7enxweb/exponential, main) as the host, installs it with Composer, puts this
 # checkout at extension/cjw_newsletter, installs a site on the leg's database (exp:install), switches the newsletter
 # on and creates its tables the way an existing site does (exp:upgrade:database, step 6.0.15-active-extension-tables),
@@ -42,19 +42,19 @@ concurrency:
 
 env:
   COMPOSER_ROOT_VERSION: dev-main
-  # the job network of the self-hosted runner has no IPv6 route: Packagist over IPv6 times out
+  # a job network has no IPv6 route: Packagist over IPv6 times out
   COMPOSER_IPRESOLVE: '4'
   CI_COMPOSER_FILE: composer.ci-engines.json
 
 jobs:
   engine:
     name: ${{ matrix.label }}
-    # the project's runner on the database host; the job container below keeps every step off that machine
-    runs-on: [self-hosted, 7x-db]
+    # a GitHub-hosted runner: each leg gets a fresh machine of its own
+    runs-on: ubuntu-latest
     timeout-minutes: 150
     # Every step runs in a throwaway job container and the database is a service container on the job's own network,
     # reached by the name db: nothing is installed on the runner, no port of the runner is used and no name can collide
-    # with another job's, also on a self-hosted runner that is a shared machine.
+    # with another job's.
     container:
       # Microsoft's apt repository (ODBC Driver 18) serves Ubuntu 24.04
       image: ubuntu:24.04
@@ -80,8 +80,8 @@ jobs:
         shell: bash
     strategy:
       fail-fast: false
-      # each leg has its own job network and containers, so legs can run side by side without touching each other
-      max-parallel: 3
+      # each leg runs on its own runner with its own job network and containers, so every leg runs at the same time
+      max-parallel: 7
       matrix:
         include:
           - engine: sqlite

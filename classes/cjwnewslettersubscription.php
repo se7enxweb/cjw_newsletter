@@ -685,9 +685,13 @@ class CjwNewsletterSubscription extends eZPersistentObject
                 break;
         }
 
-        $idArray = $subscriptionDataArr['id_array'];
-        $listArray = $subscriptionDataArr['list_array'];
-        $listOutputFormatArray = $subscriptionDataArr['list_output_format_array'];
+        // list and output format ids are integers whoever calls (views, datatype, CSV import, services)
+        $idArray = array_map( 'intval', isset( $subscriptionDataArr['id_array'] ) ? (array)$subscriptionDataArr['id_array'] : array() );
+        $listArray = array_map( 'intval', isset( $subscriptionDataArr['list_array'] ) ? (array)$subscriptionDataArr['list_array'] : array() );
+        $listOutputFormatArray = array();
+        if ( isset( $subscriptionDataArr['list_output_format_array'] ) )
+            foreach ( (array)$subscriptionDataArr['list_output_format_array'] as $listId => $formats )
+                $listOutputFormatArray[ (int)$listId ] = array_map( 'intval', (array)$formats );
 
         $newsletterUserObject = CjwNewsletterUser::createUpdateNewsletterUser( $email,
                                                                                $salutation,
